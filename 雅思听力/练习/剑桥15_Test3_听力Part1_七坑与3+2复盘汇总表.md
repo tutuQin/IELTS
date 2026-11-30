@@ -1,4 +1,4 @@
-# 📊 剑桥雅思 15 Test 3 听力 Part 1 + Part 4 复盘表（基于七坑表 + 3+2/9大陷阱体系）
+# 📊 剑桥雅思 15 Test 3 听力 Part 1 + Part 2 + Part 4 复盘表（基于七坑表 + 3+2/9大陷阱体系）
 
 > 🎧 **音频切片点播台直达**：[C15T3_错题切片点播台.html](file:///Users/gtkj/jona/jona-brain/English/雅思/雅思听力/练习/C15T3_错题音频切片/C15T3_错题切片点播台.html) ｜ 📂 [切片总目录](file:///Users/gtkj/jona/jona-brain/English/雅思/雅思听力/练习/切片/index.html) ｜ 📊 [剑15 Test 2 复盘表](file:///Users/gtkj/jona/jona-brain/English/雅思/雅思听力/练习/剑桥15_Test2_听力Part1_七坑与3+2复盘汇总表.md) ｜ 📊 [剑15 Test 1 复盘表](file:///Users/gtkj/jona/jona-brain/English/雅思/雅思听力/练习/剑桥15_Test1_听力Part1_七坑与3+2复盘汇总表.md)
 >
@@ -138,7 +138,102 @@
 
 ---
 
-## 篇章二：Part 4（Q31 - Q40）Early history of keeping clean 清洁的早期历史讲座
+## 篇章二：Part 2（Q11 - Q20）Street Play Scheme 封街让孩子玩（电台访谈）
+
+*卷面要求：Questions 11-16 **Choose the correct letter, A, B or C**；Questions 17-18、19-20 **Choose TWO letters, A-E**.*
+*本次模考战绩：**5 / 10**（答对：Q12 A, Q13 C, Q17 B, Q18 D, Q20 E；错题：Q11, Q14, Q15, Q16, Q19）*
+*结构：六道三选一 + 两组五选二。**三选一错 4 道（Q11/Q14/Q15/Q16），五选二错 1 组（Q19-20）**；你自述的失分动作是「定位到干扰」「没提炼到 under」「替换没识别」「题干主语看成 Alice」「听到空气质量就选了」。*
+*（「我的答案」一栏按你的口述还原；若与当时填涂不同请自行订正。）*
+
+| 题号 | 我的答案 | 正确答案 | 结果 | 7坑分类 / 3+2定位 | 答案路径 / 关键录音原文 | 错因分析、认知心理与盲点深度诊断 | 音频切片直达 |
+| :--- | :--- | :--- | :---: | :--- | :--- | :--- | :---: |
+| **Q11** | C（六年前） | **B** | ✗ | **④定位漂移** + **③原词干扰**<br>【**T3原词陷阱** / **T7程度**】<br>(`P2逻辑` / `A2改写`) | 原文: *"I **first had the idea** when my oldest child was still a toddler, so that's about **six years ago** now – **but** it took at least **two years of campaigning** before we were **actually able to** make it happen. **So** the scheme's been **up and running** for **three years** now."* (卷面: *When did the Street Play Scheme first take place?*) | **【时间轴三连：想法 → 游说 → 落地】**：<br>1. **6 年前 = 有想法**（first had the idea），不是 take place；<br>2. **2 年 = 游说耗时**（two years of campaigning），也不是；<br>3. **3 年前 = 真正运转**（been up and running for three years），由 **So** 引出，这才是题干问的「开始实施」；<br>4. **反向换算**：up and running for three years now = three years ago。<br>**铁律：听到年份先不落笔，等 so / but 落地；so 之后那个数字才是答案。** | [▶ Q11 音频](file:///Users/gtkj/jona/jona-brain/English/雅思/雅思听力/练习/C15T3_错题音频切片/11_Q11_建街年份three_years与six_years干扰.mp3) |
+| **Q12** | A | **A** | ✓ | **⑤时间状语锁定**<br>【**T7程度**】<br>(`P2逻辑` / `A1原词`) | 原文: *"We'd **love to be able to** close our road for longer – **for the whole weekend, from Saturday morning until Sunday evening**, for example. **At the moment** it's just **once a week**. **But** when we started it was only **once a month**."* | **三层时间一次分清**：*would love to* = 愿望（对应干扰 B）；*At the moment* = 现在（对应答案 A）；*when we started* = 过去（对应干扰 C）。题干 now 直接对上 at the moment。**这题是本次 Part 2 最干净的一分，方法可复用：先找题干的时间状语，再找原文同义的时间状语。** | [▶ Q12 音频](file:///Users/gtkj/jona/jona-brain/English/雅思/雅思听力/练习/C15T3_错题音频切片/12_Q12_封路频率once_a_week与周末一个月陷阱.mp3) |
+| **Q13** | C | **C** | ✓ | **④主体 + 动作双确认**<br>【**T8对象** / **T3原词陷阱**】<br>(`P2改写` / `A2改写`) | 原文: *"We have **volunteer wardens**, mostly parents but some elderly residents too, **who block off our road at either end**. The council have provided **special signs** **but** there's always a volunteer there… we've **only** had to get **the police** involved **once or twice**."* | **responsible for closing ⇄ block off our road at either end**（who 从句 = 干活的人）。council 只提供牌子、police 只是 occasionally 被叫来，两个都被 but / only 降级。**听到主体名词后必须再等一个动作动词，主体+动作都对上才落笔。** | [▶ Q13 音频](file:///Users/gtkj/jona/jona-brain/English/雅思/雅思听力/练习/C15T3_错题音频切片/13_Q13_封路责任人wardens与council_police干扰.mp3) |
+| **Q14** | A（停别街） | **B** | ✗ | **④逻辑条件未落地** + **⑤改写落空**<br>【**T2转折** / **T9并列**】<br>(`P2逻辑` / `A2改写`) | 原文: *"the road isn't **completely closed to cars**. **But** only residents' cars are allowed. If people really need to **get in or out** of Beechwood Road, it's not a problem – **as long as** they drive at **under 20 kilometres per hour**. **But** most people just **decide not to** use their cars…, or they **park in another street**. The wardens are **only** there to **stop through traffic**."* (卷面: *Residents who want to use their cars ____*) | **【as long as 后面才是硬要求】**：<br>1. **must drive very slowly ⇄ drive at under 20 kilometres per hour** —— 「必须开很慢」⇄「时速 20 公里以下」；<br>2. A 的 park in another street 出现在 **But most people just decide** 之后，主语是「大多数人」，是**自愿行为**不是规定；<br>3. C 被 **only there to stop through traffic** 直接排除（巡逻员只管过境车流）。<br>**铁律：as long as / provided that / unless 引导的是唯一条件，条件句里的话就是「必须」；but most people 之后一律是「做法」不是「要求」。** | [▶ Q14 音频](file:///Users/gtkj/jona/jona-brain/English/雅思/雅思听力/练习/C15T3_错题音频切片/14_Q14_限速under20kph与停别处陷阱.mp3) |
+| **Q15** | A（富裕区） | **C** | ✗ | **⑤改写落空** + **②忽略否定**<br>【**T8对象** / **T3原词陷阱**】<br>(`P3改写` / `A2改写`) | 原文: *"we want to include all kids in the city – **especially** those who **live on busy roads**. It's here that **demand is greatest**. **Obviously**, **there isn't such demand** in **wealthier areas** where the children have access to parks or large gardens – or in **the suburbs** where there are usually more places for children to play outside."* | **【busy roads = heavy traffic，替换没接住】**：<br>1. **areas with heavy traffic ⇄ those who live on busy roads**；<br>2. **most needed ⇄ demand is greatest**；<br>3. A / B 是**原词搬运**（wealthier areas / suburbs），但都落在 **Obviously + there isn't such demand** 之后，被一次性否定；<br>4. **especially** 是聚焦词，聚焦词后面才是答案区。<br>**铁律：especially 后是答案，obviously + 否定后是干扰；原词越像，越要等否定词。** | [▶ Q15 音频](file:///Users/gtkj/jona/jona-brain/English/雅思/雅思听力/练习/C15T3_错题音频切片/15_Q15_需求最大busy_roads与wealthy_suburbs否定.mp3) |
+| **Q16** | C（以为安静） | **B** | ✗ | **④主语漂移** + **②忽略让步**<br>【**T8对象** / **T2转折**】<br>(`P3改写` / `A2改写`) | 原文: *"**We've been surprised by** the **positive reaction** of residents all over the city, **and that's not just parents**. There are **always a few who complain** **but** they're a **tiny minority**. **On the whole** everyone is **very supportive** and say they're **very happy to see children out on the street** – **even if** it does get **quite noisy**."* | **【题干主语是「非家长居民」】**：<br>1. 题干 residents who are not parents ⇄ 原文 **and that's not just parents**；这句一出现，后面讲的才是非家长；<br>2. **like seeing children play ⇄ very happy to see children out on the street**；<br>3. A 被 **a tiny minority** 降级（少数抱怨不构成 many）；<br>4. C 的 **lack of noise** 与原文 **even if it does get quite noisy** 正好相反 —— 让步句是把「吵」承认下来，不是否认。<br>**铁律：题干主语换了人，就要找原文的「排除句」（not just / other than / besides）；even if 后面跟的是「照样成立的不利条件」，常被做成反向选项。** | [▶ Q16 音频](file:///Users/gtkj/jona/jona-brain/English/雅思/雅思听力/练习/C15T3_错题音频切片/16_Q16_非家长态度happy_to_see与noisy反差.mp3) |
+| **Q17** | B | **B** | ✓ | **④排序信号**<br>【**T7程度** / **T9并列**】<br>(`P2逻辑` / `A2改写`) | 原文: *"…**even if** they're **not doing anything particularly energetic**. … **And of course** it's great that kids can **play with their friends** outside… **But for me** the **biggest advantage** is that kids **develop confidence in themselves to be outside without their parents**."* | **but for me = 个人排序信号**，后面接第一条「最重要」。**increased sense of independence ⇄ develop confidence in themselves to be outside without their parents**。A 的 physical activity 被 *not doing anything particularly energetic* 否掉，E 的 friends 是陪衬项。 | [▶ Q17-Q18 音频](file:///Users/gtkj/jona/jona-brain/English/雅思/雅思听力/练习/C15T3_错题音频切片/17_Q17_Q18_两大好处independent与community.mp3) |
+| **Q18** | D | **D** | ✓ | **④并列第二信号**<br>【**T9并列** / **T7程度**】<br>(`P2逻辑` / `A2改写`) | 原文: *"The **other really fantastic thing** is that children **get to know the adults in the street** – it's like having a **big extended family**."* | **the other really fantastic thing = 第二条**，与 but for me the biggest advantage 构成「一对排序信号」。**opportunity to be part of a community ⇄ get to know the adults in the street / big extended family**。五选二题只要抓住这两个信号，剩下三个选项根本不用逐一听完。 | [▶ Q17-Q18 音频](file:///Users/gtkj/jona/jona-brain/English/雅思/雅思听力/练习/C15T3_错题音频切片/17_Q17_Q18_两大好处independent与community.mp3) |
+| **Q19** | C（空气更好） | **A** | ✗ | **②忽略预期词** + **④惊喜信号误判**<br>【**T1修正** / **T2转折**】<br>(`P2逻辑` / `A2改写`) | 原文: *"**As we'd predicted**, air quality was **significantly better** **but** **what I hadn't expected** was **how much quieter it would be**… **Of course** everyone said they felt **safer** **but** we were **actually amazed** that **sales in the shops went up** considerably that day."* (卷面: *Which TWO results surprised Alice?*) | **【预料之中 ≠ 惊喜】**：<br>1. **As we'd predicted** 已标明空气变好是预测到的，直接排除 C；<br>2. **Of course** 标明更安全是理所当然，排除 B；<br>3. 真正的惊喜只跟在 **but / what I hadn't expected / actually amazed** 之后；<br>4. **more shoppers ⇄ sales in the shops went up considerably**（下句 *fewer … not more* 再次确认）。<br>**铁律：题干问 surprised，则 as we'd predicted / of course / we thought 之后的内容全部作废。** | [▶ Q19-Q20 音频](file:///Users/gtkj/jona/jona-brain/English/雅思/雅思听力/练习/C15T3_错题音频切片/19_Q19_Q20_King_Street惊喜quieter与更多顾客.mp3) |
+| **Q20** | E | **E** | ✓ | **④惊喜信号（第二处）**<br>【**T1修正** / **T2转折**】<br>(`P2逻辑` / `A2改写`) | 原文: *"**but** **what I hadn't expected** was **how much quieter it would be** – even with the buses still running."* | **less noise pollution ⇄ how much quieter it would be**。这一分拿得关键 —— 说明你其实听到了 quieter，只是被前一句 air quality 抢了先。**同一个答案段里，先听到的往往不是惊喜，后听到的才是。** | [▶ Q19-Q20 音频](file:///Users/gtkj/jona/jona-brain/English/雅思/雅思听力/练习/C15T3_错题音频切片/19_Q19_Q20_King_Street惊喜quieter与更多顾客.mp3) |
+
+---
+
+## 💡 Part 2 深度诊断：三大核心缺陷
+
+### 缺陷一：时间轴与条件句不落地（Q11 / Q14）
+
+两题同一个动作：**听到关键词/数字就落笔，没等句子把话说完**。
+
+| 题 | 你听到的（假动作） | 真正的落点（真答案） |
+| :--- | :--- | :--- |
+| Q11 | six years ago（有想法） | **So** the scheme's been up and running for **three years** now |
+| Q14 | most people … park in another street（多数人的做法） | **as long as** they drive at **under 20 kilometres per hour** |
+
+**规则：数字后等 so / but；条件句（as long as / provided that / unless）里的内容才是「必须」。**
+
+### 缺陷二：替换没接住，原词反被信（Q15 / Q16）
+
+- Q15：**busy roads = heavy traffic**；而 wealthier areas / suburbs 是原词，全在 *there isn't such demand* 之后；
+- Q16：**happy to see children out on the street = like seeing children play**；而 noise 被 *even if it does get quite noisy* 反打。
+
+**本次 Part 2 的六个三选一里，五个正确答案都是改写，九个干扰项里有七个是原文原词。** 原词越多，越可疑。
+
+### 缺陷三：「预料之中」当惊喜，五选二只听半段（Q19 / Q20）
+
+Q19 你选了 C（空气更好），可原文开头就是 **As we'd predicted** —— 预测到的结果不叫 surprise。真正的惊喜在 but 之后，而且**证据跨了两句**：*quieter*（E）在第一句，*sales went up / fewer … not more*（A）在第二句。
+
+**规则：五选二题必须把整段听完再选；答案常分布在两个不同句子里。**
+
+---
+
+## 🎯 Part 2 靶向精练四步法
+
+### Step 1：时间轴三连默写 · 10 分钟
+
+0.8x 只听 Q11 那 30 秒，写下三个数字并标注性质：`6 年 = 有想法` / `2 年 = 游说` / `3 年 = 开始运转`。三个都对上，再听 1.0x。
+
+### Step 2：条件句与让步句尾听 · 10 分钟
+
+专听两类尾巴，写下来核对：
+- 条件：*as long as they drive at under 20 kilometres per hour*（Q14）
+- 让步：*even if it does get quite noisy*（Q16）
+
+### Step 3：原词反选 · 10 分钟
+
+把 Q11-Q16 的 18 个选项抄一遍，只标「哪些是原文原词」。你会看到**正确答案全是改写，干扰项大半是原词**，包括 wealthier areas、suburbs、police、council、lack of noise。
+
+### Step 4：惊喜信号清单 · 10 分钟
+
+把 Part 2 里所有「预期 / 转折」信号抄成一张卡片，听到就打钩：
+`as we'd predicted` / `of course` / `we thought` → **不是答案**
+`but` / `what I hadn't expected` / `actually amazed` / `surprising` → **答案在后面**
+
+---
+
+## 📝 Part 2 必背 12 词
+
+| 词 | 释义 | 出现在 |
+| :--- | :--- | :--- |
+| campaign | 游说活动 | Q11 时间轴（two years of campaigning） |
+| up and running | 已开始运转 | Q11 答案句 |
+| warden | 巡逻员 / 管理员 | Q13 答案句 |
+| block off | 封堵（道路） | Q13 改写处 |
+| as long as | 只要（唯一条件） | Q14 答案句 |
+| kilometre per hour | 每小时公里数 | Q14 答案句 |
+| busy roads | 繁忙马路（= heavy traffic） | Q15 改写处 |
+| demand | 需求 | Q15 答案句（demand is greatest） |
+| supportive | 支持的 | Q16 答案句 |
+| extended family | 大家庭 | Q18 答案句 |
+| quiet / quieter | 安静的 / 更安静 | Q20 答案句 |
+| considerably | 大幅地 | Q19 答案句（went up considerably） |
+
+---
+
+---
+
+## 篇章三：Part 4（Q31 - Q40）Early history of keeping clean 清洁的早期历史讲座
 
 *卷面要求：Write **ONE WORD ONLY** for each answer.*  
 *本次模考战绩：**3 / 10**（答对：Q31, Q32, Q39；错题：Q33, Q34, Q35, Q36, Q37, Q38, Q40）*

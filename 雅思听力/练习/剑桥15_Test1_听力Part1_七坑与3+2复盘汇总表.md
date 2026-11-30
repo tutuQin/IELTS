@@ -1,4 +1,4 @@
-# 📊 剑桥雅思 15 Test 1 听力复盘表：Part 1 求职咨询 + Part 4 桉树讲座（基于七坑表 + 3+2/9大陷阱体系）
+# 📊 剑桥雅思 15 Test 1 听力复盘表：Part 1 求职咨询 + Part 2 马恩岛假日 + Part 4 桉树讲座（基于七坑表 + 3+2/9大陷阱体系）
 
 > 🎧 **音频切片点播台直达**：[C15T1_错题切片点播台.html](file:///Users/gtkj/jona/jona-brain/English/雅思/雅思听力/练习/C15T1_错题音频切片/C15T1_错题切片点播台.html) ｜ 📂 [切片总目录](file:///Users/gtkj/jona/jona-brain/English/雅思/雅思听力/练习/切片/index.html) ｜ 📊 [剑15 Test 2 复盘表](file:///Users/gtkj/jona/jona-brain/English/雅思/雅思听力/练习/剑桥15_Test2_听力Part1_七坑与3+2复盘汇总表.md)
 >
@@ -125,7 +125,136 @@ Q9-Q10 恐慌情绪占领前额叶，听觉通道关闭 ───► 【脑子�
 
 ---
 
-## 篇章二：Part 4（Q31 - Q40）The Eucalyptus Tree in Australia · 澳大利亚桉树讲座
+## 篇章二：Part 2（Q11 - Q20）Matthews Island Holidays · 马恩岛假日独白
+
+*卷面题型：Q11-Q14 Choose the correct letter, **A / B / C**（单选）｜ Q15-Q20 Complete the table, Write **ONE WORD AND/OR A NUMBER***
+*本次战绩：**5 / 10**（答对：Q12, Q13, Q14, Q15；Q19 steam 未提及、按答对计；失分：Q11, Q16, Q17, Q18, Q20）*
+
+| 题号 | 我的答案 | 正确答案 | 结果 | 7坑分类 / 3+2定位 | 答案路径 / 关键录音原文 | 错因分析、认知心理与盲点深度诊断 | 音频切片直达 |
+| :--- | :--- | :--- | :---: | :--- | :--- | :--- | :---: |
+| **Q11** | **C**（has more customers） | **A**（in business for longer） | ✗ | **T3 原词陷阱 · 否定反义**<br>(`P1原词` / `A1原词`) | 原文: *"We're a small, family-run company… so we **don't aim to compete** with other companies on the **number of customers**. What we do is **build on our many years' experience – more than almost any other rail holiday company** – to ensure we provide perfect holidays in a **small number of destinations**."* | **【原词全在原文，靠两个否定词判生死——你只抓了原词】**：<br>1. C 的 *number of customers* 原词出现，但前面是 **don't aim to compete**（我们<strong>不</strong>在客户数量上比）；<br>2. B 的 *destinations* 原词出现，但前面是 **small number of**（只做少数几个目的地，正好相反）；<br>3. A 对应 **build on our many years' experience – more than almost any other rail holiday company**（建立在多年经验上，比几乎任何另一家都久）——唯一的肯定句。<br>**防坑口诀：P2 选择题听到选项原词，先回看前面 2–3 个词有没有 don't / no / not / small / less / only。本篇 5 处用了这一招（Q11 C、Q11 B、Q13 five、Q14 A、Q14 B）。** | [▶ Q11 音频](file:///Users/gtkj/jona/jona-brain/English/雅思/雅思听力/练习/C15T1_错题音频切片/11_Q11_经营年限最长与客户数量干扰.mp3) |
+| **Q12** | Heysham | Heysham | ✓ | **P1 原词 + 人物动作定位**<br>(`P1原词` / `A1原词`) | 原文: *"Our holiday starts in **Heysham**, **where your tour manager will meet you**, **then** you'll travel by ferry to the Isle of Man. Some people prefer to fly from **Luton instead**, and **another popular option is** to go by train to **Liverpool**…"* | **押"人+动作"而不是押地名，一次拿下**：三个地名全在原文，但只有 Heysham 后面跟着 *your tour manager will meet you*。Luton 是飞机出发地、Liverpool 是坐火车再转船，都不提导游。<br>**可复用的动作：P2 地点题先在题干圈"谁在哪儿干什么"，地名只是坐标。** | [▶ Q12 音频](file:///Users/gtkj/jona/jona-brain/English/雅思/雅思听力/练习/C15T1_错题音频切片/12_Q12_Heysham集合与Luton利物浦干扰.mp3) |
+| **Q13** | three | three | ✓ | **数字就近陷阱（规避成功）**<br>(`P2逻辑` / `A1原词`) | 原文: *"You have **five nights** in the hotel, and the price covers **five breakfasts and dinners**, and lunch on the **three days** when there are organised trips. Day four is free, and most people have lunch in a cafe or restaurant."* | **数字跟对了主人**：*five* 出现两次，且第二次紧挨着 lunch（five breakfasts and dinners, **and lunch**），靠"数字属于它后面紧跟的名词"这条规则顶住了就近原则的拉扯；lunch 后面跟的是 *on the three days*。B 的 four 来自 Day 4、C 的 five 来自 nights，都是同一招诱饵。 | [▶ Q13 音频](file:///Users/gtkj/jona/jona-brain/English/雅思/雅思听力/练习/C15T1_错题音频切片/13_Q13_含餐数three与Day4自理.mp3) |
+| **Q14** | transferring to another date | transferring to another date | ✓ | **三重否定判定成功**<br>(`P2逻辑` / `A2改写`) | 原文: *"…the price is **the same** whether you book six months in advance or at the **last minute**, and there's **no supplement for single rooms**… If you make a booking then need to change the start date… you're welcome to **change to an alternative date**… for a **small administrative fee**."* | **三个否定词全部听清，A/B 各自按死**：A ⇄ *no supplement for single rooms*（单间不补差，且卷面是 larger room、原文是 single room，概念就错）；B ⇄ *the same … at the last minute*（临时订同价）；C ⇄ *for a small administrative fee*（唯一要额外付钱的）。<br>**可复用动作：付费题在题干旁写"要钱 / 不要钱"两栏，听到一个政策打一个勾。** | [▶ Q14 音频](file:///Users/gtkj/jona/jona-brain/English/雅思/雅思听力/练习/C15T1_错题音频切片/14_Q14_改期收行政费与单间补差干扰.mp3) |
+| **Q15** | river | river | ✓ | **⑤改写**（名词短语⇄动词短语）<br>(`P3改写` / `A2改写`) | 原文: *"The **dining room** **looks out at** the **river**, close to where it flows into the **harbour**, and there's usually plenty of activity going on."*（卷面: *Hotel dining room has view of the 15 ____*） | **介词宾语抓得准**：*has view of* ⇄ *looks out at*，答案在 at 后面。harbour 在 river 之后、听起来更像"风景"，但结构上是 *close to where it flows into the harbour*（河流入港处）的补充说明。<br>**判据固化：介词 at 后面紧跟的名词 = 答案，后面再出现的地名/物名都是补充坐标。** | [▶ Q15 音频](file:///Users/gtkj/jona/jona-brain/English/雅思/雅思听力/练习/C15T1_错题音频切片/15_Q15_餐厅望河river.mp3) |
+| **Q16** | **422** | **1422** | ✗ | **①词音坑（弱读丢音）**<br>【**四位数年份首音节被吞**】<br>(`P1原词` / `A1原词`) | 原文: *"It's **claimed** that this is the world's oldest parliament… and that it **dates back to 979**. **However**, the **earliest surviving reference** to it is from **1422**, **so** perhaps it isn't quite as old as it claims."* | **【/fɔː/ 被连读吞掉，只剩下 "teen twenty-two"】**：<br>1. 1422 = /fɔː tiːn twenti tuː/，fourteen 的 /fɔː/ 在快速连读里极轻，你抓到的是后半截 → 拼成 422；<br>2. 结构上答案在 **However** 之后：*It's claimed… dates back to 979* 是"据称"，*However, the earliest surviving reference… is from 1422* 才是"现存证据"；卷面写 **not 979**，等于已经把 979 划掉了；<br>3. **三道防线**：① 听到 -teen 就说明是"十几"，缺了前面一截＝漏了 /fɔː/；② 同栏已有 979（三位数），另一个年份按惯例是四位数；③ **合理性回读**——1422 年晚于 979 年，而 422 年比 979 年还早，"not 979" 就自相矛盾。<br>**防坑口诀：四位数年份必须做一次"合理性回读"；It's claimed that ≈ 卷面的 may have been，而 However 后面才是事实。** | [▶ Q16 音频](file:///Users/gtkj/jona/jona-brain/English/雅思/雅思听力/练习/C15T1_错题音频切片/16_Q16_廷瓦尔德1422与979干扰.mp3) |
+| **Q17** | **island** | **top** | ✗ | **③句意坑 + 抢下一句尾巴**<br>【**三步链条走完就换场**】<br>(`P2逻辑` / `A2改写`) | 原文: *"Day three we have a trip to the mountain Snaefell. **This begins with** a leisurely ride along the promenade in a horse-drawn tram. **Then** you board an electric train which takes you to the fishing village of Laxey. **From there**, it's an eight-kilometre ride in the Snaefell Mountain Railway **to the top**. **Lunch** will be in the cafe, giving you spectacular views of the **island**."*（卷面: *train to the 17 ____ of Snaefell*） | **【拿第四步（Lunch）的尾巴顶了第三步的答案】**：<br>1. 表格 Day 3 是三步链条（promenade → Laxey → the ___ of Snaefell），原文用 *This begins with / Then / From there* 一一对上，第三步 *to the **top*** 就是答案；<br>2. **island** 出现在第四步那句（Lunch），听到 **Lunch** 时 Q17 的窗口已经关闭；<br>3. 卷面已给 *of Snaefell*，空里只可能是 top / summit 这类"山的部位词"，填 island 会把 Snaefell 变成岛的附属，语法上就不通。<br>**防坑口诀：表格题按步踩，一步一个动词宾语；听到换场词（Lunch / After that / Day four）立刻停笔。** | [▶ Q17 音频](file:///Users/gtkj/jona/jona-brain/English/雅思/雅思听力/练习/C15T1_错题音频切片/17_Q17_山顶top与Laxey干扰.mp3) |
+| **Q18** | **shopping** | **pass** | ✗ | **③句意坑 + 主语错位**<br>【**Or 之后的都是闲话**】<br>(`P2逻辑` / `A2改写`) | 原文: *"Day four is free for you to explore, using the **pass which we'll give you**. **So** you won't have to pay for travel on local transport, or for entrance to the island's heritage sites. **Or** you might just want to take it easy in Douglas and perhaps do a little light **shopping**."*（卷面: *Company provides a 18 ____ for local transport and heritage sites*） | **【卷面主语是 Company，答案必须落在 we'll give you 那句】**：<br>1. *Company provides a ___* ⇄ *the **pass** which we'll give you*（provide ⇄ give），后面的 local transport / heritage sites 正好验证找对了句子；<br>2. **shopping** 在句末、读得最重，但它在 **Or** 引出的"另一个选择"里——那说的是"你自己想干嘛"，不是"公司提供什么"；<br>3. 判据：**听到 Or 就说明"公司清单"讲完了，后面全是闲话**。P2 表格题的最后一句几乎永远是废话。 | [▶ Q18 音频](file:///Users/gtkj/jona/jona-brain/English/雅思/雅思听力/练习/C15T1_错题音频切片/18_Q18_通行证pass与shopping干扰.mp3) |
+| **Q19** | （未提及，按答对计） | **steam** | ✓ | **⑤改写**（动词短语⇄名词短语）<br>(`P1原词` / `A1原词`) | 原文: *"The last full day, day five, is for some people the highlight of the holiday, **with** a **ride on the steam railway**, Douglas to Port Erin."*（卷面: *Take the 19 ____ railway train from Douglas to Port Erin*） | **形容词空逻辑正确**：卷面已经给了 *railway*，空里只需要一个"哪一种 railway"的修饰词；Douglas → Port Erin 双地名原词锁定，一句拿下。本篇交通工具共四种（horse-drawn tram / electric train / Snaefell Mountain Railway / steam railway），靠 Day 3 / Day 5 行号区分，没有串味。<br>**如实际填错，请告知，我改这一行。** | [▶ Q19 音频](file:///Users/gtkj/jona/jona-brain/English/雅思/雅思听力/练习/C15T1_错题音频切片/19_Q19_蒸汽火车steam.mp3) |
+| **Q20** | **evil** | **capital** | ✗ | **①词音坑（生词拆音）**<br>【**从 mediaeval 里抠出一个认识的音**】<br>(`P1原词` / `A2改写`) | 原文: *"From there you continue to **Castletown**, **which used to be the capital** of the Isle of Man, and its **mediaeval** castle. And on day six it's back to the ferry…"*（卷面: *former 20 ____ has old castle*） | **【不认识 mediaeval，就从里面抠出一个 evil】**：<br>1. mediaeval = /ˌmediˈiːvl/，后半截 /ˈiːvl/ 听起来就是一个独立的 "evil"；大脑在生词里"抓认识的音"，这是比听错更隐蔽的一类错误；<br>2. 答案在 **which** 从句里：*used to be the **capital*** ⇄ 卷面 *former ___*（昔日的 ⇄ 过去是）；<br>3. 三条判据：① **词性**——*former ___* 后面必须是身份/地位名词（capital），不可能是形容词 evil；② **重复**——卷面已用 *old* 把 mediaeval 对应掉（has old castle），同一句不会有两个空要同一个词；③ **常识**——Castletown 就是"城堡镇"，马恩岛古都，*the former capital* 是唯一说得通的搭配。<br>**防坑口诀：生词不许拆音凑答案；先定词性，再用同一句的其它信息验证。** | [▶ Q20 音频](file:///Users/gtkj/jona/jona-brain/English/雅思/雅思听力/练习/C15T1_错题音频切片/20_Q20_首府capital与medieval陷阱.mp3) |
+
+---
+
+## 💡 本套题 Part 2 核心缺陷深度诊断
+
+### 1. 致命痛点一：P2 选择题的"原词反义"——三个选项的原词全在原文
+
+P2 单选与 P1 填空最大的差别是：**命题人不再靠"听不到"制造失分，而是靠"听到了却理解反了"**。本篇 Q11 三个选项的关键词（longer / destinations / customers）全部在原文出现，其中两个前面挂着否定或小量词：
+
+```text
+听到 number of customers ──► 直觉对 C（more customers）
+                              │
+                     前面是 don't aim to compete ──► C 死
+听到 small number of destinations ──► 直觉对 B（more destinations）
+                              │
+                     前面是 small ──► B 死
+听到 more than almost any other rail holiday company ──► A 活 ──► 【本题得分】
+```
+
+**破解铁律**：凡在原文听到选项原词，**先回看它前面 2–3 个词**（don't / no / not / small / less / only / rarely）。本篇有 5 处用这一招（Q11 C、Q11 B、Q13 five、Q14 A、Q14 B），全部靠它判别。
+
+### 2. 致命痛点二：数字与年份的"首音节弱读"
+
+Q16 的 1422 失分不是"没听到"，而是"**听到的是后半截**"——/fɔː/ 被连读吞掉，只剩 "teen twenty-two"。
+
+| 类型 | 易丢的音 | 例子 | 防线 |
+| :--- | :--- | :--- | :--- |
+| 四位数年份 | 首音节 /fɔː/ /θɜː/ | 1422 → 422；thirty → "ty" | -teen 前面必须有一截；做"合理性回读" |
+| 十几 vs 几十 | -teen / -ty 重音位置 | fourteen / forty | -teen 重音在后、元音长；-ty 重音在前 |
+| 价格小数 | 小数点 "point" | 23.70 | 只写数字 + 小数点，不写单位 |
+
+### 3. 致命痛点三：答案窗口已经关了，你还在往前追（Q17 / Q18 / Q20 三连）
+
+三题看起来是三个错，实则是**同一个病**：上一题没放下，耳朵就跟着下一句跑。
+
+```text
+Q17：三步链条走完 → 听到 Lunch（换场）→ 却抓了第四步的 island
+Q18：we'll give you 那句结束 → 听到 Or（换话题）→ 却抓了闲话里的 shopping
+Q20：capital 一闪而过 → 听到 mediaeval 不认识 → 从生词里抠出 evil
+                    │
+                    └──► 共同点：没有"换场词=停笔"的生理反射
+```
+
+**破解铁律：听到下列词，立刻在卷面上打一个勾，笔尖移到下一题——**
+`Lunch / After that / After some time / Day four / Or / And on day six / Now / Anyway`
+
+### 4. 值得表扬的两处（把这套动作固定下来）
+
+- **Q12 / Q15 押"结构"不押"词"**：Q12 押的是 *tour manager will meet you*（人+动作），Q15 押的是 *looks out at* 后面那个介词宾语，都不是靠"听到哪个地名"赌的；
+- **Q14 三重否定判定**：A/B/C 三个选项各自对应 no supplement / the same / small fee，一个政策打一个勾，这一类题的正确率是稳定的。
+
+---
+
+## 🎯 针对剑15 Test 1 Part 2 靶向精练四步法
+
+### Step 1：精读（三步链条与否定词圈画）· 5 分钟
+把 Q11 与 Q14 两段原文抄一遍，用两种记号：**方框**圈出 don't / no / not / small / the same，**下划线**划出 more than / almost any other。要求能口述"哪个选项被哪个词否掉"。
+
+### Step 2：朗读（打通弱读与连读）· 5 分钟
+只读三处，每处 5 遍：
+- `more than almost any other rail holiday company`（almost any 连读）
+- `the earliest surviving reference to it is from fourteen twenty-two`（/fɔː tiːn/ 必须显形）
+- `the pass which we'll give you`（we'll 的 /wɪl/ 不能吞）
+
+### Step 3：盲听（配合错题切片点播台 Part 2 区）· 10 分钟
+打开 `C15T1_错题音频切片/C15T1_错题切片点播台.html` 的 Part 2 区块（11–20 号切片 + 完整独白）：
+- **第一遍盲听**：只播 Q11 / Q16 / Q20 三个错题切片，测试能否在 number of customers 出现时回看 don't、在 teen 出现时反应出四位数、在 mediaeval 出现时不去拆音；
+- **第二遍精听**：Q17 切片（29 秒）整段循环 3 遍，专门练"听到 Lunch 就停笔"；
+- **第三遍全文**：播完整独白（6:25），只看 Q11–Q20 空格卷面做全真模拟，**中间不回看**。
+
+### Step 4：沉淀错词与改写对 · 2 分钟
+在复盘本上写下：
+```text
+【Part 2 改写沉淀】
+1. has been in business for longer   <==>  build on our many years' experience
+2. most of its competitors           <==>  almost any other rail holiday company
+3. meet the tour manager             <==>  your tour manager will meet you
+4. included in the price             <==>  the price covers
+5. pay extra                         <==>  for a small administrative fee
+6. transferring to another date      <==>  change to an alternative date
+7. has view of the ___               <==>  looks out at the ___
+8. may have been founded in          <==>  It's claimed that ... dates back to
+9. Company provides a ___            <==>  the pass which we'll give you
+10. former ___                       <==>  used to be the ___ (capital)
+11. old castle                       <==>  mediaeval castle
+12. won't have to pay for            <==>  免费
+
+【烟雾弹黑名单】
+1. number of customers（前面是 don't aim to compete）
+2. small number of destinations（B 的反义）
+3. Luton / Liverpool（Q12 的两个替代出发地，都不提导游）
+4. five breakfasts and dinners（Q13 的 five 不是 lunch 的量）
+5. harbour（Q15 是河流入港处，不是"看到的景"）
+6. 979（Q16 是"据称"的年份，卷面已写 not 979）
+7. island（Q17 是 Lunch 那句的尾巴）
+8. shopping（Q18 是 Or 之后的闲话）
+9. mediaeval（Q20 不认识就拆音，evil 是从这里抠出来的）
+```
+
+---
+
+## 🏁 Part 2 课外基本功专项突破建议
+
+1. **"原词反义"专项（每天 1 套 P2 单选）**：
+   把该套 4 道单选的全部选项原词在原文里逐一定位，标出"肯定 / 否定 / 小量 / 无关"四种状态，只做这一步、不选答案。连做 5 套，"听到原词就选"的反射会被彻底改写。
+2. **数字弱读听写（每天 5 分钟）**：
+   专练四位数年份（1422 / 1856 / 1902）与 -teen/-ty 对（fourteen/forty、fifteen/fifty），用 1.2 倍速听写，写完必做一次"合理性回读"。
+3. **换场词停笔训练**：
+   任选一篇 P2 独白，把 `Lunch / After that / Or / Now / Anyway` 逐个按暂停，暂停瞬间必须在纸上打勾并说出"下一题是第几题"。练 3 篇，抓尾巴的习惯就会消失。
+
+---
+
+## 篇章三：Part 4（Q31 - Q40）The Eucalyptus Tree in Australia · 澳大利亚桉树讲座
 
 *卷面要求：Complete the notes below. Write **ONE WORD ONLY** for each answer.*
 *本次战绩：**4 / 10**（答对：Q32, Q35, Q38, Q40；失分：Q31, Q33, Q34, Q36, Q37, Q39）*

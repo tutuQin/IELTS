@@ -1,4 +1,4 @@
-# 📊 剑桥雅思 15 Test 2 听力 Part 1 + Part 4 复盘表（基于七坑表 + 3+2/9大陷阱体系）
+# 📊 剑桥雅思 15 Test 2 听力 Part 1 + Part 2 + Part 4 复盘表（基于七坑表 + 3+2/9大陷阱体系）
 
 > 🎧 **音频切片点播台直达**：[C15T2_错题切片点播台.html](file:///Users/gtkj/jona/jona-brain/English/雅思/雅思听力/练习/C15T2_错题音频切片/C15T2_错题切片点播台.html) ｜ 📂 [切片总目录](file:///Users/gtkj/jona/jona-brain/English/雅思/雅思听力/练习/切片/index.html) ｜ 📊 [剑15 Test 1 复盘表](file:///Users/gtkj/jona/jona-brain/English/雅思/雅思听力/练习/剑桥15_Test1_听力Part1_七坑与3+2复盘汇总表.md)
 >
@@ -121,7 +121,106 @@
 
 ---
 
-## 篇章二：Part 4（Q31 - Q40）Agricultural programme in Mozambique 莫桑比克农业援助项目讲座
+## 篇章二：Part 2（Q11 - Q20）Minster Park 公园改造演讲
+
+*卷面要求：Questions 11-14 **Choose the correct letter, A, B or C**；Questions 15-20 **Label the map below，Write the correct letter, A-I**.*
+*本次模考战绩：**4 / 10**（答对：Q15 E, Q16 C, Q17 B, Q20 D；错题：Q11 选 A, Q12 选 B, Q13 选 A, Q14 选 A, Q18, Q19）*
+*结构：四道三选一 + 六道地图题。**选择题 4 道全错，地图题 6 道错 2（Q18/Q19 因"南北"一秒钟走神连坐）**。*
+
+| 题号 | 我的答案 | 正确答案 | 结果 | 7坑分类 / 3+2定位 | 答案路径 / 关键录音原文 | 错因分析、认知心理与盲点深度诊断 | 音频切片直达 |
+| :--- | :--- | :--- | :---: | :--- | :--- | :--- | :---: |
+| **Q11** | A | **C** | ✗ | **③原词反义** + **④定位漂移**<br>【**T3原词陷阱**】<br>(`P3改写` / `A2改写`) | 原文: *"It's been a feature of the city for well over a century and has been **the responsibility of the city council** for most of that time. What perhaps isn't so well known is **the origin of the park**. **Unlike** many public parks that **started in private ownership, as the garden of a large house**, for instance, Minster was **some wasteland**, which **people living nearby started planting with flowers** in 1892."* (卷面: *The park was originally established …*) | **【现状责任 ≠ 建园原因 / Unlike 后面是别人家】**：<br>1. **原词反射**：听到 *responsibility of the city council* 立刻锁定 A，但那句的主语是 It（公园）、谓语是 has been（一直如此），讲的是"现在归谁管"，与 established 无关；<br>2. **转折点被跳过**：原文用 *"What isn't so well known is the origin"* 把话头转正，转折后才是答案区；<br>3. **Unlike 的对象误认**：*started in private ownership / the garden of a large house* 是 Unlike 的宾语，说的是"很多别的公园"，Brain 却把它当成 Minster 的情况（B）；<br>4. **正解改写**：*wasteland + people living nearby started planting with flowers* = *a shared area set up by the local community*。<br>**铁律：三选一里含原词最多的选项通常最错；Unlike / but 之前的信息一律作废。** | [▶ Q11 音频](file:///Users/gtkj/jona/jona-brain/English/雅思/雅思听力/练习/C15T2_错题音频切片/11_Q11_建园缘由wasteland与市议会责任陷阱.mp3) |
+| **Q12** | B | **A** | ✗ | **④角色反转** + **⑤改写落空**<br>【**T8对象**】<br>(`P3改写` / `A2改写`) | 原文: *"**Once** the council had become the legal owner, it **planned to sell the land for housing**. Many **local people** wanted it to remain a place that everyone could go to… **Diane Gosforth was one of those people**, **and** she **organised petitions and demonstrations**, which **eventually made the council change its mind** about the future of the land."* | **【人物与角色张冠李戴】**：<br>1. **身份句被忽略**：Diane 的身份全篇只有一句 *was one of those people*，those people 回指前句的 local people / residents；<br>2. **council 被硬绑**：B 把原文的 council 安到 Diane 身上，但原文里她站在议会<strong>对面</strong>（议会要卖地，她组织请愿逼议会改主意）；<br>3. **正解改写**：*one of those local people* = *a resident*；*organised petitions and demonstrations* = *helped to lead a campaign*；<br>4. C 的 worker / staff 全文零出现，属于"雕像＝老员工"的常识脑补。<br>**铁律：听到 one of those people / such people 这类回指，立刻往前找 those 是谁。** | [▶ Q12 音频](file:///Users/gtkj/jona/jona-brain/English/雅思/雅思听力/练习/C15T2_错题音频切片/12_Q12_戴安像请愿campaign与议员身份陷阱.mp3) |
+| **Q13** | A | **B** | ✗ | **②忽略否定** + **③频率词降级**<br>【**T1修正 / T3原词陷阱**】<br>(`P3改写` / `A2改写`) | 原文: *"…and **most of the park was dug up and planted with vegetables**, which were sold locally. **At one stage** the army **considered taking it over for troop exercises**, and got as far as contacting the city council, **then decided the park was too small to be of use**. There were **occasional public meetings** during the war, in an area that had been retained as grass."* (卷面: *…was mainly used for ____*) | **【被否掉的原词 + 被频率词削弱的原词】**：<br>1. **considered ≠ 事实**：军队只是"考虑过、联系过"，然后 *decided too small to be of use* 明确否决，公园从未真的用于操练；<br>2. **occasional 降级**：public meetings 前面有 occasional（偶尔），且只在保留为草地的边角，撑不起 mainly；<br>3. **正解靠量化词**：*most of the park was dug up and planted with vegetables* 的 most 才是 mainly 的对价。<br>**铁律：句子里出现 considered / planned to / would have 就不是事实；mainly 只认 most / the majority 这类量化词。** | [▶ Q13 音频](file:///Users/gtkj/jona/jona-brain/English/雅思/雅思听力/练习/C15T2_错题音频切片/13_Q13_一战种菜vegetables与军队演习陷阱.mp3) |
+| **Q14** | A | **C** | ✗ | **②动词辨析** + **④时间状语否定**<br>【**T7程度 / T9并列**】<br>(`P3改写` / `A1原词`) | 原文: *"**Plans for transforming it were drawn up** at various times, most recently in **2013**, **though** they were **revised in 2015 before any work had started**. **The changes finally got going** in **2016**, and were finished on schedule last year."* | **【三个年份，三种动词】**：<br>1. 2013 = *were drawn up*（画图纸）；2015 = *revised*（改图纸）；2016 = *got going*（动工）= 题干的 begin；<br>2. **before any work had started** 是明示：2015 年之前没开工，直接排除 B；<br>3. **though / finally** 两个逻辑词把 2013 降级、把 2016 顶上来；<br>4. 答案落在第一顺位年份上，是因为 2013 紧挨着 transforming（与题干 physical transformation 同根），听觉上最"像"答案。<br>**铁律：年份题不听数字听动词；听到 before any work had started，前面所有年份作废。** | [▶ Q14 音频](file:///Users/gtkj/jona/jona-brain/English/雅思/雅思听力/练习/C15T2_错题音频切片/14_Q14_2016动工与2013起草2015修订陷阱.mp3) |
+| **Q15** | E | **E** | ✓ | **⑤方向改写** + **旧位置干扰**<br>(`P3改写` / `A2改写`) | 原文: *"…with **the river forming the northern boundary**, and a gate in each of the other three walls. The statue of Diane Gosforth has been moved. It **used to be close to the south gate**, **but** it's now **immediately to the north of the lily pond**, **almost in the centre of the park**…"* | **坐标系先立、再取点**：先用"河 = 北边界、另外三面各一门"建立坐标系（N 箭头朝上），再用 *north of the lily pond + almost in the centre* 双条件锁定 E。*used to be close to the south gate* 是旧位置干扰（H 附近），but 之后才是现状。**听到 but / now 之前的方位词一律划掉。** | [▶ Q15 音频](file:///Users/gtkj/jona/jona-brain/English/雅思/雅思听力/练习/C15T2_错题音频切片/15_Q15_雕像迁至LilyPond北侧中心.mp3) |
+| **Q16** | C | **C** | ✓ | **⑤双条件叠加**<br>(`P3改写` / `A1原词`) | 原文: *"There's a new area of **wooden sculptures**, which are **on the riverbank**, where **the path from the east gate makes a sharp bend**."* | **两个条件同时成立**：靠河 + 从东门来的路急拐，图上只有 C。B 也在河边，但它在园区中部（Q17 游乐场）；分开 B / C 的唯一钥匙是 *east gate*。**地图题出现 from the X gate，先在图上找到那道门再顺着内部道路走一遍。** | [▶ Q16 音频](file:///Users/gtkj/jona/jona-brain/English/雅思/雅思听力/练习/C15T2_错题音频切片/16_Q16_木雕riverbank与东门急弯.mp3) |
+| **Q17** | B | **B** | ✓ | **⑤between A and B 结构**<br>(`P3改写` / `A1原词`) | 原文: *"There are **two areas** that are particularly intended for children. The **playground** has been **enlarged and improved**, and that's **between the river and the path that leads from the pond to the river**."* | **只认参照物，不用主题词**：between 后面两个参照物（河 / 池子通河的小路）夹出的唯一位置是 B。上一句 *two areas for children* 同时指 playground 与 maze，若用"children"定位会误落到 A。**地图题永远用 between / next to / north of 这类结构定位，绝不用主题名词定位。** | [▶ Q17 音频](file:///Users/gtkj/jona/jona-brain/English/雅思/雅思听力/练习/C15T2_错题音频切片/17_Q17_游乐场river与pond通道之间.mp3) |
+| **Q18** | （南北听丢） | **A** | ✗ | **①方位词失守** + **⑤动线三步**<br>【**T2转折 / T4指代**】<br>(`P2逻辑` / `A2改写`) | 原文: *"Then there's a new **maze**, a circular series of paths separated by low hedges. That's **near the west gate**. **You go north from there towards the river, and then turn left** to reach it."* | **【10 秒三步动线，丢一步全盘皆输】**：<br>1. 动线 = 起点（near the west gate）+ 方向（go north towards the river）+ 左右（then turn left）→ 左上角 A；<br>2. 你抓到 west gate，却丢了 north / towards the river / turn left，方位轴整体歪掉；<br>3. 只抓 west gate 会误选 D；把 north 听成 south 会一路向下落到 H 或 G。<br>**补救：开听前先在图上默写 河=N、西门=W、东门=E、南门=S；听到 go north 手指放到参照点上方，听到 turn left 横着划过去。手指比耳朵可靠。** | [▶ Q18 音频](file:///Users/gtkj/jona/jona-brain/English/雅思/雅思听力/练习/C15T2_错题音频切片/18_Q18_迷宫西门北行左转.mp3) |
+| **Q19** | （方位连坐） | **G** | ✗ | **③数字干扰** + **①方位连坐**<br>【**T7程度**】<br>(`P2逻辑` / `A1原词`) | 原文: *"There have been **tennis courts** in the park for many years, and they've been **doubled, from four to eight**. **They're still** in the **south-west corner of the park**, where there's a **right-angled bend in the path**."* | **【数字 ≠ 位置 + 连坐复利】**：<br>1. *doubled, from four to eight* 只改数量，不涉及位置，纯数字干扰；<br>2. *still* 明确"位置没变"，旧信息照用；<br>3. 正解靠 *south-west corner* + *right-angled bend in the path* 双条件 → G；<br>4. 因 Q18 的 north 已错，此题 south-west 跟着反。<br>**铁律：地图题是连环题，前一题方位错会在后一题复利；下笔前先复述一遍"河在上、门在左右下"。** | [▶ Q19 音频](file:///Users/gtkj/jona/jona-brain/English/雅思/雅思听力/练习/C15T2_错题音频切片/19_Q19_网球场西南角直角弯.mp3) |
+| **Q20** | D | **D** | ✓ | **⑤方位换算（same side as）**<br>(`P3改写` / `A1原词`) | 原文: *"Something else I'd like to mention is the new **fitness area**. This is **right next to the lily pond** **on the same side as the west gate**."* | **同池三人组的最后切分**：围着睡莲池有三个点 —— E（北）、D（西）、F（东），只有 D 与西门同侧（西门在图左侧 = 西侧）。*This is* 指代前句主语，答案紧跟不用等；*same side as* 是方位换算信号，必须先在图上看定 west gate 在哪一侧。 | [▶ Q20 音频](file:///Users/gtkj/jona/jona-brain/English/雅思/雅思听力/练习/C15T2_错题音频切片/20_Q20_健身区LilyPond西侧.mp3) |
+
+---
+
+## 💡 Part 2 深度诊断：三大核心缺陷
+
+### 缺陷一：选择题的"原词反射"（Q11 A / Q13 A、C）
+
+四道选择题里，你在**原词处**落笔三次：Q11 的 *city council*、Q13 的 *troop exercises*、*public meetings*。而四道题的正确答案**全部是改写**：
+
+| 题干 | 原文改写 | 中文对照 |
+| :--- | :--- | :--- |
+| a shared area set up by the local community | some wasteland which people living nearby started planting with flowers | 当地人自己开辟的共用区域 ⇄ 一片荒地，附近居民开始在上面种花 |
+| resident who helped to lead a campaign | one of those local people, organised petitions and demonstrations | 协助领导运动的居民 ⇄ 本地人之一，组织请愿与示威 |
+| growing vegetables | most of the park was dug up and planted with vegetables | 种菜 ⇄ 公园大部分被翻起种上蔬菜 |
+| the changes began | the changes finally got going | 改造开始 ⇄ 改造终于启动 |
+
+**结论：三选一里，含原词最多的选项通常最错。** 命题人把原词放进干扰项，是为了收"听到即选"的人。
+
+### 缺陷二：听见半句就落笔，否定与让步没听完（Q12 / Q13 / Q14）
+
+三处同一病灶 —— "先给一个假动作，再在后面推翻"：
+
+- Q13：*considered taking it over … **then decided the park was too small to be of use***
+- Q14：*revised in 2015 **before any work had started***
+- Q12：*it **planned to sell** the land … which eventually **made the council change its mind***
+
+**规则：句子里出现 considered / planned / before / though，先压住笔，等后半句。**
+
+### 缺陷三：地图题方位一旦歪，后面跟着倒（Q18 → Q19）
+
+Q18 丢 *north / turn left*，Q19 的 *south-west* 立刻反。地图题不是词汇题，是**坐标系题**。
+
+**地图题固定 30 秒准备动作：**
+1. 圈出 **N 箭头**，确认"上 = 北"；
+2. 在图上写出 **河 = N、西门 = W、东门 = E、南门 = S**；
+3. 给中心参照物（本题的 lily pond）画十字，把周围点位按"上北下南左西右东"命名一遍；
+4. 听的时候记动线三词：**起点 + 方向 + 左右**（west gate → north → left），三词齐全才落笔。
+
+---
+
+## 🎯 Part 2 靶向精练四步法
+
+### Step 1：原词反选训练 · 10 分钟
+
+把 Q11-Q14 的 12 个选项抄一遍，只做一件事：标出哪几个是"原文原词"。你会看到 9 个是原词，而 4 个正确答案全是改写。**先建立"原词 = 危险"的条件反射。**
+
+### Step 2：否定句尾听训练 · 10 分钟
+
+0.8x 只放 Q13、Q14 两句，专门等 *then decided … too small*、*before any work had started* 这两个尾巴，写下来再回放核对。
+
+### Step 3：地图坐标系默写 · 10 分钟
+
+遮住图，凭记忆画 Minster Park：四边围墙 + 三个门 + 睡莲池 + A 到 I 九个点。**画得出，才听得懂。**
+
+### Step 4：动线三词法 · 10 分钟
+
+Q15-Q20 逐题盲听，每句只记三个词（起点 / 方向 / 左右），例如 "west gate → north → left"。三词不齐就重听，不许猜。
+
+---
+
+## 📝 Part 2 必背 12 词
+
+| 词 | 释义 | 出现在 |
+| :--- | :--- | :--- |
+| amenity | 便利设施（A 选项的干扰词） | Q11 选项 |
+| wasteland | 荒地 | Q11 答案句 |
+| private ownership | 私人所有 | Q11 Unlike 分句 |
+| petition | 请愿书 | Q12 答案句 |
+| demonstration | 示威游行 | Q12 答案句 |
+| troop exercises | 部队操练 | Q13 干扰 |
+| transformation | 改造 | Q14 题干同根词 |
+| boundary | 边界 | Q15 地图坐标系句 |
+| riverbank | 河岸 | Q16 答案句 |
+| hedge | 篱笆 | Q18 迷宫描写 |
+| right-angled bend | 直角弯 | Q19 答案句 |
+| fitness area | 健身区 | Q20 题干 |
+
+---
+
+---
+
+## 篇章三：Part 4（Q31 - Q40）Agricultural programme in Mozambique 莫桑比克农业援助项目讲座
 
 *卷面要求：Write **ONE WORD ONLY** for each answer.*  
 *本次模考战绩：**5 / 10**（答对：Q31, Q34, Q35, Q36, Q37；错题：Q32, Q33, Q38, Q39, Q40）*

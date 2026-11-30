@@ -1,4 +1,4 @@
-# 📊 剑桥雅思 17 Test 3 听力 Part 1 复盘表（基于七坑表 + 3+2/9大陷阱体系）
+# 📊 剑桥雅思 17 Test 3 听力 Part 1 + Part 2 + Part 4 复盘表（基于七坑表 + 3+2/9大陷阱体系）
 
 > 🎧 **音频切片点播台直达**：[C17T3_错题切片点播台.html](file:///Users/gtkj/jona/jona-brain/English/雅思/雅思听力/练习/C17T3_错题音频切片/C17T3_错题切片点播台.html) ｜ 📂 [切片总目录](file:///Users/gtkj/jona/jona-brain/English/雅思/雅思听力/练习/切片/index.html) ｜ 📊 [剑17 Test 2 复盘表](file:///Users/gtkj/jona/jona-brain/English/雅思/雅思听力/练习/剑桥17_Test2_听力Part1_七坑与3+2复盘汇总表.md) ｜ [剑17 Test 4 复盘表](file:///Users/gtkj/jona/jona-brain/English/雅思/雅思听力/练习/剑桥17_Test4_听力Part1_七坑与3+2复盘汇总表.md)
 >
@@ -11,7 +11,7 @@
 
 ---
 
-## 篇章：Part 1（Q1 - Q10）冲浪假期建议 Advice on surfing holidays
+## 篇章一：Part 1（Q1 - Q10）冲浪假期建议 Advice on surfing holidays
 
 *卷面要求：Write **ONE WORD AND/OR A NUMBER** for each answer.*
 *本次战绩：**5 / 10**（答对：Q3, Q7, Q9, Q10；失分：Q1, Q2, Q4, Q5, Q6, Q8）*
@@ -152,7 +152,156 @@ Q3（疑问句出答案）、Q7（August 干扰排除）、Q9（per day 筛数�
 
 ---
 
-## 篇章二：Part 4（Q31 - Q40）Bird Migration Theory 鸟类迁徙理论
+## 篇章二：Part 2（Q11 - Q20）School Extended-hours Childcare 学校延长时段托儿服务
+
+*卷面要求：Q11–12 五选二（A–E 选 TWO）；Q13–15 三选一；Q16–20 七选五匹配（A–G 中选 FIVE）。*
+*本次战绩：**7 / 10**（答对：Q11, Q12, Q13, Q14, Q15, Q19, Q20；错题：**Q16, Q17, Q18**）*
+*🎧 配套切片：[C17T3 点播台 · Part 2 区](file:///Users/gtkj/jona/jona-brain/English/雅思/雅思听力/练习/C17T3_错题音频切片/C17T3_错题切片点播台.html)*
+*📄 点播台末尾「完整 Part 2 全文精听」卡已附 **7:29 全文原文 + 逐句翻译 + 六色标注**（蓝定位／黄改写／粉逻辑／绿答案／红陷阱／灰虚线背景句），可边听边对。*
+*录音来源：本地已有 `剑17/听力音频/C17-T3-P2.mp3`（449.3s），整段复制为 `Section_2_Full_Childcare_Service.mp3` —— 剑 17 四套 Part 2 录音本地全部齐全。*
+
+| 题号 | 我的答案 | 正确答案 | 结果 | 7坑分类 / 3+2定位 | 答案路径 / 关键录音原文 | 错因分析、认知心理与盲点深度诊断 | 音频切片直达 |
+| :--- | :--- | :--- | :---: | :--- | :--- | :--- | :---: |
+| **Q11** | 50–60 afternoon（选 B） | **B** | ✓ | **⑤改写（具体数字 ⇄ 比较关系）**<br>(`P3改写`/`A2改写`) | 原文: *"I think we generally expect around **50–60 children for the afternoon sessions** and **about half that number for the breakfast sessions**."*<br>(卷面: *More children attend after school than before school.*) | **答对（但这题险）**：卷面根本不给你"多/少"，只给两组数字——下午 50–60、早晨"那个数的一半"。**必须自己在心里做减法**（50–60 vs 25–30），比较关系才出来。信号：`and` 把两组数字并列，**听到 and 就要等第二组**（第二组才是比较的另一半）。同段干扰：*Although we currently do have 70 children registered with us, not all of these attend every day* —— 注册数 ≠ 在场数。 | [▶ Q11-12 音频](file:///Users/gtkj/jona/jona-brain/English/雅思/雅思听力/练习/C17T3_错题音频切片/11_12_Q11-12_上限70人与下午50-60早晨一半.mp3) |
+| **Q12** | up to 70（选 E） | **E** | ✓ | **⑤改写（动作 ⇄ 名词化上限）**<br>(`P3改写`/`A2改写`) | 原文: *"We are **insured to provide care for up to 70 children**, although we rarely have this many attending at any one session."*<br>(卷面: *The maximum number of children who can attend is 70.*) | **答对**：变更核心是 `insured to provide care for up to 70` ⇄ `the maximum number … is 70`（**动词短语 ⇄ 名词化上限**），卷面完全不提 insured。信号：`although`（虽然很少真的来这么多）——**这句是 A 项 "has limited availability" 的诱饵材料，但本题答案不用 A**。同段排雷：*It's 10 years since we began offering an extended hours service* 直接判死 A 项 "It started recently"。 | [▶ Q11-12 音频](file:///Users/gtkj/jona/jona-brain/English/雅思/雅思听力/练习/C17T3_错题音频切片/11_12_Q11-12_上限70人与下午50-60早晨一半.mp3) |
+| **Q13** | £7.20（选 C） | **C** | ✓ | **⑤改写（时间区间 ⇄ complete）**<br>(`P1原词`/`A1原词`) | 原文: *"For the **afternoon sessions**, **which run from 3.30 until 6pm**, it's **£7.20**. **But if you prefer**, you can pay for **1 hour only, which costs £3.50** or **2 hours, which costs £5.70**."*<br>(卷面: *How much does childcare cost for a **complete afternoon session** per child?*) | **答对**：变更核心是 `which run from 3.30 until 6pm` ⇄ `a complete afternoon session`（**原文给时间区间，卷面给 complete 一词**）。信号：`But if you prefer` 一出现，后面全部是"另一种买法"，与"整场"无关；`or` 把 1 小时 / 2 小时绑成一组分流价。**铁律：价格题先圈题干量词**（complete / per hour / per week / per family），量词决定三个数字里挑哪一个。最平、不带 but 的那句才是主价。 | [▶ Q13 音频](file:///Users/gtkj/jona/jona-brain/English/雅思/雅思听力/练习/C17T3_错题音频切片/13_Q13_完整下午场7.20磅与1小时3.50两小时5.70陷阱.mp3) |
+| **Q14** | proper meal at 5pm（选 C） | **C** | ✓ | **⑤改写（描述性短语 ⇄ 名词）+ 方向词**<br>(`P3改写`/`A2改写`) | 原文: *"**At 5pm** children are given **something more substantial** such as **pasta or a casserole**. Please inform us of any allergies … and we'll make sure they're offered **a suitable alternative**."*<br>(卷面: *Children are given a **proper meal** at 5 p.m.*) | **答对**：变更核心 `something more substantial` ⇄ `a proper meal`（**描述性短语 ⇄ 名词**，卷面没有 meal，也没有 substantial）；`pasta or a casserole` 是 `such as` 引出的举例——**例子不是答案，是证据**。两个错项都是"把原文反着写"：A 项 `bring their own food` 反了 `we'll offer a suitable alternative`（**带饭 vs 给替代餐**）；B 项 `may bring healthy snacks` 反了 `They'll be **given** … a healthy snack`。**铁律：选项出现 bring / take / do it yourself，先在原文找 give / provide / offer —— 方向词比名词更重要。** | [▶ Q14 音频](file:///Users/gtkj/jona/jona-brain/English/雅思/雅思听力/练习/C17T3_错题音频切片/14_Q14_五点给正餐pasta与过敏换替代.mp3) |
+| **Q15** | other schools（选 A） | **A** | ✓ | **⑤改写（结果 ⇄ 前提）+ 提案句撤销**<br>(`P2逻辑词`/`A2改写`) | 原文: *"It will also **feel different** **because** they'll get the chance to **make new friends with children from other schools**. … **In the past**, parents have asked **if children over the age of 11 are allowed to come** … **But I'm afraid we're unable to do this** because of the type of insurance we have."*<br>(卷面: *Children from other schools can attend.*) | **答对**：变更核心 `make new friends with children from other schools` ⇄ `Children from other schools can attend`（**结果 ⇄ 前提**：能交朋友，前提是人家能来）；`feel different` 与题干 `What is different` 是**全场唯一的同词锁定点**。双排雷：B 项被 `In the past … have asked … But I'm afraid we're unable to do this` 正面否决（**说得很细 ≠ 已经实现**）；C 项 `A greater number` 被 `Spaces are available because … don't always attend` 反杀（**来的人少了腾出位子 ≠ 上限提高**）。 | [▶ Q15 音频](file:///Users/gtkj/jona/jona-brain/English/雅思/雅思听力/练习/C17T3_错题音频切片/15_Q15_假期可来其他学校孩子与11岁以上被拒.mp3) |
+| **Q16** | （未记录） | **E** | ✗ | **④逻辑（判据句虚词开头 → 空耳）**<br>【**This is the only…**】<br>(`P2逻辑词`/`A2改写`) | 原文: *"For example, **Spanish**. We have **a specialist teacher coming in every Thursday** … **She does two sessions, one for the over-eights and one for the younger children.** **This is the only activity which we have to make an extra charge for**, but it's well worth it."*<br>(卷面: *16 Spanish → involves an additional fee*) | **错因（判据句被当过渡句过滤）**：`This is the only activity which we have to make an extra charge for` —— **句首 This / is / the 全是虚词与冠词，没有任何名词钩子**。前面刚连着三个实词（specialist teacher / every Thursday / over-eights），耳朵"吃饱"了，这一句从 This 起步就被判为"承接上文的空句"直接放过。**这就是"声音在过但听到的都不是答案句"的机制：不是没听见，是没分配注意力。** 另踩一坑：`one for the over-eights and one for the younger children` 里出现 over-eights，直勾 C 项「只给 8 岁以上」——**但原文是两场，小的那场也有**，`only` 被 `and one for the younger children` 推翻。**铁律：选项带 only，必在原文找"另一类人"。** | [▶ Q16 音频](file:///Users/gtkj/jona/jona-brain/English/雅思/雅思听力/练习/C17T3_错题音频切片/16_Q16_西班牙语唯一额外收费与over-eights陷阱.mp3) |
+| **Q17** | （未记录） | **D** | ✗ | **④逻辑（判据在第四句 + do 强调）**<br>【**数到三**】<br>(`P2逻辑词`/`A2改写`) | 原文: *"Once a week the children have the opportunity to do some **music**. **We're very lucky that one of our staff is a member of a folk band.** **On Mondays, she teaches singing and percussion to groups of children.** **We *do* rely on parental support for this**, so if any of you sing or play an instrument and will be prepared to **help out** at these sessions, we'd be delighted."*<br>(卷面: *17 Music → requires help from parents*) | **错因（注意力在第二句就耗尽）**：folk band 这个细节太具体，把人吸住了，判据在**第四句**才出现。变更核心 `We do rely on parental support` ⇄ `requires help from parents`（**动词 rely on ⇄ 名词 help**；`parents` 是两边唯一的同词锚点，**听到 parents 就该回头找 D**）；`prepared to help out` ⇄ `requires help`（条件句 ⇄ 陈述句）。信号：**`do` + 动词原形是强调助动词**（"确实、真的"），不是"做"——`We do rely` / `I do think` / `it does matter` 都是"这一句是重点"的路标，而这个路标本身也是虚词。**另一条铁律：16–20 是七选五，每个字母最多用一次**——若发现自己重复写 E（延续 Q16），不用等录音结束就知道错了。 | [▶ Q17 音频](file:///Users/gtkj/jona/jona-brain/English/雅思/雅思听力/练习/C17T3_错题音频切片/17_Q17_音乐靠家长支援help_out.mp3) |
+| **Q18** | （未记录） | **G** | ✗ | **④逻辑（but 后才是判据）+ ⑤extra 一词两坑**<br>(`P2逻辑词`/`A2改写`) | 原文: *"Painting **continues to be one of the most popular activities**. **To begin with**, we **weren't keen on offering this** because of **the extra mess involved**, **but children kept asking if they could do some art** **and so we finally gave in**."*<br>(卷面: *18 Painting → was requested by children*) | **错因（extra 抢走全部注意力）**：`the extra mess involved` 里的 extra 一出现耳朵就竖起来，直接对上 E 项「涉及额外费用」——**但 extra 修饰的是 mess（脏乱），不是 charge（钱）**。变更核心 `children kept asking` ⇄ `was requested by children`（**keep asking ⇄ request**：反复问 vs 正式要求）；`and so we finally gave in` ⇄ `was requested by children`（**结果 ⇄ 原因**：让步说明"原本不想给，被要求才给"）。三重信号：`To begin with`（起初，标记后面必跟 but 撤销）→ `but`（转折轴）→ `and so`（于是，答案就在 so 前一句）。**双排雷**：`continues to be one of the most popular` 判死 F 项「新开」（**continues = 一直在办**）；`To begin with` 在这里讲的是**态度**不是时间，别读成"刚开始办"。**铁律：「新/旧」看动词不看时间词**——新 = introduce / start / latest addition；旧 = continues / used to / still。 | [▶ Q18 音频](file:///Users/gtkj/jona/jona-brain/English/雅思/雅思听力/练习/C17T3_错题音频切片/18_Q18_绘画孩子一直要求才开设有额外收费陷阱.mp3) |
+| **Q19** | new activity（选 F） | **F** | ✓ | **④逻辑（until now 时点翻转）**<br>(`P2逻辑词`/`A2改写`) | 原文: *"**Yoga** is something that **we've been meaning to introduce for some time**, **but haven't been able to find anyone available to teach it**, **until now that is**."*<br>(卷面: *19 Yoga → is a new activity*) | **答对**：三层撤退结构——想开（have been meaning to introduce）→ 没开成（but haven't been able to）→ **until now that is（不过现在不同了）**，一句话把前两层全部翻过来。变更核心 `we've been meaning to introduce for some time` ⇄ `is a new activity`（**"想了很久但一直没开"＝ 现在才开 ＝ 新的**）。**铁律：until now / from now on / as of this term 是"时点翻转器"，听到必须立刻改判。** 另注意 `find anyone **available** to teach it` 里的 available 会勾住 A 项「名额有限」——**它修饰的是"人"，不是"名额"**：看到 available 先问"什么 available"。F 与 G 的分水岭看主语：**主语是 we → F；主语是 children → G。** | [▶ Q19 音频](file:///Users/gtkj/jona/jona-brain/English/雅思/雅思听力/练习/C17T3_错题音频切片/19_Q19_瑜伽一直想开到现在才找到老师.mp3) |
+| **Q20** | over 8s only（选 C） | **C** | ✓ | **④逻辑（让步-结论）+ ⑥年龄表达**<br>(`P2逻辑词`/`A1原词`) | 原文: *"**Cooking** is another popular activity. … **Although the younger children love doing it**, we found that **the mess was just too much**. **So**, we've decided to **restrict this to the over-eights**, as they are better able to clean up after themselves."*<br>(卷面: *20 Cooking → is for over 8s only*) | **答对**：变更核心 `restrict this to the over-eights` ⇄ `is for over 8s only`（**restrict to ⇄ only**，全场最直接的一对）；`as they are better able to clean up` ⇄ `only`（**理由 ⇄ 结论**）。信号：`Although the younger children love doing it` 是**让步句，专门用来害你**——听到"小小孩也爱玩"，容易以为小小孩能参加，把 C 划掉；**although 从句永远是被放弃的那一半，主句才是决定**；`So` 是结论词，**听到 so 就把耳朵调到最灵**。顺带：`the mess was just too much` 又出现"脏乱"（Q18 也是 mess）——**两处 mess 都不等于钱，也不等于"取消"**；「麻烦」和「办不下去」之间没有等号。 | [▶ Q20 音频](file:///Users/gtkj/jona/jona-brain/English/雅思/雅思听力/练习/C17T3_错题音频切片/20_Q20_烹饪限制给8岁以上over-eights.mp3) |
+
+### Part 2 的崩盘链：Q16 → Q17 → Q18 三连错
+
+```text
+Q16 Spanish  This is the only activity which we have to make an extra charge for
+             ↑ 句首 This / is / the —— 零名词钩子 → 被判"过渡句"放过
+             ↓ 于是去抓上一句的 over-eights → 写成 C
+Q17 Music    We do rely on parental support for this
+             ↑ 判据在第四句，前两句 folk band / Mondays 把注意力吃完
+             ↓ 抓不到判据 → 惯性把上一题的 E 再写一遍（七选五重复必错）
+Q18 Painting the extra mess involved（听起来像 fee）+ continues（听起来像 new）
+             ↑ extra 一响就落笔 → E；continues 没听清 → F
+             ↓ 而真判据 but children kept asking … so we finally gave in → G 完全放空
+```
+
+**三题的共同点：判据句全都"在"，全都清楚，全都短；你没有一题是"没听到"。**
+你遇到的是**注意力分配问题**，不是听力水平问题——这跟 Part 4 的 Q40（生词断档）、Part 1 的 Q2（听到 quite 就停住）是同一个病根。
+
+### Part 2 三条病根
+
+**① 判据句从虚词起步 → 被大脑过滤。** 五段的判据句开头分别是 `This is the only…` / `We do…` / `but…` / `until now…` / `So…`——**全是短词、全是虚词或连词，没有一个名词钩子**。你在等"活动名、数字、专名"这类实词钩子，命题人给的却是"逻辑钩子"。**这不是运气差，是预期错位。**
+
+**② 三句结构，判据落在注意力低谷。** 每段都是"铺垫（specialist teacher / folk band / most popular）→ 过程（every Thursday / on Mondays / extra mess）→ 判据"。**第一句最有趣，注意力全给它；判据来的时候你已经"听饱了"。** 破解法只有一个：**数到三**。
+
+**③ 选项框没被翻译成问题。** A–G 是七个抽象标签。听着活动名去找"哪个选项像"，等于在人家的句子里找自己的词。**正确做法是反向：先把七个标签变成七个问句，再用句子去撞。** 另外——A（名额有限）和 B（已取消）在本篇**是纯诱饵，五个答案一个都不用**：A 的材料来自 Q11–12 的 `we rarely have this many`，B 的材料来自 Q15 的 `over-11s are unable to come`。命题人**特意在前半段埋好这两个"听起来能用"的选项**，等你在后半段慌乱时上钩。
+
+### Part 2 改写对沉淀（本次新增 26 对）
+
+```text
+【数字与比较】
+1.  50–60 afternoon / about half that number for breakfast
+        <===>  More children attend after school than before school（具体数字 ⇄ 比较关系）
+2.  insured to provide care for up to 70 children
+        <===>  The maximum number of children … is 70（动词短语 ⇄ 名词化上限）
+3.  It's 10 years since we began offering an extended hours service
+        <===>  It started recently（✗ 反着写）
+
+【价格与食物】
+4.  which run from 3.30 until 6pm
+        <===>  a complete afternoon session（时间区间 ⇄ complete）
+5.  something more substantial such as pasta or a casserole
+        <===>  a proper meal（描述性短语 ⇄ 名词）
+6.  They'll be given … a healthy snack
+        <===>  Children may bring healthy snacks（✗ 给 ⇄ 带，方向反）
+7.  we'll make sure they're offered a suitable alternative
+        <===>  Children with allergies should bring their own food（✗ 机构负责 ⇄ 家长自理）
+
+【假期与年龄】
+8.  make new friends with children from other schools
+        <===>  Children from other schools can attend（结果 ⇄ 前提）
+9.  Spaces are available because term-time children don't always attend
+        <===>  A greater number of children can attend（✗ 腾出位子 ≠ 上限提高）
+10. In the past parents have asked … But we're unable to do this
+        <===>  Older children can attend（✗ 提案 ≠ 实现）
+11. restrict this to the over-eights
+        <===>  is for over 8s only（restrict to ⇄ only）
+
+【七选五判据（本套最关键）】
+12. This is the only activity which we have to make an extra charge for
+        <===>  involves an additional fee
+13. She does two sessions, one for the over-eights and one for the younger children
+        <===>  is for over 8s only（✗ 两场 ≠ 只给大的）
+14. We do rely on parental support for this
+        <===>  requires help from parents
+15. if any of you … will be prepared to help out
+        <===>  requires help（条件句 ⇄ 陈述句）
+16. children kept asking if they could do some art
+        <===>  was requested by children（keep asking ⇄ request）
+17. and so we finally gave in
+        <===>  was requested by children（结果 ⇄ 原因）
+18. the extra mess involved
+        <===>  involves an additional fee（✗ extra 修饰 mess 不是 fee）
+19. continues to be one of the most popular activities
+        <===>  is a new activity（✗ continues = 一直在办）
+20. we've been meaning to introduce for some time
+        <===>  is a new activity（想了很久没开 ⇄ 现在才开）
+21. until now that is
+        <===>  is a new activity（时点翻转器）
+22. haven't been able to find anyone available to teach it
+        <===>  has limited availability（✗ available 修饰"人"不是"名额"）
+23. Although the younger children love doing it … So we restrict this to the over-eights
+        <===>  is for over 8s only（让步句是被放弃的那一半）
+24. we're unable to do this …（Q15，讲的是 11 岁以上）
+        <===>  is no longer available（✗ A / B 两项在本篇为纯诱饵，五个答案一个都不用）
+25. feel different because …
+        <===>  What is different about arrangements（同词锁定点）
+26. a specialist teacher coming in every Thursday / a member of a folk band / on Mondays
+        <===>  全是背景句（谁教、周几、用什么教），不对应 A–G 任何一项
+```
+
+### Part 2 四步精练（本套专属 · 25 分钟）
+
+```text
+Step 1 判据句捕捉（8 分钟）
+  只放 Q16–Q20 五段切片各一遍，不写答案，只做一件事：
+  听到判据句就拍一下桌子。练的是"抓到那一句"的手感，不是选对。
+
+Step 2 七问对撞（10 分钟）
+  把 A–G 抄成七个问句：
+    A 还有位子吗？ B 还在办吗？ C 有年龄限制吗？ D 要家长帮忙吗？
+    E 要另收钱吗？ F 是新开的吗？ G 是孩子要求的吗？
+  再放一遍，每段结束时口头说"这一段回答了第几问"。
+
+Step 3 全真模拟（5 分钟）
+  用 card-full2 完整音频一遍过，验证三连错位有没有修好。
+
+Step 4 军规上墙（2 分钟）
+  把下面八条抄到错题本首页，下次做剑 18 Part 2 之前先读一遍。
+
+【八条军规】
+1. 七选五，每个字母最多用一次 —— 重复即错，不用等录音结束
+2. 选项框先归类，再听 —— 七个标签 = 七个问题
+3. 活动段「数到三」—— 铺垫两句，第三句强拉注意力
+4. 五个路标词写纸上：This is the only / We do / but / until now / So
+5. F（新）与 G（孩子要求）看主语：we → F，children → G
+6. extra 后面跟的名词决定一切：charge/fee/cost = 钱；mess/time/staff = 别的
+7. although 从句是被放弃的那一半，主句才是决定
+8. only 必须找到"另一类人"才能成立
+
+【本套必背 18 词】
+extended hours 延长时段 / childcare 托儿 / invaluable 极宝贵的 / insured 已投保的
+register 注册 / value for money 性价比 / substantial 实在的、顶饱的 / casserole 砂锅菜
+allergy 过敏 / term-time 学期内的 / insurance 保险 / specialist teacher 专业教师
+percussion 打击乐 / folk band 民乐队 / be keen on 热衷于 / give in 让步
+restrict A to B 把 A 限制在 B / over-eights 八岁以上
+```
+
+---
+
+## 篇章三：Part 4（Q31 - Q40）Bird Migration Theory 鸟类迁徙理论
 
 *卷面要求：Write **ONE WORD ONLY** for each answer（Notes 填空，10 空）。*
 *本次战绩：**7 / 10**（答对：Q31, Q33, Q35, Q36, Q37, Q38, Q39；错题：Q32, Q34, Q40；其中 **Q36 为猜对**）*

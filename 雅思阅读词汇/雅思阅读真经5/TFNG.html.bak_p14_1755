@@ -1,0 +1,1142 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>雅思阅读真经 5 · T/F/NG 判断题逐题拆解库</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Noto+Sans+SC:wght@400;500;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg: #0f172a;
+      --card-bg: #1e293b;
+      --card-border: #334155;
+      --text-main: #f8fafc;
+      --text-muted: #94a3b8;
+
+      --locator-color: #38bdf8;
+      --locator-bg: rgba(56, 189, 248, 0.15);
+      --locator-border: rgba(56, 189, 248, 0.4);
+
+      --para-color: #fbbf24;
+      --para-bg: rgba(251, 191, 36, 0.15);
+      --para-border: rgba(251, 191, 36, 0.4);
+
+      --ans-color: #4ade80;
+      --ans-bg: rgba(74, 222, 128, 0.18);
+      --ans-border: rgba(74, 222, 128, 0.5);
+
+      --trap-color: #f87171;
+      --trap-bg: rgba(239, 68, 68, 0.15);
+      --trap-border: rgba(239, 68, 68, 0.4);
+
+      --ng-color: #fbbf24;
+      --ng-bg: rgba(251, 191, 36, 0.15);
+      --ng-border: rgba(251, 191, 36, 0.45);
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: 'Inter', 'Noto Sans SC', sans-serif;
+      background: var(--bg);
+      color: var(--text-main);
+      line-height: 1.6;
+      padding: 30px 20px 80px;
+    }
+    .container { max-width: 940px; margin: 0 auto; }
+
+    header {
+      text-align: center;
+      margin-bottom: 25px;
+      padding-bottom: 20px;
+      border-bottom: 1px solid var(--card-border);
+    }
+    h1 { font-size: 26px; font-weight: 700; margin-bottom: 8px; color: #fff; }
+    .subtitle { font-size: 14px; color: var(--text-muted); }
+
+    .nav-tabs {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 10px;
+      margin-top: 18px;
+    }
+    .nav-tab {
+      display: inline-block;
+      padding: 8px 16px;
+      border-radius: 8px;
+      font-size: 13px;
+      font-weight: 600;
+      text-decoration: none;
+      transition: all 0.2s ease;
+      border: 1px solid var(--card-border);
+      color: var(--text-muted);
+      background: #162032;
+    }
+    .nav-tab:hover, .nav-tab.active {
+      color: #fff;
+      background: #2563eb;
+      border-color: #3b82f6;
+    }
+
+    .legend-bar {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 12px;
+      margin-top: 18px;
+    }
+    .legend-tag {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 5px 12px;
+      border-radius: 9999px;
+      font-size: 13px;
+      font-weight: 600;
+    }
+    .tag-loc { color: var(--locator-color); background: var(--locator-bg); border: 1px solid var(--locator-border); }
+    .tag-para { color: var(--para-color); background: var(--para-bg); border: 1px solid var(--para-border); }
+    .tag-ans { color: var(--ans-color); background: var(--ans-bg); border: 1px solid var(--ans-border); }
+    .tag-trap { color: var(--trap-color); background: var(--trap-bg); border: 1px solid var(--trap-border); }
+
+    .passage-section { margin-top: 35px; }
+    .passage-title-bar {
+      background: linear-gradient(135deg, #1e3a8a 0%, #1e293b 100%);
+      border: 1px solid #3b82f6;
+      border-radius: 12px;
+      padding: 18px 24px;
+      margin-bottom: 24px;
+    }
+    .passage-title-bar h2 { font-size: 20px; color: #fff; margin-bottom: 6px; }
+    .passage-meta {
+      font-size: 13px;
+      color: #93c5fd;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 16px;
+    }
+
+    .card {
+      background: var(--card-bg);
+      border: 1px solid var(--card-border);
+      border-radius: 12px;
+      padding: 24px;
+      margin-bottom: 24px;
+      box-shadow: 0 4px 15px rgba(0,0,0,0.25);
+    }
+    .card-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      margin-bottom: 14px;
+      padding-bottom: 12px;
+      border-bottom: 1px dashed var(--card-border);
+    }
+    .q-title { font-size: 17px; font-weight: 700; color: #fff; }
+    .q-ans-pill {
+      font-family: 'JetBrains Mono', monospace;
+      font-weight: 700;
+      font-size: 14px;
+      padding: 3px 12px;
+      border-radius: 6px;
+      white-space: nowrap;
+    }
+    .pill-t { color: var(--ans-color); background: var(--ans-bg); border: 1px solid var(--ans-border); }
+    .pill-f { color: var(--trap-color); background: var(--trap-bg); border: 1px solid var(--trap-border); }
+    .pill-ng { color: var(--ng-color); background: var(--ng-bg); border: 1px solid var(--ng-border); }
+
+    .locator-line {
+      font-size: 13px;
+      color: var(--locator-color);
+      margin-bottom: 16px;
+      padding: 8px 14px;
+      background: rgba(56, 189, 248, 0.08);
+      border-left: 3px solid var(--locator-color);
+      border-radius: 4px;
+      line-height: 1.65;
+    }
+
+    .block {
+      margin-bottom: 14px;
+      border-radius: 8px;
+      padding: 14px 16px;
+      background: #162032;
+    }
+    .block-header {
+      font-size: 12px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+      margin-bottom: 8px;
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+    .header-stem { color: #f97316; }
+    .header-orig { color: #38bdf8; }
+    .header-rewrite { color: #c084fc; }
+    .header-verdict { color: #4ade80; }
+
+    .en-text {
+      font-size: 15px;
+      line-height: 1.65;
+      margin-bottom: 6px;
+      color: #e2e8f0;
+    }
+    .zh-text {
+      font-size: 13px;
+      color: #94a3b8;
+      line-height: 1.55;
+    }
+
+    .logic-box {
+      background: rgba(168, 85, 247, 0.08);
+      border: 1px solid rgba(168, 85, 247, 0.3);
+      border-radius: 8px;
+      padding: 12px 16px;
+      margin-top: 14px;
+    }
+    .logic-title { font-size: 13px; font-weight: 700; color: #c084fc; margin-bottom: 6px; }
+    .logic-list { font-size: 13px; color: #cbd5e1; padding-left: 18px; }
+    .logic-list li { margin-bottom: 4px; }
+
+    .trap-box {
+      background: rgba(239, 68, 68, 0.1);
+      border: 1px solid var(--trap-border);
+      border-radius: 8px;
+      padding: 14px 16px;
+      margin-top: 14px;
+    }
+    .trap-title {
+      font-size: 13px;
+      font-weight: 700;
+      color: var(--trap-color);
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      margin-bottom: 6px;
+    }
+    .trap-content { font-size: 13px; color: #fca5a5; line-height: 1.6; }
+
+    .ok-box {
+      background: rgba(74, 222, 128, 0.07);
+      border: 1px solid rgba(74, 222, 128, 0.35);
+      border-radius: 8px;
+      padding: 14px 16px;
+      margin-top: 14px;
+    }
+    .ok-title { font-size: 13px; font-weight: 700; color: var(--ans-color); margin-bottom: 6px; }
+    .ok-content { font-size: 13px; color: #bbf7d0; line-height: 1.6; }
+
+    .loc {
+      color: var(--locator-color);
+      background: var(--locator-bg);
+      border: 1px solid var(--locator-border);
+      padding: 1px 5px;
+      border-radius: 4px;
+      font-weight: 600;
+    }
+    .para {
+      color: var(--para-color);
+      background: var(--para-bg);
+      border: 1px solid var(--para-border);
+      padding: 1px 5px;
+      border-radius: 4px;
+      font-weight: 600;
+    }
+    .ans {
+      color: var(--ans-color);
+      background: var(--ans-bg);
+      border: 1px solid var(--ans-border);
+      padding: 1px 6px;
+      border-radius: 4px;
+      font-weight: 700;
+    }
+    .wrong-ans {
+      color: var(--trap-color);
+      background: var(--trap-bg);
+      border: 1px solid var(--trap-border);
+      padding: 1px 5px;
+      border-radius: 4px;
+      text-decoration: line-through;
+      font-weight: 600;
+    }
+
+    .badge {
+      display: inline-block;
+      font-size: 11px;
+      padding: 2px 6px;
+      border-radius: 4px;
+      font-weight: 600;
+      margin-right: 6px;
+    }
+    .badge-q { background: #ea580c; color: #fff; }
+    .badge-orig { background: #0284c7; color: #fff; }
+    .badge-warn { background: #dc2626; color: #fff; }
+
+    table.rw {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 13.5px;
+      margin-top: 4px;
+    }
+    table.rw th {
+      color: #94a3b8;
+      font-weight: 600;
+      text-align: left;
+      padding: 6px 10px;
+      border-bottom: 1px solid #334155;
+      font-size: 12px;
+      letter-spacing: 0.5px;
+    }
+    table.rw td {
+      padding: 9px 10px;
+      border-bottom: 1px dashed rgba(51, 65, 85, 0.8);
+      vertical-align: top;
+      line-height: 1.55;
+      color: #e2e8f0;
+    }
+    table.rw tr:last-child td { border-bottom: none; }
+    table.rw td.core { color: #94a3b8; font-size: 12.5px; }
+    table.rw td b { color: #fff; }
+
+    .step { font-size: 13.5px; color: #cbd5e1; margin-bottom: 7px; line-height: 1.6; }
+    .step b { color: #fbbf24; }
+    .step .n {
+      display: inline-block;
+      width: 18px; height: 18px;
+      line-height: 18px;
+      text-align: center;
+      border-radius: 50%;
+      background: #2563eb;
+      color: #fff;
+      font-size: 11px;
+      font-weight: 700;
+      margin-right: 6px;
+    }
+    .verdict {
+      margin-top: 14px;
+      padding: 12px 16px;
+      border-radius: 8px;
+      font-size: 13.5px;
+      line-height: 1.65;
+    }
+    .v-t { background: rgba(74, 222, 128, 0.08); border-left: 3px solid #4ade80; color: #bbf7d0; }
+    .v-f { background: rgba(239, 68, 68, 0.1); border-left: 3px solid #f87171; color: #fecaca; }
+    .v-ng { background: rgba(251, 191, 36, 0.08); border-left: 3px solid #fbbf24; color: #fde68a; }
+    .verdict b { color: #fff; }
+  </style>
+</head>
+<body>
+
+<div class="container">
+  <header>
+    <h1>雅思阅读真经 5 · T/F/NG 判断题逐题拆解库</h1>
+    <div class="subtitle">定位词 ⇄ 定位路径 ⇄ 同义替换 ⇄ 题干中文 ⇄ 原文中文 ⇄ 改写前后到底改了什么</div>
+    <div class="nav-tabs">
+      <a href="#passage-14" class="nav-tab active">Passage 14: Yawn（打哈欠 · T/F/NG · 10 题）</a>
+      <a href="summary.html" class="nav-tab">← 返回 Summary 填空库</a>
+    </div>
+    <div class="legend-bar">
+      <span class="legend-tag tag-loc">蓝 = 定位词</span>
+      <span class="legend-tag tag-para">黄 = 判定眼（量词/比较/否定/因果）</span>
+      <span class="legend-tag tag-ans">绿 = 原文对应处</span>
+      <span class="legend-tag tag-trap">红 = 你的错选 / 陷阱</span>
+    </div>
+  </header>
+
+  <!-- ============================== 题型总纲 ============================== -->
+  <div class="card" style="border-color: rgba(192, 132, 252, 0.35);">
+    <div class="card-header">
+      <div class="q-title">🧭 题型总纲：T/F/NG 不是"对/错/没读到"，是"同向 / 反向 / 无落点"</div>
+      <div class="q-ans-pill pill-ng">10 题</div>
+    </div>
+
+    <div class="block">
+      <div class="block-header header-stem"><span class="badge badge-q">规则</span> 三档的官方定义，以及它和 Summary 的根本差别</div>
+      <div class="en-text">
+        <b>TRUE</b> — if the statement <span class="ans">agrees with</span> the information<br>
+        <b>FALSE</b> — if the statement <span class="wrong-ans">contradicts</span> the information<br>
+        <b>NOT GIVEN</b> — if <span class="para">there is no information</span> on this
+      </div>
+      <div class="zh-text">
+        <b>Summary 填空题找"词"，T/F/NG 找"立场"。</b>填空题的判据是"原文有没有这个词"，判断题的判据是"原文的这句话，跟题干说的是<b>同一个方向</b>、<b>相反方向</b>、还是<b>压根没表态</b>"。<br>
+        所以判断题里最常见的死法，是<b>拿"原文有没有出现题干这句话"当判据</b>——原文一辈子不会说 "sweating is more effective than yawning"，它只会说 "there are other ways, such as sweating"。<b>只要原文的表态跟题干相反，就是 FALSE；只有原文全程不表态，才是 NG。</b>
+      </div>
+    </div>
+
+    <div class="block">
+      <div class="block-header header-orig"><span class="badge badge-orig">三档</span> 判定四问：按顺序问，问到哪一步停就出答案</div>
+      <div class="en-text" style="font-size:14px;">
+        <b>① 主语是同一个东西吗？</b>——题干主语与原文主语必须同指（Q1：题干 <span class="para">All vertebrate animals</span>，原文前半句 <span class="para">All humans</span> 是另一个主语）<br>
+        <b>② 量词 / 程度 / 频率被改了吗？</b>——all⇄most、more effective than、at all、only、primarily（本篇 Q1 / Q6 / Q9 全栽在这）<br>
+        <b>③ 因果箭头方向对吗？</b>——原文 A→B，题干写 B→A，或把 A 的证据挪去证明 C（本篇 Q7 最典型）<br>
+        <b>④ 原文到底有没有"落点"？</b>——有同一话题的句子，但没有任何一句能证实题干那层意思 → NG（本篇 Q3 / Q6）
+      </div>
+      <div class="zh-text">
+        顺序不能反：<b>先查主语和量词，再查因果，最后才允许判 NG。</b>很多人一上来就问"原文有没有这句"，于是把该判 F 的（Q7）判成 NG、把该判 T 的（Q4）也判成 NG。
+      </div>
+    </div>
+
+    <div class="block">
+      <div class="block-header header-stem"><span class="badge badge-q">速查</span> 本篇 10 题答案表（原文顺序，无回跳）</div>
+      <table class="rw">
+        <tr><th>题号</th><th>题干核心</th><th>答案</th><th>你的答案</th><th>判定扣在哪一问</th></tr>
+        <tr><td>Q1</td><td>All vertebrate animals yawn</td><td><span class="ans">F</span></td><td>✓</td><td class="core">② 量词：All ⇄ <b>most</b></td></tr>
+        <tr><td>Q2</td><td>encourage blood circulation in some parts</td><td><span class="ans">T</span></td><td>✓</td><td class="core">无冲突：increases blood flow in neck, face, head</td></tr>
+        <tr><td>Q3</td><td>keep your mind clear and active</td><td><span class="wrong-ans" style="text-decoration:none;color:#fbbf24;background:rgba(251,191,36,.15);border-color:rgba(251,191,36,.45);">NG</span></td><td>✓</td><td class="core">④ 无落点：原文只有 cool the brain</td></tr>
+        <tr><td>Q4</td><td>infect through watching pictures</td><td><span class="ans">T</span></td><td><span class="wrong-ans">NG</span> ✗</td><td class="core">④ 45% 看图片就打 = 传染，有落点</td></tr>
+        <tr><td>Q5</td><td>animal study consistent with Tucson</td><td><span class="ans">T</span></td><td><span class="wrong-ans">F</span> ✗</td><td class="core">③ 方向：mimicked + supported，全同向</td></tr>
+        <tr><td>Q6</td><td>sweating more effective than yawning</td><td><span class="wrong-ans" style="text-decoration:none;color:#fbbf24;background:rgba(251,191,36,.15);border-color:rgba(251,191,36,.45);">NG</span></td><td>✓</td><td class="core">④ 有 A 有 B，没有比较</td></tr>
+        <tr><td>Q7</td><td>contagious effect → physiological role</td><td><span class="wrong-ans" style="text-decoration:none;color:#f87171;background:rgba(239,68,68,.15);border-color:rgba(239,68,68,.45);">F</span></td><td><span class="wrong-ans">NG</span> ✗</td><td class="core">③ 箭头被反：contagious → <b>social</b></td></tr>
+        <tr><td>Q8</td><td>widespread idea, bored or sleepy</td><td><span class="ans">T</span></td><td>✓</td><td class="core">Across cultures = 普遍观念</td></tr>
+        <tr><td>Q9</td><td>Gallup doesn't accept at all</td><td><span class="wrong-ans" style="text-decoration:none;color:#f87171;background:rgba(239,68,68,.15);border-color:rgba(239,68,68,.45);">F</span></td><td>✓</td><td class="core">② at all：双重否定 = 部分接受</td></tr>
+        <tr><td>Q10</td><td>yawning in a meeting is impolite</td><td><span class="wrong-ans" style="text-decoration:none;color:#f87171;background:rgba(239,68,68,.15);border-color:rgba(239,68,68,.45);">F</span></td><td>✓</td><td class="core">should not be = 否定句被去否定</td></tr>
+      </table>
+      <div class="zh-text" style="margin-top:10px;">
+        <b>答案分布：T ×4（Q2/Q4/Q5/Q8）· F ×4（Q1/Q7/Q9/Q10）· NG ×2（Q3/Q6）。</b>本套 7 / 10。<br>
+        注：你说"四题错误"但只列了三题（4 / 5 / 7），我按这三题记错；如果第四题也错了，告我题号，我改标签。
+      </div>
+    </div>
+
+    <div class="block">
+      <div class="block-header header-orig"><span class="badge badge-orig">地图</span> 原文骨架：8 段，题号 1→8 一路顺读，9–10 折回最后两段</div>
+      <div class="en-text" style="font-size:14px;">
+        <b>① 引子</b>：All humans yawn. So do <b>most</b> vertebrate animals… → <b>Q1</b><br>
+        <b>② 结论前置</b>：It cools the brain（Gallup，Princeton）→ 全文总论点，无题<br>
+        <b>③ Here's the basic idea</b>：下颌伸展→颈脸头血流↑；深吸气→脑脊液与血下行；凉空气降温；像散热器 → <b>Q2（血流）、Q3（降温）</b><br>
+        <b>④ We Yawn More When It's Cool</b>：理论预测 + Tucson 两次实验（71.6°F / 98.6°F）→ <b>Q4（看图片也传染）</b><br>
+        <b>⑤ 45% vs 24%</b>：户外越久打得越多/越少 → 无独立题，是 Q4 的证据段<br>
+        <b>⑥ 动物研究</b>：鹦鹉 mimicked + 大鼠 supported → <b>Q5</b><br>
+        <b>⑦ What We Say When We Yawn</b>：两派分裂；Guggisberg 反驳（sweating / contagious / social）→ <b>Q6、Q7、Q8</b><br>
+        <b>⑧ Gallup 收尾</b>：not that I don't think… + in a meeting should not be → <b>Q9、Q10</b>
+      </div>
+      <div class="zh-text">
+        <b>本篇最省时的读法：</b>先只读 ①②，把"打哈欠是为了给大脑降温"这个总论点拿住；③④⑤⑥ 全是围绕它做的三段证据（机制 → 温度实验 → 动物实验），四题只考"证据有没有被写反"；⑦⑧ 是两个学者的对撞，五题里占四题，<b>是全篇的分数重心</b>。<br>
+        <b>⑦⑧ 段必须分清"谁说的"：</b>Guggisberg 主张 social（用 contagious 当证据），Gallup 主张 physiological（承认有社会功能但不认它为主）。<b>Q7 的坑就是把这个归属弄反，Q9 的坑是把 Gallup 的"部分接受"读成"全盘否定"。</b>
+      </div>
+    </div>
+  </div>
+
+  <!-- ============================== Passage 14 ============================== -->
+  <section id="passage-14" class="passage-section">
+    <div class="passage-title-bar">
+      <h2>Reading Passage 14: Yawn（打哈欠为什么传染：脑降温 vs 社会信号，10 题判断题）</h2>
+      <div class="passage-meta">
+        <span>📍 位置：CHAPTER 2 True/False/Not Given 句子理解判断题</span>
+        <span>🎯 题型：Q1–Q10 判断，<b>题号顺序 = 原文顺序</b></span>
+        <span>🏁 战绩：<b>7 / 10</b>（错 Q4 写 NG、Q5 写 F、Q7 写 NG）</span>
+      </div>
+    </div>
+
+    <!-- ================= Q1 ================= -->
+    <div class="card">
+      <div class="card-header">
+        <div class="q-title">Q1 · All vertebrate animals yawn.</div>
+        <div class="q-ans-pill pill-f">FALSE</div>
+      </div>
+      <div class="locator-line">
+        📍 定位词：<span class="loc">vertebrate animals</span>（全文仅 1 次，唯一可定位的名词短语）｜方向词：<span class="para">All</span>（绝对量词 = 判断题第一警报）｜落点：第 1 段第 1–2 句
+      </div>
+
+      <div class="block">
+        <div class="block-header header-stem"><span class="badge badge-q">题干</span> 卷面原句 + 中文</div>
+        <div class="en-text"><span class="para">All</span> <span class="loc">vertebrate animals</span> yawn.</div>
+        <div class="zh-text">所有脊椎动物都会打哈欠。</div>
+      </div>
+
+      <div class="block">
+        <div class="block-header header-orig"><span class="badge badge-orig">原文答案句</span> 第 1 段第 1–2 句（答案只在这一句里）</div>
+        <div class="en-text">All humans yawn. So do <span class="para">most</span> <span class="ans">vertebrate animals</span>.</div>
+        <div class="zh-text">所有人都会打哈欠。大多数脊椎动物也会。</div>
+      </div>
+
+      <div class="block">
+        <div class="block-header header-rewrite">同义替换 / 改写对照</div>
+        <table class="rw">
+          <tr><th>题干</th><th>原文</th><th>改写前后什么意思</th></tr>
+          <tr>
+            <td><span class="para">All</span> vertebrate animals</td>
+            <td><span class="para">most</span> vertebrate animals</td>
+            <td class="core"><b>改写点就在这里</b>：原文 most（大多数，= 有一部分不成立）被扩成 all（全部，一个不剩）。<b>范围从"部分"夸成"全体"</b>。</td>
+          </tr>
+          <tr>
+            <td>vertebrate animals</td>
+            <td>vertebrate animals</td>
+            <td class="core">原词照搬，<b>说明本题不考同义替换</b>，只考量词——这种题最不该错。</td>
+          </tr>
+          <tr>
+            <td>yawn</td>
+            <td>yawn</td>
+            <td class="core">同词。</td>
+          </tr>
+        </table>
+      </div>
+
+      <div class="block">
+        <div class="block-header header-verdict"><span class="badge badge-orig">路径</span> 怎么从定位词走到这一句</div>
+        <div class="step"><span class="n">1</span><b>选词</b>：题干只有两个实词——vertebrate animals（名词）与 yawn（动词）。yawn 是全篇主题词，出现十几次，<b>不能当定位词</b>；vertebrate animals 全文只出现一次，是唯一锚点。</div>
+        <div class="step"><span class="n">2</span><b>定位</b>：vertebrate animals 在<b>第一段第一句的后半</b>（So do most vertebrate animals），即全篇正文的第一个句子。<b>判断题第一题通常就在开头</b>，这也解释了它为什么这么"好找"。</div>
+        <div class="step"><span class="n">3</span><b>同句比对</b>：原文同一句里的量词是 <b>most</b>，题干是 <b>All</b> —— 同一主语、同一动作、只有量词不同。</div>
+        <div class="step"><span class="n">4</span><b>定量</b>：most ≠ all，且原文的 most 明确保留了"有一些脊椎动物不打哈欠"的空间 → 题干与原文<b>矛盾</b>，不是"没提到"。</div>
+      </div>
+
+      <div class="verdict v-f">
+        <b>判 FALSE。</b>这是"量词被放大"的教科书案例：<b>同一句话，只改了一个词，答案就从 T 变成 F。</b>只要题干出现 all / every / only / never / no，先回原文找量词，找到不同量词就直接判 F，不用再往下读。
+      </div>
+
+      <div class="ok-box">
+        <div class="ok-title">✅ 你答对了，但这一题的陷阱值得记住</div>
+        <div class="ok-content">
+          原文第 1 句是 <b>All humans yawn</b>——这里确实是 all。如果你眼睛扫到 all 就点头，就会误判成 T。<b>判断题的第一铁律：比较的两个主语必须是同一个。</b>原文的 all 修饰 humans，题干的 all 修饰 vertebrate animals，<b>主语换了，all 就不能挪用</b>。
+        </div>
+      </div>
+    </div>
+
+    <!-- ================= Q2 ================= -->
+    <div class="card">
+      <div class="card-header">
+        <div class="q-title">Q2 · Yawning can encourage blood circulation in some parts of the body.</div>
+        <div class="q-ans-pill pill-t">TRUE</div>
+      </div>
+      <div class="locator-line">
+        📍 定位词：<span class="loc">blood circulation</span>（原文写作 blood flow）｜范围词：<span class="para">some parts of the body</span>（笼统说法）｜落点：第 3 段「Here's the basic idea」第 1 条
+      </div>
+
+      <div class="block">
+        <div class="block-header header-stem"><span class="badge badge-q">题干</span> 卷面原句 + 中文</div>
+        <div class="en-text">Yawning can <span class="para">encourage</span> <span class="loc">blood circulation</span> in <span class="loc">some parts of the body</span>.</div>
+        <div class="zh-text">打哈欠能促进身体某些部位的血液循环。</div>
+      </div>
+
+      <div class="block">
+        <div class="block-header header-orig"><span class="badge badge-orig">原文答案句</span> 第 3 段，机制第一条</div>
+        <div class="en-text">When you start to yawn, powerful stretching of the jaw <span class="ans">increases</span> <span class="loc">blood flow</span> in the <span class="ans">neck, face, and head</span>.</div>
+        <div class="zh-text">当你开始打哈欠时，下颌的强力伸展会让颈、脸、头部的血流增加。</div>
+      </div>
+
+      <div class="block">
+        <div class="block-header header-rewrite">同义替换 / 改写对照</div>
+        <table class="rw">
+          <tr><th>题干</th><th>原文</th><th>改写前后什么意思</th></tr>
+          <tr>
+            <td>encourage（促进）</td>
+            <td><span class="ans">increases</span>（增加）</td>
+            <td class="core">"促进"⇄"增加"。<b>动词从"使某事更活跃"换成"数量变多"</b>，方向一致，没有程度冲突。</td>
+          </tr>
+          <tr>
+            <td>blood <span class="loc">circulation</span>（血液循环）</td>
+            <td>blood <span class="loc">flow</span>（血流）</td>
+            <td class="core">circulation = 血在体内"循环流动"；flow = "流动"。<b>同一件事的两种叫法</b>，属于最轻的一层同义替换。<b>注意：本题的定位词在原文里换了皮</b>，找 circulation 会扑空，要找 blood。</td>
+          </tr>
+          <tr>
+            <td><span class="loc">some parts of the body</span>（身体某些部位）</td>
+            <td><span class="ans">the neck, face, and head</span>（颈、脸、头）</td>
+            <td class="core"><b>笼统 ⇄ 具体举例</b>：题干说"某些部位"（没说哪），原文点名三个部位。三个具体部位当然属于"某些部位"，所以<b>原文比题干更具体，不冲突</b>。反过来才是陷阱（题干具体、原文笼统，那多半是 NG）。</td>
+          </tr>
+        </table>
+      </div>
+
+      <div class="block">
+        <div class="block-header header-verdict"><span class="badge badge-orig">路径</span> 怎么从定位词走到这一句</div>
+        <div class="step"><span class="n">1</span><b>选词</b>：blood circulation 是唯一带专业性的名词组合；some parts of the body 是范围提示，不能定位。真正的锚点是 <b>blood</b>。</div>
+        <div class="step"><span class="n">2</span><b>定位</b>：往下扫到 "Here's the basic idea" 这个黑体小标题，四条机制里的<b>第一条</b>就是它——"下颌伸展 → 血流增加"。这一段是全文唯一讲"血"的地方。</div>
+        <div class="step"><span class="n">3</span><b>同句比对</b>：动词 increases ≈ encourage；宾语 blood flow ≈ blood circulation；范围 the neck, face, and head ⊂ some parts of the body。</div>
+        <div class="step"><span class="n">4</span><b>定量</b>：三处替换全部同向，原文没有 however / only / fail 这类打折词 → <b>一致</b>。</div>
+      </div>
+
+      <div class="verdict v-t">
+        <b>判 TRUE。</b>这一题的正确率靠的是"敢认窄义词"：blood flow 就是 blood circulation，the neck, face, and head 就是 some parts of the body。<b>判断题里的 TRUE 常常长得比原文"小一号"</b>——原文给具体，题干给笼统，这是同向，不是缺信息。
+      </div>
+    </div>
+
+    <!-- ================= Q3 ================= -->
+    <div class="card">
+      <div class="card-header">
+        <div class="q-title">Q3 · Yawning can keep your mind clear and active.</div>
+        <div class="q-ans-pill pill-ng">NOT GIVEN</div>
+      </div>
+      <div class="locator-line">
+        📍 定位词：<span class="loc">mind clear and active</span>（抽象描述，全文零命中）｜只能靠主题词 yawning + 机制段反向找｜落点：第 3 段第 3–4 条（cool 系动词）→ 但<b>无对应表述</b>
+      </div>
+
+      <div class="block">
+        <div class="block-header header-stem"><span class="badge badge-q">题干</span> 卷面原句 + 中文</div>
+        <div class="en-text">Yawning can <span class="para">keep</span> your <span class="loc">mind clear and active</span>.</div>
+        <div class="zh-text">打哈欠能让你的头脑保持清醒、活跃。</div>
+      </div>
+
+      <div class="block">
+        <div class="block-header header-orig"><span class="badge badge-orig">原文答案句</span> 全文唯一与"降温"有关的表述（第 3 段第 3–4 条 + 引语）</div>
+        <div class="en-text">
+          Cool air breathed into the mouth <span class="ans">cools these fluids</span>.<br>
+          "Together these processes may act like a radiator, removing too hot blood from the brain while introducing cooler blood from the lungs and extremities, thereby <span class="ans">cooling brain surfaces</span>," Gallup says.
+        </div>
+        <div class="zh-text">
+          吸进嘴里的凉空气会给这些液体降温。<br>
+          "这些过程合起来可能像一个散热器：把过热的血液从大脑带走，同时把来自肺部和四肢的较凉血液送进来，从而给大脑表面降温，"Gallup 说。
+        </div>
+      </div>
+
+      <div class="block">
+        <div class="block-header header-rewrite">同义替换 / 改写对照（这里的关键是"没有对应"）</div>
+        <table class="rw">
+          <tr><th>题干</th><th>原文</th><th>改写前后什么意思</th></tr>
+          <tr>
+            <td><span class="loc">mind clear and active</span>（头脑清醒活跃）</td>
+            <td><span class="ans">cooling brain surfaces</span>（给大脑表面降温）</td>
+            <td class="core"><b>不是同义替换，是推理跳跃</b>：原文说的是"温度下降"，题干说的是"思维状态变好"。从"脑温降低"到"头脑清醒"要跨一步（降温是否让人更清醒），<b>原文一个字没提</b>。</td>
+          </tr>
+          <tr>
+            <td><span class="para">keep</span>（保持）</td>
+            <td>cools（降温）</td>
+            <td class="core">"保持某状态" vs "使温度下降"，<b>动作对象都不同</b>：一个是认知状态，一个是温度。</td>
+          </tr>
+          <tr>
+            <td>your（你的）</td>
+            <td>brain surfaces（大脑表面）</td>
+            <td class="core">原文解剖学层面，题干跳到"人的主观感受"。</td>
+          </tr>
+        </table>
+      </div>
+
+      <div class="block">
+        <div class="block-header header-verdict"><span class="badge badge-orig">路径</span> 没有定位词时怎么走</div>
+        <div class="step"><span class="n">1</span><b>选词</b>：mind clear and active 这种抽象词组<b>在原文里必然零命中</b>（考官就是拿它来考"你有没有被同话题骗到"）。唯一可用的锚是主题词 <b>yawning / brain</b>。</div>
+        <div class="step"><span class="n">2</span><b>定位</b>：顺着"打哈欠 → 大脑"往下，落到第 3 段的降温机制（cool air / radiator / cooling brain surfaces）。这是全篇唯一讲"大脑会怎样"的地方。</div>
+        <div class="step"><span class="n">3</span><b>搜集所有 cool 系表达</b>：cools these fluids / cooler blood / cooling brain surfaces —— <b>全部止步于"温度"</b>。</div>
+        <div class="step"><span class="n">4</span><b>定量</b>：原文有"降温"，没有"清醒/活跃/专注/警觉"（clear / alert / active / concentrate）任何一层 → <b>有相关信息，但没有这句话</b> = NOT GIVEN。</div>
+      </div>
+
+      <div class="verdict v-ng">
+        <b>判 NOT GIVEN。</b>这是 NG 的标准长相：<b>话题完全对得上，结论差一层。</b>原文说"给大脑降温"，题干说"让头脑清醒"——降温是手段，清醒是效果，<b>原文从未把这两件事连起来</b>。<br>
+        <b>反过来说：如果原文有一句 "keeping the brain cool helps it work better"，这题立刻变 TRUE。</b>判断题判的永远是"原文有没有跨到这一步"，不是"这两件事听起来像不像"。
+      </div>
+    </div>
+
+    <!-- ================= Q4 ================= -->
+    <div class="card">
+      <div class="card-header">
+        <div class="q-title">Q4 · Yawning can infect even through watching pictures of people yawning.</div>
+        <div class="q-ans-pill pill-t">TRUE</div>
+      </div>
+      <div class="locator-line">
+        📍 定位词：<span class="loc">pictures</span>（全文仅 1 次，最硬的锚）｜方向词：<span class="para">even</span>（"连…都能"= 最低门槛）｜落点：第 4 段末 + 第 5 段数字句
+      </div>
+
+      <div class="block">
+        <div class="block-header header-stem"><span class="badge badge-q">题干</span> 卷面原句 + 中文</div>
+        <div class="en-text">Yawning can <span class="para">infect</span> <span class="para">even</span> through <span class="loc">watching pictures</span> of people yawning.</div>
+        <div class="zh-text">打哈欠甚至只要看别人打哈欠的<b>图片</b>就能被传染。</div>
+      </div>
+
+      <div class="block">
+        <div class="block-header header-orig"><span class="badge badge-orig">原文答案句</span> 第 4 段末句 + 第 5 段数字句（两句合起来才是完整答案）</div>
+        <div class="en-text">
+          The researchers asked 80 pedestrians to <span class="ans">look at pictures of people yawning</span>. It's well known that people often yawn when they see others yawn.<br>
+          Sure enough, in the cooler weather <span class="ans">45% of people yawned when they looked at the pictures</span>. But in hotter weather, only 24% of people yawned.
+        </div>
+        <div class="zh-text">
+          研究者让 80 位路人去看人们打哈欠的照片。众所周知，人看到别人打哈欠时常常也会打。<br>
+          果不其然，天气较凉时，<b>45% 的人在看这些照片时打了哈欠</b>；而在更热的天气里，只有 24% 的人打了哈欠。
+        </div>
+      </div>
+
+      <div class="block">
+        <div class="block-header header-rewrite">同义替换 / 改写对照</div>
+        <table class="rw">
+          <tr><th>题干</th><th>原文</th><th>改写前后什么意思</th></tr>
+          <tr>
+            <td><span class="para">infect</span>（传染）</td>
+            <td><span class="ans">yawned when they looked at the pictures</span>（看了就打）</td>
+            <td class="core"><b>名词化改写</b>：原文用"看了就跟着打"这个<b>现象</b>来写传染，题干直接给这个现象命名叫 infect。<b>这不是加了新信息，是给原文的事实换了个更抽象的说法。</b></td>
+          </tr>
+          <tr>
+            <td><span class="para">even</span> through（连…都能）</td>
+            <td>look at <span class="loc">pictures</span> of people yawning</td>
+            <td class="core">题干用 even 强调"门槛极低"：连"照片"这种<b>非现场、非真人</b>的刺激都能触发。原文的实验材料<b>正好就是照片</b>（不是视频、不是真人），刺激物完全对上。</td>
+          </tr>
+          <tr>
+            <td>yawning can…</td>
+            <td>45% of people yawned</td>
+            <td class="core"><b>能力 ⇄ 现象</b>：题干说"能传染"，原文给出 45% 的实际发生率。<b>只要发生过（45% &gt; 0），"能"就成立</b>——判断题不看比例大小，只看有没有发生。</td>
+          </tr>
+        </table>
+      </div>
+
+      <div class="block">
+        <div class="block-header header-verdict"><span class="badge badge-orig">路径</span> 怎么从定位词走到这两句</div>
+        <div class="step"><span class="n">1</span><b>选词</b>：pictures 是全篇唯一的"实验材料"名词，出现一次，最好用。watching 是它的搭配，不单独定位。</div>
+        <div class="step"><span class="n">2</span><b>定位</b>：第 4 段（We Yawn More When It's Cool）的<b>倒数第二句</b>先交代"让 80 位路人看照片"，紧接着第 5 段第一句给出结果（45% 看了就打）。<b>题干问的是"能不能传染"，答案在"结果句"里，不在"方法句"里。</b></div>
+        <div class="step"><span class="n">3</span><b>同句比对</b>：pictures of people yawning ⇄ 题干 pictures of people yawning（原词）；yawned when they looked ⇄ infect。</div>
+        <div class="step"><span class="n">4</span><b>定量</b>：原文有<b>明确的行为结果</b>（45% / 24%），题干只是把它概括成"能被传染"，<b>方向一致、程度更低</b> → TRUE。</div>
+      </div>
+
+      <div class="verdict v-t">
+        <b>判 TRUE。</b>题干里的 <b>even</b> 是送分提示：它告诉你"这种情况已经是最弱的形式了"，而原文的实验设计<b>恰恰用的就是照片</b>——最弱的刺激都奏效，结论自然成立。
+      </div>
+
+      <div class="trap-box">
+        <div class="trap-title">⚠️ 你写了 NG，大概率是这两个念头</div>
+        <div class="trap-content">
+          <b>① 把 infect 当成"病毒感染"</b>，觉得"看图片怎么算感染"。→ 这里的 infect 是"（情绪/行为）传染"，等于 contagious；原文的 45% 就是它的证据。<br>
+          <b>② 觉得"只有 45%，不到一半，所以不能算能传染"</b>。→ <b>判断题判"有没有"，不判"多不多"。</b>45% &gt; 0 就已经证明"能"。如果要判 F，原文必须出现 "people did <b>not</b> yawn when they looked at pictures" 这类反向句，本篇没有。<br>
+          <b>这一题的 NG 是被"比例太小"骗出来的——凡是题干说 can / is able to，只要原文有任何一个成功案例，就是 T。</b>
+        </div>
+      </div>
+    </div>
+
+    <!-- ================= Q5 ================= -->
+    <div class="card">
+      <div class="card-header">
+        <div class="q-title">Q5 · The results of the study in animals are consistent with that of Gallup's Tucson study.</div>
+        <div class="q-ans-pill pill-t">TRUE</div>
+      </div>
+      <div class="locator-line">
+        📍 定位词：<span class="loc">study in animals</span>（= parakeets / rat study）、<span class="loc">Tucson study</span>（地名专有）｜方向词：<span class="para">consistent with</span>（"一致"）｜落点：第 6 段两句
+      </div>
+
+      <div class="block">
+        <div class="block-header header-stem"><span class="badge badge-q">题干</span> 卷面原句 + 中文</div>
+        <div class="en-text">The results of the <span class="loc">study in animals</span> are <span class="para">consistent with</span> that of Gallup's <span class="loc">Tucson study</span>.</div>
+        <div class="zh-text">动物研究的结果与 Gallup 在图森做的研究结果<b>一致</b>。</div>
+      </div>
+
+      <div class="block">
+        <div class="block-header header-orig"><span class="badge badge-orig">原文答案句</span> 第 6 段全段（两句各对应一个动物研究）</div>
+        <div class="en-text">
+          These results <span class="ans">mimicked</span> an earlier study in which Gallup's team showed that budgie parakeets <span class="ans">yawned more in cool temperatures than they did in hot temperatures</span>. And it <span class="ans">supported</span> a rat study in which rat brains <span class="ans">cooled a bit when the animals yawned</span>.
+        </div>
+        <div class="zh-text">
+          这些结果<b>复制</b>了更早的一项研究：Gallup 团队当时证明，虎皮鹦鹉在低温下比在高温下打得更多。这些结果也<b>支持</b>了一项大鼠研究：大鼠在打哈欠时，脑温会略微下降。
+        </div>
+      </div>
+
+      <div class="block">
+        <div class="block-header header-rewrite">同义替换 / 改写对照</div>
+        <table class="rw">
+          <tr><th>题干</th><th>原文</th><th>改写前后什么意思</th></tr>
+          <tr>
+            <td><span class="para">are consistent with</span>（与…一致）</td>
+            <td><span class="ans">mimicked</span> + <span class="ans">supported</span></td>
+            <td class="core"><b>"一致"被拆成两个动词</b>：mimicked = 复制了同样的模式（鹦鹉：冷的时候打得多）；supported = 支持了同一个结论（大鼠：打了会降温）。<b>两个词都是同向，没有一个带 however / failed to。</b></td>
+          </tr>
+          <tr>
+            <td>the study in animals（动物研究，单数笼统）</td>
+            <td>a budgie parakeet study + a rat study（两个具体物种）</td>
+            <td class="core"><b>笼统 ⇄ 两个实例</b>：题干把两项研究合成一个上位说法，原文分别展开。上位说法被具体实例支撑 → 同向。</td>
+          </tr>
+          <tr>
+            <td>the results … of Tucson study</td>
+            <td>These results（指代上文的 45% / 24%）</td>
+            <td class="core">These results 回指第 5 段的图森数据，<b>指代关系不换概念</b>。</td>
+          </tr>
+        </table>
+      </div>
+
+      <div class="block">
+        <div class="block-header header-verdict"><span class="badge badge-orig">路径</span> 怎么从定位词走到这一句</div>
+        <div class="step"><span class="n">1</span><b>选词</b>：Tucson 是地名专有名词，第 4 段出现；study in animals 是上位说法，需要落到具体物种。两者一起把范围锁在"图森结果的下一段"。</div>
+        <div class="step"><span class="n">2</span><b>定位</b>：紧接 45% / 24% 的那一段，开头就是 <b>These results mimicked…</b>。<b>判断题里"与前文一致/相反"这类题，答案几乎都在紧邻的下一段首句。</b></div>
+        <div class="step"><span class="n">3</span><b>同句比对</b>：mimicked ⇄ consistent with；supported ⇄ consistent with；两个动物（鹦鹉、大鼠）⇄ 题干的 study in animals。</div>
+        <div class="step"><span class="n">4</span><b>定量</b>：<b>关键看方向词</b>——鹦鹉 "yawned <b>more</b> in cool than in hot" 与图森 "45% (cool) &gt; 24% (hot)" 完全同向；大鼠 "brains <b>cooled</b> when they yawned" 与"打哈欠是为了降温"同向。<b>两项都同向 = consistent。</b></div>
+      </div>
+
+      <div class="verdict v-t">
+        <b>判 TRUE。</b>识别这题的开关是 <b>mimicked</b> 这个词（= 复制、如出一辙）。只要看到 mimicked / supported / confirmed / echoed，且后面没有 but，就是"一致"。<b>反之，若原文写 contradicted / failed to replicate / ran counter to，才是 FALSE。</b>
+      </div>
+
+      <div class="trap-box">
+        <div class="trap-title">⚠️ 你写了 F，最可能是把"方向"读反了</div>
+        <div class="trap-content">
+          你大概在脑子里觉得"动物研究"说的是"热的时候打得多"，跟图森的"冷的时候打得多"相反，于是判 F。<b>但原文写的是 parakeets yawned <u>more in cool</u> temperatures than they did in hot temperatures</b>——<b>跟图森同一个方向</b>（都是冷的时候多）。<br>
+          <b>判断题里凡是出现"比较结构 more A than B"，必须把 A 和 B 谁多谁少写在纸上，不能靠印象。</b>这一句的 A = cool，B = hot，多的是 cool；图森的数据也是 cool 多（45% &gt; 24%）。两边一比，答案自己出来。
+        </div>
+      </div>
+    </div>
+    <!-- ================= Q6 ================= -->
+    <div class="card">
+      <div class="card-header">
+        <div class="q-title">Q6 · Sweating is more effective than yawning in cooling the brain.</div>
+        <div class="q-ans-pill pill-ng">NOT GIVEN</div>
+      </div>
+      <div class="locator-line">
+        📍 定位词：<span class="loc">sweating</span>（全文仅 1 次，在最后第三段）｜方向词：<span class="para">more effective than</span>（比较级 = 必须有两条线才能比）｜落点：第 7 段 Guggisberg 引语
+      </div>
+
+      <div class="block">
+        <div class="block-header header-stem"><span class="badge badge-q">题干</span> 卷面原句 + 中文</div>
+        <div class="en-text"><span class="loc">Sweating</span> is <span class="para">more effective than</span> yawning in <span class="loc">cooling the brain</span>.</div>
+        <div class="zh-text">在给大脑降温这件事上，出汗比打哈欠<b>更有效</b>。</div>
+      </div>
+
+      <div class="block">
+        <div class="block-header header-orig"><span class="badge badge-orig">原文答案句</span> 第 7 段，Guggisberg 的引语（全文唯一提到 sweating 的句子）</div>
+        <div class="en-text">
+          "The fact that yawning is suppressed during high temperatures suggests that it <span class="ans">fails precisely when we need it</span>," Guggisberg tells. "<span class="ans">There are other ways to regulate body temperature, such as sweating</span>, and it is unclear why we would need another regulator which fails when it matters."
+        </div>
+        <div class="zh-text">
+          "打哈欠在高温下会被抑制，这说明它<b>恰恰在最需要的时候失灵</b>，"Guggisberg 说。"<b>调节体温还有别的办法，比如出汗</b>；而我们为什么还需要另一个在关键时刻就失效的调节器，这一点并不清楚。"
+        </div>
+      </div>
+
+      <div class="block">
+        <div class="block-header header-rewrite">同义替换 / 改写对照（两层都对不上）</div>
+        <table class="rw">
+          <tr><th>题干</th><th>原文</th><th>改写前后什么意思</th></tr>
+          <tr>
+            <td><span class="para">more effective than</span>（更有效）</td>
+            <td><span class="ans">other ways … such as sweating</span> + <span class="ans">fails when it matters</span></td>
+            <td class="core"><b>比较级凭空出现</b>：原文只说"还有别的办法（比如出汗）"和"打哈欠会失灵"，<b>从头到尾没有把两者放到秤上称</b>。要判 T，原文必须出现 better / more efficient / works better 这类词；要判 F，原文必须说 sweating doesn't work 或 yawning works better。<b>两个都没有 → NG。</b></td>
+          </tr>
+          <tr>
+            <td><span class="loc">cooling the brain</span>（给大脑降温）</td>
+            <td>regulate <span class="loc">body temperature</span>（调节体温）</td>
+            <td class="core"><b>范围偷换（缩小）</b>：原文说的是"<b>全身</b>体温调节"，题干收窄成"<b>大脑</b>降温"。出汗管的是体表散热，跟"脑降温"根本不是同一个靶子。<b>这一层本来就无法对上。</b></td>
+          </tr>
+        </table>
+      </div>
+
+      <div class="block">
+        <div class="block-header header-verdict"><span class="badge badge-orig">路径</span> 怎么从定位词走到这一句</div>
+        <div class="step"><span class="n">1</span><b>选词</b>：sweating 是全篇唯一一次的生理名词，最好用。cooling the brain 是主题词的变体，不能定位（全篇都在讲降温）。</div>
+        <div class="step"><span class="n">2</span><b>定位</b>：sweating 出现在第 7 段 Guggisberg 的引语里——<b>全篇唯一一个"质疑方"发言的地方</b>。看到 sweating，一定在反驳段。</div>
+        <div class="step"><span class="n">3</span><b>同句比对</b>：原文给了"出汗是另一种调节方式"+"打哈欠在高温下失灵"，<b>两条线都摆出来了，但没有交点</b>。</div>
+        <div class="step"><span class="n">4</span><b>定量</b>：<b>比较级题的三档判法</b>——原文有"X 比 Y 好"→ T；原文有"Y 比 X 好"或"X 没用"→ F；原文只分别提到 X 和 Y，没比 → <b>NG</b>。本题是第三种。</div>
+      </div>
+
+      <div class="verdict v-ng">
+        <b>判 NOT GIVEN。</b>这是"<b>有 A 有 B，就是没有比较</b>"的典型。原文对打哈欠的评价确实不高（fails when it matters），<b>但"评价低"和"比出汗差"是两件事</b>：评价低只说它自己不行，没说出汗行。<br>
+        <b>再记一层：</b>就算原文说了"出汗能降温、打哈欠不能"，题干还有 "cooling the <b>brain</b>" 这个收窄，<b>两层都没落点，NG 是双重保险。</b>
+      </div>
+
+      <div class="ok-box">
+        <div class="ok-title">✅ 你答对了，这题的判断顺序值得固化</div>
+        <div class="ok-content">
+          看到比较级（more / less / better / rather than），先在心里问：<b>原文有没有把这两样东西放在一起比？</b>没有就直接 NG，不用管各自描述了多久。<b>比较级题最贵的时间浪费，就是把两段独立的描述读成一次比较。</b>
+        </div>
+      </div>
+    </div>
+
+    <!-- ================= Q7 ================= -->
+    <div class="card">
+      <div class="card-header">
+        <div class="q-title">Q7 · The contagious effect of yawning indicates that it plays a physiological role.</div>
+        <div class="q-ans-pill pill-f">FALSE</div>
+      </div>
+      <div class="locator-line">
+        📍 定位词：<span class="loc">contagious effect</span>（全篇仅此处作名词短语）｜方向词：<span class="para">indicates that</span>（因果/证据关系）+ <span class="para">physiological</span>（阵营标签）｜落点：第 7 段末 + 第 8 段首
+      </div>
+
+      <div class="block">
+        <div class="block-header header-stem"><span class="badge badge-q">题干</span> 卷面原句 + 中文</div>
+        <div class="en-text">The <span class="loc">contagious effect</span> of yawning <span class="para">indicates</span> that it plays a <span class="para">physiological</span> role.</div>
+        <div class="zh-text">打哈欠的<b>传染性</b>说明它起的是<b>生理</b>作用。</div>
+      </div>
+
+      <div class="block">
+        <div class="block-header header-orig"><span class="badge badge-orig">原文答案句</span> 第 7 段末两句 + 第 8 段结论句（立场在这里，缺一句就判不出）</div>
+        <div class="en-text">
+          Guggisberg prefers the <span class="ans">social theory</span> of yawning. He sees the physiological effects of yawning as <span class="wrong-ans">too small</span> to account for their persistence through evolution. But he sees the <span class="loc">contagious effect</span> of yawning as a <span class="ans">key clue</span>.<br>
+          "We might have to get used to the idea that yawning has a <span class="ans">primarily social rather than primarily physiological</span> effect," Guggisberg and colleagues wrote.
+        </div>
+        <div class="zh-text">
+          Guggisberg 更倾向打哈欠的<b>社会理论</b>。他认为打哈欠的生理效应<b>太小</b>，不足以解释它为什么能在进化中被保留下来。但他把打哈欠的<b>传染性</b>看作一条<b>关键线索</b>。<br>
+          "我们也许得接受这样一个观点：打哈欠主要是一种<b>社会</b>效应，而不是<b>生理</b>效应，"Guggisberg 及其同事在近期文章中写道。
+        </div>
+      </div>
+
+      <div class="block">
+        <div class="block-header header-rewrite">同义替换 / 改写对照（箭头被拧反）</div>
+        <table class="rw">
+          <tr><th>题干</th><th>原文</th><th>改写前后什么意思</th></tr>
+          <tr>
+            <td><span class="para">indicates</span>（说明/表明）</td>
+            <td><span class="ans">sees … as a key clue</span>（把它看作关键线索）</td>
+            <td class="core"><b>动词层是同向的</b>：key clue = 用来证明某事的线索 ≈ indicates。<b>问题不在动词，在箭头指向谁。</b></td>
+          </tr>
+          <tr>
+            <td>…that it plays a <span class="para">physiological</span> role</td>
+            <td><span class="ans">primarily social rather than primarily physiological</span></td>
+            <td class="core"><b>箭头 180° 反转</b>：原文的传染性线索指向 <b>social</b>，并且明确说"<b>不是</b>生理"；题干指向 <b>physiological</b>。<b>同一个证据，结论相反 → 矛盾。</b></td>
+          </tr>
+          <tr>
+            <td>the contagious effect</td>
+            <td>contagious effect（原词）</td>
+            <td class="core">原词照搬，<b>说明考点纯粹在"证据指向哪一派"</b>。</td>
+          </tr>
+        </table>
+      </div>
+
+      <div class="block">
+        <div class="block-header header-verdict"><span class="badge badge-orig">路径</span> 怎么从定位词走到这两句</div>
+        <div class="step"><span class="n">1</span><b>选词</b>：contagious effect 是唯一的"证据类"名词短语；physiological 是阵营标签（全文出现 4 次，单用会定位到多处）。<b>用 contagious 定段，用 physiological 定立场。</b></div>
+        <div class="step"><span class="n">2</span><b>定位</b>：contagious effect 出现在第 7 段末尾——<b>Guggisberg 论述的收束句</b>（But he sees the contagious effect … as a key clue）。</div>
+        <div class="step"><span class="n">3</span><b>补一句</b>：光这一句只说了"是线索"，没说指向什么，<b>必须把下一段第一句（primarily social rather than primarily physiological）一起读</b>。判断题的证据句经常跨段。</div>
+        <div class="step"><span class="n">4</span><b>定量</b>：contagious → social（第 7 段末）、social 而非 physiological（第 8 段首）→ 题干说 contagious → physiological，<b>方向相反 = FALSE</b>。</div>
+      </div>
+
+      <div class="verdict v-f">
+        <b>判 FALSE。</b>这题的答案不在"有没有这句话"，而在"<b>这条证据被谁拿去用了</b>"。原文里 contagious 是 Guggisberg 用来支持<b>社会理论</b>的武器，题干却把它借给了<b>生理理论</b>——<b>证据换了阵营，就是矛盾。</b><br>
+        <b>顺带记住这个二分法：</b>本篇两个阵营 —— 生理派（Gallup：brain cooling、physiological triggers）+ 社会派（Guggisberg：contagious、empathy、communication）。<b>凡是把"传染性"往生理上挂的，都是 F。</b>
+      </div>
+
+      <div class="trap-box">
+        <div class="trap-title">⚠️ 你写了 NG，这正是本篇最贵的一个思维惯性</div>
+        <div class="trap-content">
+          你的逻辑大概是：原文没有 "contagious effect indicates physiological role" 这句原话，所以"没提到" = NG。<br>
+          <b>但判断题的 NG ≠ "没有原话"。</b>NG 的定义是"<b>原文对这个点没有任何表态</b>"。本篇对"传染性指向哪一派"<b>表态得非常明确</b>：Guggisberg 说它指向 social，还专门补一句"primarily social <b>rather than</b> primarily physiological"。<b>表态了，而且跟题干相反 → 就是 F。</b><br>
+          <b>这就是你说的"答案句瞬间空耳"的另一种形态</b>——不是没听见，是<b>听见了却当成"没提"</b>。判 NG 之前必须自问一句：<b>原文是不是其实已经站了队，只是没按题干的句式说？</b>
+        </div>
+      </div>
+    </div>
+
+    <!-- ================= Q8 ================= -->
+    <div class="card">
+      <div class="card-header">
+        <div class="q-title">Q8 · It is a widespread idea that people yawn when they are bored or sleepy.</div>
+        <div class="q-ans-pill pill-t">TRUE</div>
+      </div>
+      <div class="locator-line">
+        📍 定位词：<span class="loc">bored or sleepy</span>（= sleepiness and boredom）｜方向词：<span class="para">widespread idea</span>（"普遍看法"，注意是"看法"不是"事实"）｜落点：倒数第三段首句
+      </div>
+
+      <div class="block">
+        <div class="block-header header-stem"><span class="badge badge-q">题干</span> 卷面原句 + 中文</div>
+        <div class="en-text">It is a <span class="para">widespread idea</span> that people yawn when they are <span class="loc">bored or sleepy</span>.</div>
+        <div class="zh-text">"人无聊或困了就会打哈欠"是一个<b>普遍的看法</b>。</div>
+      </div>
+
+      <div class="block">
+        <div class="block-header header-orig"><span class="badge badge-orig">原文答案句</span> 倒数第三段首句</div>
+        <div class="en-text"><span class="ans">Across cultures</span>, Guggisberg says, the yawn is <span class="ans">understood as a sign of</span> <span class="loc">sleepiness and boredom</span>.</div>
+        <div class="zh-text">Guggisberg 说，<b>在各种文化中</b>，打哈欠都被<b>理解为</b>困倦和无聊的<b>信号</b>。</div>
+      </div>
+
+      <div class="block">
+        <div class="block-header header-rewrite">同义替换 / 改写对照</div>
+        <table class="rw">
+          <tr><th>题干</th><th>原文</th><th>改写前后什么意思</th></tr>
+          <tr>
+            <td><span class="para">a widespread idea</span>（普遍的看法）</td>
+            <td><span class="ans">Across cultures</span>（跨文化）+ <span class="ans">is understood as</span>（被理解为）</td>
+            <td class="core"><b>双层对应</b>：Across cultures = 覆盖面广 = widespread；is understood as = 人们的解读 = idea（看法）。<b>原文说的正是"各地的人都这么理解"，不是"这是科学事实"。</b></td>
+          </tr>
+          <tr>
+            <td>people yawn <b>when</b> they are bored or sleepy</td>
+            <td>the yawn is understood as a <b>sign of</b> sleepiness and boredom</td>
+            <td class="core"><b>因果句 ⇄ 信号句</b>：题干说"困了就打"（时间/因果），原文说"打哈欠被看成困了的信号"（符号关系）。<b>在"人们的看法"这一层，两者等价</b>——因为题干开头就限定了"这是一个普遍看法"，把它锁在"观念"层，而不是"机制"层。</td>
+          </tr>
+          <tr>
+            <td>bored or sleepy</td>
+            <td>sleepiness and boredom</td>
+            <td class="core">词性互换（形容词 ⇄ 名词），<b>意思完全不变</b>，属于最送分的一层。</td>
+          </tr>
+        </table>
+      </div>
+
+      <div class="block">
+        <div class="block-header header-verdict"><span class="badge badge-orig">路径</span> 怎么从定位词走到这一句</div>
+        <div class="step"><span class="n">1</span><b>选词</b>：bored / sleepy 是情绪形容词，在学术文里通常会名词化成 boredom / sleepiness，<b>要按词根找，不要按原形找</b>。</div>
+        <div class="step"><span class="n">2</span><b>定位</b>：往下扫到 Discuss 段的倒数第三段，首句就是 Across cultures…。<b>"跨文化"这种总括性副词开头，几乎一定是判断题的答案句</b>（因为它天然对应 "widespread / general / common"）。</div>
+        <div class="step"><span class="n">3</span><b>同句比对</b>：Across cultures ⇄ widespread；is understood as ⇄ idea；sleepiness and boredom ⇄ bored or sleepy。</div>
+        <div class="step"><span class="n">4</span><b>定量</b>：<b>先对齐"情态"</b>——题干是"一个看法"，原文是"被理解为"，<b>都在"观念"层</b>，没有一方跳到"事实"层 → 同向 = TRUE。</div>
+      </div>
+
+      <div class="verdict v-t">
+        <b>判 TRUE。</b>这题唯一的难点是<b>"观念 vs 事实"的对齐</b>：如果题干写成 "People <b>only</b> yawn when they are bored"，那就是 F（原文还有降温、传染等其它触发）；但题干写的是"这是一个 widespread <b>idea</b>"，<b>它只主张"大家这么认为"，不主张"这是真的"</b>，而原文恰好就是在陈述"各地的人都这么理解"。<b>题干主张的层级 = 原文陈述的层级 → T。</b>
+      </div>
+    </div>
+
+    <!-- ================= Q9 ================= -->
+    <div class="card">
+      <div class="card-header">
+        <div class="q-title">Q9 · Gallup doesn't accept Guggisberg's idea at all.</div>
+        <div class="q-ans-pill pill-f">FALSE</div>
+      </div>
+      <div class="locator-line">
+        📍 定位词：<span class="loc">Gallup</span>（末段引语）、<span class="loc">Guggisberg's idea</span>（= social function）｜方向词：<span class="para">doesn't accept … at all</span>（绝对否定）｜落点：最后一段第 1 句
+      </div>
+
+      <div class="block">
+        <div class="block-header header-stem"><span class="badge badge-q">题干</span> 卷面原句 + 中文</div>
+        <div class="en-text"><span class="loc">Gallup</span> <span class="para">doesn't accept</span> Guggisberg's idea <span class="para">at all</span>.</div>
+        <div class="zh-text">Gallup <b>完全不接受</b> Guggisberg 的观点。</div>
+      </div>
+
+      <div class="block">
+        <div class="block-header header-orig"><span class="badge badge-orig">原文答案句</span> 最后一段第 1 句（Gallup 的原话）</div>
+        <div class="en-text">
+          "<span class="ans">It is not that I don't think there is any social function</span> to yawning, because clearly it is contagious," Gallup says. "But we have to think of it as a process driven by <span class="ans">physiological triggers</span> we are unable to control."
+        </div>
+        <div class="zh-text">
+          "我<b>并不是</b>认为打哈欠<b>没有任何</b>社会功能——显然它是有传染性的，"Gallup 说。"但我们必须把它看成一个由我们无法控制的<b>生理触发</b>所驱动的过程。"
+        </div>
+      </div>
+
+      <div class="block">
+        <div class="block-header header-rewrite">同义替换 / 改写对照（双重否定是全部考点）</div>
+        <table class="rw">
+          <tr><th>题干</th><th>原文</th><th>改写前后什么意思</th></tr>
+          <tr>
+            <td><span class="para">doesn't accept … at all</span>（完全不接受）</td>
+            <td><span class="ans">It is not that I don't think there is any social function</span></td>
+            <td class="core"><b>双重否定 = 肯定</b>：It is <u>not</u> that I <u>don't</u> think there is <u>any</u> social function = <b>"我承认确实存在社会功能"</b>。题干说"一点都不接受"，原文说"我接受（有社会功能）这一部分" → <b>矛盾</b>。</td>
+          </tr>
+          <tr>
+            <td>Guggisberg's idea（= 打哈欠主要是社会性的）</td>
+            <td>there is <b>any</b> social function + But … driven by physiological triggers</td>
+            <td class="core"><b>原文是"部分接受 + 主次之争"</b>：承认社会功能存在，但坚持主因是生理触发。<b>这不是"全盘否定"，是"承认一半、反驳主次"。</b>题干用 at all 把"一半"抹成"零"。</td>
+          </tr>
+          <tr>
+            <td>accept</td>
+            <td>not that I don't think</td>
+            <td class="core">形式是否定套否定，功能是"我同意"。</td>
+          </tr>
+        </table>
+      </div>
+
+      <div class="block">
+        <div class="block-header header-verdict"><span class="badge badge-orig">路径</span> 怎么从定位词走到这一句</div>
+        <div class="step"><span class="n">1</span><b>选词</b>：Gallup 出现多次，单用不够；Guggisberg's idea 是抽象说法，原文没有这个词。<b>真正的锚是"最后一段 + Gallup 的引语"</b>——因为题干的 at all 这种绝对评价，只会出现在双方直接交锋的地方。</div>
+        <div class="step"><span class="n">2</span><b>定位</b>：最后一段第 1 句，Gallup 开口第一句就是对自己立场的澄清。</div>
+        <div class="step"><span class="n">3</span><b>拆否定</b>：It is not that … = "并不是（那样）"；I don't think there is any … = "我并不认为一点都没有"。<b>两个否定叠起来 = "我认为有"。</b></div>
+        <div class="step"><span class="n">4</span><b>定量</b>：原文"承认有社会功能" vs 题干"完全不接受" → <b>FALSE</b>。</div>
+      </div>
+
+      <div class="verdict v-f">
+        <b>判 FALSE。</b>看到 <b>at all / completely / totally / entirely</b> 这种绝对化收尾，就去找原文里的"部分承认"——<b>只要原文承认了一点点，绝对否定就必错。</b><br>
+        这一题和 Q7 是一对：<b>Q7 考"证据归谁"，Q9 考"态度是几分"。</b>Gallup 的态度其实是"我承认有社会功能（1 分），但主因是生理（9 分）"，题干把它读成 0 分。
+      </div>
+    </div>
+
+    <!-- ================= Q10 ================= -->
+    <div class="card">
+      <div class="card-header">
+        <div class="q-title">Q10 · According to Gallup, yawning in a meeting is an impolite behaviour.</div>
+        <div class="q-ans-pill pill-f">FALSE</div>
+      </div>
+      <div class="locator-line">
+        📍 定位词：<span class="loc">in a meeting</span>（全篇唯一场景词）｜方向词：<span class="para">impolite</span>（= disrespect or insult）｜落点：全文最后一句
+      </div>
+
+      <div class="block">
+        <div class="block-header header-stem"><span class="badge badge-q">题干</span> 卷面原句 + 中文</div>
+        <div class="en-text">According to <span class="loc">Gallup</span>, yawning <span class="loc">in a meeting</span> is an <span class="para">impolite</span> behaviour.</div>
+        <div class="zh-text">按 Gallup 的说法，在会议上打哈欠是一种<b>不礼貌</b>的行为。</div>
+      </div>
+
+      <div class="block">
+        <div class="block-header header-orig"><span class="badge badge-orig">原文答案句</span> 全文最后一句</div>
+        <div class="en-text">"If it happens <span class="loc">in a meeting</span>, it <span class="ans">should not be a sign of disrespect or insult</span>."</div>
+        <div class="zh-text">"如果它发生在会议上，它<b>不应该被视为不尊重或侮辱</b>。"</div>
+      </div>
+
+      <div class="block">
+        <div class="block-header header-rewrite">同义替换 / 改写对照（否定被摘掉）</div>
+        <table class="rw">
+          <tr><th>题干</th><th>原文</th><th>改写前后什么意思</th></tr>
+          <tr>
+            <td><span class="para">impolite</span>（不礼貌）</td>
+            <td><span class="ans">should not be a sign of disrespect or insult</span>（不应被视为不尊重或侮辱）</td>
+            <td class="core"><b>impolite ≈ disrespect / insult（同义）</b>，但原文前面挂着 <b>should not be</b>。<b>把否定词去掉，意思正好翻面</b>：原文"不该算不尊重"，题干"算不礼貌"。</td>
+          </tr>
+          <tr>
+            <td>According to Gallup</td>
+            <td>Gallup says（同上段引语归属）</td>
+            <td class="core">归属正确——这句确实是 Gallup 说的，<b>不考"谁说"</b>，只考"说了什么"。</td>
+          </tr>
+          <tr>
+            <td>in a meeting</td>
+            <td>in a meeting</td>
+            <td class="core">原词，场景对得上，<b>是给你"确认位置"的甜头，不是判据</b>。</td>
+          </tr>
+        </table>
+      </div>
+
+      <div class="block">
+        <div class="block-header header-verdict"><span class="badge badge-orig">路径</span> 怎么从定位词走到这一句</div>
+        <div class="step"><span class="n">1</span><b>选词</b>：in a meeting 是全篇唯一的"具体场景"，出现在最后一句。<b>场景词最好定位，因为它不可能重复。</b></div>
+        <div class="step"><span class="n">2</span><b>定位</b>：直接翻到最后一段 Gallup 引语的结尾，最后一句就是它。</div>
+        <div class="step"><span class="n">3</span><b>同句比对</b>：in a meeting 原词命中 → 位置确认；impolite ⇄ disrespect or insult → 词义对上；<b>再数否定词：原文 1 个（not），题干 0 个。</b></div>
+        <div class="step"><span class="n">4</span><b>定量</b>：<b>否定数量不一致</b>——原文否定，题干肯定 → 意思相反 = FALSE。</div>
+      </div>
+
+      <div class="verdict v-f">
+        <b>判 FALSE。</b>这是"<b>摘掉否定词</b>"型陷阱，也是判断题里最容易被"看到关键词就选 T"骗到的一种。<br>
+        <b>机械动作：</b>把原文句子和题干句子并排，<b>各自数一遍否定词（not / never / no / without / fail to / rather than）</b>。数量一样才可能是 T；差一个，多半就是 F。<b>这一条能直接救回 Q7、Q9、Q10 三题。</b>
+      </div>
+    </div>
+
+    <!-- ================= 复盘 ================= -->
+    <div class="card" style="border-color: rgba(248, 113, 113, 0.35);">
+      <div class="card-header">
+        <div class="q-title">📊 本篇复盘：7 / 10 —— 三题错在同一件事上：把"原文没这句话"当成 NG</div>
+        <div class="q-ans-pill pill-f">7 / 10</div>
+      </div>
+
+      <div class="block">
+        <div class="block-header header-stem"><span class="badge badge-warn">崩盘链</span> Q4 → Q5 → Q7：三种不同的走偏，同一个病根</div>
+        <div class="en-text" style="font-size:14px;">
+          <b>Q4（写 NG）</b>：原文 45% 看图片就打 → 我觉得"看图片不算传染"、"不到一半不算" → 判 NG。→ <b>错在把"程度小"当成"没发生"。</b><br>
+          <b>Q5（写 F）</b>：看到 animal study 与 Tucson study 两个研究对象，凭印象觉得方向相反 → 判 F。→ <b>错在没把 more…than 的 A/B 写出来。</b><br>
+          <b>Q7（写 NG）</b>：原文没有"contagious → physiological"这句原话 → 判 NG。→ <b>错在无视原文已经明确站队（primarily social rather than physiological）。</b>
+        </div>
+        <div class="zh-text">
+          <b>三题表面各不相同，底层是同一个动作：用"原文有没有这句话"代替"原文的立场是什么"。</b><br>
+          这正是 T/F/NG 和 Summary 的分水岭 —— 填空题<u>没有</u>这句话就是没分；判断题<u>没有</u>这句话只说明你要往下查"立场"，而立场常常是用另一种句式说的。
+        </div>
+      </div>
+
+      <div class="block">
+        <div class="block-header header-orig"><span class="badge badge-orig">军规</span> 七条，下次做题按顺序过</div>
+        <div class="en-text" style="font-size:14px;">
+          <b>① 先对主语</b>：题干与原文的主语必须同指（Q1 的 All 属于 humans，不借给 vertebrate animals）。<br>
+          <b>② 数否定词</b>：两边各数 not / never / no / rather than / fail to，差一个就是 F（Q7、Q9、Q10 三题靠这一条全救）。<br>
+          <b>③ 比较级必须有交点</b>：more…than / better / rather than，原文没把两样放一起比 → 直接 NG（Q6）。<br>
+          <b>④ 数量词定生死</b>：all / most / only / at all / primarily，出现就去原文找对应量词（Q1、Q9）。<br>
+          <b>⑤ can / able to 只判"有没有发生"</b>：45% 也算发生（Q4）。<br>
+          <b>⑥ 证据看归谁</b>：同一现象被两派共用时，判"它被用来证明哪一派"，不是判"它存在不存在"（Q7）。<br>
+          <b>⑦ NG 只留给"全程不表态"</b>：话题相关但原文没有那层结论（Q3 头脑清醒、Q6 谁更有效）。<b>只要原文对这件事有立场，就不是 NG。</b>
+        </div>
+      </div>
+
+      <div class="block">
+        <div class="block-header header-rewrite"><span class="badge badge-orig">沉淀</span> 本篇 11 组必背改写（题干 ⇄ 原文 ⇄ 中文）</div>
+        <table class="rw">
+          <tr><th>题干</th><th>原文</th><th>改写前后什么意思</th></tr>
+          <tr><td>All vertebrate animals</td><td>most vertebrate animals</td><td class="core">全体 ⇄ 大多数（范围放大 → F）</td></tr>
+          <tr><td>encourage blood circulation</td><td>increases blood flow</td><td class="core">促进循环 ⇄ 血流量增加</td></tr>
+          <tr><td>some parts of the body</td><td>the neck, face, and head</td><td class="core">笼统 ⇄ 三个具体部位</td></tr>
+          <tr><td>keep your mind clear and active</td><td>cooling brain surfaces</td><td class="core">头脑清醒 ⇄ 大脑表面降温（跨层推理 → NG）</td></tr>
+          <tr><td>infect through watching pictures</td><td>yawned when they looked at the pictures</td><td class="core">传染 ⇄ 看了就跟着打（现象命名）</td></tr>
+          <tr><td>are consistent with</td><td>mimicked + supported</td><td class="core">一致 ⇄ 复制了模式 / 支持了结论</td></tr>
+          <tr><td>more effective than</td><td>other ways … such as sweating（无比点）</td><td class="core">比较级 ⇄ 只并列（→ NG）</td></tr>
+          <tr><td>indicates a physiological role</td><td>a key clue（指向）primarily social rather than physiological</td><td class="core">证据归属反转（→ F）</td></tr>
+          <tr><td>a widespread idea</td><td>across cultures … is understood as</td><td class="core">普遍看法 ⇄ 跨文化地被理解为</td></tr>
+          <tr><td>doesn't accept … at all</td><td>It is not that I don't think there is any social function</td><td class="core">全盘否定 ⇄ 双重否定＝承认一部分（→ F）</td></tr>
+          <tr><td>impolite behaviour</td><td>should not be a sign of disrespect or insult</td><td class="core">不礼貌 ⇄ 不应算不尊重（否定被摘掉 → F）</td></tr>
+        </table>
+      </div>
+
+      <div class="ok-box">
+        <div class="ok-title">📌 记录说明</div>
+        <div class="ok-content">
+          你说"以下四题错误"，但只列了 <b>4 / 5 / 7</b> 三题（对应 NG / F / NG），我按这三题记错，其余 7 题记为答对。如果第四题也在其中（比如 Q6 或 Q9），把题号告我，我改标签与战绩。
+        </div>
+      </div>
+    </div>
+
+  </section>
+
+  <footer style="text-align:center; margin-top:40px; padding-top:20px; border-top:1px solid var(--card-border); font-size:12.5px; color:var(--text-muted);">
+    雅思阅读真经 5 · T/F/NG 判断题逐题拆解库 ｜ 已收录 Passage 14（Yawn）· 后续每篇按同模板追加<br>
+    每张卡固定六段：定位词 → 题干中英 → 原文答案句中英 → 同义替换表 → 定位路径四步 → 判定与陷阱
+  </footer>
+</div>
+
+</body>
+</html>

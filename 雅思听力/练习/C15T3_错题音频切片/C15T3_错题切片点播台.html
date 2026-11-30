@@ -516,6 +516,52 @@
             border-top: 1px solid var(--border-color);
         }
     </style>
+
+    <style id="p2-theme">
+        /* ===== Part 2 · Street Play Scheme 主题（与 C15T2 / C15T1 保持一致） ===== */
+        .tag-p2 { background: rgba(192, 132, 252, 0.2); color: var(--accent-purple); border: 1px solid rgba(192, 132, 252, 0.45); }
+        .hl-loc { color: var(--accent-blue); border-bottom: 2px solid var(--accent-blue); font-weight: 700; padding: 0 2px; }
+        .hl-swap { background: rgba(251, 191, 36, 0.16); color: var(--accent-amber); padding: 1px 5px; border-radius: 4px; border-bottom: 2px dashed var(--accent-amber); font-weight: 600; }
+        .hl-conn { color: #f472b6; font-weight: 700; background: rgba(244, 114, 182, 0.14); padding: 1px 5px; border-radius: 4px; border-bottom: 2px solid #f472b6; }
+        .hl-ans { color: #34d399; font-weight: 700; background: rgba(52, 211, 153, 0.15); padding: 1px 5px; border-radius: 4px; }
+        .hl-trap { color: #f87171; font-weight: 700; text-decoration: line-through; background: rgba(248, 113, 113, 0.15); padding: 1px 5px; border-radius: 4px; }
+        .divider-card { border-left: 5px solid var(--accent-purple); background: rgba(192, 132, 252, 0.08); }
+        .legend-card { border-left: 5px solid var(--accent-blue); background: rgba(56, 189, 248, 0.07); }
+        .legend-row { display: flex; flex-direction: column; align-items: flex-start; gap: 9px; margin-top: 10px; }
+        .legend-row > span { font-size: .88rem; line-height: 1.6; }
+        .legend-row .hl-trap { text-decoration: none; }
+        .prompt-box { background: rgba(15, 23, 42, 0.6); border: 1px solid rgba(255, 255, 255, 0.08); border-radius: 10px; padding: 12px 16px; font-size: 0.98rem; margin-bottom: 12px; }
+        .prompt-label { font-size: 0.78rem; color: var(--accent-blue); font-weight: 700; text-transform: uppercase; margin-bottom: 6px; letter-spacing: .03em; }
+        .prompt-text { color: #cbd5e1; line-height: 2; }
+        .prompt-cn { font-size: 0.88rem; color: var(--text-muted); margin-top: 8px; border-top: 1px dashed rgba(255, 255, 255, 0.1); padding-top: 8px; line-height: 1.8; }
+        .path-list { margin: 8px 0 0 0; padding-left: 20px; }
+        .path-list li { margin-bottom: 10px; line-height: 1.85; font-size: 0.93rem; color: #cbd5e1; }
+        .path-list li strong { color: #e2e8f0; }
+        .diagnosis-box { background: rgba(248, 113, 113, 0.08); border: 1px solid rgba(248, 113, 113, 0.25); border-radius: 10px; padding: 13px 16px; font-size: 0.9rem; color: #fca5a5; line-height: 1.85; margin-top: 12px; }
+        .diagnosis-box strong { color: #fecaca; }
+        .keep-box { background: rgba(52, 211, 153, 0.08); border: 1px solid rgba(52, 211, 153, 0.25); border-radius: 10px; padding: 13px 16px; font-size: 0.9rem; color: #86efac; line-height: 1.85; margin-top: 12px; }
+        .keep-box strong { color: #bbf7d0; }
+        .transcript-box { font-size: 1.05rem; color: #f1f5f9; background: rgba(0, 0, 0, 0.3); padding: 16px 20px; border-radius: 12px; border-left: 4px solid var(--accent-blue); line-height: 1.9; margin-bottom: 12px; }
+        .bilingual-details { margin-top: 8px; border-radius: 12px; background: rgba(15, 23, 42, 0.6); border: 1px solid rgba(255, 255, 255, 0.1); overflow: hidden; }
+        .bilingual-details[open] { border-color: rgba(56, 189, 248, 0.3); }
+        .bilingual-summary { padding: 12px 18px; cursor: pointer; user-select: none; display: flex; align-items: center; justify-content: space-between; color: var(--accent-blue); font-size: 0.92rem; font-weight: 600; }
+        .bilingual-summary:hover { background: rgba(56, 189, 248, 0.08); }
+        .summary-tag { display: inline-flex; align-items: center; gap: 8px; }
+        .toggle-badge { font-size: 0.8rem; color: var(--text-muted); font-weight: normal; background: rgba(255, 255, 255, 0.08); padding: 2px 8px; border-radius: 10px; }
+        .toggle-icon { font-size: 0.85rem; }
+        .bilingual-details[open] .toggle-icon { transform: rotate(180deg); }
+        .bilingual-body { padding: 16px 20px; font-size: 1.02rem; line-height: 1.8; border-top: 1px solid rgba(255, 255, 255, 0.08); display: flex; flex-direction: column; gap: 12px; }
+        .dialog-turn { padding-bottom: 10px; border-bottom: 1px dashed rgba(255, 255, 255, 0.09); }
+        .dialog-turn:last-child { border-bottom: none; padding-bottom: 0; }
+        .en-line { color: #f8fafc; font-size: 1.02rem; font-weight: 500; line-height: 1.75; margin-bottom: 4px; }
+        .cn-line { color: #cbd5e1; font-size: 0.94rem; line-height: 1.6; }
+        .speaker-tag { font-weight: 700; font-size: 0.85rem; padding: 2px 8px; border-radius: 5px; display: inline-block; margin-right: 8px; }
+        .spk-man { background: rgba(56, 189, 248, 0.2); color: var(--accent-blue); }
+        .spk-woman { background: rgba(192, 132, 252, 0.2); color: var(--accent-purple); }
+        .spk-ann { background: rgba(148, 163, 184, 0.2); color: #cbd5e1; }
+        .filter-tabs { flex-wrap: wrap; overflow-x: visible; row-gap: 8px; }
+        .tab-btn { white-space: nowrap; }
+    </style>
 </head>
 <body>
 
@@ -528,7 +574,7 @@
         </a>
         <div style="display: flex; gap: 14px;">
             <a href="../剑桥15_Test3_听力Part1_七坑与3+2复盘汇总表.md" class="nav-link" style="color: var(--accent-amber);">
-                <span>📊 查看 Part 1 深度复盘表</span>
+                <span>📊 查看 Part 1 + Part 2 深度复盘表</span>
             </a>
             <a href="../C15T2_错题音频切片/C15T2_错题切片点播台.html" class="nav-link" style="color: var(--accent-purple);">
                 <span>▶ 剑15 T2 点播台</span>
@@ -537,8 +583,8 @@
     </div>
 
     <header>
-        <h1>剑桥雅思 15 Test 3 · Part 1 + Part 4 错题切片点播台</h1>
-        <p>Part 1 Employment Agency 职业介绍所职位推荐 (Q1-Q10) ｜ Part 4 Early history of keeping clean 清洁的早期历史讲座 (Q31-Q40) · 答案句精准切片 · 影子跟读录音 · 深度神经归因</p>
+        <h1>剑桥雅思 15 Test 3 · Part 1 + Part 2 + Part 4 错题切片点播台</h1>
+        <p>Part 1 Employment Agency 职业介绍所职位推荐 (Q1-Q10) ｜ Part 2 Street Play Scheme 封街让孩子玩 (Q11-Q20) ｜ Part 4 Early history of keeping clean 清洁的早期历史讲座 (Q31-Q40) · 答案句精准切片 · 影子跟读录音 · 深度神经归因</p>
     </header>
 
     <!-- Sticky Main Audio Player -->
@@ -559,10 +605,11 @@
 
     <!-- Filter Tabs -->
     <div class="filter-tabs">
-        <button class="tab-btn active" onclick="filterCards('all')">全部切片 (22)</button>
-        <button class="tab-btn" onclick="filterCards('wrong')" style="color: #fca5a5;">⚠️ 错题与核心陷阱 (10: P1 Q6/Q7/Q8 + P4 Q33-38/Q40)</button>
+        <button class="tab-btn active" onclick="filterCards('all')">全部切片 (36)</button>
+        <button class="tab-btn" onclick="filterCards('wrong')" style="color: #fca5a5;">⚠️ 错题与陷阱 (15：P1 三题 · P2 五题 · P4 七题)</button>
         <button class="tab-btn" onclick="filterCards('job1')">🏢 岗位一：行政助理 (Q1-Q5)</button>
         <button class="tab-btn" onclick="filterCards('job2')">📦 岗位二：仓库助理 (Q6-Q10)</button>
+        <button class="tab-btn" onclick="filterCards('part2')" style="color: #c084fc;">🎪 篇章二：Part 2 封街计划 (12)</button>
         <button class="tab-btn" onclick="filterCards('part4')" style="color: #c084fc;">🧼 Part 4：清洁史讲座 (Q31-Q40)</button>
     </div>
 
@@ -1114,6 +1161,897 @@
             </div>
         </div>
 
+
+        <!-- ======== PART 2 SECTION DIVIDER ======== -->
+        <div class="slice-card divider-card" data-type="part2" data-wrong="false" id="card-p2-divider">
+            <div class="card-header">
+                <div>
+                    <span class="card-tag tag-p2">篇章二 · Part 2</span>
+                    <span class="card-tag tag-p1">Q11-Q20 · 8 个切片</span>
+                    <h3 class="card-title">🎪 Street Play Scheme · 封街让孩子玩（电台访谈 · Alice Riches）</h3>
+                </div>
+                <div class="card-actions">
+                    <button class="play-card-btn" onclick="playAudio('Part2_Full_Street_Play_Scheme.mp3', 'Part 2 完整录音 · Street Play Scheme')">▶ 播放 Part 2 全文（6分34秒）</button>
+                </div>
+            </div>
+            <div class="card-body">
+                <p style="color:#cbd5e1; line-height:1.9; font-size:0.95rem;">
+                    本篇章为 <strong>Part 2 完整录音（466–860 秒，6 分 34 秒）</strong>，含开头 30 秒读题时间后的全部正文。
+                    结构：Q11-Q16 六道<strong>单选</strong>（时间轴 / 频率 / 责任主体 / 条件句 / 替换 / 主语反转）＋ Q17-Q18、Q19-Q20 两组<strong>五选二</strong>。
+                    下面按题切成 8 个音频块，每块都把<strong>干扰句一起切进来</strong>（尤其选择题），便于盲听时先被干扰、再被逻辑词拉回。
+                </p>
+            </div>
+        </div>
+
+        <!-- ======== LEGEND ======== -->
+        <div class="slice-card legend-card" data-type="part2" data-wrong="false">
+            <div class="card-header">
+                <div>
+                    <span class="card-tag tag-p1">五色标注图例</span>
+                    <h3 class="card-title">🔍 六种标记怎么看</h3>
+                </div>
+            </div>
+            <div class="card-body">
+                <div class="legend-row">
+                    <span><span class="hl-loc">定位词</span> 蓝色 + 下划线 —— 题干里唯一能对上原文的那个词（如 now / most needed / surprised）</span>
+                    <span><span class="hl-swap">改写替换</span> 琥珀虚线框 —— 题干与原文换了说法的地方</span>
+                    <span><span class="hl-conn">逻辑词</span> 粉色 —— but / and / so / as long as / even if / as we'd predicted 这类决定答案走向的连词与提示词</span>
+                    <span><span class="hl-ans">答案</span> 绿色 —— 落在切线内、卷面要填/要选的那个信息</span>
+                    <span><span class="hl-trap">陷阱干扰</span> 红色删除线 —— 原文出现但被否定、被降级、或属于别人的信息</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- ===== Q11 ===== -->
+        <div class="slice-card" data-type="part2" data-wrong="true" id="card_q11">
+            <div class="card-header">
+                <div>
+                    <span class="card-tag tag-wrong">错题剖析 · Q11</span>
+                    <span class="card-tag tag-p2">① 时间轴三连 + so 落地</span>
+                    <h3 class="card-title">first take place ⇄ been up and running for three years</h3>
+                </div>
+                <div class="card-actions">
+                    <button class="play-card-btn" onclick="playAudio('11_Q11_建街年份three_years与six_years干扰.mp3', 'Q11 · 建街年份：三年前 vs 六年前')">▶ 播放切片</button>
+                    <button class="record-card-btn" id="rec-btn-card_q11" onclick="handleRecBtnClick('card_q11')">🎙️ 录音跟读</button>
+                </div>
+            </div>
+
+            <div class="user-rec-panel" id="user-rec-panel-card_q11" style="display: none;">
+                <div class="rec-panel-info">
+                    <span class="rec-status-dot" id="rec-dot-card_q11"></span>
+                    <span id="rec-status-card_q11">🎧 我的跟读录音</span>
+                    <span class="rec-timer-badge" id="rec-time-card_q11">00:00</span>
+                </div>
+                <div class="rec-panel-btns" style="display: none;">
+                    <button class="rec-sub-btn" id="play-user-btn-card_q11" onclick="playUserRecording('card_q11')">▶ 试听跟读</button>
+                    <button class="rec-sub-btn" onclick="compareOfficial('card_q11')">🎧 对比原声</button>
+                    <button class="rec-sub-btn" onclick="toggleRecording('card_q11')">🔄 重新跟读</button>
+                    <button class="rec-sub-btn" onclick="deleteRecording('card_q11')">🗑️ 清除</button>
+                </div>
+            </div>
+
+            <div class="card-body">
+                <div class="prompt-box">
+                    <div class="prompt-label">卷面题干 / 选项</div>
+                    <div class="prompt-text"><span class="hl-loc">When did the Street Play Scheme first take place?</span><br>
+                    A <span class="hl-trap">two years ago</span><br>
+                    B <span class="hl-ans">three years ago</span><br>
+                    C <span class="hl-trap">six years ago</span></div>
+                    <div class="prompt-cn">这个「街头玩耍计划」最早是什么时候开始实施的？A 两年前；B 三年前；C 六年前。</div>
+                </div>
+
+                <div class="transcript-box">"ALICE: I first had the idea when my oldest child was still a toddler, so that's about <span class="hl-trap">six years ago</span> now – <span class="hl-conn">but</span> it took at least <span class="hl-trap">two years of campaigning</span> before we were actually able to make it happen. <span class="hl-conn">So</span> the scheme's been <span class="hl-swap">up and running</span> for <span class="hl-ans">three years</span> now."</div>
+
+                <div class="analysis-box">
+                    <strong>考点拆解与定位路径</strong>
+                    <ol class="path-list">
+                    <li><strong>定位词：</strong>题干 <span class="hl-loc">first take place</span> 在录音里唯一的对应点是 <span class="hl-swap">been up and running for three years now</span> —— 「开始实施」＝「已经运转了多久」，反过来推起点。</li>
+                    <li><strong>改写对照（中文意思）：</strong><br>① first take place ⇄ <span class="hl-swap">been up and running</span> —— 「最早开始实施」⇄「已经运转起来」<br>② three years ago ⇄ <span class="hl-swap">for three years now</span> —— 「三年前」⇄「到现在为止三年了」（同一个时间点，一个往前数一个往后数）</li>
+                    <li><strong>逻辑信号：</strong><span class="hl-conn">but</span> 把 half 句的 six years / two years 划到「还没开始」；<span class="hl-conn">So</span> 是结论落地词，so 后面那个数字才是 take place 的时间。</li>
+                    <li><strong>避坑：</strong>C 的 six years 是「有了想法」，A 的 two years 是「游说耗时」——两个都是真话，但都不是「开始实施」。听到 6 就落笔，就是定位到干扰却没听懂细节。</li>
+                    </ol>
+                    <div class="diagnosis-box"><strong>你的错因（定位到干扰）：</strong>你自述「干扰进去了、定位到干扰了、细节没听懂」。这条的时间轴是三连击：<strong>6 年前有想法 → 游说 2 年 → 3 年前真正跑起来</strong>。six years 出现在句首最容易被抓走，但它是 idea 的时间；真正的起点由一个 <span class="hl-conn">So</span> 引出。以后听到「数字 + 时间」，先等 so / but 落地再落笔。</div>
+                </div>
+
+                <details class="bilingual-details">
+                    <summary class="bilingual-summary">
+                        <span class="summary-tag">📜 查看本切片完整听力原文与逐句翻译 <span class="toggle-badge">默认隐藏 · 盲听时收起</span></span>
+                        <span class="toggle-icon">▼</span>
+                    </summary>
+                    <div class="bilingual-body">
+                        <div class="dialog-turn">
+                            <div class="en-line"><span class="speaker-tag spk-man">PRESENTER</span> And there are now Street Play Schemes all over the city. <span class="hl-conn">So</span> when did you <span class="hl-loc">actually start</span> the scheme, Alice?</div>
+                            <div class="cn-line">现在全城都有「街头玩耍计划」了。那么 Alice，你们这个计划到底是<strong>什么时候真正开始</strong>的？</div>
+                        </div>
+                        <div class="dialog-turn">
+                            <div class="en-line"><span class="speaker-tag spk-woman">ALICE</span> Well, I <span class="hl-conn">first had the idea</span> when my oldest child was still a toddler, so that's about <span class="hl-trap">six years ago</span> now – <span class="hl-conn">but</span> it took at least <span class="hl-trap">two years of campaigning</span> before we were <span class="hl-conn">actually able to</span> make it happen.</div>
+                            <div class="cn-line">我最初<strong>有这个想法</strong>是老大还在学步期，所以大约是<strong>六年前</strong> —— 但我们至少花了<strong>两年游说</strong>，才真正做成。</div>
+                        </div>
+                        <div class="dialog-turn">
+                            <div class="en-line"><span class="speaker-tag spk-woman">ALICE</span> <span class="hl-conn">So</span> the scheme's been <span class="hl-swap">up and running</span> for <span class="hl-ans">three years</span> now.</div>
+                            <div class="cn-line">所以这个计划到现在<strong>已经运转三年</strong>了。</div>
+                        </div>
+                        <div class="dialog-turn">
+                            <div class="en-line"><span class="speaker-tag spk-woman">ALICE</span> We'd <span class="hl-trap">love to be able to</span> close our road for longer – <span class="hl-trap">for the whole weekend, from Saturday morning until Sunday evening</span>, for example.</div>
+                            <div class="cn-line">我们很想把封路时间延长 —— 比如<strong>整个周末，从周六早上到周日晚上</strong>。（这是愿望，不是现状 → Q12 的 B 就在这儿设陷阱）</div>
+                        </div>
+                    </div>
+                </details>
+            </div>
+        </div>
+
+        <!-- ===== Q12 ===== -->
+        <div class="slice-card" data-type="part2" data-wrong="false" id="card_q12">
+            <div class="card-header">
+                <div>
+                    <span class="card-tag tag-correct">✓ 模考答对 · Q12</span>
+                    <span class="card-tag tag-p2">② 现在 / 愿望 / 过去 三层</span>
+                    <h3 class="card-title">now ⇄ at the moment · once a week</h3>
+                </div>
+                <div class="card-actions">
+                    <button class="play-card-btn" onclick="playAudio('12_Q12_封路频率once_a_week与周末一个月陷阱.mp3', 'Q12 · 现在多久封一次路')">▶ 播放切片</button>
+                    <button class="record-card-btn" id="rec-btn-card_q12" onclick="handleRecBtnClick('card_q12')">🎙️ 录音跟读</button>
+                </div>
+            </div>
+
+            <div class="user-rec-panel" id="user-rec-panel-card_q12" style="display: none;">
+                <div class="rec-panel-info">
+                    <span class="rec-status-dot" id="rec-dot-card_q12"></span>
+                    <span id="rec-status-card_q12">🎧 我的跟读录音</span>
+                    <span class="rec-timer-badge" id="rec-time-card_q12">00:00</span>
+                </div>
+                <div class="rec-panel-btns" style="display: none;">
+                    <button class="rec-sub-btn" id="play-user-btn-card_q12" onclick="playUserRecording('card_q12')">▶ 试听跟读</button>
+                    <button class="rec-sub-btn" onclick="compareOfficial('card_q12')">🎧 对比原声</button>
+                    <button class="rec-sub-btn" onclick="toggleRecording('card_q12')">🔄 重新跟读</button>
+                    <button class="rec-sub-btn" onclick="deleteRecording('card_q12')">🗑️ 清除</button>
+                </div>
+            </div>
+
+            <div class="card-body">
+                <div class="prompt-box">
+                    <div class="prompt-label">卷面题干 / 选项</div>
+                    <div class="prompt-text">How often is Beechwood Road closed to traffic <span class="hl-loc">now</span>?<br>
+                    A <span class="hl-ans">once a week</span><br>
+                    B <span class="hl-trap">on Saturdays and Sundays</span><br>
+                    C <span class="hl-trap">once a month</span></div>
+                    <div class="prompt-cn">Beechwood Road 现在多久封一次路？A 每周一次；B 周六和周日；C 每月一次。</div>
+                </div>
+
+                <div class="transcript-box">"ALICE: We'd <span class="hl-trap">love to be able to</span> close our road for longer – <span class="hl-trap">for the whole weekend, from Saturday morning until Sunday evening</span>, for example. <span class="hl-conn">At the moment</span> it's just <span class="hl-ans">once a week</span>. <span class="hl-conn">But</span> when we started it was only <span class="hl-trap">once a month</span>."</div>
+
+                <div class="analysis-box">
+                    <strong>考点拆解与定位路径</strong>
+                    <ol class="path-list">
+                    <li><strong>定位词：</strong>题干 <span class="hl-loc">now</span> 直接对上录音的时间状语 <span class="hl-conn">At the moment</span> —— 有 at the moment 的句子就是现在时态的答案句。</li>
+                    <li><strong>改写对照（中文意思）：</strong><br>① how often … now ⇄ <span class="hl-swap">at the moment it's just once a week</span> —— 「现在多久一次」⇄「目前就是一周一次」</li>
+                    <li><strong>逻辑信号：</strong><span class="hl-conn">would love to</span> = 愿望（还没实现）；<span class="hl-conn">At the moment</span> = 现在的实况；<span class="hl-conn">But when we started</span> = 过去。</li>
+                    <li><strong>避坑：</strong>B 的「周末两天」是她们的<strong>愿望</strong>，C 的「一个月一次」是<strong>起步时</strong>的频率，两个都真，但都不是 now。</li>
+                    </ol>
+                    <div class="keep-box"><strong>这题你稳住了：</strong>靠的就是抓住 <span class="hl-conn">at the moment</span> 这个「现在」标记，没被前面的愿望和后面的过去带走。这套「三层时间」的听觉习惯，Q14 和 Q19 也用得上。</div>
+                </div>
+
+                <details class="bilingual-details">
+                    <summary class="bilingual-summary">
+                        <span class="summary-tag">📜 查看本切片完整听力原文与逐句翻译 <span class="toggle-badge">默认隐藏 · 盲听时收起</span></span>
+                        <span class="toggle-icon">▼</span>
+                    </summary>
+                    <div class="bilingual-body">
+                        <div class="dialog-turn">
+                            <div class="en-line"><span class="speaker-tag spk-woman">ALICE</span> We'd <span class="hl-trap">love to be able to</span> close our road for longer – <span class="hl-trap">for the whole weekend, from Saturday morning until Sunday evening</span>, for example.</div>
+                            <div class="cn-line">我们很想把封路时间延长 —— 比如说<strong>整个周末，从周六早上到周日晚上</strong>。（would love to = 愿望，不是现状）</div>
+                        </div>
+                        <div class="dialog-turn">
+                            <div class="en-line"><span class="speaker-tag spk-woman">ALICE</span> <span class="hl-conn">At the moment</span> it's just <span class="hl-ans">once a week</span>. <span class="hl-conn">But</span> when we started it was only <span class="hl-trap">once a month</span>.</div>
+                            <div class="cn-line"><strong>目前</strong>只是<strong>一周一次</strong>。但刚开始的时候，只是<strong>一个月一次</strong>。</div>
+                        </div>
+                        <div class="dialog-turn">
+                            <div class="en-line"><span class="speaker-tag spk-woman">ALICE</span> <span class="hl-conn">But</span> we're working on it.</div>
+                            <div class="cn-line">不过我们正在争取（延长时间）。</div>
+                        </div>
+                    </div>
+                </details>
+            </div>
+        </div>
+
+        <!-- ===== Q13 ===== -->
+        <div class="slice-card" data-type="part2" data-wrong="false" id="card_q13">
+            <div class="card-header">
+                <div>
+                    <span class="card-tag tag-correct">✓ 模考答对 · Q13</span>
+                    <span class="card-tag tag-p2">③ 责任主体三角</span>
+                    <h3 class="card-title">responsible for closing ⇄ block off the road</h3>
+                </div>
+                <div class="card-actions">
+                    <button class="play-card-btn" onclick="playAudio('13_Q13_封路责任人wardens与council_police干扰.mp3', 'Q13 · 谁负责封路')">▶ 播放切片</button>
+                    <button class="record-card-btn" id="rec-btn-card_q13" onclick="handleRecBtnClick('card_q13')">🎙️ 录音跟读</button>
+                </div>
+            </div>
+
+            <div class="user-rec-panel" id="user-rec-panel-card_q13" style="display: none;">
+                <div class="rec-panel-info">
+                    <span class="rec-status-dot" id="rec-dot-card_q13"></span>
+                    <span id="rec-status-card_q13">🎧 我的跟读录音</span>
+                    <span class="rec-timer-badge" id="rec-time-card_q13">00:00</span>
+                </div>
+                <div class="rec-panel-btns" style="display: none;">
+                    <button class="rec-sub-btn" id="play-user-btn-card_q13" onclick="playUserRecording('card_q13')">▶ 试听跟读</button>
+                    <button class="rec-sub-btn" onclick="compareOfficial('card_q13')">🎧 对比原声</button>
+                    <button class="rec-sub-btn" onclick="toggleRecording('card_q13')">🔄 重新跟读</button>
+                    <button class="rec-sub-btn" onclick="deleteRecording('card_q13')">🗑️ 清除</button>
+                </div>
+            </div>
+
+            <div class="card-body">
+                <div class="prompt-box">
+                    <div class="prompt-label">卷面题干 / 选项</div>
+                    <div class="prompt-text"><span class="hl-loc">Who is responsible for closing the road?</span><br>
+                    A <span class="hl-trap">a council official</span><br>
+                    B <span class="hl-trap">the police</span><br>
+                    C <span class="hl-ans">local wardens</span></div>
+                    <div class="prompt-cn">谁负责把路封起来？A 市议会官员；B 警察；C 本地的巡逻志愿者。</div>
+                </div>
+
+                <div class="transcript-box">"ALICE: We have <span class="hl-ans">volunteer wardens</span>, mostly parents but some elderly residents too, who <span class="hl-swap">block off our road at either end</span>. The council have provided <span class="hl-trap">special signs</span> <span class="hl-conn">but</span> there's always a volunteer there to explain what's happening to any motorists. Generally, they're fine about it – we've <span class="hl-conn">only</span> had to get <span class="hl-trap">the police</span> involved <span class="hl-conn">once or twice</span>."</div>
+
+                <div class="analysis-box">
+                    <strong>考点拆解与定位路径</strong>
+                    <ol class="path-list">
+                    <li><strong>定位词：</strong>题干 responsible for closing → 录音 <span class="hl-swap">who block off our road at either end</span>（who 引导的定语从句就是「干这活的人」）。</li>
+                    <li><strong>改写对照（中文意思）：</strong><br>① responsible for closing ⇄ <span class="hl-swap">block off our road at either end</span> —— 「负责封路」⇄「在路的两头把路挡住」<br>② local wardens ⇄ <span class="hl-swap">volunteer wardens … mostly parents but some elderly residents</span> —— 「本地巡逻员」⇄「志愿者，多是家长，也有老年居民」</li>
+                    <li><strong>逻辑信号：</strong><span class="hl-conn">but</span> 后面才是干活的人（council 只提供牌子）；<span class="hl-conn">only … once or twice</span> 把警察降到「偶尔被叫来」。</li>
+                    <li><strong>避坑：</strong>A 的 council 只给了 signs，B 的 police 只是「once or twice」，两个都是配角。</li>
+                    </ol>
+                    <div class="keep-box"><strong>这题你抓对了：</strong>听到 volunteer wardens 先别急，等 who 从句确认「挡路」这个动作，再和 responsible for closing 对齐 —— 这就是「主体 + 动作」的双重确认。</div>
+                </div>
+
+                <details class="bilingual-details">
+                    <summary class="bilingual-summary">
+                        <span class="summary-tag">📜 查看本切片完整听力原文与逐句翻译 <span class="toggle-badge">默认隐藏 · 盲听时收起</span></span>
+                        <span class="toggle-icon">▼</span>
+                    </summary>
+                    <div class="bilingual-body">
+                        <div class="dialog-turn">
+                            <div class="en-line"><span class="speaker-tag spk-man">PRESENTER</span> <span class="hl-conn">So</span> what <span class="hl-loc">actually happens</span> when Beechwood Road is closed?</div>
+                            <div class="cn-line">那么 Beechwood Road 封路的时候，<strong>实际会发生什么</strong>？</div>
+                        </div>
+                        <div class="dialog-turn">
+                            <div class="en-line"><span class="speaker-tag spk-woman">ALICE</span> We have <span class="hl-ans">volunteer wardens</span>, mostly parents <span class="hl-conn">but</span> some elderly residents too, who <span class="hl-swap">block off our road at either end</span>.</div>
+                            <div class="cn-line">我们有<strong>志愿者巡逻员</strong>，多数是家长，也有一些老年居民，他们<strong>在路的两头把路挡住</strong>。</div>
+                        </div>
+                        <div class="dialog-turn">
+                            <div class="en-line"><span class="speaker-tag spk-woman">ALICE</span> The council have provided <span class="hl-trap">special signs</span> <span class="hl-conn">but</span> there's always a volunteer there to explain what's happening to any motorists.</div>
+                            <div class="cn-line">市议会提供了<strong>专门的标志牌</strong>，但总会有志愿者在场，向开车的人解释情况。（提供牌子 ≠ 负责封路）</div>
+                        </div>
+                        <div class="dialog-turn">
+                            <div class="en-line"><span class="speaker-tag spk-woman">ALICE</span> Generally, they're fine about it – we've <span class="hl-conn">only</span> had to get <span class="hl-trap">the police</span> involved <span class="hl-conn">once or twice</span>.</div>
+                            <div class="cn-line">一般来说大家都能接受 —— 我们<strong>只有一两次</strong>不得不<strong>叫警察</strong>来。</div>
+                        </div>
+                    </div>
+                </details>
+            </div>
+        </div>
+
+        <!-- ===== Q14 ===== -->
+        <div class="slice-card" data-type="part2" data-wrong="true" id="card_q14">
+            <div class="card-header">
+                <div>
+                    <span class="card-tag tag-wrong">错题剖析 · Q14</span>
+                    <span class="card-tag tag-p2">④ as long as = 唯一条件 = 必须</span>
+                    <h3 class="card-title">must drive very slowly ⇄ drive at under 20 kph</h3>
+                </div>
+                <div class="card-actions">
+                    <button class="play-card-btn" onclick="playAudio('14_Q14_限速under20kph与停别处陷阱.mp3', 'Q14 · 居民开车的要求：限速 20 以下')">▶ 播放切片</button>
+                    <button class="record-card-btn" id="rec-btn-card_q14" onclick="handleRecBtnClick('card_q14')">🎙️ 录音跟读</button>
+                </div>
+            </div>
+
+            <div class="user-rec-panel" id="user-rec-panel-card_q14" style="display: none;">
+                <div class="rec-panel-info">
+                    <span class="rec-status-dot" id="rec-dot-card_q14"></span>
+                    <span id="rec-status-card_q14">🎧 我的跟读录音</span>
+                    <span class="rec-timer-badge" id="rec-time-card_q14">00:00</span>
+                </div>
+                <div class="rec-panel-btns" style="display: none;">
+                    <button class="rec-sub-btn" id="play-user-btn-card_q14" onclick="playUserRecording('card_q14')">▶ 试听跟读</button>
+                    <button class="rec-sub-btn" onclick="compareOfficial('card_q14')">🎧 对比原声</button>
+                    <button class="rec-sub-btn" onclick="toggleRecording('card_q14')">🔄 重新跟读</button>
+                    <button class="rec-sub-btn" onclick="deleteRecording('card_q14')">🗑️ 清除</button>
+                </div>
+            </div>
+
+            <div class="card-body">
+                <div class="prompt-box">
+                    <div class="prompt-label">卷面题干 / 选项</div>
+                    <div class="prompt-text"><span class="hl-loc">Residents who want to use their cars</span><br>
+                    A <span class="hl-trap">have to park in another street</span><br>
+                    B <span class="hl-ans">must drive very slowly</span><br>
+                    C <span class="hl-trap">need permission from a warden</span></div>
+                    <div class="prompt-cn">想开车的居民：A 必须停到别的街上；B 必须开得非常慢；C 需要得到巡逻员的许可。</div>
+                </div>
+
+                <div class="transcript-box">"ALICE: the road isn't completely closed to cars. <span class="hl-conn">But</span> <span class="hl-swap">only residents' cars are allowed</span>. If people really need to get in or out of Beechwood Road, it's not a problem – <span class="hl-conn">as long as</span> they drive at <span class="hl-ans">under 20 kilometres per hour</span>. <span class="hl-conn">But</span> most people just decide not to use their cars during this time, or they <span class="hl-trap">park in another street</span>. The wardens are <span class="hl-conn">only</span> there to <span class="hl-trap">stop through traffic</span>."</div>
+
+                <div class="analysis-box">
+                    <strong>考点拆解与定位路径</strong>
+                    <ol class="path-list">
+                    <li><strong>定位词：</strong>题干 residents + use their cars → 录音 <span class="hl-swap">only residents' cars are allowed</span> / <span class="hl-loc">If people really need to get in or out</span>。</li>
+                    <li><strong>改写对照（中文意思）：</strong><br>① must drive very slowly ⇄ <span class="hl-swap">drive at under 20 kilometres per hour</span> —— 「必须开得很慢」⇄「时速 20 公里以下」<br>② have to park in another street ⇄ <span class="hl-swap">most people just decide not to use their cars … or they park in another street</span> —— 「必须停别处」⇄「多数人自己决定不开或停到别街」（是自愿，不是规定）</li>
+                    <li><strong>逻辑信号：</strong><span class="hl-conn">as long as</span> 引导的是<strong>唯一条件</strong> —— 条件句里的话就是「必须做到的事」，这就是答案所在；<span class="hl-conn">But most people just decide</span> 是行为选择；<span class="hl-conn">only there to stop through traffic</span> 直接排除 C。</li>
+                    <li><strong>避坑：</strong>A 出现在 but most people 之后，主语是「大多数人」，不是要求；C 的 wardens 只管过境车流，不管居民进出。</li>
+                    </ol>
+                    <div class="diagnosis-box"><strong>你的错因（被干扰 · 没提炼到 under）：</strong>你自述「被干扰，没有提炼到 under」。<span class="hl-conn">as long as</span> 后面那半句是条件，条件＝硬要求，听懂 as long as 就该竖起耳朵等数字；<strong>under 20 kilometres per hour 就是 very slowly 的原文说法</strong>。A 是紧接着「But most people just decide」出现的行为，主语一换，性质就从「规定」变成「选择」。</div>
+                </div>
+
+                <details class="bilingual-details">
+                    <summary class="bilingual-summary">
+                        <span class="summary-tag">📜 查看本切片完整听力原文与逐句翻译 <span class="toggle-badge">默认隐藏 · 盲听时收起</span></span>
+                        <span class="toggle-icon">▼</span>
+                    </summary>
+                    <div class="bilingual-body">
+                        <div class="dialog-turn">
+                            <div class="en-line"><span class="speaker-tag spk-woman">ALICE</span> Now, I should explain that the road isn't <span class="hl-swap">completely closed to cars</span>. <span class="hl-conn">But</span> <span class="hl-swap">only residents' cars are allowed</span>.</div>
+                            <div class="cn-line">我得说明一下，这条路并不是<strong>完全不让车走</strong>。但<strong>只允许居民的车</strong>。</div>
+                        </div>
+                        <div class="dialog-turn">
+                            <div class="en-line"><span class="speaker-tag spk-woman">ALICE</span> If people really need to get in or out of Beechwood Road, it's not a problem – <span class="hl-conn">as long as</span> they drive at <span class="hl-ans">under 20 kilometres per hour</span>.</div>
+                            <div class="cn-line">如果居民确实需要进出 Beechwood Road，没问题 —— <strong>只要</strong>他们以<strong>每小时 20 公里以下</strong>的速度行驶。（as long as = 唯一条件）</div>
+                        </div>
+                        <div class="dialog-turn">
+                            <div class="en-line"><span class="speaker-tag spk-woman">ALICE</span> <span class="hl-conn">But</span> most people just <span class="hl-trap">decide not to</span> use their cars during this time, or they <span class="hl-trap">park in another street</span>.</div>
+                            <div class="cn-line">但多数人干脆<strong>决定不用车</strong>，或者把车<strong>停到别的街上</strong>。（自愿行为，不是规定）</div>
+                        </div>
+                        <div class="dialog-turn">
+                            <div class="en-line"><span class="speaker-tag spk-woman">ALICE</span> The wardens are <span class="hl-conn">only</span> there to <span class="hl-trap">stop through traffic</span>.</div>
+                            <div class="cn-line">巡逻员在那里<strong>只是</strong>为了<strong>拦住过境车辆</strong>。</div>
+                        </div>
+                    </div>
+                </details>
+            </div>
+        </div>
+
+        <!-- ===== Q15 ===== -->
+        <div class="slice-card" data-type="part2" data-wrong="true" id="card_q15">
+            <div class="card-header">
+                <div>
+                    <span class="card-tag tag-wrong">错题剖析 · Q15</span>
+                    <span class="card-tag tag-p2">⑤ 替换 busy roads = heavy traffic ＋ 双重否定</span>
+                    <h3 class="card-title">areas with heavy traffic ⇄ live on busy roads</h3>
+                </div>
+                <div class="card-actions">
+                    <button class="play-card-btn" onclick="playAudio('15_Q15_需求最大busy_roads与wealthy_suburbs否定.mp3', 'Q15 · 最需要的地方：繁忙马路')">▶ 播放切片</button>
+                    <button class="record-card-btn" id="rec-btn-card_q15" onclick="handleRecBtnClick('card_q15')">🎙️ 录音跟读</button>
+                </div>
+            </div>
+
+            <div class="user-rec-panel" id="user-rec-panel-card_q15" style="display: none;">
+                <div class="rec-panel-info">
+                    <span class="rec-status-dot" id="rec-dot-card_q15"></span>
+                    <span id="rec-status-card_q15">🎧 我的跟读录音</span>
+                    <span class="rec-timer-badge" id="rec-time-card_q15">00:00</span>
+                </div>
+                <div class="rec-panel-btns" style="display: none;">
+                    <button class="rec-sub-btn" id="play-user-btn-card_q15" onclick="playUserRecording('card_q15')">▶ 试听跟读</button>
+                    <button class="rec-sub-btn" onclick="compareOfficial('card_q15')">🎧 对比原声</button>
+                    <button class="rec-sub-btn" onclick="toggleRecording('card_q15')">🔄 重新跟读</button>
+                    <button class="rec-sub-btn" onclick="deleteRecording('card_q15')">🗑️ 清除</button>
+                </div>
+            </div>
+
+            <div class="card-body">
+                <div class="prompt-box">
+                    <div class="prompt-label">卷面题干 / 选项</div>
+                    <div class="prompt-text">Alice says that Street Play Schemes are <span class="hl-loc">most needed</span> in<br>
+                    A <span class="hl-trap">wealthy areas</span><br>
+                    B <span class="hl-trap">quiet suburban areas</span><br>
+                    C <span class="hl-ans">areas with heavy traffic</span></div>
+                    <div class="prompt-cn">Alice 说「街头玩耍计划」在哪些地方<strong>最被需要</strong>？A 富裕地区；B 安静的郊区；C 交通繁忙的地区。</div>
+                </div>
+
+                <div class="transcript-box">"ALICE: we want to include all kids in the city – <span class="hl-conn">especially</span> those who <span class="hl-swap">live on busy roads</span>. It's here that <span class="hl-ans">demand is greatest</span>. <span class="hl-conn">Obviously</span>, <span class="hl-trap">there isn't such demand</span> in <span class="hl-trap">wealthier areas</span> where the children have access to parks or large gardens – or in <span class="hl-trap">the suburbs</span> where there are usually more places for children to play outside."</div>
+
+                <div class="analysis-box">
+                    <strong>考点拆解与定位路径</strong>
+                    <ol class="path-list">
+                    <li><strong>定位词：</strong>题干 <span class="hl-loc">most needed</span> → 录音 <span class="hl-ans">demand is greatest</span>（需求最大＝最需要）。</li>
+                    <li><strong>改写对照（中文意思）：</strong><br>① areas with heavy traffic ⇄ <span class="hl-swap">those who live on busy roads</span> —— 「车流量大的地区」⇄「住在繁忙马路旁的孩子」<br>② most needed ⇄ <span class="hl-swap">demand is greatest</span> —— 「最需要」⇄「需求最大」</li>
+                    <li><strong>逻辑信号：</strong><span class="hl-conn">especially</span> 是聚焦词，后面就是答案区；<span class="hl-conn">Obviously + there isn't such demand</span> 是否定，一口气把 A 和 B 都推翻。</li>
+                    <li><strong>避坑：</strong>wealthier areas 和 the suburbs 都是<strong>原词</strong>出现，但都在 isn't 之后 —— 原词越像，越要等否定词。</li>
+                    </ol>
+                    <div class="diagnosis-box"><strong>你的错因（替换没识别到）：</strong>你自述「被干扰、替换没有识别到」。这一题的核心就是 <strong>busy roads = heavy traffic</strong>：原文不说 traffic，说「住在繁忙马路旁的孩子」；而 A/B 两个选项几乎是原词搬运（wealthier / suburbs），耳朵一抓就以为是答案。记法：<strong>especially 后面是答案，obviously 后面是否定</strong>。</div>
+                </div>
+
+                <details class="bilingual-details">
+                    <summary class="bilingual-summary">
+                        <span class="summary-tag">📜 查看本切片完整听力原文与逐句翻译 <span class="toggle-badge">默认隐藏 · 盲听时收起</span></span>
+                        <span class="toggle-icon">▼</span>
+                    </summary>
+                    <div class="bilingual-body">
+                        <div class="dialog-turn">
+                            <div class="en-line"><span class="speaker-tag spk-man">PRESENTER</span> <span class="hl-conn">So</span> can <span class="hl-loc">anyone apply</span> to get involved in Street Play?</div>
+                            <div class="cn-line">那么是<strong>任何人都能申请</strong>参与「街头玩耍计划」吗？</div>
+                        </div>
+                        <div class="dialog-turn">
+                            <div class="en-line"><span class="speaker-tag spk-woman">ALICE</span> Absolutely – we want to include all kids in the city – <span class="hl-conn">especially</span> those who <span class="hl-swap">live on busy roads</span>. It's here that <span class="hl-ans">demand is greatest</span>.</div>
+                            <div class="cn-line">当然 —— 我们想覆盖全城所有孩子，<strong>尤其是住在繁忙马路旁</strong>的那些。这里的<strong>需求最大</strong>。</div>
+                        </div>
+                        <div class="dialog-turn">
+                            <div class="en-line"><span class="speaker-tag spk-woman">ALICE</span> <span class="hl-conn">Obviously</span>, <span class="hl-trap">there isn't such demand</span> in <span class="hl-trap">wealthier areas</span> where the children have access to parks or large gardens – or in <span class="hl-trap">the suburbs</span> where there are usually more places for children to play outside.</div>
+                            <div class="cn-line"><strong>显然</strong>，在<strong>富裕地区并没有这种需求</strong>，那里的孩子有公园和大花园可用 —— <strong>郊区也没有</strong>，那里通常有更多孩子户外玩耍的地方。</div>
+                        </div>
+                    </div>
+                </details>
+            </div>
+        </div>
+
+        <!-- ===== Q16 ===== -->
+        <div class="slice-card" data-type="part2" data-wrong="true" id="card_q16">
+            <div class="card-header">
+                <div>
+                    <span class="card-tag tag-wrong">错题剖析 · Q16</span>
+                    <span class="card-tag tag-p2">⑥ 主语反转（不是家长）＋ even if 反打</span>
+                    <h3 class="card-title">like seeing children play ⇄ happy to see children out on the street</h3>
+                </div>
+                <div class="card-actions">
+                    <button class="play-card-btn" onclick="playAudio('16_Q16_非家长态度happy_to_see与noisy反差.mp3', 'Q16 · 非家长居民的反应')">▶ 播放切片</button>
+                    <button class="record-card-btn" id="rec-btn-card_q16" onclick="handleRecBtnClick('card_q16')">🎙️ 录音跟读</button>
+                </div>
+            </div>
+
+            <div class="user-rec-panel" id="user-rec-panel-card_q16" style="display: none;">
+                <div class="rec-panel-info">
+                    <span class="rec-status-dot" id="rec-dot-card_q16"></span>
+                    <span id="rec-status-card_q16">🎧 我的跟读录音</span>
+                    <span class="rec-timer-badge" id="rec-time-card_q16">00:00</span>
+                </div>
+                <div class="rec-panel-btns" style="display: none;">
+                    <button class="rec-sub-btn" id="play-user-btn-card_q16" onclick="playUserRecording('card_q16')">▶ 试听跟读</button>
+                    <button class="rec-sub-btn" onclick="compareOfficial('card_q16')">🎧 对比原声</button>
+                    <button class="rec-sub-btn" onclick="toggleRecording('card_q16')">🔄 重新跟读</button>
+                    <button class="rec-sub-btn" onclick="deleteRecording('card_q16')">🗑️ 清除</button>
+                </div>
+            </div>
+
+            <div class="card-body">
+                <div class="prompt-box">
+                    <div class="prompt-label">卷面题干 / 选项</div>
+                    <div class="prompt-text">What has been the reaction of <span class="hl-loc">residents who are not parents</span>?<br>
+                    A <span class="hl-trap">Many of them were unhappy at first.</span><br>
+                    B <span class="hl-ans">They like seeing children play in the street.</span><br>
+                    C <span class="hl-trap">They are surprised by the lack of noise.</span></div>
+                    <div class="prompt-cn">那些<strong>不是家长</strong>的居民是什么反应？A 很多人一开始不高兴；B 他们喜欢看孩子们在街上玩；C 他们对「没什么噪音」感到意外。</div>
+                </div>
+
+                <div class="transcript-box">"ALICE: <span class="hl-conn">We've been surprised by</span> the <span class="hl-swap">positive reaction</span> of residents all over the city, <span class="hl-conn">and that's not just parents</span>. There are <span class="hl-trap">always a few who complain</span> <span class="hl-conn">but</span> they're a <span class="hl-conn">tiny minority</span>. <span class="hl-conn">On the whole</span> everyone is <span class="hl-swap">very supportive</span> and say they're <span class="hl-ans">very happy to see children out on the street</span> – <span class="hl-conn">even if</span> it does get <span class="hl-trap">quite noisy</span>."</div>
+
+                <div class="analysis-box">
+                    <strong>考点拆解与定位路径</strong>
+                    <ol class="path-list">
+                    <li><strong>定位词：</strong>题干 <span class="hl-loc">residents who are not parents</span> → 录音 <span class="hl-conn">and that's not just parents</span>（这句一出现，就说明接下来讲的是「非家长」那部分人）。</li>
+                    <li><strong>改写对照（中文意思）：</strong><br>① like seeing children play ⇄ <span class="hl-swap">very happy to see children out on the street</span> —— 「喜欢看孩子在街上玩」⇄「很高兴看到孩子们在街上」<br>② positive / supportive ⇄ <span class="hl-swap">very supportive</span> —— 「正面、支持」</li>
+                    <li><strong>逻辑信号：</strong><span class="hl-conn">but they're a tiny minority</span> 把 A 降级成少数派；<span class="hl-conn">even if it does get quite noisy</span> 是让步，直接反打 C 的「lack of noise」；<span class="hl-conn">On the whole</span> 是总结词，总结句＝答案句。</li>
+                    <li><strong>避坑：</strong>A 的 unhappy 只对应 a few who complain；C 把 noisy 反过来写成 lack of noise，是典型反向陷阱。</li>
+                    </ol>
+                    <div class="diagnosis-box"><strong>你的错因（题干主语看错 ＋ 反向选项）：</strong>你自述「把题干理解成了 Alice，而问的是 president（主持人／非家长居民）」。题干主语一旦是 <strong>residents who are not parents</strong>，就该盯 <span class="hl-conn">and that's not just parents</span> 这一句，答案只在它后面。C 用 noise 做文章，但原文是 <em>even if it does get quite noisy</em> —— 是「就算吵」也高兴，不是「安静得让人意外」。</div>
+                </div>
+
+                <details class="bilingual-details">
+                    <summary class="bilingual-summary">
+                        <span class="summary-tag">📜 查看本切片完整听力原文与逐句翻译 <span class="toggle-badge">默认隐藏 · 盲听时收起</span></span>
+                        <span class="toggle-icon">▼</span>
+                    </summary>
+                    <div class="bilingual-body">
+                        <div class="dialog-turn">
+                            <div class="en-line"><span class="speaker-tag spk-woman">ALICE</span> I'd recommend that anyone listening who likes the idea should just give it a go.</div>
+                            <div class="cn-line">我建议在听节目的任何人，只要喜欢这个想法，就大胆去试。</div>
+                        </div>
+                        <div class="dialog-turn">
+                            <div class="en-line"><span class="speaker-tag spk-woman">ALICE</span> <span class="hl-conn">We've been surprised by</span> the <span class="hl-swap">positive reaction</span> of residents all over the city, <span class="hl-conn">and that's not just parents</span>.</div>
+                            <div class="cn-line">全城居民的反应之正面让我们很意外，<strong>而且不只是家长</strong>。（← 从这句开始，主语换成「非家长」）</div>
+                        </div>
+                        <div class="dialog-turn">
+                            <div class="en-line"><span class="speaker-tag spk-woman">ALICE</span> There are <span class="hl-trap">always a few who complain</span> <span class="hl-conn">but</span> they're a <span class="hl-conn">tiny minority</span>.</div>
+                            <div class="cn-line">总<strong>有少数人抱怨</strong>，但他们只是<strong>极少数</strong>。</div>
+                        </div>
+                        <div class="dialog-turn">
+                            <div class="en-line"><span class="speaker-tag spk-woman">ALICE</span> <span class="hl-conn">On the whole</span> everyone is <span class="hl-swap">very supportive</span> and say they're <span class="hl-ans">very happy to see children out on the street</span> – <span class="hl-conn">even if</span> it does get <span class="hl-trap">quite noisy</span>.</div>
+                            <div class="cn-line"><strong>总体而言</strong>大家都很<strong>支持</strong>，说他们<strong>很高兴看到孩子们在街上</strong> —— <strong>即使</strong>确实会<strong>挺吵</strong>。</div>
+                        </div>
+                    </div>
+                </details>
+            </div>
+        </div>
+
+        <!-- ===== Q17 Q18 ===== -->
+        <div class="slice-card" data-type="part2" data-wrong="false" id="card_q17q18">
+            <div class="card-header">
+                <div>
+                    <span class="card-tag tag-correct">✓ 模考答对 · Q17-Q18</span>
+                    <span class="card-tag tag-p2">⑦ 排序信号 + 双改写</span>
+                    <h3 class="card-title">independence ⇄ confidence · community ⇄ extended family</h3>
+                </div>
+                <div class="card-actions">
+                    <button class="play-card-btn" onclick="playAudio('17_Q17_Q18_两大好处independent与community.mp3', 'Q17-Q18 · 最重要的两大好处')">▶ 播放切片</button>
+                    <button class="record-card-btn" id="rec-btn-card_q17q18" onclick="handleRecBtnClick('card_q17q18')">🎙️ 录音跟读</button>
+                </div>
+            </div>
+
+            <div class="user-rec-panel" id="user-rec-panel-card_q17q18" style="display: none;">
+                <div class="rec-panel-info">
+                    <span class="rec-status-dot" id="rec-dot-card_q17q18"></span>
+                    <span id="rec-status-card_q17q18">🎧 我的跟读录音</span>
+                    <span class="rec-timer-badge" id="rec-time-card_q17q18">00:00</span>
+                </div>
+                <div class="rec-panel-btns" style="display: none;">
+                    <button class="rec-sub-btn" id="play-user-btn-card_q17q18" onclick="playUserRecording('card_q17q18')">▶ 试听跟读</button>
+                    <button class="rec-sub-btn" onclick="compareOfficial('card_q17q18')">🎧 对比原声</button>
+                    <button class="rec-sub-btn" onclick="toggleRecording('card_q17q18')">🔄 重新跟读</button>
+                    <button class="rec-sub-btn" onclick="deleteRecording('card_q17q18')">🗑️ 清除</button>
+                </div>
+            </div>
+
+            <div class="card-body">
+                <div class="prompt-box">
+                    <div class="prompt-label">卷面题干 / 选项（五选二）</div>
+                    <div class="prompt-text">Which TWO benefits for children does Alice think are <span class="hl-loc">the most important</span>?<br>
+                    A <span class="hl-trap">increased physical activity</span><br>
+                    B <span class="hl-ans">increased sense of independence</span><br>
+                    C <span class="hl-trap">opportunity to learn new games</span><br>
+                    D <span class="hl-ans">opportunity to be part of a community</span><br>
+                    E <span class="hl-trap">opportunity to make new friends</span></div>
+                    <div class="prompt-cn">Alice 认为<strong>最重要的两项</strong>好处是什么？A 增加体育活动；B 增强独立感；C 有机会学新游戏；D 有机会成为社区一员；E 有机会交新朋友。</div>
+                </div>
+
+                <div class="transcript-box">"ALICE: Parents really like the fact that the kids are getting fresh air … <span class="hl-conn">even if</span> they're <span class="hl-trap">not doing anything particularly energetic</span>. … <span class="hl-conn">But for me</span> the <span class="hl-conn">biggest advantage</span> is that kids <span class="hl-swap">develop confidence in themselves to be outside without their parents</span>. The <span class="hl-conn">other really fantastic thing</span> is that children <span class="hl-swap">get to know the adults in the street</span> – it's like having a <span class="hl-swap">big extended family</span>."</div>
+
+                <div class="analysis-box">
+                    <strong>考点拆解与定位路径</strong>
+                    <ol class="path-list">
+                    <li><strong>定位词：</strong>题干 <span class="hl-loc">the most important</span> → 录音 <span class="hl-conn">But for me the biggest advantage</span>（第一条）＋ <span class="hl-conn">The other really fantastic thing</span>（第二条）。这两个「排序信号」一出现，就是两个答案的入口。</li>
+                    <li><strong>改写对照（中文意思）：</strong><br>① increased sense of independence ⇄ <span class="hl-swap">develop confidence in themselves to be outside without their parents</span> —— 「更强的独立感」⇄「对『没有父母陪也能在外面』建立起自信」<br>② opportunity to be part of a community ⇄ <span class="hl-swap">get to know the adults in the street / big extended family</span> —— 「成为社区一员」⇄「认识街上的大人，像一个大家庭」</li>
+                    <li><strong>逻辑信号：</strong><span class="hl-conn">but for me</span> 是「个人排序」信号（别人喜欢的不算最重要）；<span class="hl-conn">the other really fantastic thing</span> 是第二条的固定说法。</li>
+                    <li><strong>避坑：</strong>A 被 <span class="hl-conn">even if they're not doing anything particularly energetic</span> 否掉；E 的 play with their friends 虽然出现，但属于「陪衬」，不是「最重要」。</li>
+                    </ol>
+                    <div class="keep-box"><strong>这题你抓得很准：</strong>听到 <span class="hl-conn">but for me</span> 和 <span class="hl-conn">the other really fantastic thing</span> 就知道要收两条，confidence → independence、extended family → community 两个改写都接住了。这套「排序信号定位法」是五选二最稳的解法。</div>
+                </div>
+
+                <details class="bilingual-details">
+                    <summary class="bilingual-summary">
+                        <span class="summary-tag">📜 查看本切片完整听力原文与逐句翻译 <span class="toggle-badge">默认隐藏 · 盲听时收起</span></span>
+                        <span class="toggle-icon">▼</span>
+                    </summary>
+                    <div class="bilingual-body">
+                        <div class="dialog-turn">
+                            <div class="en-line"><span class="speaker-tag spk-ann">ANNOUNCER</span> Before you hear the rest of the conversation, you have some time to look at questions 17 to 20.</div>
+                            <div class="cn-line">在听后面这段对话之前，你有一些时间看第 17 到 20 题。</div>
+                        </div>
+                        <div class="dialog-turn">
+                            <div class="en-line"><span class="speaker-tag spk-woman">ALICE</span> There have been so many <span class="hl-loc">benefits</span> of Street Play for the kids.</div>
+                            <div class="cn-line">「街头玩耍」给孩子们带来了<strong>非常多的好处</strong>。</div>
+                        </div>
+                        <div class="dialog-turn">
+                            <div class="en-line"><span class="speaker-tag spk-woman">ALICE</span> Parents really like the fact that the kids are getting fresh air instead of sitting staring at a computer screen, <span class="hl-conn">even if</span> they're <span class="hl-trap">not doing anything particularly energetic</span>.</div>
+                            <div class="cn-line">家长很喜欢孩子们能呼吸新鲜空气，而不是盯着电脑屏幕 —— <strong>即使</strong>他们<strong>并没有做特别消耗体力的活动</strong>。（→ A 被否掉）</div>
+                        </div>
+                        <div class="dialog-turn">
+                            <div class="en-line"><span class="speaker-tag spk-woman">ALICE</span> <span class="hl-conn">And of course</span> it's great that kids can <span class="hl-trap">play with their friends</span> outside without being supervised by their parents.</div>
+                            <div class="cn-line">当然，孩子们能在外面<strong>和朋友们玩</strong>、不用家长看着，这也很棒。（陪衬项，不是「最重要」）</div>
+                        </div>
+                        <div class="dialog-turn">
+                            <div class="en-line"><span class="speaker-tag spk-woman">ALICE</span> <span class="hl-conn">But for me</span> the <span class="hl-conn">biggest advantage</span> is that kids <span class="hl-swap">develop confidence in themselves to be outside without their parents</span>.</div>
+                            <div class="cn-line">但对我来说，<strong>最大的好处</strong>是孩子们<strong>对「没有父母陪也能在外面」建立起自信</strong>。（→ B 独立感）</div>
+                        </div>
+                        <div class="dialog-turn">
+                            <div class="en-line"><span class="speaker-tag spk-woman">ALICE</span> The <span class="hl-conn">other really fantastic thing</span> is that children <span class="hl-swap">get to know the adults in the street</span> – it's like having a <span class="hl-swap">big extended family</span>.</div>
+                            <div class="cn-line"><strong>另一件特别棒的事</strong>是孩子们<strong>认识了街上的大人</strong> —— 就像一个<strong>大家庭</strong>。（→ D 社区一员）</div>
+                        </div>
+                    </div>
+                </details>
+            </div>
+        </div>
+
+        <!-- ===== Q19 Q20 ===== -->
+        <div class="slice-card" data-type="part2" data-wrong="true" id="card_q19q20">
+            <div class="card-header">
+                <div>
+                    <span class="card-tag tag-wrong">错题剖析 · Q19-Q20</span>
+                    <span class="card-tag tag-p2">⑧ 预料之中 vs 出乎意料</span>
+                    <h3 class="card-title">surprised ⇄ hadn't expected / actually amazed</h3>
+                </div>
+                <div class="card-actions">
+                    <button class="play-card-btn" onclick="playAudio('19_Q19_Q20_King_Street惊喜quieter与更多顾客.mp3', 'Q19-Q20 · King Street 实验里让她意外的是什么')">▶ 播放切片</button>
+                    <button class="record-card-btn" id="rec-btn-card_q19q20" onclick="handleRecBtnClick('card_q19q20')">🎙️ 录音跟读</button>
+                </div>
+            </div>
+
+            <div class="user-rec-panel" id="user-rec-panel-card_q19q20" style="display: none;">
+                <div class="rec-panel-info">
+                    <span class="rec-status-dot" id="rec-dot-card_q19q20"></span>
+                    <span id="rec-status-card_q19q20">🎧 我的跟读录音</span>
+                    <span class="rec-timer-badge" id="rec-time-card_q19q20">00:00</span>
+                </div>
+                <div class="rec-panel-btns" style="display: none;">
+                    <button class="rec-sub-btn" id="play-user-btn-card_q19q20" onclick="playUserRecording('card_q19q20')">▶ 试听跟读</button>
+                    <button class="rec-sub-btn" onclick="compareOfficial('card_q19q20')">🎧 对比原声</button>
+                    <button class="rec-sub-btn" onclick="toggleRecording('card_q19q20')">🔄 重新跟读</button>
+                    <button class="rec-sub-btn" onclick="deleteRecording('card_q19q20')">🗑️ 清除</button>
+                </div>
+            </div>
+
+            <div class="card-body">
+                <div class="prompt-box">
+                    <div class="prompt-label">卷面题干 / 选项（五选二）</div>
+                    <div class="prompt-text">Which TWO results of the King Street experiment <span class="hl-loc">surprised Alice</span>?<br>
+                    A <span class="hl-ans">more shoppers</span><br>
+                    B <span class="hl-trap">improved safety</span><br>
+                    C <span class="hl-trap">less air pollution</span><br>
+                    D <span class="hl-trap">more relaxed atmosphere</span><br>
+                    E <span class="hl-ans">less noise pollution</span></div>
+                    <div class="prompt-cn">King Street 实验里，<strong>哪两个结果让 Alice 意外</strong>？A 顾客更多；B 更安全；C 空气污染更少；D 氛围更放松；E 噪音污染更少。</div>
+                </div>
+
+                <div class="transcript-box">"ALICE: It was <span class="hl-conn">surprising</span> how much of a difference all this made. <span class="hl-conn">As we'd predicted</span>, air quality was <span class="hl-trap">significantly better</span> <span class="hl-conn">but</span> <span class="hl-conn">what I hadn't expected</span> was <span class="hl-ans">how much quieter it would be</span> – even with the buses still running. <span class="hl-conn">Of course</span> everyone said they felt <span class="hl-trap">safer</span> <span class="hl-conn">but</span> we were <span class="hl-conn">actually amazed</span> that <span class="hl-ans">sales in the shops went up</span> considerably that day. We thought there'd be <span class="hl-trap">fewer people out shopping</span> – <span class="hl-ans">not more</span>."</div>
+
+                <div class="analysis-box">
+                    <strong>考点拆解与定位路径</strong>
+                    <ol class="path-list">
+                    <li><strong>定位词：</strong>题干 <span class="hl-loc">surprised</span> 在录音里出现三次同义：<span class="hl-conn">surprising</span> / <span class="hl-conn">what I hadn't expected</span> / <span class="hl-conn">actually amazed</span>。三个短语就是两组答案的路标。</li>
+                    <li><strong>改写对照（中文意思）：</strong><br>① less noise pollution ⇄ <span class="hl-swap">how much quieter it would be</span> —— 「噪音污染更少」⇄「安静了那么多」<br>② more shoppers ⇄ <span class="hl-swap">sales in the shops went up considerably / fewer people … not more</span> —— 「顾客更多」⇄「店里销售额大涨」「本以为人会少，结果更多」</li>
+                    <li><strong>逻辑信号：</strong><span class="hl-conn">As we'd predicted</span>（预料之中 → 排除 C）；<span class="hl-conn">Of course</span>（理所当然 → 排除 B）；<span class="hl-conn">but / what I hadn't expected / actually amazed</span> 后面才是惊喜。</li>
+                    <li><strong>避坑：</strong>C 的 air quality 是预测到的；B 的 safety 是 everyone said；D 原文根本没提，属于「看着合理」的凑数项。</li>
+                    </ol>
+                    <div class="diagnosis-box"><strong>你的错因（把「预料之中」当惊喜 ＋ 漏听下一句）：</strong>你自述「听到空气质量比以前好了就选了」。注意 <span class="hl-conn">As we'd predicted</span> 三个字已经标明这不是惊喜，<span class="hl-conn">Of course</span> 同理。真正的惊讶全在 but 之后：一是 <strong>quieter（E）</strong>，二是 <strong>sales went up（A）</strong>。而且 A 的证据在<strong>下一句</strong> ——「We thought there'd be fewer people out shopping – not more」，第一句说完不等于这道题做完，五选二必须把整段听完。</div>
+                </div>
+
+                <details class="bilingual-details">
+                    <summary class="bilingual-summary">
+                        <span class="summary-tag">📜 查看本切片完整听力原文与逐句翻译 <span class="toggle-badge">默认隐藏 · 盲听时收起</span></span>
+                        <span class="toggle-icon">▼</span>
+                    </summary>
+                    <div class="bilingual-body">
+                        <div class="dialog-turn">
+                            <div class="en-line"><span class="speaker-tag spk-man">PRESENTER</span> It certainly does have a lot of benefits. I want to <span class="hl-loc">move on</span> now and ask you about a related project in King Street.</div>
+                            <div class="cn-line">确实好处很多。我想<strong>转到</strong>一个相关的话题，问问你 King Street 的那个项目。</div>
+                        </div>
+                        <div class="dialog-turn">
+                            <div class="en-line"><span class="speaker-tag spk-woman">ALICE</span> Right. Well this was an <span class="hl-loc">experiment</span> I was involved in where local residents decided to try and reduce the traffic along King Street, which is <span class="hl-swap">the busiest main road</span> in our area, by persuading people not to use their cars for one day.</div>
+                            <div class="cn-line">好的。这是我参与的一个<strong>实验</strong>：当地居民想减少 King Street 的车流 —— 那是我们这一带<strong>最繁忙的主干道</strong> —— 办法是劝大家一天不开车。</div>
+                        </div>
+                        <div class="dialog-turn">
+                            <div class="en-line"><span class="speaker-tag spk-woman">ALICE</span> We <span class="hl-trap">thought about making people pay more for parking</span> – <span class="hl-conn">but</span> we decided that would be really unpopular – <span class="hl-conn">so instead</span> we just stopped people from parking on King Street <span class="hl-conn">but</span> left the other car parks open.</div>
+                            <div class="cn-line">我们<strong>想过提高停车费</strong> —— 但觉得那会很不受欢迎 —— <strong>所以改成</strong>只禁止在 King Street 停车，其他停车场照开。</div>
+                        </div>
+                        <div class="dialog-turn">
+                            <div class="en-line"><span class="speaker-tag spk-woman">ALICE</span> It was <span class="hl-conn">surprising</span> how much of a difference all this made.</div>
+                            <div class="cn-line">这些做法带来的变化之大，<strong>令人意外</strong>。</div>
+                        </div>
+                        <div class="dialog-turn">
+                            <div class="en-line"><span class="speaker-tag spk-woman">ALICE</span> <span class="hl-conn">As we'd predicted</span>, air quality was <span class="hl-trap">significantly better</span> <span class="hl-conn">but</span> <span class="hl-conn">what I hadn't expected</span> was <span class="hl-ans">how much quieter it would be</span> – even with the buses still running.</div>
+                            <div class="cn-line"><strong>正如我们预料</strong>，空气质量明显变好了；但<strong>我没料到</strong>的是它<strong>会安静那么多</strong> —— 即使公交车照常运行。（→ E 噪音更少）</div>
+                        </div>
+                        <div class="dialog-turn">
+                            <div class="en-line"><span class="speaker-tag spk-woman">ALICE</span> <span class="hl-conn">Of course</span> everyone said they felt <span class="hl-trap">safer</span> <span class="hl-conn">but</span> we were <span class="hl-conn">actually amazed</span> that <span class="hl-ans">sales in the shops went up</span> considerably that day.</div>
+                            <div class="cn-line"><strong>当然</strong>大家都说觉得更<strong>安全</strong>了，但真正让我们<strong>惊讶</strong>的是那天<strong>店里的销售额大幅上升</strong>。（→ A 顾客更多）</div>
+                        </div>
+                        <div class="dialog-turn">
+                            <div class="en-line"><span class="speaker-tag spk-woman">ALICE</span> We thought there'd be <span class="hl-trap">fewer people out shopping</span> – <span class="hl-ans">not more</span>.</div>
+                            <div class="cn-line">我们本以为出来买东西的人会<strong>更少</strong> —— 结果<strong>更多</strong>。</div>
+                        </div>
+                    </div>
+                </details>
+            </div>
+        </div>
+
+        <!-- ===== PART 2 REVIEW ===== -->
+        <div class="slice-card" data-type="part2" data-wrong="false" id="card-p2-review">
+            <div class="card-header">
+                <div>
+                    <span class="card-tag tag-p2">篇章二复盘</span>
+                    <span class="card-tag tag-wrong">本次 5 / 10</span>
+                    <h3 class="card-title">📊 Street Play Scheme 10 题战报与病根</h3>
+                </div>
+            </div>
+            <div class="card-body">
+                <div class="prompt-box">
+                    <div class="prompt-label">答案</div>
+                    <div class="prompt-text">
+                    11 <span class="hl-ans">B</span> three years ago　·　12 <span class="hl-ans">A</span> once a week　·　13 <span class="hl-ans">C</span> local wardens　·　14 <span class="hl-ans">B</span> must drive very slowly　·　15 <span class="hl-ans">C</span> areas with heavy traffic<br>
+                    16 <span class="hl-ans">B</span> like seeing children play　·　17-18 <span class="hl-ans">B + D</span>　·　19-20 <span class="hl-ans">A + E</span></div>
+                    <div class="prompt-cn">对：Q12 / Q13 / Q17 / Q18 / Q20　错：Q11 / Q14 / Q15 / Q16 / Q19</div>
+                </div>
+
+                <div class="analysis-box">
+                    <strong>三类病根（按失分原因归堆）</strong>
+                    <ol class="path-list">
+                    <li><strong>时间轴与条件句没有落地（Q11、Q14）</strong>：听到数字/年份就落笔，没等 <span class="hl-conn">so</span>、<span class="hl-conn">but</span>、<span class="hl-conn">as long as</span> 把话说完。Q11 是「6 年前有想法 → 游说 2 年 → 3 年前落地」，Q14 是「as long as 后面才是硬要求」。<strong>训练动作：</strong>凡是听到数字，先在手边记下来，等逻辑词落地再决定填哪个。</li>
+                    <li><strong>替换词没接住（Q15、Q16）</strong>：Q15 的 busy roads = heavy traffic，Q16 的 happy to see children = like seeing children play。两题的错误选项都是<strong>原词搬运</strong>（wealthier / suburbs / noise），而正确项全是改写。<strong>训练动作：</strong>听到原词先怀疑，把「原词＝陷阱」当默认。</li>
+                    <li><strong>「预料之中」被当成「惊喜」（Q19）</strong>：<span class="hl-conn">as we'd predicted</span>、<span class="hl-conn">of course</span> 之后的内容一律不是答案，真正的惊喜只跟在 <span class="hl-conn">but / what I hadn't expected / actually amazed</span> 后面；而且证据可能跨到下一句。</li>
+                    </ol>
+                    <div class="diagnosis-box"><strong>下次遇到这类 Part 2 电台访谈，按这三步走：</strong>① 先看题干问的是「现在」「过去」还是「愿望」（Q12 就是这么拿下的）；② 听到 especially / on the whole / but for me / the biggest advantage 这类<strong>排序与聚焦词</strong>，立刻准备收答案；③ 五选二题把整段听完再选，答案常常分布在两个不同句子里（Q17-18、Q19-20 都是这样）。</div>
+                </div>
+            </div>
+        </div>
+
+        <!-- ===== PART 2 FULL ===== -->
+        <div class="slice-card" data-type="part2" data-wrong="false" id="full-p2">
+            <div class="card-header">
+                <div>
+                    <span class="card-tag tag-p2">完整音频</span>
+                    <span class="card-tag tag-p1">41 句逐句双语</span>
+                    <h3 class="card-title">🎧 Part 2 全文（466–860 秒）· 五色逐句标注</h3>
+                </div>
+                <div class="card-actions">
+                    <button class="play-card-btn" onclick="playAudio('Part2_Full_Street_Play_Scheme.mp3', 'Part 2 完整录音 · Street Play Scheme')">▶ 播放 Part 2 全文</button>
+                </div>
+            </div>
+            <div class="card-body">
+                <details class="bilingual-details">
+                    <summary class="bilingual-summary">
+                        <span class="summary-tag">📜 展开 Part 2 全文 41 句（英文五色 + 中文逐句）</span>
+                        <span class="toggle-icon">▼</span>
+                    </summary>
+                    <div class="bilingual-body">
+                        <div class="dialog-turn">
+                            <div class="en-line"><span class="speaker-tag spk-ann">ANNOUNCER</span> Part 2. You will hear a woman called <span class="hl-loc">Alice Riches</span> talking on the radio about a scheme which involves <span class="hl-swap">closing streets to traffic</span> to allow children to play.</div>
+                            <div class="cn-line">第二部分。你将听到一位名叫 Alice Riches 的女士在电台节目里谈一个计划：把街道对车辆封闭，好让孩子们有地方玩。</div>
+                        </div>
+                        <div class="dialog-turn">
+                            <div class="en-line"><span class="speaker-tag spk-ann">ANNOUNCER</span> First, you have some time to look at questions 11 to 16. Now listen carefully and answer questions 11 to 16.</div>
+                            <div class="cn-line">首先，你有一些时间看第 11 到 16 题。现在仔细听，回答第 11 到 16 题。</div>
+                        </div>
+                        <div class="dialog-turn">
+                            <div class="en-line"><span class="speaker-tag spk-man">PRESENTER</span> My guest on the show today is Alice Riches, who <span class="hl-swap">started</span> the Street Play Scheme where she lives in Beechwood Road.</div>
+                            <div class="cn-line">今天节目的嘉宾是 Alice Riches，她住的那条 Beechwood Road 就是「街头玩耍计划」的起点。</div>
+                        </div>
+                        <div class="dialog-turn">
+                            <div class="en-line"><span class="speaker-tag spk-man">PRESENTER</span> For those of you that don't already know, Street Play involves <span class="hl-swap">local residents closing off their street for a few hours</span> so that children have a chance to <span class="hl-swap">play in the street safely</span>.</div>
+                            <div class="cn-line">还不了解的人可以这样理解：街头玩耍就是让当地居民把自家街道封闭几个小时，好让孩子们能安全地在街上玩。</div>
+                        </div>
+                        <div class="dialog-turn">
+                            <div class="en-line"><span class="speaker-tag spk-man">PRESENTER</span> She started it in her own street, Beechwood Road, and the idea caught on, and there are now Street Play Schemes all over the city. <span class="hl-conn">So</span> when did you <span class="hl-loc">actually start</span> the scheme, Alice?</div>
+                            <div class="cn-line">她从自家这条街做起，这个想法就传开了，现在全城都有这样的计划。那么 Alice，你们到底是<strong>什么时候真正开始</strong>的？<span class="hl-conn">（Q11 题眼）</span></div>
+                        </div>
+                        <div class="dialog-turn">
+                            <div class="en-line"><span class="speaker-tag spk-woman">ALICE</span> Well, I <span class="hl-conn">first had the idea</span> when my oldest child was still a toddler, so that's about <span class="hl-trap">six years ago</span> now – <span class="hl-conn">but</span> it took at least <span class="hl-trap">two years of campaigning</span> before we were <span class="hl-conn">actually able to</span> make it happen.</div>
+                            <div class="cn-line">我最初<strong>有这个想法</strong>是老大还在学步期，所以大约是<strong>六年前</strong> —— 但我们至少花了<strong>两年游说</strong>才真正做成。<span class="hl-trap">（6 年＝有想法，2 年＝游说，都不是「开始实施」）</span></div>
+                        </div>
+                        <div class="dialog-turn">
+                            <div class="en-line"><span class="speaker-tag spk-woman">ALICE</span> <span class="hl-conn">So</span> the scheme's been <span class="hl-swap">up and running</span> for <span class="hl-ans">three years</span> now.</div>
+                            <div class="cn-line">所以这个计划到现在<strong>已经运转三年</strong>了。<span class="hl-ans">（Q11 答案 B）</span></div>
+                        </div>
+                        <div class="dialog-turn">
+                            <div class="en-line"><span class="speaker-tag spk-woman">ALICE</span> We'd <span class="hl-trap">love to be able to</span> close our road for longer – <span class="hl-trap">for the whole weekend, from Saturday morning until Sunday evening</span>, for example.</div>
+                            <div class="cn-line">我们很想把封路时间延长 —— 比如整个周末，从周六早上到周日晚上。<span class="hl-trap">（愿望，非现状 → Q12 的 B）</span></div>
+                        </div>
+                        <div class="dialog-turn">
+                            <div class="en-line"><span class="speaker-tag spk-woman">ALICE</span> <span class="hl-conn">At the moment</span> it's just <span class="hl-ans">once a week</span>. <span class="hl-conn">But</span> when we started it was only <span class="hl-trap">once a month</span>. <span class="hl-conn">But</span> we're working on it.</div>
+                            <div class="cn-line"><strong>目前</strong>只是<strong>一周一次</strong>。但刚开始时只是<strong>一个月一次</strong>。不过我们正在争取。<span class="hl-ans">（Q12 答案 A）</span></div>
+                        </div>
+                        <div class="dialog-turn">
+                            <div class="en-line"><span class="speaker-tag spk-man">PRESENTER</span> <span class="hl-conn">So</span> what <span class="hl-loc">actually happens</span> when Beechwood Road is closed?</div>
+                            <div class="cn-line">那么封路的时候，<strong>实际会发生什么</strong>？</div>
+                        </div>
+                        <div class="dialog-turn">
+                            <div class="en-line"><span class="speaker-tag spk-woman">ALICE</span> We have <span class="hl-ans">volunteer wardens</span>, mostly parents <span class="hl-conn">but</span> some elderly residents too, who <span class="hl-swap">block off our road at either end</span>.</div>
+                            <div class="cn-line">我们有<strong>志愿者巡逻员</strong>，多数是家长，也有一些老年居民，他们<strong>在路的两头把路挡住</strong>。<span class="hl-ans">（Q13 答案 C）</span></div>
+                        </div>
+                        <div class="dialog-turn">
+                            <div class="en-line"><span class="speaker-tag spk-woman">ALICE</span> The council have provided <span class="hl-trap">special signs</span> <span class="hl-conn">but</span> there's always a volunteer there to explain what's happening to any motorists.</div>
+                            <div class="cn-line">市议会提供了<strong>标志牌</strong>，但总会有志愿者在现场向开车的人解释。<span class="hl-trap">（council 只给牌子，不负责封路 → Q13 的 A）</span></div>
+                        </div>
+                        <div class="dialog-turn">
+                            <div class="en-line"><span class="speaker-tag spk-woman">ALICE</span> Generally, they're fine about it – we've <span class="hl-conn">only</span> had to get <span class="hl-trap">the police</span> involved <span class="hl-conn">once or twice</span>.</div>
+                            <div class="cn-line">一般来说大家都能接受 —— 我们<strong>只有一两次</strong>不得不<strong>叫警察</strong>。<span class="hl-trap">（police 只是配角 → Q13 的 B）</span></div>
+                        </div>
+                        <div class="dialog-turn">
+                            <div class="en-line"><span class="speaker-tag spk-woman">ALICE</span> Now, I should explain that the road isn't <span class="hl-swap">completely closed to cars</span>. <span class="hl-conn">But</span> <span class="hl-swap">only residents' cars are allowed</span>.</div>
+                            <div class="cn-line">我得说明，这条路并不是<strong>完全不让车走</strong>。但<strong>只允许居民的车</strong>。</div>
+                        </div>
+                        <div class="dialog-turn">
+                            <div class="en-line"><span class="speaker-tag spk-woman">ALICE</span> If people really need to <span class="hl-loc">get in or out</span> of Beechwood Road, it's not a problem – <span class="hl-conn">as long as</span> they drive at <span class="hl-ans">under 20 kilometres per hour</span>.</div>
+                            <div class="cn-line">如果居民确实需要进出 Beechwood Road，没问题 —— <strong>只要</strong>以<strong>每小时 20 公里以下</strong>的速度行驶。<span class="hl-ans">（Q14 答案 B：under 20 kph ＝ very slowly）</span></div>
+                        </div>
+                        <div class="dialog-turn">
+                            <div class="en-line"><span class="speaker-tag spk-woman">ALICE</span> <span class="hl-conn">But</span> most people just <span class="hl-trap">decide not to</span> use their cars during this time, or they <span class="hl-trap">park in another street</span>.</div>
+                            <div class="cn-line">但多数人干脆<strong>决定不用车</strong>，或者把车<strong>停到别的街上</strong>。<span class="hl-trap">（自愿，不是规定 → Q14 的 A）</span></div>
+                        </div>
+                        <div class="dialog-turn">
+                            <div class="en-line"><span class="speaker-tag spk-woman">ALICE</span> The wardens are <span class="hl-conn">only</span> there to <span class="hl-trap">stop through traffic</span>.</div>
+                            <div class="cn-line">巡逻员在那里<strong>只是</strong>为了<strong>拦住过境车辆</strong>。<span class="hl-trap">（排除 Q14 的 C）</span></div>
+                        </div>
+                        <div class="dialog-turn">
+                            <div class="en-line"><span class="speaker-tag spk-man">PRESENTER</span> <span class="hl-conn">So</span> can <span class="hl-loc">anyone apply</span> to get involved in Street Play?</div>
+                            <div class="cn-line">那么是<strong>任何人都能申请</strong>参与吗？</div>
+                        </div>
+                        <div class="dialog-turn">
+                            <div class="en-line"><span class="speaker-tag spk-woman">ALICE</span> Absolutely – we want to include all kids in the city – <span class="hl-conn">especially</span> those who <span class="hl-swap">live on busy roads</span>. It's here that <span class="hl-ans">demand is greatest</span>.</div>
+                            <div class="cn-line">当然 —— 我们想覆盖全城所有孩子，<strong>尤其是住在繁忙马路旁</strong>的。这里<strong>需求最大</strong>。<span class="hl-ans">（Q15 答案 C：busy roads ＝ heavy traffic）</span></div>
+                        </div>
+                        <div class="dialog-turn">
+                            <div class="en-line"><span class="speaker-tag spk-woman">ALICE</span> <span class="hl-conn">Obviously</span>, <span class="hl-trap">there isn't such demand</span> in <span class="hl-trap">wealthier areas</span> where the children have access to parks or large gardens – or in <span class="hl-trap">the suburbs</span> where there are usually more places for children to play outside.</div>
+                            <div class="cn-line"><strong>显然</strong>，<strong>富裕地区没有这种需求</strong>，那里孩子有公园和大花园；<strong>郊区也没有</strong>，那里户外空间更多。<span class="hl-trap">（obviously + isn't → 排除 A、B）</span></div>
+                        </div>
+                        <div class="dialog-turn">
+                            <div class="en-line"><span class="speaker-tag spk-woman">ALICE</span> I'd recommend that anyone listening who likes the idea should just give it a go.</div>
+                            <div class="cn-line">我建议在听节目的任何人，只要喜欢这个想法，就大胆去试。</div>
+                        </div>
+                        <div class="dialog-turn">
+                            <div class="en-line"><span class="speaker-tag spk-woman">ALICE</span> <span class="hl-conn">We've been surprised by</span> the <span class="hl-swap">positive reaction</span> of residents all over the city, <span class="hl-conn">and that's not just parents</span>.</div>
+                            <div class="cn-line">全城居民的反应之正面让我们意外，<strong>而且不只是家长</strong>。<span class="hl-conn">（主语切到「非家长」→ Q16）</span></div>
+                        </div>
+                        <div class="dialog-turn">
+                            <div class="en-line"><span class="speaker-tag spk-woman">ALICE</span> There are <span class="hl-trap">always a few who complain</span> <span class="hl-conn">but</span> they're a <span class="hl-conn">tiny minority</span>.</div>
+                            <div class="cn-line">总<strong>有少数人抱怨</strong>，但他们只是<strong>极少数</strong>。<span class="hl-trap">（A 被降级）</span></div>
+                        </div>
+                        <div class="dialog-turn">
+                            <div class="en-line"><span class="speaker-tag spk-woman">ALICE</span> <span class="hl-conn">On the whole</span> everyone is <span class="hl-swap">very supportive</span> and say they're <span class="hl-ans">very happy to see children out on the street</span> – <span class="hl-conn">even if</span> it does get <span class="hl-trap">quite noisy</span>.</div>
+                            <div class="cn-line"><strong>总体而言</strong>大家都很<strong>支持</strong>，说<strong>很高兴看到孩子们在街上</strong> —— <strong>即使</strong>确实<strong>挺吵</strong>。<span class="hl-ans">（Q16 答案 B；C 的 lack of noise 被 even if 反打）</span></div>
+                        </div>
+                        <div class="dialog-turn">
+                            <div class="en-line"><span class="speaker-tag spk-ann">ANNOUNCER</span> Before you hear the rest of the conversation, you have some time to look at questions 17 to 20. Now listen and answer questions 17 to 20.</div>
+                            <div class="cn-line">在听后面的对话之前，你有一些时间看第 17 到 20 题。现在听并回答第 17 到 20 题。</div>
+                        </div>
+                        <div class="dialog-turn">
+                            <div class="en-line"><span class="speaker-tag spk-woman">ALICE</span> There have been so many <span class="hl-loc">benefits</span> of Street Play for the kids.</div>
+                            <div class="cn-line">「街头玩耍」给孩子们带来了<strong>非常多的好处</strong>。</div>
+                        </div>
+                        <div class="dialog-turn">
+                            <div class="en-line"><span class="speaker-tag spk-woman">ALICE</span> Parents really like the fact that the kids are getting fresh air instead of sitting staring at a computer screen, <span class="hl-conn">even if</span> they're <span class="hl-trap">not doing anything particularly energetic</span>.</div>
+                            <div class="cn-line">家长喜欢孩子能呼吸新鲜空气，而不是盯着屏幕 —— <strong>即使</strong>他们<strong>没做什么费体力的活动</strong>。<span class="hl-trap">（A 体育活动被否）</span></div>
+                        </div>
+                        <div class="dialog-turn">
+                            <div class="en-line"><span class="speaker-tag spk-woman">ALICE</span> <span class="hl-conn">And of course</span> it's great that kids can <span class="hl-trap">play with their friends</span> outside without being supervised by their parents.</div>
+                            <div class="cn-line">当然，孩子能在外面<strong>和朋友们玩</strong>、不用家长看着也很好。<span class="hl-trap">（陪衬项，非「最重要」→ E）</span></div>
+                        </div>
+                        <div class="dialog-turn">
+                            <div class="en-line"><span class="speaker-tag spk-woman">ALICE</span> <span class="hl-conn">But for me</span> the <span class="hl-conn">biggest advantage</span> is that kids <span class="hl-swap">develop confidence in themselves to be outside without their parents</span>.</div>
+                            <div class="cn-line">但对我来说，<strong>最大的好处</strong>是孩子<strong>对「没有父母陪也能在外面」建立起自信</strong>。<span class="hl-ans">（Q17-18 之一：B 独立感）</span></div>
+                        </div>
+                        <div class="dialog-turn">
+                            <div class="en-line"><span class="speaker-tag spk-woman">ALICE</span> The <span class="hl-conn">other really fantastic thing</span> is that children <span class="hl-swap">get to know the adults in the street</span> – it's like having a <span class="hl-swap">big extended family</span>.</div>
+                            <div class="cn-line"><strong>另一件特别棒的事</strong>是孩子<strong>认识了街上的大人</strong> —— 就像一个<strong>大家庭</strong>。<span class="hl-ans">（Q17-18 之二：D 社区一员）</span></div>
+                        </div>
+                        <div class="dialog-turn">
+                            <div class="en-line"><span class="speaker-tag spk-man">PRESENTER</span> It certainly does have a lot of benefits. I want to <span class="hl-loc">move on</span> now and ask you about a related project in King Street.</div>
+                            <div class="cn-line">确实好处很多。我想<strong>转到</strong>一个相关话题：King Street 的那个项目。</div>
+                        </div>
+                        <div class="dialog-turn">
+                            <div class="en-line"><span class="speaker-tag spk-woman">ALICE</span> Right. Well this was an <span class="hl-loc">experiment</span> I was involved in where local residents decided to try and reduce the traffic along King Street, which is <span class="hl-swap">the busiest main road</span> in our area, by persuading people not to use their cars for one day.</div>
+                            <div class="cn-line">好的。这是我参与的一个<strong>实验</strong>：当地居民想减少 King Street 的车流 —— 那是本区<strong>最繁忙的主干道</strong> —— 办法是劝大家一天不开车。</div>
+                        </div>
+                        <div class="dialog-turn">
+                            <div class="en-line"><span class="speaker-tag spk-woman">ALICE</span> We <span class="hl-trap">thought about making people pay more for parking</span> – <span class="hl-conn">but</span> we decided that would be really unpopular – <span class="hl-conn">so instead</span> we just stopped people from parking on King Street <span class="hl-conn">but</span> left the other car parks open.</div>
+                            <div class="cn-line">我们<strong>想过提高停车费</strong> —— 但觉得太招人反感 —— <strong>于是改成</strong>只禁止在 King Street 停车，其他停车场照开。</div>
+                        </div>
+                        <div class="dialog-turn">
+                            <div class="en-line"><span class="speaker-tag spk-woman">ALICE</span> It was <span class="hl-conn">surprising</span> how much of a difference all this made.</div>
+                            <div class="cn-line">这些做法带来的变化之大，<strong>令人意外</strong>。</div>
+                        </div>
+                        <div class="dialog-turn">
+                            <div class="en-line"><span class="speaker-tag spk-woman">ALICE</span> <span class="hl-conn">As we'd predicted</span>, air quality was <span class="hl-trap">significantly better</span> <span class="hl-conn">but</span> <span class="hl-conn">what I hadn't expected</span> was <span class="hl-ans">how much quieter it would be</span> – even with the buses still running.</div>
+                            <div class="cn-line"><strong>正如预料</strong>，空气质量明显变好；但<strong>我没料到</strong>的是<strong>会安静那么多</strong> —— 即使公交照常运行。<span class="hl-ans">（Q19-20 之一：E 噪音更少）</span><span class="hl-trap">（C 空气污染是预料之中的）</span></div>
+                        </div>
+                        <div class="dialog-turn">
+                            <div class="en-line"><span class="speaker-tag spk-woman">ALICE</span> <span class="hl-conn">Of course</span> everyone said they felt <span class="hl-trap">safer</span> <span class="hl-conn">but</span> we were <span class="hl-conn">actually amazed</span> that <span class="hl-ans">sales in the shops went up</span> considerably that day.</div>
+                            <div class="cn-line"><strong>当然</strong>大家都说觉得更<strong>安全</strong>，但真正让我们<strong>惊讶</strong>的是那天<strong>店里销售额大涨</strong>。<span class="hl-ans">（Q19-20 之二：A 顾客更多）</span></div>
+                        </div>
+                        <div class="dialog-turn">
+                            <div class="en-line"><span class="speaker-tag spk-woman">ALICE</span> We thought there'd be <span class="hl-trap">fewer people out shopping</span> – <span class="hl-ans">not more</span>.</div>
+                            <div class="cn-line">我们本以为出来购物的人会<strong>更少</strong> —— 结果<strong>更多</strong>。</div>
+                        </div>
+                        <div class="dialog-turn">
+                            <div class="en-line"><span class="speaker-tag spk-man">PRESENTER</span> That's really interesting so the fact that ...</div>
+                            <div class="cn-line">这真的很有意思，那么就是说……</div>
+                        </div>
+                        <div class="dialog-turn">
+                            <div class="en-line"><span class="speaker-tag spk-ann">ANNOUNCER</span> That is the end of part two. You now have 30 seconds to check your answers to part two.</div>
+                            <div class="cn-line">第二部分到此结束。你现在有 30 秒检查第二部分的答案。</div>
+                        </div>
+                    </div>
+                </details>
+            </div>
+        </div>
+
         <!-- ======== PART 4 SECTION DIVIDER ======== -->
         <div class="slice-card" data-type="part4" data-wrong="false" style="border-color: rgba(192, 132, 252, 0.4); background: linear-gradient(135deg, rgba(192,132,252,0.08), rgba(56,189,248,0.05));">
             <div class="card-header">
@@ -1548,7 +2486,7 @@
             <div class="analysis-box wrong-focus">
                 <div class="analysis-title">🎯 考点拆解与定位路径</div>
                 • <strong>✗ 你的错因：直接过了没听到</strong> —— Q36/Q37 连败后的空窗期，正好撞上本套最隐蔽的<strong>介词框架倒置</strong>：<br>
-• <strong>结构拆解</strong>：卷面 <em>making soda ash <strong>from</strong> ____</em>（用____制碱），录音说 <em>patented a process for <strong>turning</strong> <strong>salt</strong> <strong>into</strong> soda ash</strong></em> —— "turn X into Y" 与 "make Y from X" 的 X 位置完全颠倒：卷面空格在句尾（from 后），录音答案在句中（turning 后）。<br>
+• <strong>结构拆解</strong>：卷面 <em>making soda ash <strong>from</strong> ____</em>（用____制碱），录音说 <em>patented a process for <strong>turning</strong> <strong>salt</strong> <strong>into</strong> soda ash</em> —— "turn X into Y" 与 "make Y from X" 的 X 位置完全颠倒：卷面空格在句尾（from 后），录音答案在句中（turning 后）。<br>
 • <strong>双锚点</strong>：① 1791 是卷面数字锚点，答案就在它后 5 秒；② <em>Leblanc</em> 人名锚点后紧跟 patented a process。<br>
 • <strong>防坑口诀：卷面 from ____ 的空，在录音里 90% 变成 "turning ____ into..."——听到动词 turn/turning 的瞬间笔尖就位，等它后面的第一个名词。化学常识也行：勒布朗法就是盐制纯碱。</strong>
             </div>
@@ -1718,7 +2656,7 @@
     </div>
 
     <footer>
-        <p>剑桥雅思 15 Test 3 Part 1 + Part 4 听力错题切片与影子跟读点播台 · 聚焦高频失分命门 · 攻克答案前置与生词断崖</p>
+        <p>剑桥雅思 15 Test 3 Part 1 + Part 2 + Part 4 听力错题切片与影子跟读点播台 · 聚焦高频失分命门 · 攻克答案前置、生词断崖与时间轴干扰</p>
     </footer>
 </div>
 
@@ -1841,6 +2779,8 @@
                 card.style.display = card.getAttribute('data-type') === 'job2' ? 'block' : 'none';
             } else if (type === 'part4') {
                 card.style.display = card.getAttribute('data-type') === 'part4' ? 'block' : 'none';
+            } else if (type === 'part2') {
+                card.style.display = (card.getAttribute('data-type') || '').split(/\s+/).indexOf('part2') !== -1 ? 'block' : 'none';
             }
         });
     }

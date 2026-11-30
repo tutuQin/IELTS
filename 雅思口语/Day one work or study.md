@@ -46,10 +46,6 @@ Since then, we’ve shipped quite a few successful projects together, and even p
 * **Reason（做何业务）**：一句话介绍核心在做什么（把代码转化为用户看得见、摸得着的网页与应用）。
 * **Detail/Feeling（感受）**：每天节奏充实、节奏快但富有成就感。
 
-#### 2. 今晚实战录音原声诊断与扣分点
-* ⏱️ **录音原声回顾**：`job is... front-end... engineer`
-* ❌ **核心问题一（发音加音）**：爆破音 `/t/`、`/d/` 过于用力，念成了 `job is-z`、`front-end-tə`。
-* ❌ **核心问题二（语流断裂）**：单词之间有 2~3 秒的真空期，呈现“逐字往外蹦”状态。
 
 #### 3. 7.0+ 专属地道实战范文（附意群划分）
 > “I’m currently working / as a **front-end developer** at a tech firm. Basically, my day-to-day job involves / turning lines of code / into interactive and user-friendly web applications. It can be quite fast-paced and challenging at times, / but I find it **deeply fulfilling**.”
@@ -71,11 +67,7 @@ Since then, we’ve shipped quite a few successful projects together, and even p
 * **Reason（关键转折/机遇）**：毕业入职后遇到伯乐主管，敏锐发现自己在写代码上的天赋。
 * **Detail（结果顺理成章）**：被拉入核心团队，顺理成章走上了前端开发的职业轨道。
 
-#### 2. 今晚实战录音原声诊断与扣分点
-* ⏱️ **录音原声回顾**：`The reason why I choose... met a leader... had excellent in coding...`
-* ❌ **核心问题一（时态口误）**：过去发生的选择误用一般现在时 `choose`，必须改为过去式 `chose` (/tʃoʊz/)。
-* ❌ **核心问题二（中式直译）**：中文“遇到领导”直译为 `met a leader`，西方职场叫 `team lead` 或 `mentor`（导师/领路人）。
-* ❌ **核心问题三（词性混淆）**：`had excellent in coding`（形容词充当名词宾语错误），必须改为 `had a real knack for coding`。
+
 
 #### 3. 7.0+ 专属地道实战范文（附意群划分）
 > “The main reason I **chose this path** / is quite simple—I actually **majored in computer science** / back in university.  
@@ -99,11 +91,6 @@ Since then, we’ve shipped quite a few successful projects together, and even p
 * **Reason（成就感来源）**：最有成就感的是亲手打造的工具真正让别人的生活变得更便利。
 * **Detail（团队与荣誉）**：与优秀团队并肩作战，一起上线项目并斩获荣誉，自豪感油然而生。
 
-#### 2. 今晚实战录音原声诊断与扣分点
-* ⏱️ **录音原声回顾**：`So, I'm very enjoy that I was currently doing... make people convenient... is really give me...`
-* ❌ **核心问题一（多加 be 动词）**：`I am enjoy` 是严重语法硬伤，`enjoy` 是动词，需改为副词修饰 `I genuinely enjoy`。
-* ❌ **核心问题二（宾语从句时态错位）**：`that I was doing` $\rightarrow$ 改为 `what I am currently doing`。
-* ❌ **核心问题三（convenient 乱搭人）**：`make people convenient` 属典型中式英语，应为 `make people's lives easier and more convenient`。
 
 #### 3. 7.0+ 专属地道实战范文（附意群划分）
 > “Yes, absolutely! / I **genuinely enjoy** what I do.  
@@ -130,12 +117,7 @@ Since then, we’ve shipped quite a few successful projects together, and even p
 * **Reason（行业特征与深耕心态）**：前端演进太快（*evolving at a rapid pace*），里面学问深（*so much depth*），自己仍有巨大成长空间。
 * **Detail（未来规划与人生哲学）**：专注攻克工程技术瓶颈，在这个团队沉淀三四年，“一步一个脚印”（*one step at a time*）。
 
-#### 2. 今晚实战录音原声诊断与扣分点
-* ⏱️ **录音原声回顾**：`renewable... hardly problems... one pace one foot... have no idea to change...`
-* ❌ **核心问题一（单词错位）**：`renewable` 是“可再生能源”，不能形容代码技术迭代，应为 `evolving at a rapid pace`。
-* ❌ **核心问题二（否定词用反）**：`hardly problems` 变成了“几乎没问题”，想表达复杂难题应用 `complex engineering problems`。
-* ❌ **核心问题三（意图表达错误）**：`have no idea` 是“我不知道”，表达无意应为 `have no intention of switching jobs`。
-* ❌ **核心问题四（中文成语直译）**：一步一个脚印直译成 `one pace one foot`，英语神级成语是 `take things one step at a time`。
+
 
 #### 3. 7.0+ 专属地道实战范文（附意群划分）
 > “**Definitely not!** / In the foreseeable future, / I have **no intention of switching jobs** / or leaving this field.  

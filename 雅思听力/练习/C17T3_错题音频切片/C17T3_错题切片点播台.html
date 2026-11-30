@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>剑桥雅思 17 Test 3 Part 1 + Part 4 听力答案句切片点播台</title>
+    <title>剑桥雅思 17 Test 3 Part 1 + Part 2 + Part 4 听力答案句切片点播台</title>
     <style>
         :root {
             --bg-color: #0f172a;
@@ -258,6 +258,10 @@
             gap: 10px;
             align-items: center;
         }
+        .card-actions .play-card-btn,
+        .card-actions .record-card-btn { white-space: nowrap; }
+        .card-actions .play-card-btn,
+        .card-actions .record-card-btn { white-space: nowrap; }
 
         .play-card-btn {
             background: linear-gradient(135deg, #0284c7, #38bdf8);
@@ -645,6 +649,7 @@
         .hl-conn { color: #f472b6; font-weight: 700; background: rgba(244, 114, 182, 0.14); padding: 1px 5px; border-radius: 4px; border-bottom: 2px solid #f472b6; }
         .hl-ans { color: #34d399; font-weight: 700; background: rgba(52, 211, 153, 0.15); padding: 1px 5px; border-radius: 4px; }
         .hl-trap { color: #f87171; font-weight: 700; text-decoration: line-through; background: rgba(248, 113, 113, 0.15); padding: 1px 5px; border-radius: 4px; }
+        .hl-bg { color: #94a3b8; border-bottom: 1px dashed #64748b; padding: 0 1px; }
         .divider-card { border-left: 5px solid var(--accent-purple); background: rgba(192, 132, 252, 0.08); }
         .divider-card h2 { margin: 0 0 8px 0; font-size: 1.12rem; color: var(--accent-purple); }
         .divider-card p { margin: 0; color: var(--text-muted); font-size: .92rem; line-height: 1.75; }
@@ -652,6 +657,7 @@
         .legend-row { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 10px; }
         .legend-row > span { font-size: .84rem; }
         .legend-row .hl-trap { text-decoration: none; }
+        .legend-row .hl-bg { border-bottom: 1px dashed #64748b; text-decoration: none; }
         .blank-answer { display: inline-block; min-width: 74px; text-align: center; border-bottom: 1.5px solid var(--accent-green); color: var(--accent-green); font-weight: 700; padding: 0 6px; }
         .prompt-box { background: rgba(15, 23, 42, 0.6); border: 1px solid rgba(255, 255, 255, 0.08); border-radius: 10px; padding: 12px 16px; font-size: 0.98rem; margin-bottom: 12px; }
         .prompt-label { font-size: 0.78rem; color: var(--accent-blue); font-weight: 700; text-transform: uppercase; margin-bottom: 5px; letter-spacing: .03em; }
@@ -679,8 +685,8 @@
     </div>
 
     <header>
-        <h1>剑桥雅思 17 Test 3 · Part 1 &amp; Part 4 答案句切片点播台</h1>
-        <p>🏄 Part 1 冲浪假期建议 (Q1-Q10) ＋ 🐦 <strong>Part 4 鸟类迁徙理论 Bird Migration Theory (Q31-Q40)</strong> · 答案句词级时间戳精准切片 · 五色标注（定位 / 改写 / 逻辑 / 答案 / 陷阱）· 原生影子跟读录音<br><strong>Part 1 战报：10 题对 5 错 5</strong>（Q1 句意 · Q2 定位错位 · Q4 拼写 · Q5 抢跑 · Q6 改写 · Q8 数字）｜ <strong>Part 4 战报：10 题对 7 错 3</strong>（Q32 辨音拼写 · Q34 用常识否掉 moon · Q40 生词 atlas + 断档；Q36 为猜对）</p>
+        <h1>剑桥雅思 17 Test 3 · Part 1 &amp; Part 2 &amp; Part 4 答案句切片点播台</h1>
+        <p>🏄 Part 1 冲浪假期建议 (Q1-Q10) ＋ 🏫 <strong>Part 2 学校延长时段托儿服务 School Extended-hours Childcare (Q11-Q20)</strong> ＋ 🐦 Part 4 鸟类迁徙理论 Bird Migration Theory (Q31-Q40) · 答案句词级时间戳精准切片 · 六色标注（定位 / 改写 / 逻辑 / 答案 / 陷阱 / 背景句）· 原生影子跟读录音<br><strong>Part 1 战报：10 题对 5 错 5</strong>（Q1 句意 · Q2 定位错位 · Q4 拼写 · Q5 抢跑 · Q6 改写 · Q8 数字）｜ <strong>Part 2 战报：10 题对 7 错 3</strong>（Q16 / Q17 / Q18 三连错，全是"判据句空耳"）｜ <strong>Part 4 战报：10 题对 7 错 3</strong>（Q32 辨音拼写 · Q34 用常识否掉 moon · Q40 生词 atlas + 断档；Q36 为猜对）</p>
     </header>
 
     <!-- Sticky Audio Player -->
@@ -732,12 +738,14 @@
 
     <!-- 4-step Guide -->
     <div class="tips-panel">
-        <div class="tips-title">💡 4 步靶向精听法（防坑肌肉记忆构建）</div>
+        <div class="tips-title">💡 4 步靶向精听法（Part 1/4 通用四步 + Part 2 判据三问）</div>
         <ol class="tips-list">
             <li><strong>Step 1 先读看懂</strong>：展开查看本切片听力原文与翻译，画出同义替换词与陷阱词（本套核心：<em>quite ⚠️ → pretty → fit ✅</em>、<em>Three hours ⚠️ → for a week ✅</em>）。</li>
             <li><strong>Step 2 出声朗读</strong>：大声朗读答案句 3 遍，尤其是 <em>pretty fit</em>、<em>Carrowniskey</em> 的字母串、<em>nineteen</em> 的重音。</li>
             <li><strong>Step 3 闭眼盲听</strong>：合上原文折叠框，单曲循环 2~3 遍，练到「听到 <em>for a ___</em> 立刻想到单位名词」的条件反射。</li>
             <li><strong>Step 4 录音跟读</strong>：点「🎙️ 录音跟读」录下自己的发音，回放比对原声，找出吞音卡壳处。</li>
+            <li><strong>Step 5 判据三问（Part 2 Q16–Q20 专用）</strong>：听到活动名之前，先在纸上写三行——<em>① 还要加钱吗（E）② 要家长帮忙吗（D）③ 是新的/孩子要求的吗（F/G）</em>。这三问对应了本题三个错项的全部判据。<strong>带着问题听，判据句就不会被当成过渡句放过。</strong></li>
+            <li><strong>Step 6 数到三（Part 2 活动段通用）</strong>：五个活动段全是「铺垫 → 过程 → 判据」三句。听到活动名就开始数「一、二、三」，<strong>数到三把注意力强行拉满</strong>；铺垫句的特征是讲「谁教、周几、用什么教」，一律不对应 A–G。</li>
         </ol>
     </div>
 
@@ -755,6 +763,21 @@
         </ol>
     </div>
 
+    <!-- 本套 Part 2 战报 -->
+    <div class="tips-panel">
+        <div class="tips-title">📋 本套 Part 2 战报与三条判据（10 题对 7 错 3 · Q16–Q18 三连错）</div>
+        <ol class="tips-list">
+            <li><strong>Q11 ✓ / Q12 ✓ 数字对调</strong>：下午 50–60、早晨「那个数的一半」，卷面 B 写成「放学后比上学前多」——<strong>具体数字 ⇄ 比较关系</strong>，要自己在心里算 25–30 vs 50–60；A「最近才开」被 <em>It's 10 years since we began</em> 判死。</li>
+            <li><strong>Q13 ✓ 量词</strong>：题干 <em>complete afternoon session</em> = 3:30–6:00 整场 = £7.20；£3.50 / £5.70 是 1 小时 / 2 小时的分流价。<strong>价格题先圈量词</strong>。</li>
+            <li><strong>Q14 ✓ 方向词</strong>：<em>something more substantial</em> = a proper meal；两个错项都是把「机构给」写成「家长带」（bring vs given）。</li>
+            <li><strong>Q15 ✓ 提案句</strong>：<em>In the past parents have asked if over-11s can come … but I'm afraid we're unable to</em> —— 说得很细 ≠ 已经实现，一个 but 全部撤掉。</li>
+            <li><strong>Q16 ✗ 判据句空耳</strong>：<em>This is the only activity which we have to make an extra charge for</em> 句首全是虚词（This / is / the），被当成过渡句过滤。C 项陷阱来自 <em>one for the over-eights and one for the younger children</em>（两场，不是只给 8 岁以上）。</li>
+            <li><strong>Q17 ✗ 判据在第四句</strong>：<em>We <u>do</u> rely on parental support</em>，do 是强调。前两句 folk band / Mondays 是背景，注意力在第二句就用完了 —— 用「数到三」硬拉回来。另：七选五每个字母只能用一次，重复写 E 必错。</li>
+            <li><strong>Q18 ✗ extra 一词两坑</strong>：<em>the extra <u>mess</u> involved</em> ≠ extra charge；<em>continues to be one of the most popular</em> 判死 F「新开」。答案 G 的判据是 <em>but children kept asking … so we finally gave in</em>。</li>
+            <li><strong>Q19 ✓ / Q20 ✓</strong>：Yoga 的 <em>until now that is</em>（五词翻盘 → F 新开）；Cooking 的 <em>Although the younger children love doing it … So we restrict this to the over-eights</em>（让步句是诱饵，so 后才是判据 → C）。这两题你抓对了，说明「信号词定位」这条路是通的 —— Q16–Q18 缺的只是<strong>把同样的方法用在「虚词开头」的句子上</strong>。</li>
+        </ol>
+    </div>
+
     <!-- Shadowing Feature Banner -->
     <div class="shadow-guide-box">
         <div class="shadow-guide-title">
@@ -768,11 +791,12 @@
 
     <!-- Filter Tabs -->
     <div class="filter-tabs">
-        <button class="tab-btn active" onclick="filterCategory('all', this)">全部切片 (25)</button>
+        <button class="tab-btn active" onclick="filterCategory('all', this)">全部切片 (38)</button>
         <button class="tab-btn" onclick="filterCategory('part1', this)">Part 1 冲浪度假建议 (11)</button>
+        <button class="tab-btn" onclick="filterCategory('part2', this)">Part 2 学校托儿服务 (13)</button>
         <button class="tab-btn" onclick="filterCategory('part4', this)">Part 4 鸟类迁徙理论 (14)</button>
-        <button class="tab-btn" onclick="filterCategory('wrong', this)">⚠️ Part 4 错题 (3)</button>
-        <button class="tab-btn" onclick="filterCategory('full', this)">完整音频 (2)</button>
+        <button class="tab-btn" onclick="filterCategory('wrong', this)">⚠️ Part 2 错题 (3)</button>
+        <button class="tab-btn" onclick="filterCategory('full', this)">完整音频 (3)</button>
     </div>
 
     <!-- Slice List -->
@@ -864,7 +888,7 @@
                     "But it's quite <span class="trap-highlight">physically demanding</span>, isn't it? I've heard you need to be <span class="signal-highlight">pretty</span> <span class="ans-highlight">fit</span>."
                 </div>
                 <div class="analysis-box">
-                    <strong>答案路径：</strong><strong>✗ 错</strong>（③句意 + ⑤改写 + 定位错位）。卷面 <em>Need to be quite ____</em>。录音先说 <em>it's quite physically demanding</em> —— 这里出现了题干原词 <em>quite</em>，你就停在这句上纠结 <em>physically</em> 怎么拼，结果真正答案句 <em>I've heard you need to be pretty fit</em> 整句溜走。<br>两处关键：<strong>quite = pretty</strong>（同义替换）、<strong>need 原词重现</strong> = 定位确认。答案只有一个词 <strong>fit</strong>（体格好、健康）。<br><strong>防坑口诀：</strong>题干词出现 ≠ 答案到了，要看空前空后的**词性搭配** —— <em>be quite + 形容词</em>，而 <em>physically</em> 是副词，永远填不进这个空。
+                    <strong>答案路径：</strong><strong>✗ 错</strong>（③句意 + ⑤改写 + 定位错位）。卷面 <em>Need to be quite ____</em>。录音先说 <em>it's quite physically demanding</em> —— 这里出现了题干原词 <em>quite</em>，你就停在这句上纠结 <em>physically</em> 怎么拼，结果真正答案句 <em>I've heard you need to be pretty fit</em> 整句溜走。<br>两处关键：<strong>quite = pretty</strong>（同义替换）、<strong>need 原词重现</strong> = 定位确认。答案只有一个词 <strong>fit</strong>（体格好、健康）。<br><strong>防坑口诀：</strong>题干词出现 ≠ 答案到了，要看空前空后的<strong>词性搭配</strong> —— <em>be quite + 形容词</em>，而 <em>physically</em> 是副词，永远填不进这个空。
                 </div>
 
                 <details class="bilingual-details">
@@ -1556,6 +1580,577 @@
                 </details>
             </div>
         </div>
+
+        <!-- ============ PART 2 SECTION DIVIDER ============ -->
+        <div class="slice-card divider-card" data-category="part2" id="card-p2-divider">
+            <h2>🔻 PART 2 · School Extended-hours Childcare 学校延长时段托儿服务 · 家长开放日说明（Q11–Q20）</h2>
+            <p>战报：<strong>10 题对 7 错 3</strong>（Q11–Q15 全对；<strong>Q16 / Q17 / Q18 三连错</strong>；Q19、Q20 你没提，按答对记账）。三大病灶：<br>
+            ① <strong>判据句从「虚词」起步，被耳朵当成过渡句滤掉</strong>——这是「声音在过但听到的都不是答案句」的真正原因。Spanish 的判据是 <em>This is the only activity which we have to make an extra charge for</em>、Music 是 <em>We do rely on parental support for this</em>、Painting 是 <em>but children kept asking … so we finally gave in</em>。<strong>三句的句首是 This / We / but，一个钩子词都没有</strong>（没有活动名、没有数字、没有专名）。你的耳朵在等「名词落地」，句子却从代词和连词起步，于是整句被判为"没信息"直接放过。<br>
+            ② <strong>每个活动都是「三句结构」，判据永远在最后一句</strong>——第一句铺垫（<em>a specialist teacher</em> / <em>a member of a folk band</em> / <em>one of the most popular activities</em>），第二句过程（<em>every Thursday</em> / <em>on Mondays</em> / <em>the extra mess involved</em>），第三句才给判据。<strong>你的好奇心在第一句就用完了，判据句正好落在注意力低谷。</strong><br>
+            ③ <strong>选项框 A–G 是七个「信息类型」，不是七个句子</strong>——A 名额、B 已取消、C 年龄、D 靠家长、E 加钱、F 新开、G 孩子要求。听着活动名去找"哪个选项像"，必然在这七个抽象标签里打转。<strong>正确姿势：听到活动名就先默念这七个问题，哪一句回答了其中任何一个，那句就是判据。</strong><br>
+            另附一条：A（名额有限）和 B（已取消）在这一题里<strong>是纯诱饵，五个答案一个都不用</strong>——A 的材料来自 Q11–12 的 <em>we rarely have this many</em>，B 的材料来自 Q15 的 <em>over 11s are unable to come</em>。命题人特意在前半段埋好这两个"听起来能用"的选项，等你在后半段慌乱时上钩。</p>
+        </div>
+
+        <!-- ============ PART 2 LEGEND ============ -->
+        <div class="slice-card legend-card" data-category="part2" id="card-p2-legend">
+            <strong>🎨 Part 2 六色标注图例</strong>
+            <div class="legend-row">
+                <span class="hl-loc">■ 定位词（活动名 / 数字 / 专名 / 题干与原文同词锁定）</span>
+                <span class="hl-swap">■ 题干⇄原文替换改写处（中文意思在下方考点拆解里逐对给出）</span>
+                <span class="hl-conn">■ 转折 / 连词 / 强调信号词（but / although / so / until / This is the only… / We do…）</span>
+                <span class="hl-ans">■ 官方答案词与答案句</span>
+                <span class="hl-trap">■ 干扰陷阱词（听起来最像答案的那一个）</span>
+                <span class="hl-bg">■ 灰色虚线＝背景句（交代环境 / 铺垫，不含判据，盲听时可整句放掉）</span>
+            </div>
+        </div>
+
+        <!-- ============ CARD q11-12 ============ -->
+        <div class="slice-card" data-category="part2 correct" id="card-q11-12">
+            <div class="card-header">
+                <div>
+                    <span class="card-tag tag-p1">Part 2 · Q11 &amp; Q12</span>
+                    <span class="card-tag tag-correct">✓ 答对</span>
+                    <span class="card-tag" style="background:rgba(52,211,153,0.2); color:#34d399; border:1px solid rgba(52,211,153,0.4);">五选二</span>
+                    <h3 class="card-title">Q11–12: <strong>最多 70 人</strong> + <strong>下午比早晨多一倍</strong> —— 两个答案都是"让步句里的数字"</h3>
+                </div>
+                <div class="card-actions">
+                    <button class="play-card-btn" onclick="playAudio('11_12_Q11-12_上限70人与下午50-60早晨一半.mp3', 'Q11-12: up to 70 children / 50-60 afternoon vs half that number for breakfast')">▶ 播放切片 (48s)</button>
+                    <button class="record-card-btn" id="rec-btn-q11-12" onclick="handleRecBtnClick('q11-12')">🎙️ 录音跟读</button>
+                </div>
+            </div>
+            <div class="user-rec-panel" id="user-rec-panel-q11-12" style="display:none;">
+                <div class="rec-panel-info"><span class="rec-status-dot" id="rec-dot-q11-12"></span><span class="rec-status-text" id="rec-status-q11-12">🎧 我的跟读录音</span><span class="rec-timer-badge" id="rec-time-q11-12">00:00</span></div>
+                <div class="rec-panel-btns" hidden><button class="rec-btn-pill btn-play-user" id="play-user-btn-q11-12" onclick="playUserRecording('q11-12')">▶ 试听跟读</button><button class="rec-btn-pill btn-compare" onclick="compareOfficial('q11-12')">👂 对比原声</button><button class="rec-btn-pill btn-rerecord" onclick="handleRecBtnClick('q11-12')">🔄 重新跟读</button><button class="rec-btn-pill btn-del" onclick="deleteRecording('q11-12')">🗑️ 清除</button></div>
+            </div>
+            <div class="card-body">
+                <div class="prompt-box">
+                    <div class="prompt-label">卷面题干 · Questions 11 and 12（Choose TWO letters, A–E）</div>
+                    <div class="prompt-text">Which TWO facts are given about the <span class="hl-loc">school's extended hours childcare service</span>?<br>
+                    <span style="color:#94a3b8;">A</span> <span class="hl-trap">It started recently.</span><br>
+                    <span style="color:#34d399;">B</span> <span class="hl-ans">More children attend after school than before school.</span><br>
+                    <span style="color:#94a3b8;">C</span> <span class="hl-trap">An average of 50 children attend in the mornings.</span><br>
+                    <span style="color:#94a3b8;">D</span> <span class="hl-trap">A child cannot attend both the before and after school sessions.</span><br>
+                    <span style="color:#34d399;">E</span> <span class="hl-ans">The maximum number of children who can attend is 70.</span></div>
+                </div>
+                <div class="transcript-box"><strong>答案句切片原文：</strong><br>
+                <span class="hl-bg">We offer child care for children from the ages of 4–11, </span><span class="hl-bg">both before and after school.</span> I know that many parents who work find this service invaluable. You can leave your child with us, safe in the knowledge that they will be extremely well cared for. We are <span class="hl-swap">insured</span> to provide care for <span class="hl-loc">up to 70 children</span> [Q12 E], <span class="hl-conn">although</span> we <span class="hl-trap">rarely have this many attending at any one session</span>. I think we generally expect around <span class="hl-ans">50–60 children for the afternoon sessions</span> [Q11 B] <span class="hl-conn">and</span> <span class="hl-ans">about half that number for the breakfast sessions</span>. <span class="hl-conn">Although</span> we currently do have <span class="hl-trap">70 children registered with us</span>, <span class="hl-trap">not all of these attend every day</span>. It's <span class="hl-ans">10 years since we began offering an extended hours service</span> [杀 A] <span class="hl-conn">and</span> we've come a long way during that time. <span class="hl-conn">When we first opened</span>, we only had about 20 children attending regularly.</div>
+                <div class="diagnosis-box analysis-box"><strong>🎯 考点拆解与定位路径：</strong><br>
+                1. <strong>定位路径</strong>：题干关键词 <span class="hl-loc">extended hours childcare service</span> 是这一段的主题词，第一句就出现（<em>I run the before and after school extended hours child care service</em>），所以<strong>这一段全部是答案区，五句连听，不许跳</strong>。真正的落笔点是两个数字句：<span class="hl-loc">up to 70</span> → E；<span class="hl-ans">50–60 afternoon / half that number breakfast</span> → B。<br>
+                2. <strong>改写对照（中文意思）</strong>：<span class="hl-swap">insured to provide care for up to 70 children</span> ⇄ <span class="hl-swap">the maximum number … is 70</span> —— "我们投保可照料最多 70 个孩子" ⇄ "能来的最大人数是 70"（<strong>动作 ⇄ 名词化上限</strong>，卷面完全不提 insured）；<span class="hl-swap">about half that number for the breakfast sessions</span> ⇄ <span class="hl-swap">more children attend after school than before school</span> —— "早餐场大约是那个数的一半" ⇄ "放学后比上学前人多"（<strong>具体数字 ⇄ 比较关系</strong>：这是本题最狠的一处，卷面根本不给你"多/少"，只给"下午 50-60、早晨一半"，要自己在心里算 50-60 vs 25-30）。<br>
+                3. <strong>信号词</strong>：<span class="hl-conn">although</span>（第一次出现就否掉"每场都这么多人"——这是 A 项 <em>has limited availability</em> 的材料，注意它<strong>不是本题答案</strong>）；<span class="hl-conn">and</span>（把下午与早晨两组数字并列，<strong>听到 and 就要等第二组数字，第二组才是比较的另一半</strong>）；<span class="hl-conn">When we first opened</span>（时间对比句，标记"过去"开始，用来说服你"不是最近"）。<br>
+                4. <strong>避坑（三个错项各自的死法）</strong>：<br>
+                &nbsp;&nbsp;• <span class="hl-trap">It started recently</span> —— 原文 <span class="hl-ans">It's 10 years since we began offering an extended hours service</span>，<strong>用 now − started 的减法直接判死</strong>。凡选项带 recently / new / just opened，先在原文找年数或 first opened。<br>
+                &nbsp;&nbsp;• <span class="hl-trap">An average of 50 children attend in the mornings</span> —— 50–60 是<strong>下午</strong>的数，早晨是 <em>about half that number</em>（25–30）。<strong>这题的陷阱不是数字错，是把两组数字的对象对调</strong>（下午⇄早晨），和 C16T2 Q12 两个校区地址对调是同一个手法。<br>
+                &nbsp;&nbsp;• <span class="hl-trap">A child cannot attend both the before and after school sessions</span> —— 原文第一句 <span class="hl-bg">both before and after school</span> 已经把"两边都能去"说死了，D 是<strong>反着写</strong>。<br>
+                5. <strong>军规</strong>：五选二遇到「数字密集段」，<strong>在草稿纸上画两栏（下午 / 早晨），听到数字就填栏</strong>；两栏填完，比较关系自然出来。<strong>不要在脑子里记数字，脑子记不住两组。</strong></div>
+                <details class="bilingual-details">
+                    <summary class="bilingual-summary"><span class="summary-tag">📜 查看 本切片 完整原文与逐句翻译（无删减）<span class="toggle-badge">默认隐藏 · 盲听时收起</span></span><span class="toggle-icon">▼</span></summary>
+                    <div class="bilingual-body">
+                        <div class="dialog-turn"><div class="en-line"><span class="speaker-tag spk-speaker">MRS CARTER</span> <span class="hl-bg">You can leave your child with us, safe in the knowledge that they will be extremely well cared for.</span></div><div class="cn-line">你可以把孩子交给我们，放心，他们会得到极好的照顾。<span class="hl-bg">（背景句，无判据）</span></div></div>
+                        <div class="dialog-turn"><div class="en-line"><span class="speaker-tag spk-speaker">MRS CARTER</span> We are <span class="hl-swap">insured</span> to provide care for <span class="hl-loc">up to 70 children</span>, <span class="hl-conn">although</span> we <span class="hl-trap">rarely have this many attending at any one session</span>.</div><div class="cn-line">我们<span class="hl-swap">投保</span>可照料<span class="hl-loc">最多 70 个孩子</span>，<span class="hl-conn">虽然</span>任何一场我们<span class="hl-trap">都很少真的来这么多人</span>。【Q12 答案句 → E 上限 70】</div></div>
+                        <div class="dialog-turn"><div class="en-line"><span class="speaker-tag spk-speaker">MRS CARTER</span> I think we generally expect around <span class="hl-ans">50–60 children for the afternoon sessions</span> <span class="hl-conn">and</span> <span class="hl-ans">about half that number for the breakfast sessions</span>.</div><div class="cn-line">我们一般预计<span class="hl-ans">下午场 50–60 个孩子</span>，<span class="hl-conn">而</span><span class="hl-ans">早餐场大约是那个数的一半</span>。【Q11 答案句 → B 放学后比上学前人多；注意卷面不给"多/少"，要自己比】</div></div>
+                        <div class="dialog-turn"><div class="en-line"><span class="speaker-tag spk-speaker">MRS CARTER</span> <span class="hl-conn">Although</span> we currently do have <span class="hl-trap">70 children registered with us</span>, <span class="hl-trap">not all of these attend every day</span>.</div><div class="cn-line"><span class="hl-conn">虽然</span>目前确实有<span class="hl-trap">70 个孩子注册</span>，但<span class="hl-trap">不是每天都来</span>。{第二个 70 —— 这是"注册数"，与 E 的"上限"互相印证；也是 C 项平均数的干扰源}</div></div>
+                        <div class="dialog-turn"><div class="en-line"><span class="speaker-tag spk-speaker">MRS CARTER</span> It's <span class="hl-ans">10 years since we began offering an extended hours service</span> <span class="hl-conn">and</span> we've come a long way during that time. <span class="hl-conn">When we first opened</span>, we only had about 20 children attending regularly.</div><div class="cn-line">我们<span class="hl-ans">开始提供延长时段服务已经 10 年</span>了，<span class="hl-conn">而</span>这期间进步很大。<span class="hl-conn">刚开办时</span>，只有约 20 个孩子固定来。【杀 A：10 年 ≠ recently】</div></div>
+                    </div>
+                </details>
+            </div>
+        </div>
+
+        <!-- ============ CARD q13 ============ -->
+        <div class="slice-card" data-category="part2 correct" id="card-q13">
+            <div class="card-header">
+                <div>
+                    <span class="card-tag tag-p1">Part 2 · Q13</span>
+                    <span class="card-tag tag-correct">✓ 答对</span>
+                    <h3 class="card-title">Q13: <strong>£7.20</strong> 是"整场"——题目里的 <strong>complete</strong> 一词定生死</h3>
+                </div>
+                <div class="card-actions">
+                    <button class="play-card-btn" onclick="playAudio('13_Q13_完整下午场7.20磅与1小时3.50两小时5.70陷阱.mp3', 'Q13: For the afternoon sessions it is 7.20 pounds')">▶ 播放切片 (16s)</button>
+                    <button class="record-card-btn" id="rec-btn-q13" onclick="handleRecBtnClick('q13')">🎙️ 录音跟读</button>
+                </div>
+            </div>
+            <div class="user-rec-panel" id="user-rec-panel-q13" style="display:none;">
+                <div class="rec-panel-info"><span class="rec-status-dot" id="rec-dot-q13"></span><span class="rec-status-text" id="rec-status-q13">🎧 我的跟读录音</span><span class="rec-timer-badge" id="rec-time-q13">00:00</span></div>
+                <div class="rec-panel-btns" hidden><button class="rec-btn-pill btn-play-user" id="play-user-btn-q13" onclick="playUserRecording('q13')">▶ 试听跟读</button><button class="rec-btn-pill btn-compare" onclick="compareOfficial('q13')">👂 对比原声</button><button class="rec-btn-pill btn-rerecord" onclick="handleRecBtnClick('q13')">🔄 重新跟读</button><button class="rec-btn-pill btn-del" onclick="deleteRecording('q13')">🗑️ 清除</button></div>
+            </div>
+            <div class="card-body">
+                <div class="prompt-box">
+                    <div class="prompt-label">卷面题干 · Cost</div>
+                    <div class="prompt-text">Q13 How much does childcare cost for a <span class="hl-loc">complete afternoon session</span> per child?<br>
+                    <span style="color:#94a3b8;">A</span> <span class="hl-trap">£3.50</span>　　　<span style="color:#94a3b8;">B</span> <span class="hl-trap">£5.70</span>　　　<span style="color:#34d399;">C</span> <span class="hl-ans">£7.20</span></div>
+                </div>
+                <div class="transcript-box"><strong>答案句切片原文：</strong><br>
+                <span class="hl-bg">We try to keep our costs as low as we can and we think we provide very good value for money.</span> For the <span class="hl-loc">afternoon sessions</span>, <span class="hl-swap">which run from 3.30 until 6pm</span>, it's <span class="hl-ans">£7.20</span> [Q13 C]. <span class="hl-conn">But</span> <span class="hl-conn">if you prefer</span>, you can pay for <span class="hl-trap">1 hour only, which costs £3.50</span> <span class="hl-conn">or</span> <span class="hl-trap">2 hours, which costs £5.70</span>.</div>
+                <div class="diagnosis-box analysis-box"><strong>🎯 考点拆解与定位路径：</strong><br>
+                1. <strong>定位路径</strong>：<span class="hl-loc">afternoon sessions</span> 原词落地 → 紧跟一个定语从句 <span class="hl-swap">which run from 3.30 until 6pm</span> → 然后才是价格。三个数字全在同一句之后，顺序是 <strong>7.20 → 3.50 → 5.70</strong>。<br>
+                2. <strong>改写对照（中文意思）</strong>：<span class="hl-swap">which run from 3.30 until 6pm</span> ⇄ <span class="hl-swap">a complete afternoon session</span> —— "从 3:30 到 6:00 的那一场" ⇄ "完整的下午场"（<strong>原文给时间区间，卷面给 complete 一词</strong>，两者必须在你脑内划等号，否则你根本不知道自己在比什么）；<span class="hl-swap">it's £7.20</span> ⇄ <span class="hl-swap">How much does childcare cost</span> —— "是 7.20 镑" ⇄ "要多少钱"（问句 ⇄ 陈述）。<br>
+                3. <strong>信号词</strong>：<span class="hl-conn">But if you prefer</span>（"但如果你愿意"——<strong>这四个字一出现，后面全部是"另一种买法"，与"整场"无关</strong>）；<span class="hl-conn">or</span>（在 1 小时与 2 小时之间并列，把两个分流价绑在一起）。<br>
+                4. <strong>避坑</strong>：<span class="hl-trap">£3.50</span>（1 小时）与 <span class="hl-trap">£5.70</span>（2 小时）是<strong>按小时买的单价</strong>，题目问的是 complete（整场 3:30–6:00，共 2.5 小时）。<strong>凡是价格题，先把题干里的量词圈出来</strong>（complete / per hour / per week / per family），量词决定你在三个数字里挑哪一个；这题挑错，就是量词没读进去。<br>
+                5. <strong>附一条反直觉的</strong>：整场 7.20 比"2 小时 5.70 + 剩下半小时"更划算，命题人正是利用"越买越便宜"的心理让你以为 7.20 是"包含别的东西的贵价"。<strong>原文说 it's £7.20 时语气最平，没有任何 but</strong>——最平的那句才是主价。</div>
+                <details class="bilingual-details">
+                    <summary class="bilingual-summary"><span class="summary-tag">📜 查看 本切片 完整原文与逐句翻译（无删减）<span class="toggle-badge">默认隐藏 · 盲听时收起</span></span><span class="toggle-icon">▼</span></summary>
+                    <div class="bilingual-body">
+                        <div class="dialog-turn"><div class="en-line"><span class="speaker-tag spk-speaker">MRS CARTER</span> <span class="hl-bg">We try to keep our costs as low as we can and we think we provide very good value for money.</span></div><div class="cn-line"><span class="hl-bg">我们尽量把费用压到最低，我们认为性价比很高。</span>（背景句）</div></div>
+                        <div class="dialog-turn"><div class="en-line"><span class="speaker-tag spk-speaker">MRS CARTER</span> For the <span class="hl-loc">afternoon sessions</span>, <span class="hl-swap">which run from 3.30 until 6pm</span>, it's <span class="hl-ans">£7.20</span>.</div><div class="cn-line">下午场（<span class="hl-swap">从 3:30 到 6:00</span>）是 <span class="hl-ans">7.20 镑</span>。【Q13 答案句 → C；complete session 对应这整个时间段】</div></div>
+                        <div class="dialog-turn"><div class="en-line"><span class="speaker-tag spk-speaker">MRS CARTER</span> <span class="hl-conn">But if you prefer</span>, you can pay for <span class="hl-trap">1 hour only, which costs £3.50</span> <span class="hl-conn">or</span> <span class="hl-trap">2 hours, which costs £5.70</span>.</div><div class="cn-line"><span class="hl-conn">但如果你愿意</span>，也可以只买<span class="hl-trap"> 1 小时，3.50 镑</span>；<span class="hl-conn">或者</span><span class="hl-trap"> 2 小时，5.70 镑</span>。【两个分流价，都不是"整场"】</div></div>
+                    </div>
+                </details>
+            </div>
+        </div>
+
+        <!-- ============ CARD q14 ============ -->
+        <div class="slice-card" data-category="part2 correct" id="card-q14">
+            <div class="card-header">
+                <div>
+                    <span class="card-tag tag-p1">Part 2 · Q14</span>
+                    <span class="card-tag tag-correct">✓ 答对</span>
+                    <h3 class="card-title">Q14: 5 点给<span>正餐</span> —— <strong>something more substantial</strong> 就是 a proper meal</h3>
+                </div>
+                <div class="card-actions">
+                    <button class="play-card-btn" onclick="playAudio('14_Q14_五点给正餐pasta与过敏换替代.mp3', 'Q14: At 5pm children are given something more substantial')">▶ 播放切片 (27s)</button>
+                    <button class="record-card-btn" id="rec-btn-q14" onclick="handleRecBtnClick('q14')">🎙️ 录音跟读</button>
+                </div>
+            </div>
+            <div class="user-rec-panel" id="user-rec-panel-q14" style="display:none;">
+                <div class="rec-panel-info"><span class="rec-status-dot" id="rec-dot-q14"></span><span class="rec-status-text" id="rec-status-q14">🎧 我的跟读录音</span><span class="rec-timer-badge" id="rec-time-q14">00:00</span></div>
+                <div class="rec-panel-btns" hidden><button class="rec-btn-pill btn-play-user" id="play-user-btn-q14" onclick="playUserRecording('q14')">▶ 试听跟读</button><button class="rec-btn-pill btn-compare" onclick="compareOfficial('q14')">👂 对比原声</button><button class="rec-btn-pill btn-rerecord" onclick="handleRecBtnClick('q14')">🔄 重新跟读</button><button class="rec-btn-pill btn-del" onclick="deleteRecording('q14')">🗑️ 清除</button></div>
+            </div>
+            <div class="card-body">
+                <div class="prompt-box">
+                    <div class="prompt-label">卷面题干 · Food</div>
+                    <div class="prompt-text">Q14 What does the manager say about <span class="hl-loc">food</span>?<br>
+                    <span style="color:#94a3b8;">A</span> <span class="hl-trap">Children with allergies should bring their own food.</span><br>
+                    <span style="color:#94a3b8;">B</span> <span class="hl-trap">Children may bring healthy snacks with them.</span><br>
+                    <span style="color:#34d399;">C</span> <span class="hl-ans">Children are given a proper meal at 5 p.m.</span></div>
+                </div>
+                <div class="transcript-box"><strong>答案句切片原文：</strong><br>
+                The cost of the childcare <span class="hl-bg">includes food and snacks</span>. They'll be given <span class="hl-bg">breakfast in the morning</span> and in the afternoon, <span class="hl-trap">a healthy snack</span> as soon as they finish school. <span class="hl-conn">At 5pm</span> children are given <span class="hl-swap">something more substantial</span> [Q14 C] <span class="hl-conn">such as</span> <span class="hl-ans">pasta or a casserole</span>. Please inform us of <span class="hl-loc">any allergies</span> that your child might have <span class="hl-conn">and</span> we'll make sure they're offered <span class="hl-swap">a suitable alternative</span>.</div>
+                <div class="diagnosis-box analysis-box"><strong>🎯 考点拆解与定位路径：</strong><br>
+                1. <strong>定位路径</strong>：题干只有 <span class="hl-loc">food</span> 一个词，所以整段食物描述都是答案区。这一段的顺序是<strong>早餐 → 下午健康小食 → 5 点正餐</strong>，三层递进，答案在<strong>第三层</strong>（<span class="hl-conn">At 5pm</span>）。<br>
+                2. <strong>改写对照（中文意思）</strong>：<span class="hl-swap">something more substantial</span> ⇄ <span class="hl-swap">a proper meal</span> —— "更实在的（比小食更顶饱的）东西" ⇄ "一顿正经饭"（<strong>描述性短语 ⇄ 名词</strong>，卷面没有 meal 这个词，也没有 substantial）；<span class="hl-ans">pasta or a casserole</span> 是 <span class="hl-conn">such as</span> 引出的举例 —— "意面或砂锅菜"，用来让你相信这确实是正餐（<strong>例子不是答案，是证据</strong>）。<br>
+                3. <strong>信号词</strong>：<span class="hl-conn">such as</span>（举例，标记"前面那个抽象词才是主角"）；<span class="hl-conn">and</span>（把"通知过敏"和"给替代餐"连成一句，<strong>这一句是专为 A 项设的陷阱</strong>）。<br>
+                4. <strong>避坑（两项都是"把原文反着写"）</strong>：<br>
+                &nbsp;&nbsp;• <span class="hl-trap">Children with allergies should bring their own food</span> —— 原文是 <span class="hl-swap">Please inform us … we'll make sure they're offered a suitable alternative</span>：<strong>你通知我们，我们给替代餐</strong>，不是让你自己带饭。带饭是"家长自理"，替代餐是"机构负责"，方向相反。<br>
+                &nbsp;&nbsp;• <span class="hl-trap">Children may bring healthy snacks</span> —— 原文是 <em>They'll be <strong>given</strong> … a healthy snack</em>：<strong>机构发</strong>，不是孩子带。同一个 healthy snack，动词从 give 换成 bring，选项就成立了陷阱。<br>
+                5. <strong>军规</strong>：选择题里凡出现 <em>bring / take / do it yourself</em> 这类"自己动手"的选项，先在原文找 <em>give / provide / offer</em>——<strong>方向词（给 vs 带）比名词更重要</strong>。这题三个选项的名词全都出现在原文（allergies、healthy snack、meal 的概念），只有方向是错的。</div>
+                <details class="bilingual-details">
+                    <summary class="bilingual-summary"><span class="summary-tag">📜 查看 本切片 完整原文与逐句翻译（无删减）<span class="toggle-badge">默认隐藏 · 盲听时收起</span></span><span class="toggle-icon">▼</span></summary>
+                    <div class="bilingual-body">
+                        <div class="dialog-turn"><div class="en-line"><span class="speaker-tag spk-speaker">MRS CARTER</span> <span class="hl-bg">The cost of the childcare includes food and snacks.</span></div><div class="cn-line"><span class="hl-bg">费用里已包含食物和小食。</span>（背景句，为下面三层铺路）</div></div>
+                        <div class="dialog-turn"><div class="en-line"><span class="speaker-tag spk-speaker">MRS CARTER</span> They'll be given <span class="hl-bg">breakfast in the morning</span> and in the afternoon, <span class="hl-trap">a healthy snack</span> as soon as they finish school.</div><div class="cn-line">早上给他们<span class="hl-bg">早餐</span>，下午一放学就给<span class="hl-trap">一份健康小食</span>。【B 项陷阱源：小食是"给的"，不是"带的"】</div></div>
+                        <div class="dialog-turn"><div class="en-line"><span class="speaker-tag spk-speaker">MRS CARTER</span> <span class="hl-conn">At 5pm</span> children are given <span class="hl-swap">something more substantial</span> <span class="hl-conn">such as</span> <span class="hl-ans">pasta or a casserole</span>.</div><div class="cn-line"><span class="hl-conn">到 5 点</span>，孩子们会得到<span class="hl-swap">更实在的东西</span>，<span class="hl-conn">比如</span><span class="hl-ans">意面或砂锅菜</span>。【Q14 答案句 → C 五点给正餐】</div></div>
+                        <div class="dialog-turn"><div class="en-line"><span class="speaker-tag spk-speaker">MRS CARTER</span> Please inform us of <span class="hl-loc">any allergies</span> that your child might have <span class="hl-conn">and</span> we'll make sure they're offered <span class="hl-swap">a suitable alternative</span>.</div><div class="cn-line">请把你孩子<span class="hl-loc">任何过敏</span>情况告诉我们，<span class="hl-conn">我们</span>会确保给他们<span class="hl-swap">合适的替代餐</span>。【杀 A：不是让孩子自己带饭】</div></div>
+                    </div>
+                </details>
+            </div>
+        </div>
+
+        <!-- ============ CARD q15 ============ -->
+        <div class="slice-card" data-category="part2 correct" id="card-q15">
+            <div class="card-header">
+                <div>
+                    <span class="card-tag tag-p1">Part 2 · Q15</span>
+                    <span class="card-tag tag-correct">✓ 答对</span>
+                    <h3 class="card-title">Q15: 假期<b>别的学校的孩子也能来</b> —— B、C 两项都被原文正面否掉</h3>
+                </div>
+                <div class="card-actions">
+                    <button class="play-card-btn" onclick="playAudio('15_Q15_假期可来其他学校孩子与11岁以上被拒.mp3', 'Q15: make new friends with children from other schools')">▶ 播放切片 (44s)</button>
+                    <button class="record-card-btn" id="rec-btn-q15" onclick="handleRecBtnClick('q15')">🎙️ 录音跟读</button>
+                </div>
+            </div>
+            <div class="user-rec-panel" id="user-rec-panel-q15" style="display:none;">
+                <div class="rec-panel-info"><span class="rec-status-dot" id="rec-dot-q15"></span><span class="rec-status-text" id="rec-status-q15">🎧 我的跟读录音</span><span class="rec-timer-badge" id="rec-time-q15">00:00</span></div>
+                <div class="rec-panel-btns" hidden><button class="rec-btn-pill btn-play-user" id="play-user-btn-q15" onclick="playUserRecording('q15')">▶ 试听跟读</button><button class="rec-btn-pill btn-compare" onclick="compareOfficial('q15')">👂 对比原声</button><button class="rec-btn-pill btn-rerecord" onclick="handleRecBtnClick('q15')">🔄 重新跟读</button><button class="rec-btn-pill btn-del" onclick="deleteRecording('q15')">🗑️ 清除</button></div>
+            </div>
+            <div class="card-body">
+                <div class="prompt-box">
+                    <div class="prompt-label">卷面题干 · School holidays</div>
+                    <div class="prompt-text">Q15 What is <span class="hl-loc">different</span> about arrangements in the <span class="hl-loc">school holidays</span>?<br>
+                    <span style="color:#34d399;">A</span> <span class="hl-ans">Children from other schools can attend.</span><br>
+                    <span style="color:#94a3b8;">B</span> <span class="hl-trap">Older children can attend.</span><br>
+                    <span style="color:#94a3b8;">C</span> <span class="hl-trap">A greater number of children can attend.</span></div>
+                </div>
+                <div class="transcript-box"><strong>答案句切片原文：</strong><br>
+                <span class="hl-conn">As you may know</span>, the childcare service <span class="hl-loc">runs through the school holidays</span> from 8am to 6pm. We offer a really varied and exciting programme to keep the children entertained. <span class="hl-bg">We don't want them to feel as if they are still at school.</span> It will also <span class="hl-swap">feel different</span> <span class="hl-conn">because</span> they'll get the chance to <span class="hl-ans">make new friends with children from other schools</span> [Q15 A]. <span class="hl-trap">Spaces are available for them</span> <span class="hl-conn">because</span> <span class="hl-trap">a lot of our term-time children don't always attend during the holiday</span>. <span class="hl-conn">In the past</span>, parents have asked <span class="hl-conn">if</span> <span class="hl-trap">children over the age of 11 are allowed to come</span> with their younger brothers and sisters. <span class="hl-conn">But I'm afraid we're unable to do this</span> <span class="hl-conn">because of</span> <span class="hl-ans">the type of insurance we have</span> [杀 B].</div>
+                <div class="diagnosis-box analysis-box"><strong>🎯 考点拆解与定位路径：</strong><br>
+                1. <strong>定位路径</strong>：<span class="hl-loc">school holidays</span> 原词落地在第一句（<span class="hl-loc">runs through the school holidays</span>），此后整段都在讲假期安排；落笔点是 <span class="hl-ans">children from other schools</span>（第三句的后半）。<br>
+                2. <strong>改写对照（中文意思）</strong>：<span class="hl-swap">It will also feel different</span> ⇄ <span class="hl-swap">What is different about arrangements</span> —— "感觉会不一样" ⇄ "安排上有什么不同"（<strong>题干问 different，原文就说 feel different，这是全场唯一的同词锁定点</strong>）；<span class="hl-ans">make new friends with children from other schools</span> ⇄ <span class="hl-ans">Children from other schools can attend</span> —— "和别的学校的孩子交新朋友" ⇄ "别的学校的孩子可以来"（<strong>结果 ⇄ 前提</strong>：能交朋友，前提是人家能来；这层跳转是本段唯一需要推理的地方）。<br>
+                3. <strong>信号词</strong>：<span class="hl-conn">because</span>（第一次出现给 A 的理由：<em>because they'll get the chance to…</em>）；<span class="hl-conn">In the past, parents have asked</span>（<strong>过去 + 有人问过 = 典型的"被否提案"开场</strong>，听到这个组合立刻准备听 but）；<span class="hl-conn">But I'm afraid we're unable to do this</span>（<strong>当面否决</strong>，一下子把 B 判死）；<span class="hl-conn">because of</span>（给否决的理由：保险类型不允许）。<br>
+                4. <strong>避坑（两项死法）</strong>：<br>
+                &nbsp;&nbsp;• <span class="hl-trap">Older children can attend</span> —— 原文是 <span class="hl-conn">But I'm afraid we're unable to do this</span>，<strong>明确拒绝</strong>。注意命题人的手法：先把"家长的诉求"说得非常具体（<em>over the age of 11 … with their younger brothers and sisters</em>），让 B 听起来像是"已经在执行的安排"，再用一个 but 全部撤掉。<strong>这正是你要警惕的"提案句"：说得很详细 ≠ 已经实现。</strong><br>
+                &nbsp;&nbsp;• <span class="hl-trap">A greater number of children can attend</span> —— 原文 <span class="hl-trap">Spaces are available</span> 说的是"有空位"，原因是"学期内那批孩子假期不一定来"（<strong>来的人少了，所以位子空出来</strong>）。C 项把它读成"能来更多人"，方向正好反了。<strong>spaces available ≠ capacity increased</strong>：前者是"现在有空"，后者是"上限提高"。<br>
+                5. <strong>军规</strong>：假期 / 特殊时段这类题，先在草稿上写三个维度——<strong>谁能来、能来几个、要多少钱</strong>。这题 A 答"谁能来"（别的学校），B 答"谁能来"（大孩子，否），C 答"能来几个"（否）。<strong>三个选项其实是两个维度，其中"谁能来"这个维度给了正反两个选项</strong>——看到同维度正反并列，答案必在两者之一，第三个可以直接放掉。</div>
+                <details class="bilingual-details">
+                    <summary class="bilingual-summary"><span class="summary-tag">📜 查看 本切片 完整原文与逐句翻译（无删减）<span class="toggle-badge">默认隐藏 · 盲听时收起</span></span><span class="toggle-icon">▼</span></summary>
+                    <div class="bilingual-body">
+                        <div class="dialog-turn"><div class="en-line"><span class="speaker-tag spk-speaker">MRS CARTER</span> <span class="hl-conn">As you may know</span>, the childcare service <span class="hl-loc">runs through the school holidays</span> from 8am to 6pm.</div><div class="cn-line"><span class="hl-conn">你们可能知道</span>，托儿服务<span class="hl-loc">整个学校假期都开</span>，从早 8 点到晚 6 点。</div></div>
+                        <div class="dialog-turn"><div class="en-line"><span class="speaker-tag spk-speaker">MRS CARTER</span> We offer a really varied and exciting programme to keep the children entertained. <span class="hl-bg">We don't want them to feel as if they are still at school.</span></div><div class="cn-line">我们安排了非常丰富有趣的活动让孩子有的玩。<span class="hl-bg">我们不想让他们觉得还在上学。</span>（背景句）</div></div>
+                        <div class="dialog-turn"><div class="en-line"><span class="speaker-tag spk-speaker">MRS CARTER</span> It will also <span class="hl-swap">feel different</span> <span class="hl-conn">because</span> they'll get the chance to <span class="hl-ans">make new friends with children from other schools</span>.</div><div class="cn-line">感觉也会<span class="hl-swap">不一样</span>，<span class="hl-conn">因为</span>他们有机会<span class="hl-ans">和别的学校的孩子交新朋友</span>。【Q15 答案句 → A】</div></div>
+                        <div class="dialog-turn"><div class="en-line"><span class="speaker-tag spk-speaker">MRS CARTER</span> <span class="hl-trap">Spaces are available for them</span> <span class="hl-conn">because</span> <span class="hl-trap">a lot of our term-time children don't always attend during the holiday</span>.</div><div class="cn-line"><span class="hl-trap">他们有空位</span>，<span class="hl-conn">因为</span><span class="hl-trap">我们学期内的很多孩子假期并不是都来</span>。【杀 C：是"来的人少了腾出位子"，不是"能来更多人"】</div></div>
+                        <div class="dialog-turn"><div class="en-line"><span class="speaker-tag spk-speaker">MRS CARTER</span> <span class="hl-conn">In the past</span>, parents have asked <span class="hl-conn">if</span> <span class="hl-trap">children over the age of 11 are allowed to come</span> with their younger brothers and sisters.</div><div class="cn-line"><span class="hl-conn">过去</span>家长问过，<span class="hl-trap">11 岁以上的孩子能不能</span>跟着弟弟妹妹一起来。【提案句：说得很细，但还没答应】</div></div>
+                        <div class="dialog-turn"><div class="en-line"><span class="speaker-tag spk-speaker">MRS CARTER</span> <span class="hl-conn">But I'm afraid we're unable to do this</span> <span class="hl-conn">because of</span> <span class="hl-ans">the type of insurance we have</span>.</div><div class="cn-line"><span class="hl-conn">但恐怕我们做不到</span>，<span class="hl-conn">因为</span><span class="hl-ans">我们的保险类型</span>不允许。【杀 B：明确否决】</div></div>
+                    </div>
+                </details>
+            </div>
+        </div>
+
+        <!-- ============ CARD q16 ============ -->
+        <div class="slice-card" data-category="part2 wrong" id="card-q16">
+            <div class="card-header">
+                <div>
+                    <span class="card-tag tag-p1">Part 2 · Q16</span>
+                    <span class="card-tag tag-wrong">✗ 答错</span>
+                    <span class="card-tag" style="background:rgba(251,191,36,0.2); color:#fbbf24; border:1px solid rgba(251,191,36,0.4);">判据句空耳</span>
+                    <h3 class="card-title">Q16 Spanish: 唯一<span>额外收费</span>的活动 —— 判据句开头是 <strong>This is the only…</strong></h3>
+                </div>
+                <div class="card-actions">
+                    <button class="play-card-btn" onclick="playAudio('16_Q16_西班牙语唯一额外收费与over-eights陷阱.mp3', 'Q16 Spanish: the only activity we have to make an extra charge for')">▶ 播放切片 (27s)</button>
+                    <button class="record-card-btn" id="rec-btn-q16" onclick="handleRecBtnClick('q16')">🎙️ 录音跟读</button>
+                </div>
+            </div>
+            <div class="user-rec-panel" id="user-rec-panel-q16" style="display:none;">
+                <div class="rec-panel-info"><span class="rec-status-dot" id="rec-dot-q16"></span><span class="rec-status-text" id="rec-status-q16">🎧 我的跟读录音</span><span class="rec-timer-badge" id="rec-time-q16">00:00</span></div>
+                <div class="rec-panel-btns" hidden><button class="rec-btn-pill btn-play-user" id="play-user-btn-q16" onclick="playUserRecording('q16')">▶ 试听跟读</button><button class="rec-btn-pill btn-compare" onclick="compareOfficial('q16')">👂 对比原声</button><button class="rec-btn-pill btn-rerecord" onclick="handleRecBtnClick('q16')">🔄 重新跟读</button><button class="rec-btn-pill btn-del" onclick="deleteRecording('q16')">🗑️ 清除</button></div>
+            </div>
+            <div class="card-body">
+                <div class="prompt-box">
+                    <div class="prompt-label">卷面题干 · Activities 16–20（Choose FIVE answers from the box, A–G）</div>
+                    <div class="prompt-text"><strong>16 <span class="hl-loc">Spanish</span></strong> → <span class="hl-ans">E</span> involves an <span class="hl-ans">additional fee</span><br>
+                    <span style="color:#64748b;">A has limited availability　B is no longer available</span><br>
+                    <span style="color:#94a3b8;">C</span> <span class="hl-trap">is for over 8s only</span>　　<span style="color:#64748b;">D requires help from parents</span><br>
+                    <span style="color:#34d399;">E</span> <span class="hl-ans">involves an additional fee</span>　　<span style="color:#64748b;">F is a new activity　G was requested by children</span></div>
+                </div>
+                <div class="transcript-box"><strong>答案句切片原文：</strong><br>
+                <span class="hl-bg">As well as being able to use the playground equipment, computers and the library, there is usually at least one special activity that children can do each day.</span> <span class="hl-conn">For example</span>, <span class="hl-loc">Spanish</span>. We have <span class="hl-bg">a specialist teacher coming in every Thursday</span> to give a basic introduction to the language through games and songs. <span class="hl-trap">She does two sessions, one for the over-eights and one for the younger children</span>. <span class="hl-ans">This is the only activity which we have to</span> <span class="hl-swap">make an extra charge for</span> [Q16 E], <span class="hl-conn">but</span> it's <span class="hl-bg">well worth it</span>.</div>
+                <div class="diagnosis-box analysis-box"><strong>🎯 考点拆解与定位路径：</strong><br>
+                1. <strong>定位路径</strong>：<span class="hl-conn">For example</span> 是活动段的入口词，<strong>一共出现一次，后面跟的第一个活动就是 Q16</strong>（<span class="hl-loc">Spanish</span>）。此后三个活动（Music / Painting / Yoga / Cooking）都由活动名直接领起，不再有 For example。<strong>抓住第一个 For example，后面按活动名排队就行。</strong><br>
+                2. <strong>改写对照（中文意思）</strong>：<span class="hl-ans">This is the only activity which we have to make an extra charge for</span> ⇄ <span class="hl-ans">involves an additional fee</span> —— "这是我们唯一必须额外收费的活动" ⇄ "涉及额外费用"（<strong>句子 ⇄ 词组</strong>：原文是完整判断句，选项把它压成三个词，所以你听到 fee / charge 才算对上，听到 session / teacher 都对不上）。<br>
+                3. <strong>为什么这句会「空耳」（本题核心）</strong>：<span class="hl-ans">This is the only activity which we have to make an extra charge for</span> —— <strong>句首是 This / is / the，三个词全是虚词和冠词，没有任何名词钩子</strong>。你前面刚听到 <em>specialist teacher</em>、<em>every Thursday</em>、<em>over-eights</em> 三个实词，耳朵已经"吃饱"了；这一句从 This 起步，被大脑判定为"承接上文的空句"，直接过滤。<strong>这正是你说的「声音在过但听到的都不是答案句」</strong>——不是没听见，是<strong>听见了但没给它分配注意力</strong>。<br>
+                4. <strong>避坑（C 项的死法）</strong>：<span class="hl-trap">She does two sessions, one for the over-eights and one for the younger children</span> —— 这句话里出现了 <em>over-eights</em>，与 C 项「只给 8 岁以上」高度重合。<strong>但原文是"两场"：一场给 8 岁以上，一场给更小的</strong>，也就是说小小孩也能上，只是分开上。C 项的 only 一词被 <em>and one for the younger children</em> 直接推翻。<strong>凡选项带 only，必在原文找"另一类人"</strong>。<br>
+                5. <strong>军规（这一题真正的解法）</strong>：拿到 16–20，<strong>先不急着听，把 A–G 七个选项各归一个"问题"</strong>——A 还有位子吗？B 还在办吗？C 有年龄限制吗？D 要家长帮忙吗？E 要另收钱吗？F 是新开的吗？G 是孩子要求的吗？<strong>听到活动名以后，主动用这七个问题去"打"后面的句子。</strong>Spanish 这一段的 <em>This is the only activity which we have to make an extra charge for</em> 一撞上第 5 个问题（要另收钱吗）就立刻落地。<strong>你不是听力不够，是没带问题去听。</strong></div>
+                <details class="bilingual-details">
+                    <summary class="bilingual-summary"><span class="summary-tag">📜 查看 本切片 完整原文与逐句翻译（无删减）<span class="toggle-badge">默认隐藏 · 盲听时收起</span></span><span class="toggle-icon">▼</span></summary>
+                    <div class="bilingual-body">
+                        <div class="dialog-turn"><div class="en-line"><span class="speaker-tag spk-speaker">MRS CARTER</span> <span class="hl-bg">As well as being able to use the playground equipment, computers and the library, there is usually at least one special activity that children can do each day.</span></div><div class="cn-line"><span class="hl-bg">除了能用操场设施、电脑和图书馆，每天通常至少还有一项特别活动。</span>（背景句，交代"下面开始点名活动"）</div></div>
+                        <div class="dialog-turn"><div class="en-line"><span class="speaker-tag spk-speaker">MRS CARTER</span> <span class="hl-conn">For example</span>, <span class="hl-loc">Spanish</span>.</div><div class="cn-line"><span class="hl-conn">比如</span>，<span class="hl-loc">西班牙语</span>。【Q16 活动名落地】</div></div>
+                        <div class="dialog-turn"><div class="en-line"><span class="speaker-tag spk-speaker">MRS CARTER</span> We have <span class="hl-bg">a specialist teacher coming in every Thursday</span> to give a basic introduction to the language through games and songs.</div><div class="cn-line">我们有一位<span class="hl-bg">专业老师每周四来</span>，通过游戏和歌曲做基础入门。<span class="hl-bg">（背景句：交代谁教、怎么教，不含任何选项信息）</span></div></div>
+                        <div class="dialog-turn"><div class="en-line"><span class="speaker-tag spk-speaker">MRS CARTER</span> <span class="hl-trap">She does two sessions, one for the over-eights and one for the younger children</span>.</div><div class="cn-line"><span class="hl-trap">她分两场：一场给 8 岁以上的，一场给更小的孩子</span>。【C 项陷阱：出现了 over-eights，但原文是"两场"，不是"只给 8 岁以上"】</div></div>
+                        <div class="dialog-turn"><div class="en-line"><span class="speaker-tag spk-speaker">MRS CARTER</span> <span class="hl-ans">This is the only activity which we have to make an extra charge for</span>, <span class="hl-conn">but</span> it's <span class="hl-bg">well worth it</span>.</div><div class="cn-line"><span class="hl-ans">这是唯一一项我们必须额外收费的活动</span>，<span class="hl-conn">但</span><span class="hl-bg">很值</span>。【Q16 答案句 → E；注意句首 This is the only —— 全是虚词，最容易空耳的位置】</div></div>
+                    </div>
+                </details>
+            </div>
+        </div>
+
+        <!-- ============ CARD q17 ============ -->
+        <div class="slice-card" data-category="part2 wrong" id="card-q17">
+            <div class="card-header">
+                <div>
+                    <span class="card-tag tag-p1">Part 2 · Q17</span>
+                    <span class="card-tag tag-wrong">✗ 答错</span>
+                    <span class="card-tag" style="background:rgba(251,191,36,0.2); color:#fbbf24; border:1px solid rgba(251,191,36,0.4);">答案在第四句</span>
+                    <h3 class="card-title">Q17 Music: 靠<span>家长支援</span> —— 判据句开头是 <strong>We do rely…</strong>（do 是强调）</h3>
+                </div>
+                <div class="card-actions">
+                    <button class="play-card-btn" onclick="playAudio('17_Q17_音乐靠家长支援help_out.mp3', 'Q17 Music: We do rely on parental support for this')">▶ 播放切片 (27s)</button>
+                    <button class="record-card-btn" id="rec-btn-q17" onclick="handleRecBtnClick('q17')">🎙️ 录音跟读</button>
+                </div>
+            </div>
+            <div class="user-rec-panel" id="user-rec-panel-q17" style="display:none;">
+                <div class="rec-panel-info"><span class="rec-status-dot" id="rec-dot-q17"></span><span class="rec-status-text" id="rec-status-q17">🎧 我的跟读录音</span><span class="rec-timer-badge" id="rec-time-q17">00:00</span></div>
+                <div class="rec-panel-btns" hidden><button class="rec-btn-pill btn-play-user" id="play-user-btn-q17" onclick="playUserRecording('q17')">▶ 试听跟读</button><button class="rec-btn-pill btn-compare" onclick="compareOfficial('q17')">👂 对比原声</button><button class="rec-btn-pill btn-rerecord" onclick="handleRecBtnClick('q17')">🔄 重新跟读</button><button class="rec-btn-pill btn-del" onclick="deleteRecording('q17')">🗑️ 清除</button></div>
+            </div>
+            <div class="card-body">
+                <div class="prompt-box">
+                    <div class="prompt-label">卷面题干 · Activities 16–20</div>
+                    <div class="prompt-text"><strong>17 <span class="hl-loc">Music</span></strong> → <span class="hl-ans">D</span> <span class="hl-ans">requires help from parents</span><br>
+                    <span style="color:#64748b;">A has limited availability　B is no longer available　C is for over 8s only</span><br>
+                    <span style="color:#34d399;">D</span> <span class="hl-ans">requires help from parents</span>　　<span style="color:#94a3b8;">E</span> <span class="hl-trap">involves an additional fee</span><br>
+                    <span style="color:#64748b;">F is a new activity　G was requested by children</span></div>
+                </div>
+                <div class="transcript-box"><strong>答案句切片原文：</strong><br>
+                <span class="hl-conn">Once a week</span> the children have the opportunity to do some <span class="hl-loc">music</span>. We're <span class="hl-bg">very lucky that one of our staff is a member of a folk band</span>. <span class="hl-bg">On Mondays, she teaches singing and percussion to groups of children.</span> <span class="hl-ans">We do rely on</span> <span class="hl-swap">parental support</span> for this [Q17 D], <span class="hl-conn">so</span> <span class="hl-ans">if any of you sing or play an instrument and will be prepared to</span> <span class="hl-swap">help out</span> <span class="hl-ans">at these sessions, we'd be delighted</span>.</div>
+                <div class="diagnosis-box analysis-box"><strong>🎯 考点拆解与定位路径：</strong><br>
+                1. <strong>定位路径</strong>：<span class="hl-loc">music</span> 原词落地在第一句（<span class="hl-conn">Once a week</span> … <em>do some music</em>）→ 中间两句全是背景（folk band / Mondays / singing and percussion）→ 判据在<strong>第四句</strong>。<strong>这一题的"空耳"不是听不见，是耐心在第二句就用完了</strong>：folk band 这个细节太有意思，注意力全被它吸走，等第四句来时人已经"下车"了。<br>
+                2. <strong>改写对照（中文意思）</strong>：<span class="hl-ans">We do rely on parental support</span> ⇄ <span class="hl-ans">requires help from parents</span> —— "我们确实依靠家长的支持" ⇄ "需要家长帮忙"（<strong>动词 rely on ⇄ 名词 help</strong>；parents 是两边唯一的同词锚点，<strong>听到 parents 就要立刻回头找选项 D</strong>）；<span class="hl-ans">if any of you … will be prepared to help out</span> ⇄ <span class="hl-ans">requires help</span> —— "如果你们有人愿意来帮忙" ⇄ "需要帮忙"（<strong>条件句 ⇄ 陈述句</strong>，同一件事的两种说法）。<br>
+                3. <strong>信号词</strong>：<span class="hl-conn">We <u>do</u> rely on</span> —— 这个 <em>do</em> 是<strong>强调助动词</strong>，不是"做"。口语里 do + 动词原形 = "确实是、真的"，说话人用它来<strong>强调这件事很重要</strong>。<strong>听到 do + 动词，就是"这一句是重点"的信号</strong>（同类：I do think / we do need / it does matter）。这是 Q17 唯一的路标，而这个路标本身就是一个虚词。<br>
+                4. <strong>避坑</strong>：<span class="hl-trap">involves an additional fee</span> —— 上一题（Spanish）刚说过 <em>extra charge</em>，这一题紧接着讲另一个活动，<strong>脑子会惯性把 E 再写一遍</strong>。这里是本题最该记的一条铁律：<br>
+                &nbsp;&nbsp;<strong>16–20 是「七选五」，每个字母最多用一次。</strong>如果你发现自己在重复写同一个字母，<strong>不用等录音结束，立刻知道错了</strong>。这一条能救回半道题。<br>
+                5. <strong>军规（对抗"注意力在第二句就耗尽"）</strong>：每个活动段<strong>只听"最后一句"</strong>。操作上：听到活动名 → 允许自己听两句背景 → <strong>在心里数"三"，到第三句强行把注意力拉满</strong>。五个活动都是这个结构，数到三必中。<strong>背景句的识别特征：讲"谁来做、什么时候做、用什么做"（teacher / Mondays / folk band），全都不对应 A–G 任何一项。</strong></div>
+                <details class="bilingual-details">
+                    <summary class="bilingual-summary"><span class="summary-tag">📜 查看 本切片 完整原文与逐句翻译（无删减）<span class="toggle-badge">默认隐藏 · 盲听时收起</span></span><span class="toggle-icon">▼</span></summary>
+                    <div class="bilingual-body">
+                        <div class="dialog-turn"><div class="en-line"><span class="speaker-tag spk-speaker">MRS CARTER</span> <span class="hl-conn">Once a week</span> the children have the opportunity to do some <span class="hl-loc">music</span>.</div><div class="cn-line"><span class="hl-conn">每周一次</span>，孩子们有机会上<span class="hl-loc">音乐</span>。【Q17 活动名落地】</div></div>
+                        <div class="dialog-turn"><div class="en-line"><span class="speaker-tag spk-speaker">MRS CARTER</span> We're <span class="hl-bg">very lucky that one of our staff is a member of a folk band</span>.</div><div class="cn-line">我们<span class="hl-bg">很幸运，有位员工是民乐队的成员</span>。<span class="hl-bg">（背景句，也是注意力黑洞：细节太具体，容易把人吸住）</span></div></div>
+                        <div class="dialog-turn"><div class="en-line"><span class="speaker-tag spk-speaker">MRS CARTER</span> <span class="hl-bg">On Mondays, she teaches singing and percussion to groups of children.</span></div><div class="cn-line"><span class="hl-bg">每周一她分组教唱歌和打击乐。</span>（背景句：讲"谁教、教什么"，不对应任何选项）</div></div>
+                        <div class="dialog-turn"><div class="en-line"><span class="speaker-tag spk-speaker">MRS CARTER</span> <span class="hl-ans">We do rely on parental support for this</span>, <span class="hl-conn">so</span> <span class="hl-ans">if any of you sing or play an instrument and will be prepared to help out at these sessions, we'd be delighted</span>.</div><div class="cn-line"><span class="hl-ans">这件事我们确实依靠家长支持</span>，<span class="hl-conn">所以</span><span class="hl-ans">如果你们当中有人会唱歌或演奏乐器、愿意在这些活动上帮忙，我们会非常高兴</span>。【Q17 答案句 → D；do 是强调，不是"做"】</div></div>
+                    </div>
+                </details>
+            </div>
+        </div>
+
+        <!-- ============ CARD q18 ============ -->
+        <div class="slice-card" data-category="part2 wrong" id="card-q18">
+            <div class="card-header">
+                <div>
+                    <span class="card-tag tag-p1">Part 2 · Q18</span>
+                    <span class="card-tag tag-wrong">✗ 答错</span>
+                    <span class="card-tag" style="background:rgba(251,191,36,0.2); color:#fbbf24; border:1px solid rgba(251,191,36,0.4);">extra 一词两坑</span>
+                    <h3 class="card-title">Q18 Painting: <span>孩子一直要求</span>才开的 —— extra <strong>mess</strong> 不是 extra <strong>charge</strong></h3>
+                </div>
+                <div class="card-actions">
+                    <button class="play-card-btn" onclick="playAudio('18_Q18_绘画孩子一直要求才开设有额外收费陷阱.mp3', 'Q18 Painting: children kept asking so we finally gave in')">▶ 播放切片 (17s)</button>
+                    <button class="record-card-btn" id="rec-btn-q18" onclick="handleRecBtnClick('q18')">🎙️ 录音跟读</button>
+                </div>
+            </div>
+            <div class="user-rec-panel" id="user-rec-panel-q18" style="display:none;">
+                <div class="rec-panel-info"><span class="rec-status-dot" id="rec-dot-q18"></span><span class="rec-status-text" id="rec-status-q18">🎧 我的跟读录音</span><span class="rec-timer-badge" id="rec-time-q18">00:00</span></div>
+                <div class="rec-panel-btns" hidden><button class="rec-btn-pill btn-play-user" id="play-user-btn-q18" onclick="playUserRecording('q18')">▶ 试听跟读</button><button class="rec-btn-pill btn-compare" onclick="compareOfficial('q18')">👂 对比原声</button><button class="rec-btn-pill btn-rerecord" onclick="handleRecBtnClick('q18')">🔄 重新跟读</button><button class="rec-btn-pill btn-del" onclick="deleteRecording('q18')">🗑️ 清除</button></div>
+            </div>
+            <div class="card-body">
+                <div class="prompt-box">
+                    <div class="prompt-label">卷面题干 · Activities 16–20</div>
+                    <div class="prompt-text"><strong>18 <span class="hl-loc">Painting</span></strong> → <span class="hl-ans">G</span> <span class="hl-ans">was requested by children</span><br>
+                    <span style="color:#64748b;">A has limited availability　B is no longer available　C is for over 8s only　D requires help from parents</span><br>
+                    <span style="color:#94a3b8;">E</span> <span class="hl-trap">involves an additional fee</span>　<span style="color:#94a3b8;">F</span> <span class="hl-trap">is a new activity</span><br>
+                    <span style="color:#34d399;">G</span> <span class="hl-ans">was requested by children</span></div>
+                </div>
+                <div class="transcript-box"><strong>答案句切片原文：</strong><br>
+                <span class="hl-loc">Painting</span> <span class="hl-trap">continues to be one of the most popular activities</span>. <span class="hl-conn">To begin with</span>, <span class="hl-trap">we weren't keen on offering this</span> <span class="hl-conn">because of</span> <span class="hl-trap">the extra mess involved</span>, <span class="hl-conn">but</span> <span class="hl-ans">children</span> <span class="hl-swap">kept asking</span> <span class="hl-ans">if they could do some art</span> [Q18 G] <span class="hl-conn">and so</span> <span class="hl-ans">we</span> <span class="hl-swap">finally gave in</span>. <span class="hl-bg">Art is great for helping the children to relax after working hard at school all day.</span></div>
+                <div class="diagnosis-box analysis-box"><strong>🎯 考点拆解与定位路径：</strong><br>
+                1. <strong>定位路径</strong>：<span class="hl-loc">Painting</span> 是句首第一词（活动名直接领起，没有 For example）。整段只有两句半：第一句给"热度"（continues to be popular），第二句给"来历"（To begin with … but … so …），第三句是对绘画好处的泛评（背景句）。<strong>答案在第二句的 but 之后。</strong><br>
+                2. <strong>改写对照（中文意思）</strong>：<span class="hl-ans">children kept asking if they could do some art</span> ⇄ <span class="hl-ans">was requested by children</span> —— "孩子们一直在问能不能画画" ⇄ "是孩子要求的"（<strong>keep asking ⇄ request</strong>：一个反复问，一个正式要求，卷面把它抬高了半级）；<span class="hl-ans">and so we finally gave in</span> ⇄ <span class="hl-ans">was requested by children</span> —— "所以我们最后让步了" ⇄ "是孩子要求的"（<strong>结果 ⇄ 原因</strong>：让步说明"原本不想给，被要求才给"，这正是 G 的含义）。<br>
+                3. <strong>信号词（这一句有三个，全在给你指路）</strong>：<br>
+                &nbsp;&nbsp;• <span class="hl-conn">To begin with</span> —— "起初"，<strong>标记"过去的想法"，后面必跟 but 撤销</strong>；<br>
+                &nbsp;&nbsp;• <span class="hl-conn">but</span> —— 全句的转折轴，<strong>but 之前是"我们不想开"，but 之后才是真原因</strong>；<br>
+                &nbsp;&nbsp;• <span class="hl-conn">and so</span> —— "于是"，把"孩子要求"和"我们让步"焊成因果。<strong>听到 so，答案就在 so 前面那句里。</strong><br>
+                4. <strong>避坑（两个 extra / new 的坑，你极可能踩了其中一个）</strong>：<br>
+                &nbsp;&nbsp;• <span class="hl-trap">the extra mess involved</span> ≠ <span class="hl-trap">involves an additional fee</span> —— 原文的 extra 修饰 <strong>mess（弄得脏乱）</strong>，不是 <strong>charge（收费）</strong>。<strong>extra 是个高频"假钩子"</strong>：它一出现你的耳朵就竖起来，可它后面跟的名词才是判据。同类：extra time / extra staff / extra cost，只有 cost / charge / fee 才算钱。<br>
+                &nbsp;&nbsp;• <span class="hl-trap">Is a new activity</span> —— 原文第一句 <span class="hl-trap">continues to be one of the most popular activities</span>，<strong>continues = 一直在办</strong>，与"新开"正相反。第二句的 <em>To begin with, we weren't keen on offering this</em> 也容易被听成"刚开始办"——<strong>但 To begin with 在这里是"起初（我们的态度）"，讲的是态度不是时间</strong>。<br>
+                5. <strong>军规（本题最值钱的一条）</strong>：<strong>「新/旧」看动词，不看时间词。</strong><br>
+                &nbsp;&nbsp;• 新：<em>introduce / start / new / latest addition / we've decided to</em><br>
+                &nbsp;&nbsp;• 旧：<em>continues / used to / still / one of the most popular</em><br>
+                这题第一词 <span class="hl-trap">continues</span> 就判死了 F。<strong>活动段的"第一句"往往是排雷句，不是答案句——先用它把不可能的选项划掉，再去听后面。</strong></div>
+                <details class="bilingual-details">
+                    <summary class="bilingual-summary"><span class="summary-tag">📜 查看 本切片 完整原文与逐句翻译（无删减）<span class="toggle-badge">默认隐藏 · 盲听时收起</span></span><span class="toggle-icon">▼</span></summary>
+                    <div class="bilingual-body">
+                        <div class="dialog-turn"><div class="en-line"><span class="speaker-tag spk-speaker">MRS CARTER</span> <span class="hl-loc">Painting</span> <span class="hl-trap">continues to be one of the most popular activities</span>.</div><div class="cn-line"><span class="hl-loc">绘画</span><span class="hl-trap">一直是最受欢迎的活动之一</span>。【排雷句：continues 判死 F「新开」】</div></div>
+                        <div class="dialog-turn"><div class="en-line"><span class="speaker-tag spk-speaker">MRS CARTER</span> <span class="hl-conn">To begin with</span>, <span class="hl-trap">we weren't keen on offering this</span> <span class="hl-conn">because of</span> <span class="hl-trap">the extra mess involved</span>, <span class="hl-conn">but</span> <span class="hl-ans">children kept asking if they could do some art</span> <span class="hl-conn">and so</span> <span class="hl-ans">we finally gave in</span>.</div><div class="cn-line"><span class="hl-conn">起初</span><span class="hl-trap">我们不太想开这项</span>，<span class="hl-conn">因为</span><span class="hl-trap">会弄得特别脏乱</span>，<span class="hl-conn">但</span><span class="hl-ans">孩子们一直问能不能画画</span>，<span class="hl-conn">于是</span><span class="hl-ans">我们最后让步了</span>。【Q18 答案句 → G；extra 修饰 mess 不修饰 fee】</div></div>
+                        <div class="dialog-turn"><div class="en-line"><span class="speaker-tag spk-speaker">MRS CARTER</span> <span class="hl-bg">Art is great for helping the children to relax after working hard at school all day.</span></div><div class="cn-line"><span class="hl-bg">美术很能帮孩子在辛苦一天后放松。</span>（背景句，不含任何选项信息，可整句放掉）</div></div>
+                    </div>
+                </details>
+            </div>
+        </div>
+
+        <!-- ============ CARD q19 ============ -->
+        <div class="slice-card" data-category="part2 correct" id="card-q19">
+            <div class="card-header">
+                <div>
+                    <span class="card-tag tag-p1">Part 2 · Q19</span>
+                    <span class="card-tag tag-correct">✓ 答对</span>
+                    <h3 class="card-title">Q19 Yoga: <span>新开</span> —— <strong>until now that is</strong> 五个词翻盘</h3>
+                </div>
+                <div class="card-actions">
+                    <button class="play-card-btn" onclick="playAudio('19_Q19_瑜伽一直想开到现在才找到老师.mp3', 'Q19 Yoga: until now that is')">▶ 播放切片 (23s)</button>
+                    <button class="record-card-btn" id="rec-btn-q19" onclick="handleRecBtnClick('q19')">🎙️ 录音跟读</button>
+                </div>
+            </div>
+            <div class="user-rec-panel" id="user-rec-panel-q19" style="display:none;">
+                <div class="rec-panel-info"><span class="rec-status-dot" id="rec-dot-q19"></span><span class="rec-status-text" id="rec-status-q19">🎧 我的跟读录音</span><span class="rec-timer-badge" id="rec-time-q19">00:00</span></div>
+                <div class="rec-panel-btns" hidden><button class="rec-btn-pill btn-play-user" id="play-user-btn-q19" onclick="playUserRecording('q19')">▶ 试听跟读</button><button class="rec-btn-pill btn-compare" onclick="compareOfficial('q19')">👂 对比原声</button><button class="rec-btn-pill btn-rerecord" onclick="handleRecBtnClick('q19')">🔄 重新跟读</button><button class="rec-btn-pill btn-del" onclick="deleteRecording('q19')">🗑️ 清除</button></div>
+            </div>
+            <div class="card-body">
+                <div class="prompt-box">
+                    <div class="prompt-label">卷面题干 · Activities 16–20</div>
+                    <div class="prompt-text"><strong>19 <span class="hl-loc">Yoga</span></strong> → <span class="hl-ans">F</span> <span class="hl-ans">is a new activity</span><br>
+                    <span style="color:#64748b;">A has limited availability　B is no longer available　C is for over 8s only　D requires help from parents　E involves an additional fee</span><br>
+                    <span style="color:#34d399;">F</span> <span class="hl-ans">is a new activity</span>　　<span style="color:#64748b;">G was requested by children</span></div>
+                </div>
+                <div class="transcript-box"><strong>答案句切片原文：</strong><br>
+                <span class="hl-bg">Art is great for helping the children to relax after working hard at school all day.</span> <span class="hl-loc">Yoga</span> is something that <span class="hl-swap">we've been meaning to introduce for some time</span>, <span class="hl-conn">but</span> <span class="hl-trap">haven't been able to find anyone available to teach it</span>, <span class="hl-ans">until now that is</span> [Q19 F]. <span class="hl-conn">So</span> <span class="hl-bg">we'll see how this goes</span>. <span class="hl-bg">Hopefully children will benefit in all sorts of ways from this.</span></div>
+                <div class="diagnosis-box analysis-box"><strong>🎯 考点拆解与定位路径：</strong><br>
+                1. <strong>定位路径</strong>：<span class="hl-loc">Yoga</span> 落在下一句句首（注意它前面还有一句讲 Art 的收尾句，<strong>Art 那句是上一题的尾巴，不要当成 Yoga 的判据</strong>——这是五个活动段里最容易串台的地方）。<br>
+                2. <strong>改写对照（中文意思）</strong>：<span class="hl-ans">we've been meaning to introduce for some time</span> ⇄ <span class="hl-ans">is a new activity</span> —— "我们想开这项已经想了一段时间" ⇄ "是新活动"（<strong>「想了很久但一直没开」＝ 现在才开 ＝ 新的</strong>，这层推导是本题的关键）；<span class="hl-ans">until now that is</span> ⇄ <span class="hl-ans">is a new activity</span> —— "直到现在（才不是这样）" ⇄ "是新活动"（<strong>五个词直接翻盘</strong>：前面全在说"没开成"，这五个词把时点钉在当下）。<br>
+                3. <strong>信号词（三层撤退结构，值得单独记）</strong>：<br>
+                &nbsp;&nbsp;• <span class="hl-trap">we've been meaning to introduce</span> —— 想开（但现在还没开）；<br>
+                &nbsp;&nbsp;• <span class="hl-conn">but</span> <span class="hl-trap">haven't been able to find anyone</span> —— 没开成（过去到现在）；<br>
+                &nbsp;&nbsp;• <span class="hl-ans">until now that is</span> —— <strong>「不过现在不同了」</strong>，一句话把前两层全部翻过来。<br>
+                <strong>until now / from now on / as of this term 这三个短语是"时点翻转器"，听到就必须立刻改判。</strong><br>
+                4. <strong>避坑</strong>：<span class="hl-trap">haven't been able to find anyone available to teach it</span> 里的 <em>available</em> 会勾住 A 项 <em>has limited availability</em>。<strong>但 available 在这里修饰"人"（找不到有空来教的老师），不是修饰"名额"。</strong>同一个词，对象不同，意思完全不同——<strong>看到 available，先问"什么 available"</strong>。<br>
+                5. <strong>军规</strong>：五选五里，<strong>F（新开）和 G（孩子要求）是一对极易混的选项</strong>，两者都是"来历"。分辨方法只有一条：<br>
+                &nbsp;&nbsp;• <strong>F 新开</strong>：主语是"我们"（we've been meaning to / we've decided to / our latest addition）；<br>
+                &nbsp;&nbsp;• <strong>G 孩子要求</strong>：主语是"孩子"（children kept asking / children asked for / because the children wanted）。<br>
+                Yoga 整段的主角是"我们"（we've been meaning / haven't been able），所以是 F 不是 G。</div>
+                <details class="bilingual-details">
+                    <summary class="bilingual-summary"><span class="summary-tag">📜 查看 本切片 完整原文与逐句翻译（无删减）<span class="toggle-badge">默认隐藏 · 盲听时收起</span></span><span class="toggle-icon">▼</span></summary>
+                    <div class="bilingual-body">
+                        <div class="dialog-turn"><div class="en-line"><span class="speaker-tag spk-speaker">MRS CARTER</span> <span class="hl-bg">Art is great for helping the children to relax after working hard at school all day.</span></div><div class="cn-line"><span class="hl-bg">美术很能帮孩子在辛苦一天后放松。</span>（上一题（绘画）的收尾句，<strong>不是 Yoga 的判据</strong>）</div></div>
+                        <div class="dialog-turn"><div class="en-line"><span class="speaker-tag spk-speaker">MRS CARTER</span> <span class="hl-loc">Yoga</span> is something that <span class="hl-trap">we've been meaning to introduce for some time</span>, <span class="hl-conn">but</span> <span class="hl-trap">haven't been able to find anyone available to teach it</span>, <span class="hl-ans">until now that is</span>.</div><div class="cn-line"><span class="hl-loc">瑜伽</span>是我们<span class="hl-trap">想开已经想了一段时间</span>的，<span class="hl-conn">但</span><span class="hl-trap">一直找不到有空来教的人</span>，<span class="hl-ans">不过现在不同了</span>。【Q19 答案句 → F 新开；until now 五词翻盘】</div></div>
+                        <div class="dialog-turn"><div class="en-line"><span class="hl-conn">So</span> <span class="hl-bg">we'll see how this goes</span>. <span class="hl-bg">Hopefully children will benefit in all sorts of ways from this.</span></div><div class="cn-line"><span class="hl-conn">所以</span><span class="hl-bg">我们看看效果如何</span>。<span class="hl-bg">希望孩子能从中各方面受益。</span>（背景句）</div></div>
+                    </div>
+                </details>
+            </div>
+        </div>
+
+        <!-- ============ CARD q20 ============ -->
+        <div class="slice-card" data-category="part2 correct" id="card-q20">
+            <div class="card-header">
+                <div>
+                    <span class="card-tag tag-p1">Part 2 · Q20</span>
+                    <span class="card-tag tag-correct">✓ 答对</span>
+                    <h3 class="card-title">Q20 Cooking: <span>只给 8 岁以上</span> —— although 让步句是诱饵，so 之后才是判据</h3>
+                </div>
+                <div class="card-actions">
+                    <button class="play-card-btn" onclick="playAudio('20_Q20_烹饪限制给8岁以上over-eights.mp3', 'Q20 Cooking: restrict this to the over-eights')">▶ 播放切片 (21s)</button>
+                    <button class="record-card-btn" id="rec-btn-q20" onclick="handleRecBtnClick('q20')">🎙️ 录音跟读</button>
+                </div>
+            </div>
+            <div class="user-rec-panel" id="user-rec-panel-q20" style="display:none;">
+                <div class="rec-panel-info"><span class="rec-status-dot" id="rec-dot-q20"></span><span class="rec-status-text" id="rec-status-q20">🎧 我的跟读录音</span><span class="rec-timer-badge" id="rec-time-q20">00:00</span></div>
+                <div class="rec-panel-btns" hidden><button class="rec-btn-pill btn-play-user" id="play-user-btn-q20" onclick="playUserRecording('q20')">▶ 试听跟读</button><button class="rec-btn-pill btn-compare" onclick="compareOfficial('q20')">👂 对比原声</button><button class="rec-btn-pill btn-rerecord" onclick="handleRecBtnClick('q20')">🔄 重新跟读</button><button class="rec-btn-pill btn-del" onclick="deleteRecording('q20')">🗑️ 清除</button></div>
+            </div>
+            <div class="card-body">
+                <div class="prompt-box">
+                    <div class="prompt-label">卷面题干 · Activities 16–20</div>
+                    <div class="prompt-text"><strong>20 <span class="hl-loc">Cooking</span></strong> → <span class="hl-ans">C</span> <span class="hl-ans">is for over 8s only</span><br>
+                    <span style="color:#64748b;">A has limited availability　B is no longer available</span><br>
+                    <span style="color:#34d399;">C</span> <span class="hl-ans">is for over 8s only</span>　　<span style="color:#64748b;">D requires help from parents　E involves an additional fee　F is a new activity　G was requested by children</span></div>
+                </div>
+                <div class="transcript-box"><strong>答案句切片原文：</strong><br>
+                <span class="hl-loc">Cooking</span> <span class="hl-trap">is another popular activity</span>. <span class="hl-bg">They make a different sort of cake or pizza or bread each week.</span> <span class="hl-conn">Although</span> <span class="hl-trap">the younger children love doing it</span>, we found that <span class="hl-trap">the mess was just too much</span>. <span class="hl-conn">So</span>, we've decided to <span class="hl-swap">restrict this to</span> <span class="hl-ans">the over-eights</span> [Q20 C], <span class="hl-conn">as</span> <span class="hl-ans">they are</span> <span class="hl-swap">better able to clean up after themselves</span>.</div>
+                <div class="diagnosis-box analysis-box"><strong>🎯 考点拆解与定位路径：</strong><br>
+                1. <strong>定位路径</strong>：<span class="hl-loc">Cooking</span> 句首落地 → 一句举例（cake / pizza / bread，背景）→ <span class="hl-conn">Although</span> 让步句（小小孩也爱玩，诱饵）→ <span class="hl-conn">So</span> 之后给判据。<strong>这是五个活动段的最后一段，也是注意力最差的位置（你已经连听四段了）——但它恰好是结构最工整的一段。</strong><br>
+                2. <strong>改写对照（中文意思）</strong>：<span class="hl-ans">restrict this to the over-eights</span> ⇄ <span class="hl-ans">is for over 8s only</span> —— "把这项限制在 8 岁以上" ⇄ "只给 8 岁以上"（<strong>restrict to ⇄ only</strong>，这是全场最直接的一对对应，几乎不需要推理）；<span class="hl-ans">as they are better able to clean up after themselves</span> ⇄ <span class="hl-ans">is for over 8s only</span> —— "因为他们更能自己收拾" ⇄ "只给 8 岁以上"（<strong>理由 ⇄ 结论</strong>：为什么限制年龄？因为大孩子能自己收）。<br>
+                3. <strong>信号词（让步-结论结构）</strong>：<span class="hl-conn">Although the younger children love doing it</span> —— <strong>让步句，专门用来害你</strong>。你会听到"小小孩也爱玩"，于是觉得"小小孩也能参加"，把 C 划掉。<strong>although 从句的内容永远是"被放弃的那一半"，主句才是决定。</strong>；<span class="hl-conn">So</span> —— 结论词，<strong>听到 so 就把耳朵调到最灵</strong>，so 后面是政策；<span class="hl-conn">as</span> —— 因果（= because），补理由，不影响判断。<br>
+                4. <strong>避坑</strong>：<span class="hl-trap">the mess was just too much</span> —— 又出现"脏乱"这个理由（Q18 绘画也是 mess）。<strong>注意：两处 mess 都不等于钱。</strong>命题人反复用 mess 是因为它听起来像个"问题"，容易让你去找"负面"的选项（B 已取消）；但 mess 只是管理上的麻烦，不是"办不下去"。<strong>「麻烦」和「取消」之间没有等号。</strong><br>
+                5. <strong>军规（收尾）</strong>：16–20 的五个活动，判据句<strong>全部由信号词引出</strong>，一个不落：<br>
+                &nbsp;&nbsp;Spanish → <span class="hl-conn">This is the only…</span>｜Music → <span class="hl-conn">We do…</span>｜Painting → <span class="hl-conn">but…</span>｜Yoga → <span class="hl-conn">until now…</span>｜Cooking → <span class="hl-conn">So…</span><br>
+                <strong>这意味着：你不需要听懂整段，只需要对这五类开头保持警觉。</strong>This / We do / but / until / So —— 五个都是短词，全在句首，<strong>提前在纸上写下这五个词，听到哪个就盯哪句</strong>。这是把"被动等答案"换成"主动抓路标"。</div>
+                <details class="bilingual-details">
+                    <summary class="bilingual-summary"><span class="summary-tag">📜 查看 本切片 完整原文与逐句翻译（无删减）<span class="toggle-badge">默认隐藏 · 盲听时收起</span></span><span class="toggle-icon">▼</span></summary>
+                    <div class="bilingual-body">
+                        <div class="dialog-turn"><div class="en-line"><span class="speaker-tag spk-speaker">MRS CARTER</span> <span class="hl-loc">Cooking</span> <span class="hl-trap">is another popular activity</span>. <span class="hl-bg">They make a different sort of cake or pizza or bread each week.</span></div><div class="cn-line"><span class="hl-loc">烹饪</span><span class="hl-trap">也是一项很受欢迎的活动</span>。<span class="hl-bg">他们每周做一种不同的蛋糕、披萨或面包。</span>【Q20 活动名落地；"another popular"是排雷句，判死 F 新开】</div></div>
+                        <div class="dialog-turn"><div class="en-line"><span class="speaker-tag spk-speaker">MRS CARTER</span> <span class="hl-conn">Although</span> <span class="hl-trap">the younger children love doing it</span>, we found that <span class="hl-trap">the mess was just too much</span>.</div><div class="cn-line"><span class="hl-conn">虽然</span><span class="hl-trap">更小的孩子也很爱玩这个</span>，但我们发现<span class="hl-trap">实在太脏乱了</span>。【让步句陷阱：听起来像"小小孩也能参加"】</div></div>
+                        <div class="dialog-turn"><div class="en-line"><span class="speaker-tag spk-speaker">MRS CARTER</span> <span class="hl-conn">So</span>, we've decided to <span class="hl-ans">restrict this to the over-eights</span>, <span class="hl-conn">as</span> <span class="hl-ans">they are better able to clean up after themselves</span>.</div><div class="cn-line"><span class="hl-conn">所以</span>我们决定<span class="hl-ans">把这项限制在 8 岁以上</span>，<span class="hl-conn">因为</span><span class="hl-ans">他们更能自己收拾干净</span>。【Q20 答案句 → C】</div></div>
+                    </div>
+                </details>
+            </div>
+        </div>
+
+        <!-- ============ CARD full-p2 ============ -->
+        <div class="slice-card" data-category="part2 full" id="card-full2">
+            <div class="card-header">
+                <div>
+                    <span class="card-tag tag-p2">Part 2 · 完整音频</span>
+                    <h3 class="card-title">完整 Part 2 全文精听（7 分 29 秒 · 学校延长时段托儿服务 School extended-hours childcare service）</h3>
+                </div>
+                <div class="card-actions">
+                    <button class="play-card-btn" onclick="playAudio('Section_2_Full_Childcare_Service.mp3', 'Part 2 完整音频：学校延长时段托儿服务')">▶ 播放完整音频</button>
+                </div>
+            </div>
+            <div class="card-body">
+                <div class="transcript-box">
+                    用法：先按 <strong>Q11–12 → Q13 → Q14 → Q15 → Q16 → Q17 → Q18 → Q19 → Q20</strong> 的顺序把九段切片盲听过关（每段至少两遍，第二遍只盯信号词），最后用本完整音频做「全真模拟」——<strong>只按一遍播放，笔尖跟号法逐题作答</strong>，检验「判据句在第三句 / 虚词开头」这条肌肉记忆是否成型。本段从「Good afternoon. My name's Mrs Carter」开始，到「Thank you very much」结束，含中间两处看题停顿。
+                </div>
+                <div class="analysis-box">
+                    <strong>结构提示（相对本音频时间轴）：</strong>0:00 开场与自我介绍 → 1:44 Q11–12（上限 70 / 下午 50-60 vs 早晨一半 / 10 年 / 起步 20 人）→ 2:34 Q13（£7.20 + 两个分流价）→ 2:51 Q14（早餐 / 小食 / 5 点正餐 / 过敏换替代）→ 3:19 Q15（假期 8-6、别校孩子、11 岁以上被拒）→ <strong>4:05-4:44 看题停顿（Q16-Q20）</strong> → 5:01 Q16 Spanish（唯一额外收费）→ 5:28 Q17 Music（靠家长支援）→ 5:51 Q18 Painting（孩子要求才开）→ 6:07 Q19 Yoga（到现在才开）→ 6:29 Q20 Cooking（限 8 岁以上）→ 6:50 结束。<strong>五个活动段的判据句全部被粉色标出，全部在段尾。</strong>
+                </div>
+                <details class="bilingual-details">
+                    <summary class="bilingual-summary"><span class="summary-tag">📜 查看 Part 2 完整官方听力原文与逐句翻译（无删减全文对照） <span class="toggle-badge">默认隐藏 · 盲听时收起</span></span><span class="toggle-icon">▼</span></summary>
+                    <div class="bilingual-body">
+                        <div class="dialog-turn"><div class="en-line"><span class="speaker-tag spk-speaker">MRS CARTER</span> Good afternoon. My name's Mrs Carter and I run the <span class="hl-loc">before and after school extended hours child care service</span>.</div><div class="cn-line">下午好。我是卡特太太，负责<span class="hl-loc">课前课后的延长时段托儿服务</span>。</div></div>
+                        <div class="dialog-turn"><div class="en-line"><span class="speaker-tag spk-speaker">MRS CARTER</span> <span class="hl-bg">I hope you've had a chance to have a good look around the school and talk to staff and pupils.</span></div><div class="cn-line"><span class="hl-bg">希望你们有机会好好看了看学校，也和教职员工、学生聊过。</span>（客套背景句）</div></div>
+                        <div class="dialog-turn"><div class="en-line"><span class="speaker-tag spk-speaker">MRS CARTER</span> <span class="hl-bg">I know that many of you are interested in using our child care service when your child joins the school and perhaps you already know something about it.</span></div><div class="cn-line"><span class="hl-bg">我知道很多人想等孩子入学后用我们的托儿服务，也许你们已经了解一些了。</span>（背景句）</div></div>
+                        <div class="dialog-turn"><div class="en-line"><span class="speaker-tag spk-speaker">MRS CARTER</span> <span class="hl-conn">But for those that don't</span>, I'll go through the main details now.</div><div class="cn-line"><span class="hl-conn">但对不了解的人</span>，我现在把主要细节讲一遍。【结构提示：下面进入"主要细节"，即 Q11-15 全部答案区】</div></div>
+                        <div class="dialog-turn"><div class="en-line"><span class="speaker-tag spk-speaker">MRS CARTER</span> We offer child care for children from the ages of 4–11, <span class="hl-bg">both before and after school</span>.</div><div class="cn-line">我们为 4 到 11 岁的孩子提供托儿服务，<span class="hl-bg">课前课后都有</span>。【杀 D：两边都能去】</div></div>
+                        <div class="dialog-turn"><div class="en-line"><span class="speaker-tag spk-speaker">MRS CARTER</span> <span class="hl-bg">I know that many parents who work find this service invaluable.</span></div><div class="cn-line"><span class="hl-bg">我知道很多上班的家长觉得这项服务极其宝贵。</span>（背景句）</div></div>
+                        <div class="dialog-turn"><div class="en-line"><span class="speaker-tag spk-speaker">MRS CARTER</span> <span class="hl-bg">You can leave your child with us, safe in the knowledge that they will be extremely well cared for.</span></div><div class="cn-line"><span class="hl-bg">你可以把孩子交给我们，放心，他们会得到极好的照顾。</span>（背景句）</div></div>
+                        <div class="dialog-turn"><div class="en-line"><span class="speaker-tag spk-speaker">MRS CARTER</span> We are <span class="hl-swap">insured</span> to provide care for <span class="hl-loc">up to 70 children</span>, <span class="hl-conn">although</span> we <span class="hl-trap">rarely have this many attending at any one session</span>.</div><div class="cn-line">我们<span class="hl-swap">投保</span>可照料<span class="hl-loc">最多 70 个孩子</span>，<span class="hl-conn">虽然</span>任何一场<span class="hl-trap">都很少真的来这么多人</span>。【Q12 答案句 → E】</div></div>
+                        <div class="dialog-turn"><div class="en-line"><span class="speaker-tag spk-speaker">MRS CARTER</span> I think we generally expect around <span class="hl-ans">50–60 children for the afternoon sessions</span> <span class="hl-conn">and</span> <span class="hl-ans">about half that number for the breakfast sessions</span>.</div><div class="cn-line">我们一般预计<span class="hl-ans">下午场 50–60 个孩子</span>，<span class="hl-conn">而</span><span class="hl-ans">早餐场大约是那个数的一半</span>。【Q11 答案句 → B】</div></div>
+                        <div class="dialog-turn"><div class="en-line"><span class="speaker-tag spk-speaker">MRS CARTER</span> <span class="hl-conn">Although</span> we currently do have <span class="hl-trap">70 children registered with us</span>, <span class="hl-trap">not all of these attend every day</span>.</div><div class="cn-line"><span class="hl-conn">虽然</span>目前有<span class="hl-trap">70 个孩子注册</span>，但<span class="hl-trap">不是每天都来</span>。【注册数 ≠ 在场数】</div></div>
+                        <div class="dialog-turn"><div class="en-line"><span class="speaker-tag spk-speaker">MRS CARTER</span> It's <span class="hl-ans">10 years since we began offering an extended hours service</span> <span class="hl-conn">and</span> <span class="hl-bg">we've come a long way during that time</span>.</div><div class="cn-line">我们<span class="hl-ans">开始提供延长时段服务已经 10 年</span>了，<span class="hl-conn">而</span><span class="hl-bg">这期间进步很大</span>。【杀 A：10 年 ≠ recently】</div></div>
+                        <div class="dialog-turn"><div class="en-line"><span class="speaker-tag spk-speaker">MRS CARTER</span> <span class="hl-conn">When we first opened</span>, <span class="hl-bg">we only had about 20 children attending regularly</span>.</div><div class="cn-line"><span class="hl-conn">刚开办时</span>，<span class="hl-bg">只有约 20 个孩子固定来</span>。（背景句，用来强化"不是新的"）</div></div>
+                        <div class="dialog-turn"><div class="en-line"><span class="speaker-tag spk-speaker">MRS CARTER</span> <span class="hl-bg">We try to keep our costs as low as we can and we think we provide very good value for money.</span></div><div class="cn-line"><span class="hl-bg">我们尽量把费用压到最低，我们认为性价比很高。</span>（价格段的背景句）</div></div>
+                        <div class="dialog-turn"><div class="en-line"><span class="speaker-tag spk-speaker">MRS CARTER</span> For the <span class="hl-loc">afternoon sessions</span>, <span class="hl-swap">which run from 3.30 until 6pm</span>, it's <span class="hl-ans">£7.20</span>.</div><div class="cn-line">下午场（<span class="hl-swap">从 3:30 到 6:00</span>）是 <span class="hl-ans">7.20 镑</span>。【Q13 答案句 → C 整场】</div></div>
+                        <div class="dialog-turn"><div class="en-line"><span class="speaker-tag spk-speaker">MRS CARTER</span> <span class="hl-conn">But if you prefer</span>, you can pay for <span class="hl-trap">1 hour only, which costs £3.50</span> <span class="hl-conn">or</span> <span class="hl-trap">2 hours, which costs £5.70</span>.</div><div class="cn-line"><span class="hl-conn">但如果你愿意</span>，也可以只买<span class="hl-trap"> 1 小时 3.50 镑</span>；<span class="hl-conn">或者</span><span class="hl-trap"> 2 小时 5.70 镑</span>。【两个分流价，都不是"整场"】</div></div>
+                        <div class="dialog-turn"><div class="en-line"><span class="speaker-tag spk-speaker">MRS CARTER</span> <span class="hl-bg">The cost of the childcare includes food and snacks.</span></div><div class="cn-line"><span class="hl-bg">费用里已包含食物和小食。</span>（食物段开场）</div></div>
+                        <div class="dialog-turn"><div class="en-line"><span class="speaker-tag spk-speaker">MRS CARTER</span> They'll be given <span class="hl-bg">breakfast in the morning</span> and in the afternoon, <span class="hl-trap">a healthy snack</span> as soon as they finish school.</div><div class="cn-line">早上给<span class="hl-bg">早餐</span>，下午一放学就给<span class="hl-trap">一份健康小食</span>。【杀 B：小食是"给的"不是"带的"】</div></div>
+                        <div class="dialog-turn"><div class="en-line"><span class="speaker-tag spk-speaker">MRS CARTER</span> <span class="hl-conn">At 5pm</span> children are given <span class="hl-swap">something more substantial</span> <span class="hl-conn">such as</span> <span class="hl-ans">pasta or a casserole</span>.</div><div class="cn-line"><span class="hl-conn">到 5 点</span>，孩子们会得到<span class="hl-swap">更实在的东西</span>，<span class="hl-conn">比如</span><span class="hl-ans">意面或砂锅菜</span>。【Q14 答案句 → C 五点正餐】</div></div>
+                        <div class="dialog-turn"><div class="en-line"><span class="speaker-tag spk-speaker">MRS CARTER</span> Please inform us of <span class="hl-loc">any allergies</span> that your child might have <span class="hl-conn">and</span> we'll make sure they're offered <span class="hl-swap">a suitable alternative</span>.</div><div class="cn-line">请把孩子的<span class="hl-loc">过敏</span>情况告诉我们，<span class="hl-conn">我们</span>会确保给<span class="hl-swap">合适的替代餐</span>。【杀 A：不是自己带饭】</div></div>
+                        <div class="dialog-turn"><div class="en-line"><span class="speaker-tag spk-speaker">MRS CARTER</span> <span class="hl-conn">As you may know</span>, the childcare service <span class="hl-loc">runs through the school holidays</span> from 8am to 6pm.</div><div class="cn-line"><span class="hl-conn">你们可能知道</span>，托儿服务<span class="hl-loc">整个学校假期都开</span>，从早 8 点到晚 6 点。</div></div>
+                        <div class="dialog-turn"><div class="en-line"><span class="speaker-tag spk-speaker">MRS CARTER</span> <span class="hl-bg">We offer a really varied and exciting programme to keep the children entertained.</span> <span class="hl-bg">We don't want them to feel as if they are still at school.</span></div><div class="cn-line"><span class="hl-bg">我们安排了非常丰富有趣的活动让孩子有的玩。我们不想让他们觉得还在上学。</span>（背景句）</div></div>
+                        <div class="dialog-turn"><div class="en-line"><span class="speaker-tag spk-speaker">MRS CARTER</span> It will also <span class="hl-swap">feel different</span> <span class="hl-conn">because</span> they'll get the chance to <span class="hl-ans">make new friends with children from other schools</span>.</div><div class="cn-line">感觉也会<span class="hl-swap">不一样</span>，<span class="hl-conn">因为</span>他们有机会<span class="hl-ans">和别的学校的孩子交新朋友</span>。【Q15 答案句 → A】</div></div>
+                        <div class="dialog-turn"><div class="en-line"><span class="speaker-tag spk-speaker">MRS CARTER</span> <span class="hl-trap">Spaces are available for them</span> <span class="hl-conn">because</span> <span class="hl-trap">a lot of our term-time children don't always attend during the holiday</span>.</div><div class="cn-line"><span class="hl-trap">他们有空位</span>，<span class="hl-conn">因为</span><span class="hl-trap">学期内的很多孩子假期并不都来</span>。【杀 C：来的人少了腾位子，不是能来更多人】</div></div>
+                        <div class="dialog-turn"><div class="en-line"><span class="speaker-tag spk-speaker">MRS CARTER</span> <span class="hl-conn">In the past</span>, parents have asked <span class="hl-conn">if</span> <span class="hl-trap">children over the age of 11 are allowed to come</span> with their younger brothers and sisters.</div><div class="cn-line"><span class="hl-conn">过去</span>家长问过，<span class="hl-trap">11 岁以上的孩子能不能</span>跟弟弟妹妹一起来。【提案句，还没答应】</div></div>
+                        <div class="dialog-turn"><div class="en-line"><span class="speaker-tag spk-speaker">MRS CARTER</span> <span class="hl-conn">But I'm afraid we're unable to do this</span> <span class="hl-conn">because of</span> <span class="hl-ans">the type of insurance we have</span>.</div><div class="cn-line"><span class="hl-conn">但恐怕我们做不到</span>，<span class="hl-conn">因为</span><span class="hl-ans">我们的保险类型</span>不允许。【杀 B：明确否决】</div></div>
+                        <div class="dialog-turn"><div class="en-line"><span class="speaker-tag spk-speaker">NARRATOR</span> <span class="hl-bg">Before you hear the rest of the talk, you have some time to look at questions 16–20.</span></div><div class="cn-line"><span class="hl-bg">在听剩余部分之前，你有时间看 16–20 题。</span>（这里开始进入选项框匹配题，务必先看 A–G）</div></div>
+                        <div class="dialog-turn"><div class="en-line"><span class="speaker-tag spk-speaker">MRS CARTER</span> <span class="hl-bg">Now, let me tell you about some of the activities that your child can do during the after school sessions.</span></div><div class="cn-line"><span class="hl-bg">现在我讲讲孩子课后可以参加的一些活动。</span>（活动段总起句）</div></div>
+                        <div class="dialog-turn"><div class="en-line"><span class="speaker-tag spk-speaker">MRS CARTER</span> <span class="hl-bg">As well as being able to use the playground equipment, computers and the library, there is usually at least one special activity that children can do each day.</span></div><div class="cn-line"><span class="hl-bg">除了能用操场设施、电脑和图书馆，每天通常至少有一项特别活动。</span>（背景句）</div></div>
+                        <div class="dialog-turn"><div class="en-line"><span class="speaker-tag spk-speaker">MRS CARTER</span> <span class="hl-conn">For example</span>, <span class="hl-loc">Spanish</span>.</div><div class="cn-line"><span class="hl-conn">比如</span>，<span class="hl-loc">西班牙语</span>。【Q16 活动名】</div></div>
+                        <div class="dialog-turn"><div class="en-line"><span class="speaker-tag spk-speaker">MRS CARTER</span> <span class="hl-bg">We have a specialist teacher coming in every Thursday to give a basic introduction to the language through games and songs.</span></div><div class="cn-line"><span class="hl-bg">有位专业老师每周四来，通过游戏和歌曲做基础入门。</span>（背景句）</div></div>
+                        <div class="dialog-turn"><div class="en-line"><span class="speaker-tag spk-speaker">MRS CARTER</span> <span class="hl-trap">She does two sessions, one for the over-eights and one for the younger children</span>.</div><div class="cn-line"><span class="hl-trap">她分两场：一场给 8 岁以上，一场给更小的孩子。</span>【C 项陷阱：出现 over-eights，但原文是"两场"】</div></div>
+                        <div class="dialog-turn"><div class="en-line"><span class="speaker-tag spk-speaker">MRS CARTER</span> <span class="hl-ans">This is the only activity which we have to make an extra charge for</span>, <span class="hl-conn">but</span> <span class="hl-bg">it's well worth it</span>.</div><div class="cn-line"><span class="hl-ans">这是唯一一项我们必须额外收费的活动</span>，<span class="hl-conn">但</span><span class="hl-bg">很值</span>。【Q16 答案句 → E；句首 This is the only，最易空耳】</div></div>
+                        <div class="dialog-turn"><div class="en-line"><span class="speaker-tag spk-speaker">MRS CARTER</span> <span class="hl-conn">Once a week</span> the children have the opportunity to do some <span class="hl-loc">music</span>.</div><div class="cn-line"><span class="hl-conn">每周一次</span>，孩子们有机会上<span class="hl-loc">音乐</span>。【Q17 活动名】</div></div>
+                        <div class="dialog-turn"><div class="en-line"><span class="speaker-tag spk-speaker">MRS CARTER</span> <span class="hl-bg">We're very lucky that one of our staff is a member of a folk band.</span></div><div class="cn-line"><span class="hl-bg">很幸运，有位员工是民乐队成员。</span>（背景句，注意力黑洞）</div></div>
+                        <div class="dialog-turn"><div class="en-line"><span class="speaker-tag spk-speaker">MRS CARTER</span> <span class="hl-bg">On Mondays, she teaches singing and percussion to groups of children.</span></div><div class="cn-line"><span class="hl-bg">每周一她分组教唱歌和打击乐。</span>（背景句）</div></div>
+                        <div class="dialog-turn"><div class="en-line"><span class="speaker-tag spk-speaker">MRS CARTER</span> <span class="hl-ans">We do rely on parental support for this</span>, <span class="hl-conn">so</span> <span class="hl-ans">if any of you sing or play an instrument and will be prepared to help out at these sessions, we'd be delighted</span>.</div><div class="cn-line"><span class="hl-ans">这件事我们确实依靠家长支持</span>，<span class="hl-conn">所以</span><span class="hl-ans">如果你们当中有人会唱歌或演奏乐器、愿意来帮忙，我们会非常高兴</span>。【Q17 答案句 → D；do 是强调】</div></div>
+                        <div class="dialog-turn"><div class="en-line"><span class="speaker-tag spk-speaker">MRS CARTER</span> <span class="hl-loc">Painting</span> <span class="hl-trap">continues to be one of the most popular activities</span>.</div><div class="cn-line"><span class="hl-loc">绘画</span><span class="hl-trap">一直是最受欢迎的活动之一</span>。【Q18 活动名 + 排雷句：判死 F】</div></div>
+                        <div class="dialog-turn"><div class="en-line"><span class="speaker-tag spk-speaker">MRS CARTER</span> <span class="hl-conn">To begin with</span>, <span class="hl-trap">we weren't keen on offering this</span> <span class="hl-conn">because of</span> <span class="hl-trap">the extra mess involved</span>, <span class="hl-conn">but</span> <span class="hl-ans">children kept asking if they could do some art</span> <span class="hl-conn">and so</span> <span class="hl-ans">we finally gave in</span>.</div><div class="cn-line"><span class="hl-conn">起初</span><span class="hl-trap">我们不太想开</span>，<span class="hl-conn">因为</span><span class="hl-trap">会特别脏乱</span>，<span class="hl-conn">但</span><span class="hl-ans">孩子一直问能不能画画</span>，<span class="hl-conn">于是</span><span class="hl-ans">我们最后让步了</span>。【Q18 答案句 → G】</div></div>
+                        <div class="dialog-turn"><div class="en-line"><span class="speaker-tag spk-speaker">MRS CARTER</span> <span class="hl-bg">Art is great for helping the children to relax after working hard at school all day.</span></div><div class="cn-line"><span class="hl-bg">美术很能帮孩子在辛苦一天后放松。</span>（背景句）</div></div>
+                        <div class="dialog-turn"><div class="en-line"><span class="speaker-tag spk-speaker">MRS CARTER</span> <span class="hl-loc">Yoga</span> is something that <span class="hl-trap">we've been meaning to introduce for some time</span>, <span class="hl-conn">but</span> <span class="hl-trap">haven't been able to find anyone available to teach it</span>, <span class="hl-ans">until now that is</span>.</div><div class="cn-line"><span class="hl-loc">瑜伽</span>是我们<span class="hl-trap">想开已想了一段时间</span>的，<span class="hl-conn">但</span><span class="hl-trap">一直找不到有空来教的人</span>，<span class="hl-ans">不过现在不同了</span>。【Q19 答案句 → F；until now 翻盘】</div></div>
+                        <div class="dialog-turn"><div class="en-line"><span class="speaker-tag spk-speaker">MRS CARTER</span> <span class="hl-conn">So</span> <span class="hl-bg">we'll see how this goes</span>. <span class="hl-bg">Hopefully children will benefit in all sorts of ways from this.</span></div><div class="cn-line"><span class="hl-conn">所以</span><span class="hl-bg">看看效果如何。希望孩子能从中各方面受益。</span>（背景句）</div></div>
+                        <div class="dialog-turn"><div class="en-line"><span class="speaker-tag spk-speaker">MRS CARTER</span> <span class="hl-loc">Cooking</span> <span class="hl-trap">is another popular activity</span>. <span class="hl-bg">They make a different sort of cake or pizza or bread each week.</span></div><div class="cn-line"><span class="hl-loc">烹饪</span><span class="hl-trap">也是一项很受欢迎的活动</span>。<span class="hl-bg">每周做不同的蛋糕、披萨或面包。</span>【Q20 活动名】</div></div>
+                        <div class="dialog-turn"><div class="en-line"><span class="speaker-tag spk-speaker">MRS CARTER</span> <span class="hl-conn">Although</span> <span class="hl-trap">the younger children love doing it</span>, we found that <span class="hl-trap">the mess was just too much</span>.</div><div class="cn-line"><span class="hl-conn">虽然</span><span class="hl-trap">更小的孩子也很爱玩</span>，但我们发现<span class="hl-trap">实在太脏乱</span>。【让步句陷阱】</div></div>
+                        <div class="dialog-turn"><div class="en-line"><span class="speaker-tag spk-speaker">MRS CARTER</span> <span class="hl-conn">So</span>, we've decided to <span class="hl-ans">restrict this to the over-eights</span>, <span class="hl-conn">as</span> <span class="hl-ans">they are better able to clean up after themselves</span>.</div><div class="cn-line"><span class="hl-conn">所以</span>我们决定<span class="hl-ans">把这项限制在 8 岁以上</span>，<span class="hl-conn">因为</span><span class="hl-ans">他们更能自己收拾</span>。【Q20 答案句 → C】</div></div>
+                        <div class="dialog-turn"><div class="en-line"><span class="speaker-tag spk-speaker">MRS CARTER</span> <span class="hl-bg">Thank you very much.</span></div><div class="cn-line"><span class="hl-bg">非常感谢。</span>（结束句）</div></div>
+                    </div>
+                </details>
+            </div>
+        </div>
+
+        <!-- ============ CARD p2-review ============ -->
+        <div class="slice-card" data-category="part2" id="card-p2-review">
+            <div class="card-header">
+                <div>
+                    <span class="card-tag tag-p2">Part 2 · 复盘</span>
+                    <h3 class="card-title">📊 Part 2 复盘：7 对 3 错 —— 你不是听不见，是<strong>判据句没带问题去接</strong></h3>
+                </div>
+            </div>
+            <div class="card-body">
+                <div class="analysis-box">
+                    <strong>一、战绩（10 题）</strong><br>
+                    ✓ 对：Q11、Q12（五选二两项全中）、Q13、Q14、Q15、Q19、Q20　｜　✗ 错：<strong>Q16、Q17、Q18（三连错）</strong><br>
+                    <span style="color:#94a3b8;">※ Q19、Q20 你的原话没提到，我按答对记账；如果这两题也错了，告诉我，我把标签改掉。</span><br><br>
+                    <strong>二、你的原话对应到病理</strong><br>
+                    <div style="border-left:3px solid #38bdf8; padding-left:12px; margin:6px 0; color:#cbd5e1;">「16–18 题陷入一种奇怪的感觉：声音在过，但听到的都不是答案句，答案句会瞬间空耳。」<span style="color:#94a3b8;">（你的原话）</span></div>
+                    这句话描述的<strong>不是漏听，是"注意力分配错误"</strong>。三题的判据句都在，而且都很短、很清晰：<br>
+                    • Q16：<span class="hl-ans">This is the only activity which we have to make an extra charge for</span><br>
+                    • Q17：<span class="hl-ans">We do rely on parental support for this</span><br>
+                    • Q18：<span class="hl-ans">children kept asking … and so we finally gave in</span><br>
+                    <strong>三句的共同点：句首没有名词。</strong>This / We / children（代词或弱起主语）——你的耳朵在等"活动名、数字、专名"这类可以立刻抓住的钩子，钩子不来，整句就被判定为"过渡句"丢掉了。<strong>"空耳"的真相是：你听见了声音，但没给它分配注意力。</strong><br><br>
+                    <strong>三、三条病根</strong><br>
+                    ① <strong>判据句从虚词起步 → 被过滤</strong>：五个活动段，判据句的开头分别是 <span class="hl-conn">This is the only…</span> / <span class="hl-conn">We do…</span> / <span class="hl-conn">but…</span> / <span class="hl-conn">until now…</span> / <span class="hl-conn">So…</span>。<strong>全是短词，全是虚词或连词。</strong>你在等"实词钩子"，命题人给的却是"逻辑钩子"。<br>
+                    ② <strong>三句结构 → 判据落在注意力低谷</strong>：每个活动都是"铺垫句（specialist teacher / folk band / most popular）→ 过程句（every Thursday / on Mondays / extra mess）→ 判据句"。<strong>第一句最有趣，注意力全给它了；判据句来的时候你已经"听饱了"。</strong><br>
+                    ③ <strong>选项框没被翻译成问题</strong>：A–G 是七个抽象标签。你听着活动名去找"哪个选项像"，等于在人家的句子里找自己的词——找不到。<strong>正确做法是反向：先有七个问题，再用句子去撞。</strong><br><br>
+                    <strong>四、可执行军规（背下来，下次直接用）</strong><br>
+                    1. <strong>七选五，每个字母最多用一次。</strong>发现自己在重复写同一个字母，立刻知道错了，不用等录音结束。（Q17 最可能就是被 Q16 的 E 顺延拖走的）<br>
+                    2. <strong>选项框先归类，再听。</strong>A 位子 / B 还办吗 / C 年龄 / D 靠家长 / E 加钱 / F 是新开 / G 孩子要的。听到活动名就默念这七问。<br>
+                    3. <strong>活动段「数到三」。</strong>听到活动名 → 允许两句背景 → 心里数"三"，强行拉满注意力。五段全是这个结构。<br>
+                    4. <strong>五个路标词写纸上：</strong><span class="hl-conn">This is the only</span>／<span class="hl-conn">We do</span>／<span class="hl-conn">but</span>／<span class="hl-conn">until now</span>／<span class="hl-conn">So</span>。听到哪个就盯哪句。<br>
+                    5. <strong>F（新）与 G（孩子要求）看主语：</strong>主语是 we → F；主语是 children → G。<br>
+                    6. <strong>extra 后面跟的名词决定一切：</strong>extra <em>charge / fee / cost</em> = 钱 → E；extra <em>mess / time / staff</em> = 别的 → 与 E 无关。<br>
+                    7. <strong>although 从句是被放弃的那一半</strong>，主句才是决定。Q20 的 <em>Although the younger children love doing it</em> 就是专门让你划掉 C 的。<br>
+                    8. <strong>only 必须找到"另一类人"才能成立。</strong>Q16 的 C 项被 <em>and one for the younger children</em> 推翻。<br><br>
+                    <strong>五、本套词表（16 个，按出现顺序）</strong><br>
+                    extended hours 延长时段｜childcare 托儿｜invaluable 极其宝贵的｜insured 已投保的｜register 注册｜value for money 性价比｜substantial 实在的、顶饱的｜casserole 砂锅菜｜allergy 过敏｜term-time 学期内的｜insurance 保险｜specialist teacher 专业教师｜percussion 打击乐｜folk band 民乐队｜be keen on 热衷于｜give in 让步、屈服｜restrict A to B 把 A 限制在 B｜over-eights 八岁以上<br><br>
+                    <strong>六、四步精练（今天就能做）</strong><br>
+                    Step 1（8 分钟）：把 Q16–Q20 五段切片连放一遍，<strong>只做一件事——听到判据句就拍一下桌子</strong>。不写答案，只练"抓到那一句"的手感。<br>
+                    Step 2（10 分钟）：把 A–G 七个选项抄成七个问句，再放一遍，<strong>每段结束时口头说"这一段回答了第几问"</strong>。<br>
+                    Step 3（10 分钟）：做 <code>card-full2</code> 全真模拟，一遍过，验证三连错位有没有修好。<br>
+                    Step 4（5 分钟）：把本卡「军规 1–8」抄到错题本首页，下次做剑 18 的 Part 2 之前先读一遍。
+                </div>
+            </div>
+        </div>
+
 
         <!-- ============ PART 4 SECTION DIVIDER ============ -->
         <div class="slice-card divider-card" data-category="part4" id="card-p4-divider">

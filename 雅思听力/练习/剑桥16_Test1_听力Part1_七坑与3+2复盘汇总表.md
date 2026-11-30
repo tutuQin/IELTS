@@ -1,4 +1,4 @@
-# 📊 剑桥雅思 16 Test 1 听力 Part 1 + Part 4 复盘表（基于七坑表 + 3+2/9大陷阱体系）
+# 📊 剑桥雅思 16 Test 1 听力 Part 1 + Part 2 + Part 4 复盘表（基于七坑表 + 3+2/9大陷阱体系）
 
 > 🎧 **音频切片点播台直达**：[C16T1_错题切片点播台.html](file:///Users/gtkj/jona/jona-brain/English/雅思/雅思听力/练习/C16T1_错题音频切片/C16T1_错题切片点播台.html) ｜ 📂 [切片总目录](file:///Users/gtkj/jona/jona-brain/English/雅思/雅思听力/练习/切片/index.html) ｜ 📊 [剑16 Test 2 复盘表](file:///Users/gtkj/jona/jona-brain/English/雅思/雅思听力/练习/剑桥16_Test2_听力Part1_七坑与3+2复盘汇总表.md) ｜ 📊 [剑15 Test 4 复盘表](file:///Users/gtkj/jona/jona-brain/English/雅思/雅思听力/练习/剑桥15_Test4_听力Part1_七坑与3+2复盘汇总表.md)
 >
@@ -139,7 +139,91 @@
 
 ---
 
-## 篇章二：Part 4（Q31 - Q40）Stoicism 斯多葛哲学讲座
+---
+
+## 篇章二：Part 2（Q11 - Q20）Stevenson's 金属制品公司 · 厂区参观独白
+
+*卷面要求：Q11–Q14 **Choose the correct letter, A, B or C**；Q15–Q20 **Label the map, write the correct letter A–J**。*  
+*本次战绩：**2 / 10**（答对：Q12, Q20；明确答错：Q11, Q13, Q14, Q16, Q17；Q15 / Q18 / Q19 定位失守、未报所选字母，暂按错计——若实际选对请告诉我，我改标签）*  
+*🎧 配套切片：[C16T1 点播台 · Part 2 区](file:///Users/gtkj/jona/jona-brain/English/雅思/雅思听力/练习/C16T1_错题音频切片/C16T1_错题切片点播台.html)*
+
+| 题号 | 我的答案 | 正确答案 | 结果 | 7坑分类 / 3+2定位 | 答案路径 / 关键录音原文 | 错因分析、认知心理与盲点深度诊断 | 音频切片直达 |
+| :--- | :--- | :--- | :---: | :--- | :--- | :--- | :---: |
+| **Q11** | —（三个年份混在一起，来不及分辨） | C（1926） | ✗ | **①时间坑** + **③句意坑**<br>【**T7 程度 / 三个时间节点**】<br>(`P1原词` / `A1原词`) | 原文: *“He set up this company when he finished his apprenticeship, in **1926**, although he actually started making plans two years earlier, in 1924.”*<br>(卷面: *Stevenson's was founded in A 1923. B 1924. C 1926.*) | **【三个年份挤在一句半里，没有落到动词上】**：<br>1. **三个数字各管一件事**：1923 = *went into the steel industry*（入行）；1924 = *started making plans*（做计划）；1926 = *set up this company*（成立）。题干问的是 founded → set up → 1926。<br>2. **although 制造的错觉**：*although he actually started making plans two years earlier* 把 1924 推到“更早”，大脑天然觉得“更早的那个才对”，于是被 1924 勾走。<br>3. **修复**：年份题**听动词，不听数字**。数字只是路标，动词才是答案的身份证；听到两个以上数字时先在选项旁标符号（入行／计划／成立），等 set up 落地再落笔。 | [▶ Q11 音频](file:///Users/gtkj/jona/jona-brain/English/雅思/雅思听力/练习/C16T1_错题音频切片/11_Q11_创立年份1926与1923和1924三时间干扰.mp3) |
+| **Q12** | A（healthcare） | A（healthcare） | ✓ | **⑤改写** + **④逻辑**<br>【**T3 同义替换 / 计划 vs 现实**】<br>(`P3改写` / `A1原词`) | 原文: *“...there was a delay of five years before that happened, because shortly before the company went into production, Stevenson was given the opportunity to make goods for hospitals and other players in the **healthcare** industry. So that's what we did for the first five years.”*<br>(卷面: *Originally, Stevenson's manufactured goods for the healthcare / automotive / machine tools industry.*) | **【“先说计划、后说现实”结构，答案在转折之后】**：<br>1. **改写对**：*Originally* ⇄ *for the first five years*（最初 ⇄ 头五年）；*manufactured goods for* ⇄ *make goods for*。<br>2. **两个前置干扰**：机床业被 *although in fact that never came about* 直接否掉（C 出局）；汽车业是 long-term plan，不是“最初”（B 出局）。<br>3. **信号链**：However（方向反转）→ because（原因从句里出答案）→ So（结论句钉死“头五年”）。你完整接住了这条链，所以这题稳。 | [▶ Q12 音频](file:///Users/gtkj/jona/jona-brain/English/雅思/雅思听力/练习/C16T1_错题音频切片/12_Q12_最初为医疗行业healthcare与汽车机床双重前置.mp3) |
+| **Q13** | —（“看不懂，随意，更听不懂”） | B（no plans to move） | ✗ | **③句意坑** + **⑥审题坑**<br>【**T3 refurbishment 偷换 move**】<br>(`P3改写` / `A2改写`) | 原文: *“We were lucky that the site is big enough, so moving to a new location has never been necessary. However, the layout is far from ideal ..., so we intend to carry out major **refurbishment** of this site over the next five years.”*<br>(卷面: *The company has recently moved. / has no plans to move. / is going to move shortly.*) | **【C 选项靠“未来大动作”的口吻骗人】**：<br>1. **改写对**：*no plans to move* ⇄ *moving to a new location has never been necessary*（没有搬迁计划 ⇄ 搬走从来没必要）。<br>2. **refurbishment 陷阱**：*major refurbishment of **this site** over the next five years*（未来五年对**这块地**大改造）——动作对象是 this site，人没动、厂没搬；refurbishment（翻新）≠ move（搬迁）。<br>3. **A 的反证**：*we've expanded the premises*（原地扩建）说明从没搬过。<br>4. **修复**：听到“未来要干大事”先问一句——**干的是这件事，还是搬家这件事？** 选项里出现 recently / shortly 这类时间副词时，一定要回到原文找时间证据。 | [▶ Q13 音频](file:///Users/gtkj/jona/jona-brain/English/雅思/雅思听力/练习/C16T1_错题音频切片/13_Q13_没有搬迁计划premises与翻新refurbishment偷换.mp3) |
+| **Q14** | —（改写没识别到） | C（talks by staff） | ✗ | **⑤改写** + **⑥审题坑**<br>【**T3 presentation = talk 抽象改写**】<br>(`P3改写` / `A2改写`) | 原文: *“Most mornings you'll have a **presentation from one of the managers**, to learn about their department ... And you'll all spend some time in each department, observing ... In the past, a teacher from your school has come in ... but your school isn't able to arrange that this year.”*<br>(卷面: *The programme includes A time to do research. B meetings with a teacher. C talks by staff.*) | **【三个选项在原文里都有“影子”】**：<br>1. **改写对**：*talks by staff* ⇄ *a presentation from one of the managers*（员工讲座 ⇄ 某位经理来做讲解）——presentation（讲解/演示）= talk（讲座），就差这一层抽象。<br>2. **A 的诱饵**：*spend some time in each department, observing*（在各部门观察）≠ *time to do research*（做研究的时间）；而且 *research and development* 是部门名，不是选项 A。<br>3. **B 被否**：*In the past … but … isn't able to arrange that this year*（过去有，今年办不到）。<br>4. **修复**：选择题不要问“有没有出现”，要问“**出现的东西和选项是不是同一件事**”。经理站前面讲 = 员工讲座，这个等式建立起来，C 就是唯一解。 | [▶ Q14 音频](file:///Users/gtkj/jona/jona-brain/English/雅思/雅思听力/练习/C16T1_错题音频切片/14_Q14_员工讲座staff talks与老师来访和调研三选项.mp3) |
+| **Q15** | —（未报字母 · 起点迷失） | H（coffee room） | ✗ | **④地图坑**<br>【**起点 + 路径 + 收尾限定**】<br>(`P1原词`) | 原文: *“As you can see, we're in the reception area. There's a corridor running left from here, and if you go along that, the door facing you at the end is the entrance to the coffee room. This looks out onto the main road on one side and some trees on the other.”*<br>(地图: *15 coffee room ____*) | **【走廊没标 + 入口没标，起点一丢全盘皆输】**：<br>1. **起点**：*we're in the reception area* = 图右下角 RECEPTION，全图唯一原点。<br>2. **路径**：*corridor running left*（最下面那条横走廊向左）→ *the door facing you at the end*（走到头、正对着你的门）= 左下角 H。J、I 只在路上，不是尽头。<br>3. **验证**：*main road on one side and trees on the other*（一侧主路、一侧树林）= **角落房**，全图只有 H 同时贴这两条边界。<br>4. **这套图的硬伤**：走廊只画成房间之间的窄缝、reception 没写“entrance”，所以必须**手指按在起点上往前走**，不能靠读字找路。 | [▶ Q15 音频](file:///Users/gtkj/jona/jona-brain/English/雅思/雅思听力/练习/C16T1_错题音频切片/15_Q15_咖啡室coffee_room走廊尽头H.mp3) |
+| **Q16** | C（先选对，后改成 B） | C（warehouse） | ✗ | **④地图坑** + **⑥审题坑**<br>【**双锚点：锚点①工厂 + 锚点②远侧右手**】<br>(`P1原词`) | 原文: *“The factory is the very big room on the far side of the site. Next to it is the warehouse, which can be accessed by lorries going up the road to the turning area at the end. You can get to the warehouse by crossing to the far side of the courtyard and then the door is on your right.”*<br>(地图: *16 warehouse ____*) | **【你自己把对的答案改错了——双锚点只用了第一个】**：<br>1. **锚点①**：factory（图最上方横贯整幅）+ *Next to it* → 右上区域；*lorries* + *turning area* 对应 ACCESS ROAD 顶端的调头环岛 → 锁定 C。<br>2. **锚点②**：*crossing to the far side of the courtyard*（穿过院子到**对面**）+ *the door is on your right*（门在右手）——这是决定性判据，排除近侧的 G。<br>3. **为什么改成 B 是错的**：B 在院子**左边**、四面无外墙，既不在“远侧”，也不是“穿过院子”能到的地方。<br>4. **铁律**：地图题里 **far side / opposite 一出现，近侧的房子全部作废**；而且**先落笔，不要回头改**——你已经选对了。 | [▶ Q16 音频](file:///Users/gtkj/jona/jona-brain/English/雅思/雅思听力/练习/C16T1_错题音频切片/16_Q16_仓库warehouse工厂旁院子远侧右手C.mp3) |
+| **Q17** | C（看到 access road 就选了） | G（staff canteen） | ✗ | **④地图坑**<br>【**access road 不是唯一判据**】<br>(`P1原词`) | 原文: *“Somewhere you'll be keen to find is the staff canteen. This is right next to reception. ... The windows on one side look onto a corridor and courtyard ... and on the other onto the access road.”*<br>(地图: *17 staff canteen ____*) | **【一个到处都有的词不能当判据】**：<br>1. **决定性条件**：*right next to reception*（紧挨接待处）→ 图右下 RECEPTION 正上方的 G。<br>2. **为什么 C 是错的**：C 和 G **都**贴 ACCESS ROAD；区别在“另一侧”——C 的另一侧朝工厂／院子北侧，G 的另一侧朝院子且**紧邻 reception**。<br>3. **验证句**：*on one side … courtyard / on the other … access road* = 夹在院子与通道之间，只有 G 符合。<br>4. **修复**：先钉 reception，再找“紧挨着它”的那间。**access road / corridor 这类词在这张图上出现 3 次以上，天然不能区分选项。** | [▶ Q17 音频](file:///Users/gtkj/jona/jona-brain/English/雅思/雅思听力/练习/C16T1_错题音频切片/17_Q17_员工餐厅staff_canteen紧邻reception的G.mp3) |
+| **Q18** | —（未报字母 · 起点迷失） | B（meeting room） | ✗ | **④地图坑**<br>【**两条走廊别混：竖向那条**】<br>(`P1原词`) | 原文: *“You'll find it by walking along the corridor to the left of the courtyard and continuing along it to the end. The meeting room is the last one on the right and I'm afraid there's no natural daylight in the room.”*<br>(地图: *18 meeting room ____*) | **【这张图只有两条走廊，题干已经帮你锁死了】**：<br>1. **锁定**：*corridor to the left of the courtyard* = 院子左边那条**纵向走廊**（F 与院子之间，往上通到 A/B）——不需要先找起点。<br>2. **路径 + 收尾**：*continuing along it to the end* → *the last one on the right* = 顶端右手最后一间 B。<br>3. **验证**：*no natural daylight*（没自然光）= **四面无外墙的中间房**，B 完全符合；E 在右手但更早，A 在左手且贴树林（有外墙、有自然光）。<br>4. **修复**：地图题永远**先找参照物（院子），再看参照物的左/右**，而不是一上来找起点。 | [▶ Q18 音频](file:///Users/gtkj/jona/jona-brain/English/雅思/雅思听力/练习/C16T1_错题音频切片/18_Q18_会议室meeting_room走廊尽头右手最后一间B.mp3) |
+| **Q19** | —（未报字母 · 你复述的“reception 左数第二间”其实完全正确） | I（human resources） | ✗ | **④地图坑** + **③句意坑**<br>【**front 是模糊词，序数才是判据**】<br>(`P1原词`) | 原文: *“The Human Resources Department is at the front of this building, so you head to the left along the corridor from reception and it's the second room you come to. It looks out onto the main road.”*<br>(地图: *19 human resources ____*) | **【你的判断是对的：用 front 说相对位置本来就不严谨】**：<br>1. **唯一判据**：*head to the left along the corridor from reception* + *the second room you come to* → 从 reception 往左：J 第一间、**I 第二间**、H 尽头。<br>2. **front 只能当背景**：*at the front of this building* 指靠 MAIN ROAD 那一侧（I、J、H 都算），无法区分任何一间。<br>3. **验证句**：*It looks out onto the main road* —— I 和 J 都朝主路，所以这条只能验证、不能区分。<br>4. **修复**：遇到“方位形容词 + 起点 + 序数”三件套，**只信最后一个**（second room）。你自己复述对了，说明方法你已经掌握，只是听的时候被 front 带跑、没等到 second。 | [▶ Q19 音频](file:///Users/gtkj/jona/jona-brain/English/雅思/雅思听力/练习/C16T1_错题音频切片/19_Q19_人力资源HR从reception左数第二间I.mp3) |
+| **Q20** | （自评 ✓） | A（boardroom） | ✓ | **④地图坑**<br>【**三个条件互相验证**】<br>(`P1原词`) | 原文: *“That has quite a pleasant view as it looks out onto the trees. Go along the corridor past the courtyard right to the end. The boardroom is on the left next to the factory.”*<br>(地图: *20 boardroom ____*) | **【三个条件同时成立，所以这题最容易拿分】**：<br>1. *looks out onto the trees*（朝树林）→ 只有左侧一列 A/D/F；<br>2. *Go along the corridor past the courtyard right to the end*（沿走廊经过院子到尽头）→ 竖走廊顶端；<br>3. *on the left next to the factory*（左手边、紧挨工厂）→ A。B 在右手、不贴工厂，D/F 不在尽头。<br>4. **你自己的判断很准**：“描述很精准”——因为这题**三个独立条件互相验证**，攒够两个以上条件再落笔，地图题就不难。 | [▶ Q20 音频](file:///Users/gtkj/jona/jona-brain/English/雅思/雅思听力/练习/C16T1_错题音频切片/20_Q20_董事会议室boardroom走廊尽头左手边A看树林.mp3) |
+
+---
+
+### 篇章二三条病根（单选 + 地图各一条半）
+
+#### 病根 1：时间/数字密集流冲击 —— 数字记了一堆，动词一个没抓住（Q11）
+
+- **现场**：*that was in 1923 … in 1926, although he actually started making plans two years earlier, in 1924.* 一句半里三个年份。
+- **机制**：工作记忆被数字占满，大脑忙不过来，于是抓了“最先听到/最像答案”的那个（1924，“更早”听起来更像起源）。
+- **铁律**：**年份题听动词，不听数字**。三个节点先打符号（入行 / 计划 / 成立），等 `set up / founded` 落地再落笔；`although` 后面的“更早”往往是陷阱而不是答案。
+
+#### 病根 2：否定与“取消”句漏听 —— 被否掉的选项你都没听到（Q13 / Q14）
+
+- **Q13**：*moving to a new location has **never been necessary***（从来没搬的必要）—— 你没听到 never 这一层，只听到后面 *major refurbishment … next five years* 的“大动作”口气，顺手选了“即将搬走”。
+- **Q14**：*In the past, a teacher … has come in, **but your school isn't able to arrange that this year***（今年办不到）—— 前半句的 teacher 一出现就落笔，but 之后全部作废。
+- **铁律**：选项里带 **recently / shortly / now / this year** 这类时间词时，答案几乎一定挂在“被否定或已失效”的那一句上。**听到 never / isn't able to / no longer / used to，立刻在选项上划叉。**
+
+#### 病根 3：地图题起点反复漂移 + 只用一个锚点（Q15 / Q16 / Q17 / Q18 / Q19）
+
+- **现场**：六道地图题，三次在“起点在哪”上丢锚点（Q15/Q18/Q19），两次在“两个锚点只抓一个”上翻车（Q16/Q17）。
+- **机制**：① 这张图的走廊只画成**窄缝**、reception 没标“入口”，全图没有 corridor 字样而原文说了 4 次；② access road 上挤了 C 和 G 两间房，“靠通道”永远不能单独当判据；③ 原文的决定性条件**永远放在最后半句**（the last one on the right / the second room / right next to reception / on your left）。
+- **铁律（地图题四步）**：**起点（reception）→ 锚点（factory / courtyard / trees / main road）→ 路径（along / past / crossing to the far side）→ 收尾限定（左右手 + 序数）**。**一道题只用一次起点**，起点之后的 left/right 全部相对于它；听到 `far side / opposite`，近侧房子立刻全部作废。
+
+---
+
+### 篇章二改写对沉淀（务必背下来）
+
+| 卷面 | 录音 | 中文对应 |
+| :--- | :--- | :--- |
+| was **founded** in | **set up** this company in | 创立 ⇄ 创办这家公司 |
+| **Originally** | **for the first five years** | 最初 ⇄ 头五年 |
+| has **no plans to move** | moving to a new location has **never been necessary** | 没有搬迁计划 ⇄ 搬走从来没必要 |
+| is **going to move shortly**（错项） | intend to carry out major **refurbishment** of **this site** | 即将搬走 ⇄ 对这块地大改造（翻新≠搬家） |
+| **talks by staff** | a **presentation** from one of the managers | 员工讲座 ⇄ 经理来做讲解 |
+| **time to do research**（错项） | spend some time in each department, **observing** | 做研究的时间 ⇄ 在各部门观察 |
+| **meetings with a teacher**（错项） | a teacher … come in, **but isn't able to arrange that this year** | 与老师会面 ⇄ 老师来访（今年取消） |
+| **time** （年限类） | **over the next five years** | 未来五年（时间后置） |
+| **near reception** | **right next to reception** | 紧挨接待处 |
+| **at the far side** | **crossing to the far side of the courtyard** | 在远侧 ⇄ 穿过院子到对面 |
+| **no natural daylight** | （图上=四面无外墙的中间房） | 无自然光 ⇄ 无外墙 |
+| **at the front of this building** | 图上 = 靠 MAIN ROAD 那一侧 | 楼的前部 ⇄ 贴主路一排 |
+
+---
+
+### 🎯 针对剑16 Test 1 Part 2 靶向精练四步法
+
+#### Step 1：精读（拆双锚点句与“最后半句”）· 5 分钟
+
+把 Q15–Q20 六段原文各划成三段：**锚点句 / 路径句 / 收尾限定句**，用不同颜色标出来。你会发现六段里有五段，决定性条件都在最后半句——这就是你以后必须“留力气到最后”的原因。
+
+#### Step 2：朗读（把方位词读成肌肉记忆）· 5 分钟
+
+只读方位短语，每个读 3 遍，读的时候手指在空气里画线：
+`running left from here` / `the door facing you at the end` / `next to it` / `crossing to the far side` / `the door is on your right` / `right next to reception` / `to the left of the courtyard` / `the last one on the right` / `the second room you come to` / `on the left next to the factory`。
+
+#### Step 3：盲听（配合 C16T1 点播台 Part 2 区）· 10 分钟
+
+按 Q15 → Q20 顺序，**第一遍只画骨架线、标路径，不写字母**；第二遍再填 A–J；第三遍只回放“最后半句”两遍。这套图练三遍，地图题的条件反射就有了。
+
+#### Step 4：沉淀错词与改写对 · 2 分钟
+
+把上表 12 组改写对抄一遍；另外单独记三个“不能当判据的词”：**corridor / access road / front**——它们在这张图上都出现了两次以上，只能用来验证，不能用来选择。
+
+---
+## 篇章三：Part 4（Q31 - Q40）Stoicism 斯多葛哲学讲座
 
 *卷面要求：Write **ONE WORD ONLY** for each answer.*  
 *本次战绩：**3 / 10**（答对：Q31, Q34, Q35；错题：Q32, Q33, Q36, Q37, Q38, Q39, Q40）*  

@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>剑桥雅思 16 Test 1 Part 1 听力错题切片与考点点播台</title>
+    <title>剑桥雅思 16 Test 1 Part 1 + Part 2 + Part 4 听力错题切片与考点点播台</title>
     <style>
         :root {
             --bg-color: #0f172a;
@@ -627,6 +627,29 @@
             padding-bottom: 20px;
         }
     </style>
+
+<style>
+/* ===== Part 2 五色标注体系（与 C16T3 点播台一致） ===== */
+.hl-loc { color: var(--accent-blue); border-bottom: 2px solid var(--accent-blue); font-weight: 700; padding: 0 2px; }
+.hl-ans { color: #34d399; font-weight: 700; background: rgba(52, 211, 153, 0.15); padding: 1px 5px; border-radius: 4px; }
+.hl-trap { color: #f87171; font-weight: 700; text-decoration: line-through; background: rgba(248, 113, 113, 0.15); padding: 1px 5px; border-radius: 4px; }
+.prompt-box { background: rgba(15, 23, 42, 0.6); border: 1px solid rgba(255,255,255,0.08); border-left: 4px solid var(--accent-blue); border-radius: 10px; padding: 12px 16px; font-size: 0.95rem; margin-bottom: 12px; }
+.prompt-label { font-size: 0.78rem; color: var(--accent-blue); font-weight: 700; letter-spacing: .05em; margin-bottom: 4px; }
+.prompt-text { color: #cbd5e1; line-height: 1.85; }
+.blank-answer { display: inline-block; min-width: 62px; text-align: center; border-bottom: 1.5px solid var(--accent-green); color: var(--accent-green); font-weight: 700; padding: 0 6px; }
+.divider-card { border-left: 5px solid var(--accent-purple); background: rgba(192, 132, 252, 0.08); }
+.divider-card h2 { margin: 0 0 8px 0; font-size: 1.12rem; color: var(--accent-purple); }
+.divider-card p { margin: 0 0 8px 0; color: var(--text-muted); font-size: .92rem; line-height: 1.75; }
+.legend-card { border-left: 5px solid var(--accent-blue); background: rgba(56, 189, 248, 0.07); }
+.legend-row { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 10px; }
+.legend-row > span { font-size: .84rem; }
+.legend-row .hl-trap { text-decoration: none; }
+.map-table { width: 100%; border-collapse: collapse; margin-top: 10px; font-size: .86rem; }
+.map-table th, .map-table td { border: 1px solid rgba(255,255,255,0.12); padding: 6px 10px; text-align: left; vertical-align: top; }
+.map-table th { background: rgba(56,189,248,0.12); color: var(--accent-blue); font-weight: 700; white-space: nowrap; }
+.map-table td:first-child { color: var(--accent-amber); font-weight: 700; text-align: center; width: 56px; }
+.map-table tr:nth-child(even) td { background: rgba(255,255,255,0.02); }
+</style>
 </head>
 <body>
 
@@ -638,8 +661,8 @@
     </div>
 
     <header>
-        <h1>🎧 剑桥雅思 16 Test 1 Part 1 + Part 4 听力错题切片与考点点播台</h1>
-        <p>Part 1 Children's Engineering Workshops（儿童工程工坊）+ Part 4 Stoicism（斯多葛哲学讲座）· 靶向攻克手脑脱节、定位后宕机、否定后置误判与铺垫词抢答</p>
+        <h1>🎧 剑桥雅思 16 Test 1 Part 1 + Part 2 + Part 4 听力错题切片与考点点播台</h1>
+        <p>Part 1 Children's Engineering Workshops（儿童工程工坊）· Part 2 Stevenson's 厂区参观（Q11–Q20 单选 + 地图标注）· Part 4 Stoicism（斯多葛哲学讲座）· 定位词 / 逻辑信号词 / 替换改写五色标注</p>
     </header>
 
     <!-- Sticky Audio Player -->
@@ -693,11 +716,12 @@
 
     <!-- Filter Tabs -->
     <div class="filter-tabs">
-        <button class="tab-btn active" onclick="filterCategory('all', this)">全部切片 (23)</button>
-        <button class="tab-btn" onclick="filterCategory('wrong', this)">错题与陷阱剖析 (12)</button>
-        <button class="tab-btn" onclick="filterCategory('correct', this)">答对稳固题 (8)</button>
+        <button class="tab-btn active" onclick="filterCategory('all', this)">全部切片 (38)</button>
+        <button class="tab-btn" onclick="filterCategory('wrong', this)">错题与陷阱剖析 (20)</button>
+        <button class="tab-btn" onclick="filterCategory('correct', this)">答对稳固题 (10)</button>
+        <button class="tab-btn" onclick="filterCategory('part2', this)" style="color:#38bdf8;">篇章二 · Part 2 切片 (15)</button>
         <button class="tab-btn" onclick="filterCategory('part4', this)" style="color:#c084fc;">Part 4 讲座切片 (12)</button>
-        <button class="tab-btn" onclick="filterCategory('full', this)">完整录音 (2)</button>
+        <button class="tab-btn" onclick="filterCategory('full', this)">完整录音 (3)</button>
     </div>
 
     <!-- Slice List -->
@@ -1478,6 +1502,479 @@
                     </div>
                 </details>
             </div>
+        </div>
+
+        <!-- ===================== PART 2 SECTION DIVIDER ===================== -->
+        <div class="slice-card divider-card" data-category="part2" id="card-p2-divider">
+            <h2>🔻 PART 2 · 篇章二：Stevenson's 金属制品公司 · 厂区参观独白（Q11–Q20）</h2>
+            <p><strong>战报：10 题明确答对 2 题（Q12 / Q20）</strong>；明确答错 5 题（Q11 / Q13 / Q14 / Q16 / Q17）；Q15 / Q18 / Q19 定位失守（你未报所选字母，暂按错计——若实际选对请告诉我，我改标签）。<strong>题型构成：</strong>Q11–Q14 单选（公司历史 + 参观安排）+ Q15–Q20 地图标注（厂区平面图 A–J）。</p>
+            <p><strong>四大病灶：</strong>① <strong>时间轴三连冲击</strong>（Q11 的 1923 入行 / 1924 计划 / 1926 成立，三个数字挤在一句半里）；② <strong>否定与取消句漏听</strong>（Q13 never necessary、Q14 isn't able to arrange that this year，两处"被否掉的选项"你都没听到）；③ <strong>改写层级错位</strong>（Q14 presentation = talks by staff 跨不过去、Q13 refurbishment 被当成"搬家"）；④ <strong>地图题起点反复迷失</strong>（Q15/Q18/Q19 三次在 corridor 与 reception 上丢锚点，Q16/Q17 双锚点二选一失败）。</p>
+            <p><strong>关于"这套题描述很混乱"的评判：</strong>原文其实<strong>不混乱，是信息密度高</strong>。它的结构极其规律——每题都是「<strong>一个已知锚点 → 一条路径 → 最后一个左右手/序数限定</strong>」，而且决定性的那个条件永远放在句末。你感到混乱，一半来自这套图的硬伤（<strong>走廊只画成窄缝、reception 没标"入口"、access road 上出现了五间房</strong>），一半来自"先给结论、后给验证"的语序。这套题的正确打开方式是：<strong>手指按在起点上，只认锚点 + 方向，不认形容词</strong>。</p>
+        </div>
+
+        <!-- ===================== PART 2 LEGEND ===================== -->
+        <div class="slice-card legend-card" data-category="part2" id="card-p2-legend">
+            <strong>🎨 Part 2 五色标注图例（Q11–Q20 每题统一）</strong>
+            <div class="legend-row">
+                <span class="hl-loc">■ 定位词（题干 ⇄ 原文同词锁定 / 地图起点与路径）</span>
+                <span class="hl-swap">■ 题干 ⇄ 原文替换改写</span>
+                <span class="hl-conn">■ 转折 · 连词 · 强调信号（but / although / However / so / In the past / Next to it）</span>
+                <span class="hl-ans">■ 官方答案词 / 答案区</span>
+                <span class="hl-trap">■ 干扰陷阱词（听到了也要划掉）</span>
+            </div>
+            <div style="margin-top:10px; font-size:.86rem; color:var(--text-muted);">
+                每张卡片下方「📜 查看本切片完整听力原文与逐句翻译」里的 <strong>英文行同样逐句上色</strong>，中文行在【】内标注该句的作用（定位词 / 改写对照 / 信号词 / 干扰原因）。
+            </div>
+        </div>
+
+        <!-- ===================== PART 2 MAP CHEATSHEET ===================== -->
+        <div class="slice-card" data-category="part2" id="card-p2-map">
+            <div class="card-header"><div>
+                <span class="card-tag" style="background:rgba(56,189,248,0.2); color:#38bdf8; border:1px solid rgba(56,189,248,0.4);">地图速查 · Plan of Stevenson's site</span>
+                <h3 class="card-title">🗺️ 厂区平面图 A–J 坐标速查（做题前 20 秒先在心里建这张表）</h3>
+            </div></div>
+            <div class="card-body">
+                <div class="transcript-box" style="border-left-color:#c084fc;">
+                    图上结构：<strong>最上方</strong>是横贯整幅的大房间 <strong>FACTORY</strong>；<strong>左侧一列</strong>从上到下是 <strong>A / D / F</strong>，外墙正对一条<strong>树林带</strong>；<strong>中间</strong>是一条<strong>纵向走廊</strong>（F 与院子之间），走廊右边从上到下是 <strong>B / E / OPEN COURTYARD</strong>；<strong>右侧一列</strong>是 <strong>C / G</strong>，右边紧贴 <strong>ACCESS ROAD</strong>，通道顶端有一个<strong>调头环岛（带树）</strong>；<strong>最下面一行</strong>从左到右是 <strong>H / I / J / RECEPTION</strong>，整排下方是 <strong>MAIN ROAD</strong>。
+                </div>
+                <table class="map-table">
+                    <tr><th>字母</th><th>位置（做题时按这个记）</th><th>它负责哪题</th></tr>
+                    <tr><td>A</td><td>左上角；左墙朝树林、上墙贴工厂</td><td><strong>Q20 boardroom</strong></td></tr>
+                    <tr><td>B</td><td>竖走廊顶端右手最后一间；四面无外墙（无自然光）</td><td><strong>Q18 meeting room</strong></td></tr>
+                    <tr><td>C</td><td>右上；贴工厂、靠 ACCESS ROAD 与调头环岛</td><td><strong>Q16 warehouse</strong></td></tr>
+                    <tr><td>D</td><td>左侧中间（A 下方、F 上方）；左墙朝树林</td><td>干扰项</td></tr>
+                    <tr><td>E</td><td>竖走廊右手第二间（B 之前）；左墙朝走廊</td><td>Q18 干扰项</td></tr>
+                    <tr><td>F</td><td>左侧下方；左墙朝树林，右墙贴竖走廊</td><td>干扰项</td></tr>
+                    <tr><td>G</td><td>右列下方；左墙朝院子、右墙朝 ACCESS ROAD，紧贴 RECEPTION 上方</td><td><strong>Q17 staff canteen</strong></td></tr>
+                    <tr><td>H</td><td>底部最左（尽头房）；下墙朝主路、左墙朝树林</td><td><strong>Q15 coffee room</strong></td></tr>
+                    <tr><td>I</td><td>底部左数第二间（J 之后）；下墙朝主路</td><td><strong>Q19 human resources</strong></td></tr>
+                    <tr><td>J</td><td>底部紧邻 RECEPTION 左侧第一间；下墙朝主路</td><td>Q19 干扰项</td></tr>
+                </table>
+                <div class="diagnosis-box analysis-box" style="margin-top:12px;"><strong>🎯 这张图的三个陷阱来自"图"本身，不是你的耳朵：</strong><br>
+1. <strong>走廊没标</strong>：走廊只画成房间之间的窄缝，全图<strong>一个字都没写 corridor</strong>，而原文用了 4 次 corridor。解决：只认"<strong>院子左边 / reception 左边</strong>"这种带锚点的说法，别去找线；<br>
+2. <strong>入口没标</strong>：reception 就是入口，但图上没写 entrance。解决：<strong>地图题的起点永远是 reception，除非原文另给</strong>；<br>
+3. <strong>access road 上挤了 C 和 G 两间房</strong>，所以"靠通道"永远不能单独当判据。解决：<strong>一句原文只认一个决定性条件</strong>（right next to reception / far side of the courtyard / last one on the right）。</div>
+            </div>
+        </div>
+
+        <!-- CARD_q11 (Part 2) -->
+        <div class="slice-card" data-category="wrong part2" id="card-q11">
+            <div class="card-header"><div>
+                <span class="card-tag tag-wrong">Q11 · 答错 ✗</span><span class="card-tag tag-p1">①时间坑 + ③句意坑</span>
+                <span class="card-tag" style="background:rgba(251,191,36,0.18); color:#fbbf24; border:1px solid rgba(251,191,36,0.4);">1923 / 1924 / 1926 三时间冲击</span>
+                <h3 class="card-title">Stevenson's 创立年份 1926 与 1923 / 1924 三重时间冲击</h3></div>
+                <div class="card-actions"><button class="play-card-btn" onclick="playAudio('11_Q11_创立年份1926与1923和1924三时间干扰.mp3', 'Q11: Stevenson’s 创立年份 1926 与 1923 / 1924 三重时间冲击')">▶ 播放切片 (25s)</button><button class="record-card-btn" id="rec-btn-q11" onclick="handleRecBtnClick('q11')">🎙️ 录音跟读</button></div></div>
+            <div class="user-rec-panel" id="user-rec-panel-q11" style="display:none;">
+                <div class="rec-panel-info"><span class="rec-status-dot" id="rec-dot-q11"></span><span class="rec-status-text" id="rec-status-q11">🎧 我的跟读录音</span><span class="rec-timer-badge" id="rec-time-q11">00:00</span></div>
+                <div class="rec-panel-btns" hidden><button class="rec-btn-pill btn-play-user" id="play-user-btn-q11" onclick="playUserRecording('q11')">▶ 试听跟读</button><button class="rec-btn-pill btn-compare" onclick="compareOfficial('q11')">👂 对比原声</button><button class="rec-btn-pill btn-rerecord" onclick="handleRecBtnClick('q11')">🔄 重新跟读</button><button class="rec-btn-pill btn-del" onclick="deleteRecording('q11')">🗑️ 清除</button></div>
+            </div>
+            <div class="card-body">
+                <div class="prompt-box"><div class="prompt-label">卷面题干</div><div class="prompt-text">Stevenson's was <span class="hl-swap">founded</span> in <span class="blank-answer">11</span>　　A 1923　　B 1924　　C 1926</div></div>
+                <div class="transcript-box"><strong>关键录音原文（答案句切片）：</strong><br><span class="hl-loc">Stevenson's</span> is quite an old company. Like me, <span class="hl-loc">the founder Ronald Stevenson</span> went into the steel industry when he left school – that was in <span class="hl-trap">1923</span>. He <span class="hl-swap">set up this company</span> when he finished his apprenticeship, in <span class="hl-ans">1926 [Q11]</span>, <span class="hl-conn">although</span> he actually started making plans two years earlier, in <span class="hl-trap">1924</span>.</div>
+                <div class="diagnosis-box analysis-box"><strong>🎯 考点拆解与定位路径：</strong><br>1. <strong>定位路径</strong>：题干 <em>founded</em>（成立）→ 原文 <span class="hl-swap">set up this company</span>（创办这家公司）。这是全题唯一的"成立"动作，三个年份围着它转；<br>
+2. <strong>改写对照（附中文）</strong>：founded ⇄ set up this company（被创立 ⇄ 创办了这家公司）——同义动词替换；went into the steel industry（进入钢铁行业）≠ 成立；started making plans（开始做计划）≠ 成立；<br>
+3. <strong>信号词</strong>：<span class="hl-conn">although</span>（虽然）——它把 1924 拉成"更早的两年"，制造"更早=更对"的错觉，实际上 1924 只是做计划；<br>
+4. <strong>避坑（你说"听不懂太快，时间多个时间冲击"）</strong>：三个年份 ≠ 三个候选，而是<strong>一条时间轴的三个节点</strong>：1923 入行 → 1924 做计划 → 1926 成立。正确的动作是在选项旁打符号（入行／计划／成立），等 <em>set up</em> 这个词落地再落笔。<strong>年份题永远听"动词"，不听"数字"</strong>；数字只是路标，动词才是答案的身份证。</div>
+                <details class="bilingual-details">
+                    <summary class="bilingual-summary"><span class="summary-tag">📜 查看本切片完整听力原文与逐句翻译 <span class="toggle-badge">默认隐藏 · 盲听时收起</span></span><span class="toggle-icon">▼</span></summary>
+                    <div class="bilingual-body">
+                        <div class="dialog-turn">
+                            <div class="en-line"><span class="speaker-tag spk-woman">JULIA</span> Stevenson's is quite an old company.</div>
+                            <div class="cn-line">史蒂文森公司是家相当老的企业。【篇章起点，纯铺垫，不落笔】</div>
+                        </div>
+                        <div class="dialog-turn">
+                            <div class="en-line"><span class="speaker-tag spk-woman">JULIA</span> Like me, <span class="hl-loc">the founder Ronald Stevenson</span> went into the steel industry when he left school – that was in <span class="hl-trap">1923</span>.</div>
+                            <div class="cn-line">和我一样，创始人罗纳德·史蒂文森离开学校后就进了钢铁行业——那是 1923 年。【1923 = 入行年份，干扰①；题干问的是 founded，不是"入行"】</div>
+                        </div>
+                        <div class="dialog-turn">
+                            <div class="en-line"><span class="speaker-tag spk-woman">JULIA</span> He <span class="hl-swap">set up this company</span> when he finished his apprenticeship, in <span class="hl-ans">1926 [Q11]</span>, <span class="hl-conn">although</span> he actually started making plans two years earlier, in <span class="hl-trap">1924</span>.</div>
+                            <div class="cn-line">他结束学徒期后创办了这家公司，那是<strong>1926 年</strong>；虽然他其实早在两年前（1924 年）就开始做计划了。【Q11 → 1926（C）；founded ⇄ set up this company（创立 ⇄ 创办）；although 把 1924 拉成"更早"来骗你，1924 只是做计划】</div>
+                        </div>
+                        <div class="dialog-turn">
+                            <div class="en-line"><span class="speaker-tag spk-woman">JULIA</span> He was a very determined young man!</div>
+                            <div class="cn-line">他是个非常有决心的年轻人！【评价句，零信息，正好当换气口】</div>
+                        </div>
+                    </div>
+                </details>
+            </div>
+        </div>
+
+        <!-- CARD_q12 (Part 2) -->
+        <div class="slice-card" data-category="correct part2" id="card-q12">
+            <div class="card-header"><div>
+                <span class="card-tag tag-correct">Q12 · 答对 ✓</span><span class="card-tag tag-p1">⑤改写坑 + ③句意坑</span>
+                <span class="card-tag" style="background:rgba(251,191,36,0.18); color:#fbbf24; border:1px solid rgba(251,191,36,0.4);">机床=计划 / 汽车=目标 / 医疗=头五年</span>
+                <h3 class="card-title">Originally 最初供货对象 healthcare 与机床、汽车双重前置干扰</h3></div>
+                <div class="card-actions"><button class="play-card-btn" onclick="playAudio('12_Q12_最初为医疗行业healthcare与汽车机床双重前置.mp3', 'Q12: Originally 最初供货对象 healthcare 与机床、汽车双重前置干扰')">▶ 播放切片 (32s)</button><button class="record-card-btn" id="rec-btn-q12" onclick="handleRecBtnClick('q12')">🎙️ 录音跟读</button></div></div>
+            <div class="user-rec-panel" id="user-rec-panel-q12" style="display:none;">
+                <div class="rec-panel-info"><span class="rec-status-dot" id="rec-dot-q12"></span><span class="rec-status-text" id="rec-status-q12">🎧 我的跟读录音</span><span class="rec-timer-badge" id="rec-time-q12">00:00</span></div>
+                <div class="rec-panel-btns" hidden><button class="rec-btn-pill btn-play-user" id="play-user-btn-q12" onclick="playUserRecording('q12')">▶ 试听跟读</button><button class="rec-btn-pill btn-compare" onclick="compareOfficial('q12')">👂 对比原声</button><button class="rec-btn-pill btn-rerecord" onclick="handleRecBtnClick('q12')">🔄 重新跟读</button><button class="rec-btn-pill btn-del" onclick="deleteRecording('q12')">🗑️ 清除</button></div>
+            </div>
+            <div class="card-body">
+                <div class="prompt-box"><div class="prompt-label">卷面题干</div><div class="prompt-text"><span class="hl-loc">Originally</span>, Stevenson's manufactured goods for　　A the <span class="hl-swap">healthcare</span> industry　　B the automotive industry　　C the machine tools industry</div></div>
+                <div class="transcript-box"><strong>关键录音原文（答案句切片）：</strong><br><span class="hl-loc">Stevenson's long-term plan</span> was to manufacture components for the <span class="hl-trap">machine tools industry</span> – <span class="hl-conn">although in fact that never came about</span> – and for the <span class="hl-trap">automotive industry</span>, that is, cars and lorries. <span class="hl-conn">However</span>, there was a delay of five years before that happened, <span class="hl-conn">because</span> shortly before the company went into production, Stevenson was given the opportunity to make goods for hospitals and other players in the <span class="hl-ans">healthcare [Q12]</span> industry. <span class="hl-conn">So</span> that's what we did <span class="hl-swap">for the first five years</span>.</div>
+                <div class="diagnosis-box analysis-box"><strong>🎯 考点拆解与定位路径：</strong><br>1. <strong>定位路径</strong>：题干 <span class="hl-loc">Originally</span>（最初）→ 原文 <span class="hl-swap">for the first five years</span>（头五年）。题干问"最初给谁供货"，原文用"头五年做了什么"来回答，这是典型的<strong>时间概念改写</strong>；<br>
+2. <strong>改写对照（附中文）</strong>：Originally ⇄ for the first five years（最初 ⇄ 头五年）；manufactured goods for ⇄ make goods for（为……生产产品 ⇄ 为……制造产品）；<br>
+3. <strong>信号词</strong>：<span class="hl-conn">although in fact that never came about</span>（机床业根本没实现 → 直接划掉 C）；<span class="hl-conn">However</span>（转折，整段方向从"计划"翻到"现实"）+ <span class="hl-conn">because</span>（原因，医院订单就在 because 从句里）+ <span class="hl-conn">So</span>（结论句 = 答案句）；<br>
+4. <strong>作答实录</strong>：你听出了 <em>never came about</em> 是否定，也没被 automotive 骗走，守住了 healthcare。<strong>这类"先说计划、后说现实"的段落，答案永远在转折词之后的那一句</strong>，前面越详细越是铺垫。</div>
+                <details class="bilingual-details">
+                    <summary class="bilingual-summary"><span class="summary-tag">📜 查看本切片完整听力原文与逐句翻译 <span class="toggle-badge">默认隐藏 · 盲听时收起</span></span><span class="toggle-icon">▼</span></summary>
+                    <div class="bilingual-body">
+                        <div class="dialog-turn">
+                            <div class="en-line"><span class="speaker-tag spk-woman">JULIA</span> <span class="hl-loc">Stevenson's long-term plan</span> was to manufacture components for the <span class="hl-trap">machine tools industry</span> – <span class="hl-conn">although in fact that never came about</span> – and for the <span class="hl-trap">automotive industry</span>, that is, cars and lorries.</div>
+                            <div class="cn-line">史蒂文森的长期计划是为机床行业生产零部件——虽然事实上这从未实现——以及为汽车行业，也就是汽车和卡车。【干扰②机床：never came about 直接否掉；干扰③汽车：这是长期目标，不是"最初"；although 是排除信号】</div>
+                        </div>
+                        <div class="dialog-turn">
+                            <div class="en-line"><span class="speaker-tag spk-woman">JULIA</span> <span class="hl-conn">However</span>, there was a delay of five years before that happened, <span class="hl-conn">because</span> shortly before the company went into production, Stevenson was given the opportunity to make goods for hospitals and other players in the <span class="hl-ans">healthcare [Q12]</span> industry.</div>
+                            <div class="cn-line">然而，那件事实现之前耽搁了五年，因为在公司即将投产的时候，史蒂文森得到了为医院及其他医疗行业参与者生产产品的机会。【Q12 → healthcare（A）；Originally ⇄ for the first five years（最初 ⇄ 头五年）；However 转折翻向现实，because 从句里就是答案】</div>
+                        </div>
+                        <div class="dialog-turn">
+                            <div class="en-line"><span class="speaker-tag spk-woman">JULIA</span> <span class="hl-conn">So</span> that's what we did <span class="hl-swap">for the first five years</span>.</div>
+                            <div class="cn-line">所以头五年我们做的就是这件事。【So = 结论句，把"最初"钉死在医疗行业；for the first five years ⇄ Originally】</div>
+                        </div>
+                    </div>
+                </details>
+            </div>
+        </div>
+
+        <!-- CARD_q13 (Part 2) -->
+        <div class="slice-card" data-category="wrong part2" id="card-q13">
+            <div class="card-header"><div>
+                <span class="card-tag tag-wrong">Q13 · 答错 ✗</span><span class="card-tag tag-p1">③句意坑 + ⑥审题坑</span>
+                <span class="card-tag" style="background:rgba(251,191,36,0.18); color:#fbbf24; border:1px solid rgba(251,191,36,0.4);">refurbishment 翻新 ≠ 搬家</span>
+                <h3 class="card-title">厂区 premises：没有搬迁计划与 refurbishment 偷换成「即将搬走」</h3></div>
+                <div class="card-actions"><button class="play-card-btn" onclick="playAudio('13_Q13_没有搬迁计划premises与翻新refurbishment偷换.mp3', 'Q13: 厂区 premises：没有搬迁计划与 refurbishment 偷换成「即将搬走」')">▶ 播放切片 (24s)</button><button class="record-card-btn" id="rec-btn-q13" onclick="handleRecBtnClick('q13')">🎙️ 录音跟读</button></div></div>
+            <div class="user-rec-panel" id="user-rec-panel-q13" style="display:none;">
+                <div class="rec-panel-info"><span class="rec-status-dot" id="rec-dot-q13"></span><span class="rec-status-text" id="rec-status-q13">🎧 我的跟读录音</span><span class="rec-timer-badge" id="rec-time-q13">00:00</span></div>
+                <div class="rec-panel-btns" hidden><button class="rec-btn-pill btn-play-user" id="play-user-btn-q13" onclick="playUserRecording('q13')">▶ 试听跟读</button><button class="rec-btn-pill btn-compare" onclick="compareOfficial('q13')">👂 对比原声</button><button class="rec-btn-pill btn-rerecord" onclick="handleRecBtnClick('q13')">🔄 重新跟读</button><button class="rec-btn-pill btn-del" onclick="deleteRecording('q13')">🗑️ 清除</button></div>
+            </div>
+            <div class="card-body">
+                <div class="prompt-box"><div class="prompt-label">卷面题干</div><div class="prompt-text">What does the speaker say about the company <span class="hl-loc">premises</span>?<br>A The company has <span class="hl-swap">recently moved</span>.　　B The company has <span class="hl-swap">no plans to move</span>.　　C The company is <span class="hl-swap">going to move shortly</span>.</div></div>
+                <div class="transcript-box"><strong>关键录音原文（答案句切片）：</strong><br><span class="hl-loc">Over the years</span>, we've <span class="hl-swap">expanded the premises</span> considerably. We were lucky that the site is big enough, <span class="hl-conn">so</span> <span class="hl-swap">moving to a new location has never been necessary</span>. <span class="hl-conn">However</span>, <span class="hl-loc">the layout</span> is far from ideal for modern machinery and production methods, <span class="hl-conn">so</span> we intend to carry out major <span class="hl-trap">refurbishment</span> of <span class="hl-loc">this site</span> over the <span class="hl-loc">next five years</span>.</div>
+                <div class="diagnosis-box analysis-box"><strong>🎯 考点拆解与定位路径：</strong><br>1. <strong>定位路径</strong>：题干 <em>premises</em>（厂区、场地）原词复现，紧跟 <em>expanded</em>；三个选项全部围绕"搬不搬"；<br>
+2. <strong>改写对照（附中文）</strong>：has no plans to move ⇄ moving to a new location has never been necessary（没有搬迁计划 ⇄ 搬到新地点从来都没必要）；has recently moved ⇄ we've expanded the premises（最近搬过 ⇄ 我们原地扩建了）——<strong>扩建 ≠ 搬家</strong>；is going to move shortly ⇄ intend to carry out major refurbishment of this site（即将搬走 ⇄ 打算对这块场地大改造）——<strong>refurbishment（翻新）≠ move（搬迁）</strong>；<br>
+3. <strong>信号词</strong>：<span class="hl-conn">so</span>（因果，前半句"地够大"推出"不用搬"）+ <span class="hl-conn">so</span>（第二个 so 把话题从"不搬"转到"改造"）+ <span class="hl-conn">However</span>（转折，是 C 选项的诱饵入口）；<br>
+4. <strong>避坑（你说"看不懂，随意，更听不懂"）</strong>：C 就是靠 <em>major … over the next five years</em> 这种"未来大动作"的口吻骗人的。判断标准只有一个：<strong>动作的宾语是哪儿</strong>。原文说的是 <em>this site</em>（这块地）要被翻新，人没动、厂没搬。听到"未来要干大事"时先问一句：<strong>干的是这件事，还是搬家这件事？</strong></div>
+                <details class="bilingual-details">
+                    <summary class="bilingual-summary"><span class="summary-tag">📜 查看本切片完整听力原文与逐句翻译 <span class="toggle-badge">默认隐藏 · 盲听时收起</span></span><span class="toggle-icon">▼</span></summary>
+                    <div class="bilingual-body">
+                        <div class="dialog-turn">
+                            <div class="en-line"><span class="speaker-tag spk-woman">JULIA</span> <span class="hl-loc">Over the years</span>, we've <span class="hl-swap">expanded the premises</span> considerably.</div>
+                            <div class="cn-line">这些年来，我们把厂区大幅扩建了。【premises 定位词；这是"原地扩建"，A 选项 recently moved 的反证】</div>
+                        </div>
+                        <div class="dialog-turn">
+                            <div class="en-line"><span class="speaker-tag spk-woman">JULIA</span> We were lucky that the site is big enough, <span class="hl-conn">so</span> <span class="hl-swap">moving to a new location has never been necessary</span>.</div>
+                            <div class="cn-line">幸运的是这块地足够大，所以搬到新地点从来都不是必要的。【Q13 → B；no plans to move ⇄ has never been necessary（没有搬迁计划 ⇄ 从来没必要）；so 因果】</div>
+                        </div>
+                        <div class="dialog-turn">
+                            <div class="en-line"><span class="speaker-tag spk-woman">JULIA</span> <span class="hl-conn">However</span>, <span class="hl-loc">the layout</span> is far from ideal for modern machinery and production methods, <span class="hl-conn">so</span> we intend to carry out major <span class="hl-trap">refurbishment</span> of <span class="hl-loc">this site</span> over the <span class="hl-loc">next five years</span>.</div>
+                            <div class="cn-line">然而，这个布局对现代机械和生产方式来说远非理想，所以我们打算在未来五年对<strong>这块场地</strong>进行大规模翻新改造。【C 选项诱饵：refurbishment（翻新）≠ move（搬迁），动作对象是 this site，人没搬】</div>
+                        </div>
+                    </div>
+                </details>
+            </div>
+        </div>
+
+        <!-- CARD_q14 (Part 2) -->
+        <div class="slice-card" data-category="wrong part2" id="card-q14">
+            <div class="card-header"><div>
+                <span class="card-tag tag-wrong">Q14 · 答错 ✗</span><span class="card-tag tag-p1">⑤改写坑 + ⑥审题坑</span>
+                <span class="card-tag" style="background:rgba(251,191,36,0.18); color:#fbbf24; border:1px solid rgba(251,191,36,0.4);">三个选项原文都有影子</span>
+                <h3 class="card-title">programme 包含 talks by staff 与 research / teacher 双诱饵</h3></div>
+                <div class="card-actions"><button class="play-card-btn" onclick="playAudio('14_Q14_员工讲座staff talks与老师来访和调研三选项.mp3', 'Q14: programme 包含 talks by staff 与 research / teacher 双诱饵')">▶ 播放切片 (33s)</button><button class="record-card-btn" id="rec-btn-q14" onclick="handleRecBtnClick('q14')">🎙️ 录音跟读</button></div></div>
+            <div class="user-rec-panel" id="user-rec-panel-q14" style="display:none;">
+                <div class="rec-panel-info"><span class="rec-status-dot" id="rec-dot-q14"></span><span class="rec-status-text" id="rec-status-q14">🎧 我的跟读录音</span><span class="rec-timer-badge" id="rec-time-q14">00:00</span></div>
+                <div class="rec-panel-btns" hidden><button class="rec-btn-pill btn-play-user" id="play-user-btn-q14" onclick="playUserRecording('q14')">▶ 试听跟读</button><button class="rec-btn-pill btn-compare" onclick="compareOfficial('q14')">👂 对比原声</button><button class="rec-btn-pill btn-rerecord" onclick="handleRecBtnClick('q14')">🔄 重新跟读</button><button class="rec-btn-pill btn-del" onclick="deleteRecording('q14')">🗑️ 清除</button></div>
+            </div>
+            <div class="card-body">
+                <div class="prompt-box"><div class="prompt-label">卷面题干</div><div class="prompt-text">The <span class="hl-loc">programme</span> for the work experience group <span class="hl-swap">includes</span>　　A <span class="hl-swap">time to do research</span>　　B <span class="hl-swap">meetings with a teacher</span>　　C <span class="hl-swap">talks by staff</span></div></div>
+                <div class="transcript-box"><strong>关键录音原文（答案句切片）：</strong><br><span class="hl-loc">Most mornings</span> you'll have a <span class="hl-ans">presentation from one of the managers [Q14]</span>, to learn about their department, starting this morning with research and development. And you'll all <span class="hl-trap">spend some time in each department, observing</span> what's going on and talking to people – as long as you don't stop them from doing their work altogether! <span class="hl-conn">In the past</span>, <span class="hl-trap">a teacher from your school</span> has come in at the end of each week to find out how the group were getting on, <span class="hl-conn">but</span> your school <span class="hl-trap">isn't able to arrange that this year</span>.</div>
+                <div class="diagnosis-box analysis-box"><strong>🎯 考点拆解与定位路径：</strong><br>1. <strong>定位路径</strong>：题干 <em>the programme includes</em>（项目包含）→ 原文 <em>Most mornings you'll have…</em>（大多数上午会有……）。没有原词可抓，只能靠"项目安排"的语义去接；<br>
+2. <strong>改写对照（附中文）</strong>：talks by staff ⇄ a presentation from one of the managers（员工的讲座 ⇄ 某位经理来做讲解）——<strong>presentation（讲解/演示）= talk（讲座）</strong>，就是这个抽象层你没跨过去；time to do research ⇄ spend some time in each department, observing（做研究的时间 ⇄ 在各部门待一段时间做观察）——观察 ≠ 研究；meetings with a teacher ⇄ a teacher … come in at the end of each week（与老师会面 ⇄ 老师每周来一次）；<br>
+3. <strong>信号词</strong>：<span class="hl-conn">In the past</span>（过去时 = 已失效）… <span class="hl-conn">but</span> … <span class="hl-trap">isn't able to arrange that this year</span>（今年安排不了 → 否掉 B）；<br>
+4. <strong>避坑（你说"改写太抽象没有识别到"）</strong>：三个选项在原文里<strong>都有影子</strong>，这是 Part 2 选择题的标准设计——A 有 observing、B 有 teacher，但 A 不是 research、B 今年取消了。<strong>解法：不要问"有没有出现"，要问"出现的东西和选项是不是同一件事"</strong>。经理站在前面讲 = 员工讲座，这个等式建立起来，C 就稳了。</div>
+                <details class="bilingual-details">
+                    <summary class="bilingual-summary"><span class="summary-tag">📜 查看本切片完整听力原文与逐句翻译 <span class="toggle-badge">默认隐藏 · 盲听时收起</span></span><span class="toggle-icon">▼</span></summary>
+                    <div class="bilingual-body">
+                        <div class="dialog-turn">
+                            <div class="en-line"><span class="speaker-tag spk-woman">JULIA</span> <span class="hl-loc">Most mornings</span> you'll have a <span class="hl-ans">presentation from one of the managers [Q14]</span>, to learn about their department, starting this morning with research and development.</div>
+                            <div class="cn-line">大多数上午会有一位经理来做讲解，介绍他们部门的情况，今天上午从研发部开始。【Q14 → C；talks by staff ⇄ a presentation from one of the managers（员工讲座 ⇄ 经理来做讲解）；注意 research and development 是部门名，不是选项 A 的 research】</div>
+                        </div>
+                        <div class="dialog-turn">
+                            <div class="en-line"><span class="speaker-tag spk-woman">JULIA</span> And you'll all <span class="hl-trap">spend some time in each department, observing</span> what's going on and talking to people – as long as you don't stop them from doing their work altogether!</div>
+                            <div class="cn-line">你们每个人还会在每个部门待一段时间，观察运作、和人交谈——只要别彻底妨碍他们工作就行！【A 选项诱饵：observing（观察）≠ time to do research（做研究的时间）】</div>
+                        </div>
+                        <div class="dialog-turn">
+                            <div class="en-line"><span class="speaker-tag spk-woman">JULIA</span> <span class="hl-conn">In the past</span>, <span class="hl-trap">a teacher from your school</span> has come in at the end of each week to find out how the group were getting on, <span class="hl-conn">but</span> your school <span class="hl-trap">isn't able to arrange that this year</span>.</div>
+                            <div class="cn-line">过去每周结束时你们学校会派一位老师过来了解大家的情况，<strong>但今年学校安排不了了</strong>。【B 选项被否：In the past（过去）… but … isn't able to arrange that this year（今年办不到）】</div>
+                        </div>
+                    </div>
+                </details>
+            </div>
+        </div>
+
+        <!-- CARD_q15 (Part 2) -->
+        <div class="slice-card" data-category="wrong part2" id="card-q15">
+            <div class="card-header"><div>
+                <span class="card-tag tag-wrong">Q15 · 定位失守 ✗</span><span class="card-tag tag-p1">④地图坑</span>
+                <span class="card-tag" style="background:rgba(251,191,36,0.18); color:#fbbf24; border:1px solid rgba(251,191,36,0.4);">reception 起点 → 向左走廊 → 尽头 H</span>
+                <h3 class="card-title">coffee room 咖啡室：走廊尽头正对的门 H 与主路 + 树林双视角</h3></div>
+                <div class="card-actions"><button class="play-card-btn" onclick="playAudio('15_Q15_咖啡室coffee_room走廊尽头H.mp3', 'Q15: coffee room 咖啡室：走廊尽头正对的门 H 与主路 + 树林双视角')">▶ 播放切片 (31s)</button><button class="record-card-btn" id="rec-btn-q15" onclick="handleRecBtnClick('q15')">🎙️ 录音跟读</button></div></div>
+            <div class="user-rec-panel" id="user-rec-panel-q15" style="display:none;">
+                <div class="rec-panel-info"><span class="rec-status-dot" id="rec-dot-q15"></span><span class="rec-status-text" id="rec-status-q15">🎧 我的跟读录音</span><span class="rec-timer-badge" id="rec-time-q15">00:00</span></div>
+                <div class="rec-panel-btns" hidden><button class="rec-btn-pill btn-play-user" id="play-user-btn-q15" onclick="playUserRecording('q15')">▶ 试听跟读</button><button class="rec-btn-pill btn-compare" onclick="compareOfficial('q15')">👂 对比原声</button><button class="rec-btn-pill btn-rerecord" onclick="handleRecBtnClick('q15')">🔄 重新跟读</button><button class="rec-btn-pill btn-del" onclick="deleteRecording('q15')">🗑️ 清除</button></div>
+            </div>
+            <div class="card-body">
+                <div class="prompt-box"><div class="prompt-label">卷面题干</div><div class="prompt-text">Label the map: <span class="blank-answer">15</span> <span class="hl-loc">coffee room</span>　（选 A–J）</div></div>
+                <div class="transcript-box"><strong>关键录音原文（答案句切片）：</strong><br>Okay, now I'll briefly help you to <span class="hl-loc">orientate yourselves around the site</span>. As you can see, <span class="hl-swap">we're in the reception area</span>. There's a <span class="hl-loc">corridor running left</span> from here, and if you go along that, <span class="hl-loc">the door facing you at the end</span> is the entrance to the <span class="hl-ans">coffee room [Q15]</span>. This looks out onto the <span class="hl-swap">main road</span> on one side and some <span class="hl-swap">trees</span> on the other.</div>
+                <div class="diagnosis-box analysis-box"><strong>🎯 考点拆解与定位路径：</strong><br>1. <strong>定位路径（先定起点，再走路径）</strong>：<span class="hl-swap">we're in the reception area</span> = 你的站位在<strong>右下角 RECEPTION</strong>；<span class="hl-loc">corridor running left</span> = 沿最下面那条横走廊往左；<span class="hl-loc">the door facing you at the end</span> = 走到头、正对着你的门 → 左下角 <strong>H</strong>；<br>
+2. <strong>改写对照（附中文）</strong>：地图没有文字，全靠方位词：running left（向左延伸）／at the end（在尽头）／facing you（正对着你）／on one side … on the other（一侧……另一侧……）——最后这一组是<strong>"角落房"的标志</strong>，只有同时贴两条边界的房间才配得上；<br>
+3. <strong>信号词</strong>：<span class="hl-conn">if you go along that</span>（条件推进，告诉你"继续走"）；<span class="hl-conn">This looks out onto…</span>（补充验证，不是新位置）；<br>
+4. <strong>避坑（你的原话：走廊没标、入口没说明白、最后才说主路和树）</strong>：地图确实只把走廊画成房间之间的<strong>窄缝</strong>，一个字都没标；<span class="hl-swap">reception</span> 就是入口，但图上也没写"entrance"。这两点是这套图的硬伤，只能靠"<strong>手指按住起点往前走</strong>"解决：J、I 是你路上经过的房间（都只朝主路），<strong>只有 H 既朝主路又朝树林</strong>，所以"尽头 + 双视角"两条线索同时指向 H。</div>
+                <details class="bilingual-details">
+                    <summary class="bilingual-summary"><span class="summary-tag">📜 查看本切片完整听力原文与逐句翻译 <span class="toggle-badge">默认隐藏 · 盲听时收起</span></span><span class="toggle-icon">▼</span></summary>
+                    <div class="bilingual-body">
+                        <div class="dialog-turn">
+                            <div class="en-line"><span class="speaker-tag spk-woman">JULIA</span> Okay, now I'll briefly help you to <span class="hl-loc">orientate yourselves around the site</span>.</div>
+                            <div class="cn-line">好，现在我简单帮大家熟悉一下厂区方位。【地图题开场句，听到 orientate 就知道接下来全是方位，手要放到图上】</div>
+                        </div>
+                        <div class="dialog-turn">
+                            <div class="en-line"><span class="speaker-tag spk-woman">JULIA</span> As you can see, <span class="hl-swap">we're in the reception area</span>.</div>
+                            <div class="cn-line">如你们所见，我们现在在接待区。【起点 = 图右下角 RECEPTION；全图唯一原点，先把手按在这里再听后面的 left / right】</div>
+                        </div>
+                        <div class="dialog-turn">
+                            <div class="en-line"><span class="speaker-tag spk-woman">JULIA</span> There's a <span class="hl-loc">corridor running left</span> from here, and if you go along that, <span class="hl-loc">the door facing you at the end</span> is the entrance to the <span class="hl-ans">coffee room [Q15]</span>.</div>
+                            <div class="cn-line">从这里有一条走廊向左延伸，如果你沿着它走，尽头正对着你的那扇门就是<strong>咖啡室</strong>的入口。【Q15 → H；running left（向左）at the end（尽头）facing you（正对着你）三个方位词叠加；J、I 只在路上，不是尽头】</div>
+                        </div>
+                        <div class="dialog-turn">
+                            <div class="en-line"><span class="speaker-tag spk-woman">JULIA</span> This looks out onto the <span class="hl-swap">main road</span> on one side and some <span class="hl-swap">trees</span> on the other.</div>
+                            <div class="cn-line">它一面朝主路，另一面朝几棵树。【验证句：一侧主路 + 一侧树林 = 角落房，只有左下角 H 同时贴这两条边界】</div>
+                        </div>
+                    </div>
+                </details>
+            </div>
+        </div>
+
+        <!-- CARD_q16 (Part 2) -->
+        <div class="slice-card" data-category="wrong part2" id="card-q16">
+            <div class="card-header"><div>
+                <span class="card-tag tag-wrong">Q16 · 答错 ✗</span><span class="card-tag tag-p1">④地图坑 + ⑥审题坑</span>
+                <span class="card-tag" style="background:rgba(251,191,36,0.18); color:#fbbf24; border:1px solid rgba(251,191,36,0.4);">工厂旁边 + 院子远侧右手 = 双锚点</span>
+                <h3 class="card-title">warehouse 仓库：远侧 C 与近侧 G 的二选一</h3></div>
+                <div class="card-actions"><button class="play-card-btn" onclick="playAudio('16_Q16_仓库warehouse工厂旁院子远侧右手C.mp3', 'Q16: warehouse 仓库：远侧 C 与近侧 G 的二选一')">▶ 播放切片 (20s)</button><button class="record-card-btn" id="rec-btn-q16" onclick="handleRecBtnClick('q16')">🎙️ 录音跟读</button></div></div>
+            <div class="user-rec-panel" id="user-rec-panel-q16" style="display:none;">
+                <div class="rec-panel-info"><span class="rec-status-dot" id="rec-dot-q16"></span><span class="rec-status-text" id="rec-status-q16">🎧 我的跟读录音</span><span class="rec-timer-badge" id="rec-time-q16">00:00</span></div>
+                <div class="rec-panel-btns" hidden><button class="rec-btn-pill btn-play-user" id="play-user-btn-q16" onclick="playUserRecording('q16')">▶ 试听跟读</button><button class="rec-btn-pill btn-compare" onclick="compareOfficial('q16')">👂 对比原声</button><button class="rec-btn-pill btn-rerecord" onclick="handleRecBtnClick('q16')">🔄 重新跟读</button><button class="rec-btn-pill btn-del" onclick="deleteRecording('q16')">🗑️ 清除</button></div>
+            </div>
+            <div class="card-body">
+                <div class="prompt-box"><div class="prompt-label">卷面题干</div><div class="prompt-text">Label the map: <span class="blank-answer">16</span> <span class="hl-loc">warehouse</span>　（选 A–J）</div></div>
+                <div class="transcript-box"><strong>关键录音原文（答案句切片）：</strong><br><span class="hl-loc">The factory</span> is the very big room on the <span class="hl-loc">far side of the site</span>. <span class="hl-conn">Next to it</span> is the <span class="hl-ans">warehouse [Q16]</span>, which can be accessed by <span class="hl-swap">lorries going up the road to the turning area</span> at the end. You can get to the warehouse by <span class="hl-loc">crossing to the far side of the courtyard</span> and then <span class="hl-loc">the door is on your right</span>.</div>
+                <div class="diagnosis-box analysis-box"><strong>🎯 考点拆解与定位路径：</strong><br>1. <strong>定位路径（双锚点，缺一不可）</strong>：锚点① <span class="hl-loc">The factory</span>（图最上方那个横贯整幅的大房间）+ <span class="hl-conn">Next to it</span>（它旁边）→ 缩小到右上区域；锚点② <span class="hl-loc">crossing to the far side of the courtyard</span>（穿过院子到对面）+ <span class="hl-loc">the door is on your right</span>（门在右手）→ 在 <strong>C</strong> 与 <strong>G</strong> 之间二选一，C 胜；<br>
+2. <strong>改写对照（附中文）</strong>：lorries going up the road to the turning area（货车沿路开到尽头调头区）⇄ 图上右侧那条 ACCESS ROAD 以及它顶端的<strong>调头环岛</strong>——这是把文字换成图形的典型方式；<br>
+3. <strong>信号词</strong>：<span class="hl-conn">Next to it</span>（紧邻，锚点①落点）；<span class="hl-conn">and then</span>（然后，告诉你第二判据要来了，别急着写）；<br>
+4. <strong>避坑（你的原话：一会儿说 factory 旁边，一会儿又瞬移到 courtyard，最后才说门在右边）</strong>：这不是混乱，是地图题的<strong>标准双锚点结构</strong>——先用一个地标缩小范围，再用"路径 + 左右手"做最终确认。<strong>你选对了 C 又改成 B，是因为把"院子 + 右手"套回了近侧</strong>：B 在院子<strong>左边</strong>、夹在中间，不是"穿过院子到远侧"。记住一条：<strong>地图题里"far side / opposite"一出现，近侧的房子全部作废</strong>。</div>
+                <details class="bilingual-details">
+                    <summary class="bilingual-summary"><span class="summary-tag">📜 查看本切片完整听力原文与逐句翻译 <span class="toggle-badge">默认隐藏 · 盲听时收起</span></span><span class="toggle-icon">▼</span></summary>
+                    <div class="bilingual-body">
+                        <div class="dialog-turn">
+                            <div class="en-line"><span class="speaker-tag spk-woman">JULIA</span> <span class="hl-loc">The factory</span> is the very big room on the <span class="hl-loc">far side of the site</span>.</div>
+                            <div class="cn-line">工厂是场地远端那个非常大的房间。【锚点①：factory 在图最上方，横贯整幅；far side of the site = 图的上/远端】</div>
+                        </div>
+                        <div class="dialog-turn">
+                            <div class="en-line"><span class="speaker-tag spk-woman">JULIA</span> <span class="hl-conn">Next to it</span> is the <span class="hl-ans">warehouse [Q16]</span>, which can be accessed by <span class="hl-swap">lorries going up the road to the turning area</span> at the end.</div>
+                            <div class="cn-line">它旁边就是<strong>仓库</strong>，货车可以沿那条路开到尽头的调头区进入。【Q16 锚点①落点：贴工厂；lorries + turning area 对应右侧 ACCESS ROAD 顶端的调头环岛，锁定右上 C】</div>
+                        </div>
+                        <div class="dialog-turn">
+                            <div class="en-line"><span class="speaker-tag spk-woman">JULIA</span> You can get to the warehouse by <span class="hl-loc">crossing to the far side of the courtyard</span> and then <span class="hl-loc">the door is on your right</span>.</div>
+                            <div class="cn-line">你可以穿过院子到对面，然后门就在你右手边。【锚点②：far side（远侧）+ door on your right（右手边）——决定性判据，排除近侧的 G；B 在院子左边，不符合"穿过院子到远侧"】</div>
+                        </div>
+                    </div>
+                </details>
+            </div>
+        </div>
+
+        <!-- CARD_q17 (Part 2) -->
+        <div class="slice-card" data-category="wrong part2" id="card-q17">
+            <div class="card-header"><div>
+                <span class="card-tag tag-wrong">Q17 · 答错 ✗</span><span class="card-tag tag-p1">④地图坑</span>
+                <span class="card-tag" style="background:rgba(251,191,36,0.18); color:#fbbf24; border:1px solid rgba(251,191,36,0.4);">access road 不是唯一判据</span>
+                <h3 class="card-title">staff canteen 员工餐厅：紧邻 reception 的 G 与同贴通道的 C</h3></div>
+                <div class="card-actions"><button class="play-card-btn" onclick="playAudio('17_Q17_员工餐厅staff_canteen紧邻reception的G.mp3', 'Q17: staff canteen 员工餐厅：紧邻 reception 的 G 与同贴通道的 C')">▶ 播放切片 (23s)</button><button class="record-card-btn" id="rec-btn-q17" onclick="handleRecBtnClick('q17')">🎙️ 录音跟读</button></div></div>
+            <div class="user-rec-panel" id="user-rec-panel-q17" style="display:none;">
+                <div class="rec-panel-info"><span class="rec-status-dot" id="rec-dot-q17"></span><span class="rec-status-text" id="rec-status-q17">🎧 我的跟读录音</span><span class="rec-timer-badge" id="rec-time-q17">00:00</span></div>
+                <div class="rec-panel-btns" hidden><button class="rec-btn-pill btn-play-user" id="play-user-btn-q17" onclick="playUserRecording('q17')">▶ 试听跟读</button><button class="rec-btn-pill btn-compare" onclick="compareOfficial('q17')">👂 对比原声</button><button class="rec-btn-pill btn-rerecord" onclick="handleRecBtnClick('q17')">🔄 重新跟读</button><button class="rec-btn-pill btn-del" onclick="deleteRecording('q17')">🗑️ 清除</button></div>
+            </div>
+            <div class="card-body">
+                <div class="prompt-box"><div class="prompt-label">卷面题干</div><div class="prompt-text">Label the map: <span class="blank-answer">17</span> <span class="hl-loc">staff canteen</span>　（选 A–J）</div></div>
+                <div class="transcript-box"><strong>关键录音原文（答案句切片）：</strong><br>Somewhere you'll be keen to find is the <span class="hl-loc">staff canteen</span>. <span class="hl-conn">This is right next to reception.</span> I can confidently say that the food's very good <span class="hl-conn">but</span> the view isn't. The windows <span class="hl-loc">on one side</span> look onto a <span class="hl-swap">corridor and courtyard</span> which aren't very attractive at all and <span class="hl-loc">on the other</span> onto the <span class="hl-swap">access road</span> which isn't much better.</div>
+                <div class="diagnosis-box analysis-box"><strong>🎯 考点拆解与定位路径：</strong><br>1. <strong>定位路径</strong>：<span class="hl-conn">This is right next to reception</span>（紧挨着接待处）= 唯一决定性判据 → 紧贴右下 RECEPTION 上方的那间 <strong>G</strong>；<br>
+2. <strong>改写对照（附中文）</strong>：the windows on one side look onto a corridor and courtyard（一侧窗户对着走廊和院子）⇄ 图上 G 的左墙贴院子；on the other onto the access road（另一侧对着进场道路）⇄ G 的右墙贴 ACCESS ROAD——<strong>两侧夹在院子与通道之间</strong>，只有 G 符合；<br>
+3. <strong>信号词</strong>：<span class="hl-conn">but</span>（饭菜好、景观差，转折引出下文的方位验证，不是新话题）；<span class="hl-conn">on one side … on the other</span>（并列方位，成对出现）；<br>
+4. <strong>避坑（你听到 access road 就选了 C）</strong>：C 和 G <strong>都</strong>贴 ACCESS ROAD，通道不能当判据。区别在"另一侧"：C 的另一侧朝工厂／院子北侧，G 的另一侧朝院子并且<strong>紧邻 reception</strong>。<strong>正确顺序是先钉 reception，再找"紧挨着它"的那间</strong>，而不是先抓一个到处都有的词（access road / corridor 这类词在这张图上出现了三次以上）。</div>
+                <details class="bilingual-details">
+                    <summary class="bilingual-summary"><span class="summary-tag">📜 查看本切片完整听力原文与逐句翻译 <span class="toggle-badge">默认隐藏 · 盲听时收起</span></span><span class="toggle-icon">▼</span></summary>
+                    <div class="bilingual-body">
+                        <div class="dialog-turn">
+                            <div class="en-line"><span class="speaker-tag spk-woman">JULIA</span> Somewhere you'll be keen to find is the <span class="hl-loc">staff canteen</span>.</div>
+                            <div class="cn-line">有个地方你一定会很想找到，就是<strong>员工餐厅</strong>。【定位词 staff canteen，原词复现】</div>
+                        </div>
+                        <div class="dialog-turn">
+                            <div class="en-line"><span class="speaker-tag spk-woman">JULIA</span> <span class="hl-conn">This is right next to reception.</span></div>
+                            <div class="cn-line">它就紧挨着接待处。【Q17 → G；right next to reception 是唯一决定性判据，G 就在 RECEPTION 正上方】</div>
+                        </div>
+                        <div class="dialog-turn">
+                            <div class="en-line"><span class="speaker-tag spk-woman">JULIA</span> I can confidently say that the food's very good <span class="hl-conn">but</span> the view isn't.</div>
+                            <div class="cn-line">我可以很有把握地说，饭菜很好，但景观不怎么样。【but 转折，引出下面"景观为什么差"的方位验证，不是新话题】</div>
+                        </div>
+                        <div class="dialog-turn">
+                            <div class="en-line"><span class="speaker-tag spk-woman">JULIA</span> The windows <span class="hl-loc">on one side</span> look onto a <span class="hl-swap">corridor and courtyard</span> which aren't very attractive at all and <span class="hl-loc">on the other</span> onto the <span class="hl-swap">access road</span> which isn't much better.</div>
+                            <div class="cn-line">一侧窗户对着走廊和院子，一点也不好看；另一侧对着进场道路，也好不到哪去。【验证：一侧院子 + 一侧通道 = 夹在中间的 G；C 的另一侧朝工厂，不是院子】</div>
+                        </div>
+                    </div>
+                </details>
+            </div>
+        </div>
+
+        <!-- CARD_q18 (Part 2) -->
+        <div class="slice-card" data-category="wrong part2" id="card-q18">
+            <div class="card-header"><div>
+                <span class="card-tag tag-wrong">Q18 · 定位失守 ✗</span><span class="card-tag tag-p1">④地图坑</span>
+                <span class="card-tag" style="background:rgba(251,191,36,0.18); color:#fbbf24; border:1px solid rgba(251,191,36,0.4);">两条走廊别混：竖向那条才是</span>
+                <h3 class="card-title">meeting room 会议室：院子左侧走廊尽头右手最后一间 B</h3></div>
+                <div class="card-actions"><button class="play-card-btn" onclick="playAudio('18_Q18_会议室meeting_room走廊尽头右手最后一间B.mp3', 'Q18: meeting room 会议室：院子左侧走廊尽头右手最后一间 B')">▶ 播放切片 (20s)</button><button class="record-card-btn" id="rec-btn-q18" onclick="handleRecBtnClick('q18')">🎙️ 录音跟读</button></div></div>
+            <div class="user-rec-panel" id="user-rec-panel-q18" style="display:none;">
+                <div class="rec-panel-info"><span class="rec-status-dot" id="rec-dot-q18"></span><span class="rec-status-text" id="rec-status-q18">🎧 我的跟读录音</span><span class="rec-timer-badge" id="rec-time-q18">00:00</span></div>
+                <div class="rec-panel-btns" hidden><button class="rec-btn-pill btn-play-user" id="play-user-btn-q18" onclick="playUserRecording('q18')">▶ 试听跟读</button><button class="rec-btn-pill btn-compare" onclick="compareOfficial('q18')">👂 对比原声</button><button class="rec-btn-pill btn-rerecord" onclick="handleRecBtnClick('q18')">🔄 重新跟读</button><button class="rec-btn-pill btn-del" onclick="deleteRecording('q18')">🗑️ 清除</button></div>
+            </div>
+            <div class="card-body">
+                <div class="prompt-box"><div class="prompt-label">卷面题干</div><div class="prompt-text">Label the map: <span class="blank-answer">18</span> <span class="hl-loc">meeting room</span>　（选 A–J）</div></div>
+                <div class="transcript-box"><strong>关键录音原文（答案句切片）：</strong><br>You'll be using the <span class="hl-loc">meeting room</span> quite often and you'll find it by walking along the <span class="hl-loc">corridor to the left of the courtyard</span> and <span class="hl-conn">continuing along it to the end</span>. The meeting room is <span class="hl-loc">the last one on the right</span> and I'm afraid there's <span class="hl-swap">no natural daylight</span> in the room.</div>
+                <div class="diagnosis-box analysis-box"><strong>🎯 考点拆解与定位路径：</strong><br>1. <strong>定位路径</strong>：<span class="hl-loc">corridor to the left of the courtyard</span> = 图上唯一一条<strong>纵向走廊</strong>（在 F 与院子之间，往上通到 A/B）；<span class="hl-conn">continuing along it to the end</span> = 一直走到顶；<span class="hl-loc">the last one on the right</span> = 右手最后一间 → <strong>B</strong>；<br>
+2. <strong>改写对照（附中文）</strong>：there's no natural daylight in the room（房间里没有自然光）⇄ 图上 <strong>B 是纯内部房间、四面都没有外墙</strong>——把"没有外墙"翻译成"没有自然光"，这是地图题最高级的验证方式；<br>
+3. <strong>信号词</strong>：<span class="hl-conn">and you'll find it by walking…</span>（找法句，路径开始）；<span class="hl-conn">continuing along it to the end</span>（别中途停）；<span class="hl-conn">and I'm afraid</span>（提示性插入语，后面往往跟着验证信息）；<br>
+4. <strong>避坑（你的原话：又来 corridor，这么多 corridor，一开始起点就迷失）</strong>：这张图其实<strong>只有两条走廊</strong>——最下面那条横的（reception 那条）、中间那条竖的（F 与院子之间）。题干用"<strong>院子左边的走廊</strong>"把范围锁死在竖的那条，所以你根本不需要先找起点：<strong>先找院子，再看院子左边</strong>。沿竖走廊往上：E 在右手但更早，A 在左手且贴树林（有外墙、有自然光），到顶右手最后一间就是 B——无外墙、无自然光，全部对上。</div>
+                <details class="bilingual-details">
+                    <summary class="bilingual-summary"><span class="summary-tag">📜 查看本切片完整听力原文与逐句翻译 <span class="toggle-badge">默认隐藏 · 盲听时收起</span></span><span class="toggle-icon">▼</span></summary>
+                    <div class="bilingual-body">
+                        <div class="dialog-turn">
+                            <div class="en-line"><span class="speaker-tag spk-woman">JULIA</span> You'll be using the <span class="hl-loc">meeting room</span> quite often and you'll find it by walking along the <span class="hl-loc">corridor to the left of the courtyard</span> and <span class="hl-conn">continuing along it to the end</span>.</div>
+                            <div class="cn-line">你们会经常用<strong>会议室</strong>，找法是沿着院子左边那条走廊一直走到尽头。【corridor to the left of the courtyard = 图上唯一的纵向走廊（F 与院子之间），不需要先找起点，先找院子】</div>
+                        </div>
+                        <div class="dialog-turn">
+                            <div class="en-line"><span class="speaker-tag spk-woman">JULIA</span> The meeting room is <span class="hl-loc">the last one on the right</span> and I'm afraid there's <span class="hl-swap">no natural daylight</span> in the room.</div>
+                            <div class="cn-line">会议室是右手边最后一间，而且很遗憾，那间房没有自然光。【Q18 → B；last one on the right（右手最后一间）+ 无自然光（= 四面无外墙的中间房）双重验证；E 在右手但更早，A 在左手有外墙看树林】</div>
+                        </div>
+                    </div>
+                </details>
+            </div>
+        </div>
+
+        <!-- CARD_q19 (Part 2) -->
+        <div class="slice-card" data-category="wrong part2" id="card-q19">
+            <div class="card-header"><div>
+                <span class="card-tag tag-wrong">Q19 · 定位失守 ✗</span><span class="card-tag tag-p1">④地图坑 + ③句意坑</span>
+                <span class="card-tag" style="background:rgba(251,191,36,0.18); color:#fbbf24; border:1px solid rgba(251,191,36,0.4);">front 是模糊词，序数才是判据</span>
+                <h3 class="card-title">human resources 人力资源：reception 左数第二间 I</h3></div>
+                <div class="card-actions"><button class="play-card-btn" onclick="playAudio('19_Q19_人力资源HR从reception左数第二间I.mp3', 'Q19: human resources 人力资源：reception 左数第二间 I')">▶ 播放切片 (18s)</button><button class="record-card-btn" id="rec-btn-q19" onclick="handleRecBtnClick('q19')">🎙️ 录音跟读</button></div></div>
+            <div class="user-rec-panel" id="user-rec-panel-q19" style="display:none;">
+                <div class="rec-panel-info"><span class="rec-status-dot" id="rec-dot-q19"></span><span class="rec-status-text" id="rec-status-q19">🎧 我的跟读录音</span><span class="rec-timer-badge" id="rec-time-q19">00:00</span></div>
+                <div class="rec-panel-btns" hidden><button class="rec-btn-pill btn-play-user" id="play-user-btn-q19" onclick="playUserRecording('q19')">▶ 试听跟读</button><button class="rec-btn-pill btn-compare" onclick="compareOfficial('q19')">👂 对比原声</button><button class="rec-btn-pill btn-rerecord" onclick="handleRecBtnClick('q19')">🔄 重新跟读</button><button class="rec-btn-pill btn-del" onclick="deleteRecording('q19')">🗑️ 清除</button></div>
+            </div>
+            <div class="card-body">
+                <div class="prompt-box"><div class="prompt-label">卷面题干</div><div class="prompt-text">Label the map: <span class="blank-answer">19</span> <span class="hl-loc">human resources</span>　（选 A–J）</div></div>
+                <div class="transcript-box"><strong>关键录音原文（答案句切片）：</strong><br>Then you'll need to know where some of the offices are. The <span class="hl-loc">Human Resources Department</span> is <span class="hl-swap">at the front of this building</span>, <span class="hl-conn">so</span> you <span class="hl-loc">head to the left along the corridor from reception</span> and it's <span class="hl-loc">the second room you come to</span>. It looks out onto the <span class="hl-swap">main road</span>.</div>
+                <div class="diagnosis-box analysis-box"><strong>🎯 考点拆解与定位路径：</strong><br>1. <strong>定位路径</strong>：<span class="hl-loc">head to the left along the corridor from reception</span>（从接待处沿走廊往左）→ 依次经过 J（第一间）、<strong>I（第二间）</strong>、H（尽头）；<span class="hl-loc">the second room you come to</span> 是唯一判据 → <strong>I</strong>；<br>
+2. <strong>改写对照（附中文）</strong>：at the front of this building（在这栋楼的前部）⇄ 图下方靠 MAIN ROAD 那一侧——只能算<strong>背景过滤</strong>，不能用来定位；It looks out onto the main road ⇄ I 的下墙贴主路（J 也贴，所以这条只能验证、不能区分）；<br>
+3. <strong>信号词</strong>：<span class="hl-conn">so</span>（结论，把"在前部"翻译成"从 reception 往左走"）；<span class="hl-conn">the second room</span>（序数词，答案的门牌号）；<br>
+4. <strong>避坑（你的原话：front 上也可以下也可以，用相对路径说起点本就不严谨）</strong>：你的判断完全正确，<strong>front / back / left / right 这类词必须有一个已确定的参照物才能用</strong>。这题原文给了参照物（<em>from reception</em>），所以它是可解的：从 reception 往左数第二间就是 I，你后来自己复述对了，说明方法你已经掌握，只是<strong>听的时候被前面那句 front 带跑，没等到 second</strong>。以后遇到"方位形容词 + 起点 + 序数"三件套，<strong>只信最后一个</strong>。</div>
+                <details class="bilingual-details">
+                    <summary class="bilingual-summary"><span class="summary-tag">📜 查看本切片完整听力原文与逐句翻译 <span class="toggle-badge">默认隐藏 · 盲听时收起</span></span><span class="toggle-icon">▼</span></summary>
+                    <div class="bilingual-body">
+                        <div class="dialog-turn">
+                            <div class="en-line"><span class="speaker-tag spk-woman">JULIA</span> Then you'll need to know where some of the offices are.</div>
+                            <div class="cn-line">接下来你们需要知道一些办公室在哪。【过渡句，准备切换到"办公室"话题】</div>
+                        </div>
+                        <div class="dialog-turn">
+                            <div class="en-line"><span class="speaker-tag spk-woman">JULIA</span> The <span class="hl-loc">Human Resources Department</span> is <span class="hl-swap">at the front of this building</span>, <span class="hl-conn">so</span> you <span class="hl-loc">head to the left along the corridor from reception</span> and it's <span class="hl-loc">the second room you come to</span>.</div>
+                            <div class="cn-line"><strong>人力资源部</strong>在这栋楼的前部，所以你从接待处沿走廊向左走，它是你遇到的<strong>第二间</strong>房。【Q19 → I；front 只是背景过滤，真正判据是 second room from reception：J 第一、I 第二、H 尽头】</div>
+                        </div>
+                        <div class="dialog-turn">
+                            <div class="en-line"><span class="speaker-tag spk-woman">JULIA</span> It looks out onto the <span class="hl-swap">main road</span>.</div>
+                            <div class="cn-line">它朝向主路。【验证：I 与 J 都朝主路，所以这条只能验证、不能区分，序数才是决定项】</div>
+                        </div>
+                    </div>
+                </details>
+            </div>
+        </div>
+
+        <!-- CARD_q20 (Part 2) -->
+        <div class="slice-card" data-category="correct part2" id="card-q20">
+            <div class="card-header"><div>
+                <span class="card-tag tag-correct">Q20 · 答对 ✓</span><span class="card-tag tag-p1">④地图坑</span>
+                <span class="card-tag" style="background:rgba(251,191,36,0.18); color:#fbbf24; border:1px solid rgba(251,191,36,0.4);">左手 + 贴工厂 两个条件同时成立</span>
+                <h3 class="card-title">boardroom 董事会议室：走廊尽头左手边 A，看树林</h3></div>
+                <div class="card-actions"><button class="play-card-btn" onclick="playAudio('20_Q20_董事会议室boardroom走廊尽头左手边A看树林.mp3', 'Q20: boardroom 董事会议室：走廊尽头左手边 A，看树林')">▶ 播放切片 (21s)</button><button class="record-card-btn" id="rec-btn-q20" onclick="handleRecBtnClick('q20')">🎙️ 录音跟读</button></div></div>
+            <div class="user-rec-panel" id="user-rec-panel-q20" style="display:none;">
+                <div class="rec-panel-info"><span class="rec-status-dot" id="rec-dot-q20"></span><span class="rec-status-text" id="rec-status-q20">🎧 我的跟读录音</span><span class="rec-timer-badge" id="rec-time-q20">00:00</span></div>
+                <div class="rec-panel-btns" hidden><button class="rec-btn-pill btn-play-user" id="play-user-btn-q20" onclick="playUserRecording('q20')">▶ 试听跟读</button><button class="rec-btn-pill btn-compare" onclick="compareOfficial('q20')">👂 对比原声</button><button class="rec-btn-pill btn-rerecord" onclick="handleRecBtnClick('q20')">🔄 重新跟读</button><button class="rec-btn-pill btn-del" onclick="deleteRecording('q20')">🗑️ 清除</button></div>
+            </div>
+            <div class="card-body">
+                <div class="prompt-box"><div class="prompt-label">卷面题干</div><div class="prompt-text">Label the map: <span class="blank-answer">20</span> <span class="hl-loc">boardroom</span>　（选 A–J）</div></div>
+                <div class="transcript-box"><strong>关键录音原文（答案句切片）：</strong><br><span class="hl-conn">And finally</span> the <span class="hl-loc">boardroom</span> where you'll be meeting sometimes. That has quite a pleasant view as it <span class="hl-swap">looks out onto the trees</span>. <span class="hl-loc">Go along the corridor past the courtyard right to the end</span>. The boardroom is <span class="hl-loc">on the left next to the factory</span>.</div>
+                <div class="diagnosis-box analysis-box"><strong>🎯 考点拆解与定位路径：</strong><br>1. <strong>定位路径</strong>：<span class="hl-swap">looks out onto the trees</span>（朝树林）→ 图上只有<strong>左侧一列</strong>（A / D / F）贴树林；<span class="hl-loc">Go along the corridor past the courtyard right to the end</span>（沿走廊经过院子走到尽头）→ 竖走廊顶端；<span class="hl-loc">on the left next to the factory</span>（左手边、紧挨工厂）→ <strong>A</strong>；<br>
+2. <strong>改写对照（附中文）</strong>：has quite a pleasant view as it looks out onto the trees（景观很好，因为朝树林）⇄ 图上 A 的左墙正对树林带——<strong>文字用"评价 + 原因"，图用"墙体朝向"</strong>，这是同一条信息的两副面孔；<br>
+3. <strong>信号词</strong>：<span class="hl-conn">And finally</span>（最后一题，收尾信号，也是"最后一题往往是最好拿分"的心理暗示）；<span class="hl-conn">right to the end</span>（"一直走到最尽头"，别在 D 或 F 停）；<br>
+4. <strong>作答实录（你说"描述很精准，这题对了"）</strong>：这题之所以不难，是因为它<strong>三个条件互相验证</strong>——朝树林、走到尽头、左手贴工厂，A 全部满足；而 B 在右手、不贴工厂，D/F 不在尽头。<strong>地图题最稳的解法就是攒够两个以上独立条件再落笔</strong>，你在这题做到了。</div>
+                <details class="bilingual-details">
+                    <summary class="bilingual-summary"><span class="summary-tag">📜 查看本切片完整听力原文与逐句翻译 <span class="toggle-badge">默认隐藏 · 盲听时收起</span></span><span class="toggle-icon">▼</span></summary>
+                    <div class="bilingual-body">
+                        <div class="dialog-turn">
+                            <div class="en-line"><span class="speaker-tag spk-woman">JULIA</span> <span class="hl-conn">And finally</span> the <span class="hl-loc">boardroom</span> where you'll be meeting sometimes. That has quite a pleasant view as it <span class="hl-swap">looks out onto the trees</span>.</div>
+                            <div class="cn-line">最后是你们有时会开会的<strong>董事会议室</strong>。它景观相当不错，因为朝向树林。【验证①：只有左侧一列（A/D/F）贴树林；final 是收尾信号】</div>
+                        </div>
+                        <div class="dialog-turn">
+                            <div class="en-line"><span class="speaker-tag spk-woman">JULIA</span> <span class="hl-loc">Go along the corridor past the courtyard right to the end</span>.</div>
+                            <div class="cn-line">沿走廊经过院子，一直走到最尽头。【路径：竖走廊走到顶，别在 D 或 F 停】</div>
+                        </div>
+                        <div class="dialog-turn">
+                            <div class="en-line"><span class="speaker-tag spk-woman">JULIA</span> The boardroom is <span class="hl-loc">on the left next to the factory</span>.</div>
+                            <div class="cn-line">董事会议室在左手边，紧挨着工厂。【Q20 → A；on the left（左手）+ next to the factory（贴工厂）两个条件同时成立才是 A；B 在右手、不贴工厂】</div>
+                        </div>
+                    </div>
+                </details>
+            </div>
+        </div>
+
+        <!-- ===================== PART 2 FULL AUDIO ===================== -->
+        <div class="slice-card" data-category="full part2" id="card-full2">
+            <div class="card-header"><div>
+                <span class="card-tag tag-correct">完整精听 · Part 2 全篇</span>
+                <span class="card-tag tag-p1">连贯语流 · 地图题抗漂移训练</span>
+                <h3 class="card-title">Part 2 完整录音实战盲听磨耳朵（Q11–Q20 Stevenson's 厂区参观）</h3>
+            </div>
+                <div class="card-actions"><button class="play-card-btn" onclick="playAudio('Section_2_Full_Stevenson工厂参观与厂区平面图.mp3', 'Part 2 完整录音：Stevenson’s 厂区参观')">▶ 播放完整 Part 2</button><button class="record-card-btn" id="rec-btn-full2" onclick="handleRecBtnClick('full2')">🎙️ 录音跟读</button></div></div>
+            <div class="user-rec-panel" id="user-rec-panel-full2" style="display:none;">
+                <div class="rec-panel-info"><span class="rec-status-dot" id="rec-dot-full2"></span><span class="rec-status-text" id="rec-status-full2">🎧 我的跟读录音</span><span class="rec-timer-badge" id="rec-time-full2">00:00</span></div>
+                <div class="rec-panel-btns" hidden><button class="rec-btn-pill btn-play-user" id="play-user-btn-full2" onclick="playUserRecording('full2')">▶ 试听跟读</button><button class="rec-btn-pill btn-compare" onclick="compareOfficial('full2')">👂 对比原声</button><button class="rec-btn-pill btn-rerecord" onclick="handleRecBtnClick('full2')">🔄 重新跟读</button><button class="rec-btn-pill btn-del" onclick="deleteRecording('full2')">🗑️ 清除</button></div>
+            </div>
+            <div class="card-body">
+                <div class="transcript-box" style="font-size:1rem; max-height:260px; overflow-y:auto;">
+                    <strong>【完整音频实战目标】</strong>：约 6 分 30 秒，包含播音员说明、读题停顿、独白与检查时间。<strong>三遍法：</strong><br>
+                    <strong>第 1 遍（盲听 + 只画图）</strong>：拿一张白纸，先画出 FACTORY / 院子 / 主路 / 通道四条骨架线，听到 reception 就把手指放上去，然后<strong>只标路径不写字母</strong>——这一步练的是"抗起点漂移"；<br>
+                    <strong>第 2 遍（写字母）</strong>：同一张图，这次边听边填 A–J，填完先别对答案；<br>
+                    <strong>第 3 遍（对答案 + 回听错点）</strong>：对照本页 Q15–Q20 六张卡片，把每一处"最后半句的决定性条件"单独回放两遍。<br>
+                    <strong>冲刺要求：</strong>Q11–Q14 四个选择题必须做到"听到动词就落笔"，不允许在三个年份/三个选项之间来回犹豫。
+                </div>
+            </div>
+        </div>
+
+        <!-- ===================== PART 2 复盘 ===================== -->
+        <div class="slice-card divider-card" data-category="part2" id="card-p2-review">
+            <h2>📌 篇章二复盘：这套 Part 2 到底该怎么听</h2>
+            <p><strong>1. 单选（Q11–Q14）的通用顺序：</strong>听到题干名词 → 立刻预测"要说哪一类信息"（年份？行业？搬不搬？安排？）→ 只等<strong>动词</strong>，不等数字。Q11 的答案动词是 set up，Q12 是 make goods for，Q13 是 never been necessary，Q14 是 have a presentation。四个答案全部挂在动词上，四个干扰全部挂在副词/形容词上（earlier、major、some time、in the past）。</p>
+            <p><strong>2. 地图（Q15–Q20）的通用顺序：</strong><strong>起点（reception）→ 锚点（factory / courtyard / trees / main road）→ 路径（along / past / crossing to the far side）→ 收尾限定（the last one on the right / the second room / on your left / right next to）</strong>。这套题六道地图题，<strong>五道的决定性条件都在最后半句</strong>——所以你听的时候必须留力气到最后，不能听到一个像样的位置就落笔。</p>
+            <p><strong>3. 你的两个真问题（不是"听力差"）：</strong>① <strong>抗时间/数字冲击</strong>：一句里出现两个以上数字时，先记符号（入行/计划/成立），不记数字本身；② <strong>抗"锚点漂移"</strong>：听到一个新地标就想重新起算——要忍住，<strong>一道题只用一次起点</strong>，起点之后的 left/right 全部相对于它，不相对于新地标。</p>
+            <p><strong>4. 训练动作（今天就做）：</strong>把 <span style="color:#38bdf8;">Q15–Q20 六段切片</span>按顺序盲听一遍，<strong>只在纸上画 6 个框 + 手指按起点</strong>，不写字母；第二遍再填字母。这套图练三遍，地图题的条件反射就建立了。</p>
         </div>
 
         <!-- PART 4 SECTION DIVIDER -->

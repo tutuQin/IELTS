@@ -1,4 +1,4 @@
-# 📊 剑桥雅思 16 Test 2 听力 Part 1 + Part 4 复盘表（基于七坑表 + 3+2/9大陷阱体系）
+# 📊 剑桥雅思 16 Test 2 听力 Part 1 + Part 2 + Part 4 复盘表（基于七坑表 + 3+2/9大陷阱体系）
 
 > 🎧 **音频切片点播台直达**：[C16T2_错题切片点播台.html](file:///Users/gtkj/jona/jona-brain/English/雅思/雅思听力/练习/C16T2_错题音频切片/C16T2_错题切片点播台.html) ｜ 📂 [切片总目录](file:///Users/gtkj/jona/jona-brain/English/雅思/雅思听力/练习/切片/index.html) ｜ 📊 [剑16 Test 1 复盘表](file:///Users/gtkj/jona/jona-brain/English/雅思/雅思听力/练习/剑桥16_Test1_听力Part1_七坑与3+2复盘汇总表.md) ｜ 📊 [剑15 Test 1 复盘表](file:///Users/gtkj/jona/jona-brain/English/雅思/雅思听力/练习/剑桥15_Test1_听力Part1_七坑与3+2复盘汇总表.md)
 >
@@ -143,7 +143,91 @@
 
 ---
 
-## 篇章二：Part 4（Q31 - Q40）Health Benefits of Dance 舞蹈的健康益处
+## 篇章二：Part 2（Q11 - Q20）Minster Park 校园变更与 Food Hall 校长独白
+
+*卷面要求：Q11–Q15 **Choose the correct letter, A, B or C**；Q16–Q18 **Matching（A–D 选三条）**；Q19–Q20 **Choose TWO letters, A–E**。*  
+*本次战绩：**4 / 10**（答对：Q13, Q16, Q18, Q19；答错：Q11, Q12, Q14, Q15, Q17, Q20）*  
+*🎧 配套切片：[C16T2 点播台 · Part 2 区](file:///Users/gtkj/jona/jona-brain/English/雅思/雅思听力/练习/C16T2_错题音频切片/C16T2_错题切片点播台.html)*
+
+| 题号 | 我的答案 | 正确答案 | 结果 | 7坑分类 / 3+2定位 | 答案路径 / 关键录音原文 | 错因分析、认知心理与盲点深度诊断 | 音频切片直达 |
+| :--- | :--- | :--- | :---: | :--- | :--- | :--- | :---: |
+| **Q11** | B（private home，被 but 取消的那个） | C（local council building） | ✗ | **④逻辑坑** + **⑤改写坑**<br>【**T2 转折 / T1 修正**】<br>(`P1原词` / `A2改写`) | 原文: *“It was commissioned by a businessman ... and **intended** as his family home, **but he died before it was completed**. His heir chose to sell it to **the local council**, who **turned it into offices**.”*<br>(卷面: *Dartfield House school used to be A tourist information centre. B a private home. C a local council building.*) | **【三个选项，两个被当场取消，你抓住了被取消的那两个之一】**<br>1. **B 的死因**：*intended as his family home, but he died before it was completed* —— **intended 只是「打算」**，房子没建成、没人住过，所以「曾经是私宅」不成立。<br>2. **A 的死因**：*a later plan to convert it into a tourist information centre **didn't come about*** —— 因为没钱，计划没实现。<br>3. **C 的依据**：*sell it to the local council, who turned it into offices* —— 动作链「卖 + 改建」才是「曾经是」的实证。<br>4. **修复**：听到 **intended / planned / hoped / was going to**，立刻挂问号：后来做了没有？答案永远在后半句的 but / didn't / never 里。 | [▶ Q11 音频](file:///Users/gtkj/jona/jona-brain/English/雅思/雅思听力/练习/C16T2_错题音频切片/11_Q11_Dartfield原为市政办公楼council与私宅游客中心双陷阱.mp3) |
+| **Q12** | 未记（判错） | B（lower school site → new homes） | ✗ | **⑥审题坑** + **④逻辑坑**<br>【**T3 地点对调**】<br>(`P1原词` / `A2改写`) | 原文: *“The lower school will **move to new buildings that will be constructed on the main site**. **Developers will construct houses on the existing lower school site**.”*<br>(卷面: *A All buildings on the main site will be improved. B The lower school site will be used for new homes. C Additional school buildings will be constructed on the lower school site.*) | **【选项干了「地址对调」——动作都对，地点互换】**<br>1. **原文两句必须成对读**：① 学生 → **主校区**（新楼）；② 开发商 → **低年级校区原址**（住宅）。<br>2. **B 的对应**：houses ⇄ new homes；the existing lower school site ⇄ the lower school site。<br>3. **C 的伪造**：把①的目的地（主校区）和②的地点（低年级校区）互换，说「新校舍建在低年级校区」。<br>4. **A 的伪造**：原文是 construct new buildings，不是 improve 旧楼。<br>5. **修复**：两个地点 + 两个动作，草稿上画 2×2 表（主校区/低年级校区 × 搬/建），先填满再读选项。 | [▶ Q12 音频](file:///Users/gtkj/jona/jona-brain/English/雅思/雅思听力/练习/C16T2_错题音频切片/12_Q12_低年级校区原址建住宅与两校区对调陷阱.mp3) |
+| **Q13** | A（long queuing times） | A | ✓ | **④逻辑坑**<br>【**T2 转折 + 因果**】<br>(`P2逻辑` / `A2改写`) | 原文: *“... it's often full to capacity, **because** a lot of our pupils **like the food** ... **But** there's only **one serving point**, **so** most pupils have to **wait a considerable time to be served**.”*<br>(卷面: *The catering has been changed because of A long queuing times. B changes to the school timetable. C dissatisfaction with the menus.*) | **【But … so … 框住的那半句就是答案】**<br>1. **改写对**：long queuing times ⇄ wait a considerable time to be served（排队久 ⇄ 要等相当长时间才轮到）。<br>2. **C 是反向陷阱**：*a lot of our pupils like the food* —— 大家**喜欢**饭菜，不是不满。<br>3. **B 是后果不是原因**：timetable / lessons 只出现在 *before afternoon lessons start*，那是「排队的后果」。<br>4. **判据**：because of 后面只能接原因；以「后果」身份出现的词一律不选。 | [▶ Q13 音频](file:///Users/gtkj/jona/jona-brain/English/雅思/雅思听力/练习/C16T2_错题音频切片/13_Q13_餐饮改革因为排队长与菜单不满反向陷阱.mp3) |
+| **Q14** | 未记（掉陷阱，付款 / 健康选项） | A（decide in advance which serving point） | ✗ | **⑤改写坑** + **⑥审题坑**<br>【**T2 否定 / T8 对象**】<br>(`P1原词` / `A2改写`) | 原文: *“one thing we **ask you to do** ... is to **discuss with your children each morning which type of food they want to eat that day**, **so** they can go **straight to the relevant serving point**. There won't be any junk food – **everything on offer will be healthy** – and there's **no change to the current system of paying** ...”*<br>(卷面: *Parents are asked to A help their children to decide in advance which serving point to use. B make sure their children have enough money for food. C advise their children on healthy food to eat.*) | **【B 与 C 分别被一句「不变 / 已经健康」否掉】**<br>1. **改写对**：decide in advance ⇄ discuss each morning ... that day（提前决定 ⇄ 每天早上商量当天吃什么）；which serving point to use ⇄ go straight to the relevant serving point。<br>2. **B 的陷阱**：*no change to the current system of paying* —— 付款方式**不变**，没人要求家长「确保带够钱」。<br>3. **C 的陷阱**：*everything on offer will be healthy* —— 学校**已经保证**全部健康，不需要家长再「建议吃健康食品」。<br>4. **铁律**：题干问 asked / required 时，只在「要求句」里取动作；no change / there won't be / already 这类现状陈述，一律不是要求。 | [▶ Q14 音频](file:///Users/gtkj/jona/jona-brain/English/雅思/雅思听力/练习/C16T2_错题音频切片/14_Q14_家长早上先定供餐点与付款健康双诱饵.mp3) |
+| **Q15** | A（food will still be served） | C（pupils can take their food into it） | ✗ | **④逻辑坑** + **⑤改写坑**<br>【**T1 修正 / T7 程度**】<br>(`P1原词` / `A2改写`) | 原文: *“We'll still have **tables and chairs** in there, and **pupils can eat food** from the food hall **or** lunch they've brought from home. **Eventually**, we may use **part of** the canteen for **storage**, **but first** we'll see how many pupils go in there at lunchtime.”*<br>(卷面: *A Food will still be served there. B Only staff will have access to it. C Pupils can take their food into it.*) | **【serve ≠ eat：供给侧 vs 消费侧】**<br>1. **C 的对应**：take their food into it ⇄ pupils can eat food ... or lunch they've brought from home。<br>2. **A 的错位**：A 说「还会在那儿**供餐**」（food will still be **served**），原文只说「学生可以在那儿**吃**」（pupils can **eat**）。**有供餐点卖饭 ≠ 你可以自己带饭进去吃。**<br>3. **storage 的三重降级**：Eventually（最终）+ may（可能）+ part of（一部分），后面还紧跟 but first —— 这么弱的表述推不出任何确定选项。<br>4. **你的失手**：听到 storage 这个「最后一个实词」，大脑自动补成「不供餐了」，于是选了 A；**但 A 的主语是 food，不是 furniture**。<br>5. **修复**：听到 Eventually / may / part of / but first，全部当「未定」；答案只认 still / can 这类确定语气。 | [▶ Q15 音频](file:///Users/gtkj/jona/jona-brain/English/雅思/雅思听力/练习/C16T2_错题音频切片/15_Q15_旧食堂可带饭进入与仅存桌椅和储物误导.mp3) |
+| **Q16** | D（daily change in menu） | D | ✓ | **⑤改写坑**<br>【**T7 程度 / T3 频率**】<br>(`P1原词` / `A2改写`) | 原文: *“One serving point we call **World Adventures**. This will serve **a different country's cuisine each day**, maybe Chinese one day and Lebanese the next. **The menus will be planned for a week at a time** ...”*<br>(选项: *A pupils help to plan menus. B only vegetarian food. C different food every week. D daily change in menu.*) | **【C 与 D 只差「周」和「天」】**<br>1. **改写对**：daily change in menu ⇄ a different country's cuisine each day（每天换 ⇄ 每天一个不同国家的菜）。<br>2. **C 的诱饵**：*the menus will be planned for a week at a time* —— **一周一订是「排菜单的计划周期」，不是「换菜频率」**。<br>3. **判据**：问「变多快」只看频率副词（each day / every day / daily）；plan for a week 是管理动作。<br>4. 这条判据同样能救 Q17。 | [▶ Q16 音频](file:///Users/gtkj/jona/jona-brain/English/雅思/雅思听力/练习/C16T2_错题音频切片/16_Q16_World_Adventures每日换一国菜与每周菜单陷阱.mp3) |
+| **Q17** | 未记（捕捉丢失） | A（pupils help to plan menus） | ✗ | **⑤改写坑** + **③句意坑**<br>【**T8 对象 / T3 改写**】<br>(`P1原词` / `A2改写`) | 原文: *“**Street Life** is also international, with food from **three particular cultures**. **We'll ask pupils to make suggestions**, so perhaps sometimes there'll be food from Thailand, Ethiopia and Mexico, and then **one of them will be replaced by Jamaican food for a week or two**.”*<br>(选项: *A pupils help to plan menus. B only vegetarian food. C different food every week. D daily change in menu.*) | **【主句动词被你跳过，只抓住了修饰成分】**<br>1. **改写对**：help to plan menus ⇄ ask pupils to make suggestions（参与定菜单 ⇄ 请学生提建议）。<br>2. **A 的依据**：全篇唯一以 **pupils** 作主语的选项；*We'll ask pupils to* 说明「有人被邀请参与」。<br>3. **C 的诱饵**：*replaced ... for a week or two* —— 是「其中一种被替换一两周」，不是「每周全换」。<br>4. **你的失手**：听到 three particular cultures 就开始猜 B（素食）或 C（每周换），**结果整句主句 ask pupils to make suggestions 滑过去了**。<br>5. **修复**：匹配题先听主句动词（ask），再听修饰成分；名词只负责造诱饵。 | [▶ Q17 音频](file:///Users/gtkj/jona/jona-brain/English/雅思/雅思听力/练习/C16T2_错题音频切片/17_Q17_Street_Life让学生提建议与每周轮换诱饵.mp3) |
+| **Q18** | B（only vegetarian food） | B | ✓ | **⑤改写坑**<br>【**T8 对象 / T9 并列**】<br>(`P1原词` / `A2改写`) | 原文: *“The **Speedy Italian** Serving Point will cater particularly for the many pupils who **don't eat meat or fish**. They can be sure that **all the food served there is suitable for them**. There'll be **plenty of variety** ...”*<br>(选项: *A pupils help to plan menus. B only vegetarian food. C different food every week. D daily change in menu.*) | **【双重定义：先用否定定义人，再用 all 定义供给】**<br>1. **改写对**：only vegetarian food ⇄ pupils who don't eat meat or fish + all the food served there is suitable for them。<br>2. **all ⇄ only**：*all the food ... is suitable* 就等于「只供素食」，这是 B 的 only 的来源。<br>3. **variety 不是 change**：句尾 *plenty of variety* 只表示「种类多」，既没说每天换也没说每周换 —— C/D 的诱饵就在这里。<br>4. **判据**：variety / choice / range 只表示「多」；表示「变」必须出现 change / different + 时间词。 | [▶ Q18 音频](file:///Users/gtkj/jona/jona-brain/English/雅思/雅思听力/练习/C16T2_错题音频切片/18_Q18_Speedy_Italian只供素食与不吃肉鱼改写.mp3) |
+| **Q19** | B（piano） | B（piano） | ✓ | **⑤改写坑**<br>【**T1 修正 / T8 对象**】<br>(`P1原词` / `A2改写`) | 原文: *“... **a former pupil has given** a magnificent grand **piano** to the school, so a few pupils will be able to learn at the school **instead of going to the local college**.”*<br>(选项: *A swimming B piano C acting D cycling E theatre sound and lighting*) | **【「捐琴 → 校内学」两层推论】**<br>1. **改写链**：piano ⇄ a magnificent grand piano；课 ⇄ so a few pupils will be able to learn at the school（原文没有 lesson 这个词）。<br>2. **新旧判据**：*has given*（刚捐）+ *instead of going to the local college*（以前只能去外面学）= 新增。<br>3. **E 出局**：*We already teach ... sound and lighting* —— already 一出现就是「旧」。<br>4. 这题你答对，说明「推论型」答案你能接住；下一题漏 acting 是「近义识别」问题，不是推理问题。 | [▶ Q19-20 音频](file:///Users/gtkj/jona/jona-brain/English/雅思/雅思听力/练习/C16T2_错题音频切片/19-20_Q19-20_新增课后班drama与piano和游泳骑行声光干扰.mp3) |
+| **Q20** | 未选（只勾了 piano） | C（acting） | ✗ | **⑤改写坑** + **⑥审题坑**<br>【**T3 同义替换**】<br>(`P1原词` / `A2改写`) | 原文: *“As you know, we have a well-equipped performance centre, and **we're going to start drama classes** in there too. Pupils will be able to join in just for fun or **work up to taking part in a play**.”*<br>(选项: *C acting*) | **【drama classes ⇄ acting：你听见了，但没翻译】**<br>1. **改写对**：acting（表演课）⇄ drama classes（戏剧课）；补强证据 *taking part in a play*（参演一部戏）。<br>2. **新旧判据**：*we're going to start* —— going to start 就是「新增」的动词标志；对比 E 的 *already teach*。<br>3. **A / D 出局**：*particularly swimming* + *waiting list*、*Cycling is another favourite* —— 都是「已在火爆」的旧课。<br>4. **你的失手**：不是没听见 drama，而是**没把「戏剧课」映射到「表演」这个选项词**。中文里这是两个词，考场上是一件事。<br>5. **修复**：听到「课/活动」类名词，立刻在脑中展开同义家族 —— drama = acting = theatre；piano = music；swimming = pool。选项里出现家族成员，就是它。 | [▶ Q19-20 音频](file:///Users/gtkj/jona/jona-brain/English/雅思/雅思听力/练习/C16T2_错题音频切片/19-20_Q19-20_新增课后班drama与piano和游泳骑行声光干扰.mp3) |
+
+---
+
+### 篇章二三条病根（单选两条 + 匹配一条）
+
+#### 病根 1：but 之后的「取消信息」没接住（Q11 / Q15）
+
+- **现场**：Q11 *intended as his family home, **but** he died before it was completed*；Q11 第二层 *a later plan ... **didn't come about***；Q15 *Eventually ... may ... part of ... for storage, **but first** ...*。
+- **机制**：耳朵停在最像答案的名词短语（family home / storage）上，**后面的取消信号（but / didn't / eventually / but first）全部漏掉**。这类句子在 Part 2 里密度极高 —— 因为校长是在向家长「解释变化」，而解释变化必然先讲旧设想、再讲现实修正。
+- **铁律**：**听到 intended / planned / hoped / may / eventually / part of，立刻在选项旁打「?」；听到 but / didn't / never / no change，立刻打「✗」。** 等 ✗ 打完，剩下的那个才是答案。
+
+#### 病根 2：选项在做「地址对调」——动作都对，地点互换（Q12）
+
+- **现场**：原文「低年级部搬到主校区新建校舍」+「开发商在低年级校区原址建住宅」，C 把两个地点互换。
+- **机制**：你听懂了每一个动作（move / construct / houses），**但没把「哪个动作发生在哪块地」钉住**，于是选项把两个地点一换，你就认不出来了。
+- **修复**：凡出现**两个地点 + 两个动作**，草稿上画 2×2 表（地点 × 动作），先填满再读选项。**这是雅思听力最爱的伪造方式：不换内容，只换位置。**
+
+#### 病根 3：匹配题靠名词猜，不听动词（Q17 / Q20）
+
+- **现场**：Q17 抓住 *three particular cultures*，漏了主句 *We'll ask pupils to make suggestions*；Q20 听见 *drama classes*，没映射到 *acting*。
+- **机制**：**名词是「内容」，动词才是「关系」。** 匹配题的四个选项（学生参与 / 只素食 / 每周换 / 每天换）本质上是四种「关系」，你必须用动词去对，而不是用名词去对。
+- **修复**：听到名词先别落笔，等动词落地；同时把选项的同义家族提前展开（drama = acting、variety ≠ change、plan for a week ≠ every week）。
+
+---
+
+### 🎯 针对 Part 2 的靶向精练四步法（本套专用）
+
+#### Step 1：读题 45 秒，圈出五道单选的「动词」
+
+used to be / planned with regard to / has been changed because of / are asked to / what does the speaker say about。<br>
+**五道单选全是「动词题」——题干动词就是定位器**，原文一定有一个动词在回答它（turned into / construct / wait / discuss / eat）。
+
+#### Step 2：16–18 匹配题，先把四个选项翻成一句中文
+
+A 学生参与定菜单 / B 只供素食 / C 每周换 / D 每天换。<br>
+**四个选项必须能一句话说清，否则听到时来不及比。** 这一步只花 20 秒，能换回 2 分。
+
+#### Step 3：19–20 五选二，草稿上先写满 A–E
+
+听到一个划一个，**不要只在脑子里挂五个词**。你漏 acting，就是因为脑内同时挂着 swimming / piano / acting / cycling / sound and lighting，最不熟的那个被挤掉了。
+
+#### Step 4：落笔前 3 秒自检
+
+这个选项的依据是哪个**动词**？如果找不到动词，只是「好像听到了这个词」，就先空着，等下一句。<br>
+**本套 6 道错题里，有 4 道是「找到了名词、没找到动词」的产物。**
+
+---
+
+### Part 2 必背改写对（10 组）
+
+| # | 题干 / 选项（考官） | 原文（文章） | 改写类型 | 中文对照 |
+| :--- | :--- | :--- | :--- | :--- |
+| 1 | used to be a local council building | sell it to the local council, who turned it into offices | 动作链 ⇄ 身份 | 曾经是市政办公楼 ⇄ 卖给地方议会、改建成办公室 |
+| 2 | the lower school site will be used for new homes | Developers will construct houses on the existing lower school site | 同义（houses ⇄ new homes） | 低年级校区将建住宅 ⇄ 开发商在现有低年级校区建房子 |
+| 3 | long queuing times | wait a considerable time to be served | 同义（排队 ⇄ 等待被服务） | 排队长 ⇄ 要等相当久才轮到 |
+| 4 | help their children to decide in advance which serving point | discuss with your children each morning which type of food ... that day | 抽象 ⇄ 具体动作 | 提前决定用哪个供餐点 ⇄ 每天早上商量当天吃什么 |
+| 5 | pupils can take their food into it | pupils can eat food from the food hall or lunch they've brought from home | 「带进去」⇄「在里面吃」 | 可以带饭进去 ⇄ 可以在那儿吃食堂的饭或自带的饭 |
+| 6 | daily change in menu | a different country's cuisine each day | 频率同义 | 菜单每天变 ⇄ 每天一个不同国家的菜 |
+| 7 | pupils help to plan menus | We'll ask pupils to make suggestions | 抽象 ⇄ 具体（建议=参与策划） | 学生参与定菜单 ⇄ 我们请学生提建议 |
+| 8 | only vegetarian food | pupils who don't eat meat or fish + all the food ... is suitable for them | 否定定义 + all=only | 只供素食 ⇄ 不吃肉鱼的学生 + 所有食物都适合他们 |
+| 9 | acting | drama classes / taking part in a play | 近义（课名互换） | 表演课 ⇄ 戏剧课 / 参演一部戏 |
+| 10 | ⚠️ different food every week | the menus will be planned for a week at a time | 反向陷阱：排菜单周期 ≠ 换菜频率 | 每周换 ⇄ 菜单一次排一周（错：这是计划周期） |
+
+
+---
+
+## 篇章三：Part 4（Q31 - Q40）Health Benefits of Dance 舞蹈的健康益处
 
 *卷面要求：Write **ONE WORD ONLY** for each answer.*  
 *本次战绩：**4 / 10**（答对：Q32, Q33, Q36, Q37；错题：Q31, Q34, Q35, Q38, Q39, Q40）*  

@@ -1,4 +1,4 @@
-# 剑桥雅思 16 Test 4 听力 Part 1 + Part 4 · 七坑与 3+2 复盘汇总表
+# 剑桥雅思 16 Test 4 听力 Part 1 + Part 2 + Part 4 · 七坑与 3+2 复盘汇总表
 
 > 🎧 [C16T4 答案句切片点播台](file:///Users/gtkj/jona/jona-brain/English/雅思/雅思听力/练习/C16T4_错题音频切片/C16T4_错题切片点播台.html) ｜ [完整录音稿](file:///Users/gtkj/jona/jona-brain/English/雅思/雅思听力/练习/C16T4_错题音频切片/c16t4_part1_tapescript.txt) ｜ [切片总目录](file:///Users/gtkj/jona/jona-brain/English/雅思/雅思听力/练习/切片/index.html)
 >
@@ -65,7 +65,100 @@ Tom 先问 `the 14th`，Shirley 用 `already booked` 否定，再给 `the 28th`�
 
 ---
 
-## 篇章二：Part 4（Q31 - Q40）The Extinction of the Dodo 渡渡鸟的灭绝
+## 篇章二：Part 2（Q11 - Q20）市议会交通报告 + Recreation Ground 改造方案
+
+*卷面要求：Q11–Q14 **Choose the correct letter, A, B or C**（交通与公路）｜Q15–Q20 **Label the map, A–I**（游乐场改造的地图标注）。*  
+*本次战绩：**7 / 10**（对 Q12 / Q14 / Q15 / Q16 / Q17 / Q18 / Q19；错 Q11、Q13、Q20）*  
+*🎧 配套切片：[C16T4 点播台 · Part 2 区](file:///Users/gtkj/jona/jona-brain/English/雅思/雅思听力/练习/C16T4_错题音频切片/C16T4_错题切片点播台.html#card-p2-divider)（内含原题地图）*
+
+| 题号 | 我的答案 | 正确答案 | 结果 | 7坑分类 / 3+2定位 | 答案路径 / 关键录音原文 | 错因分析、认知心理与盲点深度诊断 | 音频切片直达 |
+| :--- | :--- | :--- | :---: | :--- | :--- | :--- | :---: |
+| **Q11** | A 或 B（未确认，两个诱饵都在选项里） | **C changes in the type of traffic** | ✗ | **③句意坑** + **⑤改写坑**<br>【**P3 概括改写 / T7 程度**】<br>(`P1原词` / `A2改写`) | ① *People were **generally satisfied** with the state of the roads. There were **one or two** complaints about **potholes** which will be addressed,*<br>② *but a **significant number of** people complained about the **increasing number of heavy vehicles** using our local roads **to avoid traffic elsewhere**.*<br>③ *We'd **expected** more complaints by commuters about the **reduction in the train service**, **but** it **doesn't seem to have affected people too much**.* | **【题干问 main，三个选项各挂一个数量词，只有一个过线】**<br>1. **难度定位**：这是本篇最难的一处改写，因为它是<strong>「具体场景 → 上位类别」</strong>，不是同义词替换：<em>increasing number of heavy vehicles using local roads to avoid traffic elsewhere</em> ⇄ <em>changes in the type of traffic</em>——"为绕开别处拥堵，越来越多重型车开上本地道路" ⇄ "车流类型发生了变化"。<strong>车没变多，是车的种类变了</strong>，英文里这是标准的上位词概括；<br>2. **B 的死因**：<em>potholes</em> ⇄ <em>poor maintenance of roads</em>，词对得极顺，但前面挂着 <strong>one or two</strong>——题干问的是 main，个别量不过线；<br>3. **A 的死因**：<em>reduction in the train service</em> ⇄ <em>cuts to public transport</em>，意思也完全对，但后面挂着 <strong>expected … but it doesn't seem to have affected people too much</strong>——预期落空；<br>4. **你的失手机制**：两个诱饵都是<strong>一对一</strong>的词对（potholes↔maintenance、reduction↔cuts），大脑觉得"对上了"就落笔；正确答案是<strong>一对多</strong>（一个场景概括成一个类别），大脑觉得"没对上"就放掉。<br>5. **修复动作**：遇到 main / mainly / most，先给每个选项标数量（generally / significant / one or two / expected but not），<strong>只留 significant 那条</strong>；同时练"上位词意识"——选项比原文抽象时，问一句"它是不是在概括整句"。 | [▶ Q11 音频](file:///Users/gtkj/jona/jona-brain/English/雅思/雅思听力/练习/C16T4_错题音频切片/11_Q11_重型车流量变化type_of_traffic与路面坑洞和火车减班双诱饵.mp3) |
+| **Q12** | A | **A It will be widened** | ✓ | **④时态坑** + **⑤改写坑**<br>【**T7 时间三档**】<br>(`P1原词` / `A2改写`) | *The cycle path … is very well used … **since the surface was improved last year**, **but overtaking can be a problem**, **so** we're going to **add a bit on the side to make it wider**. **At some stage** we'd **like to extend** the path … **but that won't be happening in the immediate future**.* | **【三个时间点正好对上三个选项，只有中间那个是 shortly】**<br>1. **改写对**：add a bit on the side to make it wider ⇄ It will be widened —— "在边上加一点让它更宽" ⇄ "它会被加宽"，wider 是 widen 的同族词；<br>2. **C 已完成**：<em>the surface was improved <strong>last year</strong></em>——resurfaced 这件事去年干完了；<br>3. **B 是远期**：<em>At some stage … we'd like to</em> + <em>won't be happening in the immediate future</em>——两个远期信号叠着，出题人明确告诉你"不是现在"；<br>4. **为什么这题你能对**：三个时间词是<strong>显性</strong>的（last year / going to / won't be in the immediate future），耳朵直接能抓。这是你这次唯一"时态题全对"的证据——说明你不缺耳朵，缺的是 Q13 那种<strong>隐性因果链</strong>的处理能力。 | [▶ Q12 音频](file:///Users/gtkj/jona/jona-brain/English/雅思/雅思听力/练习/C16T4_错题音频切片/12_Q12_自行车道加宽widen与去年修路面和远期延伸三时态.mp3) |
+| **Q13** | A the Post Office has moved | **B the proposed location is unsafe** | ✗ | **④逻辑坑** + **②因果倒置**<br>【**P2 因果 / T1 修正**】<br>(`P2逻辑` / `A2改写`) | *The plans … have unfortunately **had to be put on hold for the time being**. We'd **budgeted for this to be done this financial year**, **but then** there were **rumours that the post office was going to move**, **which would have meant there wasn't really a need for a crossing**. **Now they've confirmed that they're staying where they are**, **but** the highways department have told us that **it would be dangerous** to have a pedestrian crossing where we'd originally planned it **as** **there's a bend in the road there**, **so** that'll need some more thought.* | **【一句话三个"原因候选"，前两个全部被撤销，真原因在最后一个 as 从句】**<br>1. **预算线（排除 C）**：<em>We'd budgeted for this to be done this financial year</em>——钱<strong>已经排上了</strong>，所以 C funding is not available 反向出局；<br>2. **邮局线（排除 A，两次）**：<em>rumours that the post office was going to move</em> 只是<strong>传言</strong>，<em>which would have meant there wasn't really a need</em> 是<strong>虚拟语气</strong>（不是事实），而且紧接着 <em>Now they've confirmed that they're staying where they are</em> 把整条线<strong>当场撤销</strong>——邮局压根没搬，A 双重错；<br>3. **安全线（真答案）**：<em>it would be dangerous … as there's a bend in the road there</em> ⇄ <em>the proposed location is unsafe</em>——原文给<strong>原因（弯道）</strong>，选项给<strong>结论（不安全）</strong>；<br>4. **你的失手机制（你的原话："是因为移走这个东西后需要一个 cross，然后这个东西是不安全的所以推迟，选了移走，明显是原因"）**：邮局线<strong>紧挨着 put on hold 出现</strong>，位置最像答案，而且 <em>which would have meant there wasn't really a need</em> 听起来像在"解释"——但它解释的是<strong>「要不要建」</strong>，不是<strong>「为什么推迟」</strong>；<br>5. **修复动作**：因果题在草稿只写"because → ？"，<strong>一直听到段尾 so 才填</strong>。凡带 rumours / would have / originally / at first 的候选，<strong>先划掉再听</strong>。 | [▶ Q13 音频](file:///Users/gtkj/jona/jona-brain/English/雅思/雅思听力/练习/C16T4_错题音频切片/13_Q13_人行横道推迟因为弯道危险bend与邮局搬迁谣言.mp3) |
+| **Q14** | B | **B asking motorists to switch off engines** | ✓ | **⑤改写坑** + **⑥主语坑**<br>【**P4 主谓框架 / T3 反义转换**】<br>(`P1原词` / `A2改写`) | *On station road near the station and level crossing, drivers can face quite long waits … **and** we've now got **signs up requesting them not to leave their engines running at that time**. This means **pedestrians** waiting on the pavement … don't have to breathe in car fumes. **but** we've had some problems with **cyclists** leaving their bikes chained to the railings outside the ticket office, **but** the station has agreed to **provide bike racks** there.* | **【三个动作，只有"signs up"后面那个挂在 notices 上】**<br>1. **改写对**：notices have been erected ⇄ we've now got signs up（竖起告示牌 ⇄ 挂上牌子）；requesting them not to leave their engines running ⇄ asking motorists to switch off engines（<strong>反义转换</strong>："别让引擎一直转" ＝ "关掉引擎"）；<br>2. **A 的死因**：自行车确实出现了，但解决方式是 <em>the station has agreed to <strong>provide bike racks</strong></em>（提供车架），<strong>不是竖牌子禁止</strong>——方向反了；<br>3. **C 的死因**：<em>pedestrians … don't have to breathe in car fumes</em> 前面挂着 <strong>This means</strong>，它是"关引擎"的<strong>结果</strong>，不是告示的内容；"留足时间"原文一个字都没有；<br>4. **你能对的原因**：题干主语是 <em>notices</em>，你守住了"谁做的、做了什么"这个框架，后面出现的 pedestrians / cyclists 都没被算进"告示内容"。<strong>把这个经验固定：题干主语是谁，就只在这个主语后面找动词。</strong> | [▶ Q14 音频](file:///Users/gtkj/jona/jona-brain/English/雅思/雅思听力/练习/C16T4_错题音频切片/14_Q14_路口告示请关引擎switch_off_engines与自行车架陷阱.mp3) |
+| **Q15** | C | **C** | ✓ | **⑦地图坑**<br>【**P4 参照系 / T1 新旧对比**】<br>(`P1原词` / `A2方位`) | *you can see **the river up in the north**, **and the community hall near the entrance from the road**. **At present**, cars can park **between the community hall and that line of trees to the east**, **but this is quite dangerous for pedestrians**, **so** we're suggesting a new car park **on the opposite side of the community hall** **right next to it**.* | **【坐标系 → 旧位置 → 新位置，三步走】**<br>1. **坐标系句**：河在北、大厅在南边靠路 → 全图的南北轴定了；<br>2. **旧位置**：<em>between the hall and that line of trees to the east</em> ＝ G（大厅东侧空地，也是图上现停车区）——<strong>它是判断 opposite 往哪边反的锚</strong>，不听这句就无法反推；<br>3. **新位置**：<em>on the opposite side of the hall, right next to it</em> ＝ C（大厅西侧，紧贴左边线）。<strong>right next to it 是关键</strong>：B 在大厅西北远角、D 在大厅正北，都只是"附近"；<br>4. **判据**：地图题见到 <em>At present / currently / at the moment</em> ＝ 旧位置（干扰），答案必须带 <em>we're suggesting / we plan to / we'll be</em> 这类未来标记。 | [▶ Q15 音频](file:///Users/gtkj/jona/jona-brain/English/雅思/雅思听力/练习/C16T4_错题音频切片/15_Q15_新停车场在社区大厅另一侧opposite与现有停车位对比.mp3) |
+| **Q16** | F | **F** | ✓ | **⑦地图坑**<br>【**P3 相对位置 / T5 双向介词**】<br>(`P1原词` / `A2方位`) | *We also have a new location for the cricket pitch. **As** we've now **purchased additional space to the east of the recreation ground** **beyond the trees**, we plan to **move it away from its current location which is rather near the road** **into this new area beyond the line of trees**. This means there's **less danger of stray balls hitting cars or pedestrians**.* | **【两个方位的叠用：to the east of + beyond the trees】**<br>1. **改写对**：purchased additional space to the east … beyond the trees ⇄ 图上 F（树线以东那块新地）；move away from its current location ⇄ 一出一进，方向由西向东；<br>2. **验证句**：<em>less danger of stray balls hitting cars or pedestrians</em>——板球场必须<strong>远离道路、周围空旷</strong>，所以不可能是贴路的 I；<br>3. **判据**：听到 beyond / on the other side of / past 这类"越过"介词，<strong>先在图上找那条"线"，再看线外有什么</strong>；<br>4. 这题你答对，说明"树线"这条分界线你在图上认出来了——这是整套地图题的地基。 | [▶ Q16 音频](file:///Users/gtkj/jona/jona-brain/English/雅思/雅思听力/练习/C16T4_错题音频切片/16_Q16_板球场移到树线以东beyond_the_trees与避免球砸车.mp3) |
+| **Q17** | A | **A** | ✓ | **⑦地图坑**<br>【**P3 双条件 / T1 修正**】<br>(`P1原词` / `A2方位`) | *We've got plans for a children's playground **which** will be **accessible by a footpath from the community hall** **and** will be **alongside the river**. We'd **originally thought of having it close to the road** **but** we think **this will be a more attractive location**.* | **【两个正面条件 + 一个被否掉的旧想法】**<br>1. **条件一**：<em>accessible by a footpath from the community hall</em> ⇄ 图上虚线（Key 里写着 Footpath）从大厅北侧一直通到河边=西北角 A 区；<strong>这张图上虚线只通这一处</strong>，条件一其实已经把范围缩死了；<br>2. **条件二**：<em>alongside the river</em> ⇄ 紧贴河的那片地。沿河候选原本有 A / E / 树线以东北部，但 E 是 Q19 凉亭、树线以东是 Q16 板球场，于是只剩 A；<br>3. **撤销项**：<em>originally thought of having it close to the road, but …</em>——靠路区域（H/I 一带）是<strong>旧想法</strong>；<br>4. **判据**：<strong>originally / at first / we had thought of 一出现，立刻在图上给它标叉</strong>，but 之后才是定案。这条直接决定 Q18 的成败。 | [▶ Q17 音频](file:///Users/gtkj/jona/jona-brain/English/雅思/雅思听力/练习/C16T4_错题音频切片/17_Q17_儿童游乐场沿河footpath可达与最初靠路被换.mp3) |
+| **Q18** | I | **I** | ✓ | **⑦地图坑** + **④逻辑坑**<br>【**P2 让步反转 / T1 修正**】<br>(`P1原词` / `A2方位`) | *The skateboard ramp is very popular with both younger and older children. We **had considered moving this up towards the river** **but in the end** we decided to have it **in the southeast corner** **near the road**.* | **【had considered 是作废方案，in the end 才是定案】**<br>1. **改写对**：in the southeast corner near the road ⇄ 图上 I（右下、紧贴道路的长方形）；<br>2. **撤销项**：<em>had considered moving this up towards the river</em>——过去完成时 + considered ＝"曾考虑、未采纳"，河边（E/A 一带）不是答案；<br>3. **信号词**：<span>had considered</span> → <span>but in the end</span> → <span>we decided to have it in …</span>。<strong>in the end / eventually / finally 一出现，前面所有方位作废。</strong><br>4. 这题和 Q17 是一对镜像（都是"先给错的、再给对的"），你能对，说明这套"originally / had considered + but"的套路你已经吃住了。 | [▶ Q18 音频](file:///Users/gtkj/jona/jona-brain/English/雅思/雅思听力/练习/C16T4_错题音频切片/18_Q18_滑板坡道东南角southeast_corner与搬去河边被否.mp3) |
+| **Q19** | E | **E** | ✓ | **⑦地图坑**<br>【**P4 维持原状 / T3 并列条件**】<br>(`P1原词` / `A2方位`) | *The pavilion is very well used at present by both football players and cricketers. It **will stay where it is now**, **to the left of the line of trees** **and** **near to the river**, handy for both the football and cricket pitches.* | **【全套唯一"不动"的题】**<br>1. **钥匙句**：<em>It will stay where it is now</em>——听到 stay 就<strong>停止找"新位置"</strong>，改为在图上核实现有描述；<br>2. **两个方位条件**：<em>to the left of the line of trees</em>（树线以西；left 是看图者的左，因为 N 朝上）＋ <em>near to the river</em>（北侧）。两项同时满足只有 E；<br>3. **软验证**：<em>handy for both the football and cricket pitches</em>——板球场要搬到东边 F，凉亭在 E 仍算"便利"，不必较真；<br>4. **判据**：听到 stay / remain / unchanged / keep it where it is，立刻切换思路。<strong>地图题里"不动"的题最容易被听漏，因为你一直在等"搬到哪儿"。</strong> | [▶ Q19 音频](file:///Users/gtkj/jona/jona-brain/English/雅思/雅思听力/练习/C16T4_错题音频切片/19_Q19_凉亭原地保留树线左侧靠河与两地都近.mp3) |
+| **Q20** | G | **H** | ✗ | **⑦地图坑** + **①参照系坑**<br>【**P1 原点 / T5 距离词**】<br>(`P1原词` / `A2方位`) | ***And finally**, we'll be getting a new **notice board** for local information, **and** that will be **directly on people's right** **as they go from the road into the recreation ground**.* | **【原点、朝向、距离，三层缺一不可】**<br>1. **原点**：不是"整条 road"，而是 road 与 ground 的<strong>交界那一点</strong>（图上南侧、大厅东南角外、两棵小树旁的缺口）；<br>2. **朝向**：<em>go from the road <strong>into</strong> the recreation ground</em> ＝ <strong>由南往北</strong>（朝河的方向）；<br>3. **右手**：面朝北时右手＝<strong>东</strong>，所以答案在入口东侧；<br>4. **距离**：<em><strong>directly</strong></em>＝一进门的第一块位置；<br>5. **G 为什么错（你的原话："参照系选错了，在路的右边只有 G 了"）**：你把原点定成<strong>整条路</strong>，"路以北的一切"都算右边，院内偏东只剩 G 像——<strong>方向对、距离全错</strong>；而且 G 正是 Q15 提到的"现有停车区"，已被占用；<br>6. **三字母排除**：I 是东南角贴路长方形（Q18 滑板坡道）→ 排除；G 是院内更北的开阔地（现停车区）→ 距离不对；H 在入口内侧、大厅东南角外、紧挨小树 → <strong>一进门右手边</strong> → 答案。<br>7. **修复动作**：听到 <em>as they go from A into B</em>，<strong>手指先点入口，再朝 B 画一条线，然后才判左右</strong>；把 directly / just / immediately / right next to 圈出来当"距离判据"。 | [▶ Q20 音频](file:///Users/gtkj/jona/jona-brain/English/雅思/雅思听力/练习/C16T4_错题音频切片/20_Q20_公告牌进门右手directly_on_your_right与参照系起点.mp3) |
+
+---
+
+### 篇章二三条病根（因果一条 + 概括一条 + 地图一条）
+
+#### 病根 1：因果链听反——把"被撤销的旧考虑"当成原因（Q13）
+
+- **现场**：*rumours that the post office was going to move, which would have meant there wasn't really a need for a crossing* → 你判定"邮局搬走＝推迟原因"，选 A；真原因是最后一句的 *as there's a bend in the road there*。
+- **机制**：这个诱饵<strong>紧挨着 put on hold 出现</strong>，位置最像答案；而 *which would have meant* 这种<strong>虚拟语气</strong>在快速语流里听起来就是在"解释"。更隐蔽的是：这条线已经被 <em>Now they've confirmed that they're staying where they are</em> <strong>撤销了</strong>，但你没把 Now 听成"撤销信号"。
+- **铁律**：Part 2 的"提案类独白"几乎都是同一个套路——<strong>先给一个听起来合理的原因，再推翻，最后用 as / because / since 给出真原因</strong>。因果题一律听到段尾 so 才落笔。
+
+#### 病根 2：概括型改写接不住——具体场景 ⇄ 上位类别（Q11）
+
+- **现场**：*increasing number of heavy vehicles using local roads to avoid traffic elsewhere* ⇄ *changes in the type of traffic*。
+- **机制**：你抓的两个诱饵都是<strong>一对一</strong>的词对（potholes↔maintenance、reduction↔cuts），"对上了"所以落笔；正确答案是<strong>一对多</strong>的概括（一个场景→一个类别），大脑觉得"没对上"就放掉。你的原话"牵强"正是这个机制的体感。
+- **修复**：① 题干问 main / mainly / most 时，先给三个选项标数量词（generally / significant / one or two / expected but not），只留 significant；② 训练"上位词"意识——选项比原文更抽象时，问"它是不是在概括整句，而不是替换某个词"。
+
+#### 病根 3：地图题参照系原点错位（Q20）
+
+- **现场**：*directly on people's right as they go from the road into the recreation ground* → 你以"整条路"为原点，选了 G；正解是 H。
+- **机制**：地图题的方位词有三层——<strong>① 从哪出发（原点）② 朝哪走（朝向）③ 多远（距离词）</strong>。你只解了第一层的"左右"，漏了原点与距离。
+- **修复**：听到 <em>as they go from A into B</em>／<em>on your left after you pass…</em>，<strong>手指先点在起点，再朝终点画一条线，然后才判左右</strong>；同时把 directly / just / immediately / right next to 单独圈出来——这是区分"答案"和"差不多在那儿"的唯一判据。
+
+---
+
+### 🎯 针对 Part 2 的靶向精练四步法（本套专用）
+
+#### Step 1：先分块，再给每块指定"唯一动作"
+
+Q11–Q14 ＝ 清单式独白（每题一段、段内 2–3 句）；Q15–Q20 ＝ 地图式独白（每题一句、句内 2 个方位条件）。<br>
+**清单块只记三类词**（数量 / 时态 / 撤销）；**地图块只做一件事**（手指不离图）。
+
+#### Step 2：把"数量词、时态词、撤销词"当主角
+
+- **数量词**：one or two / significant number / generally / most / a few → 决定 main 类题；
+- **时态词**：last year（已做）/ going to（近期）/ at some stage（远期）/ won't be in the immediate future（否掉）→ 决定 shortly / will 类题；
+- **撤销词**：but / Now / originally / had considered / in the end / only / doesn't seem → 决定"哪个选项已死"。
+
+#### Step 3：地图题先背 5 条骨架（30 秒）
+
+河在北、路在南；社区大厅在西南（西 C / 北 D / 东 G）；竖着的树线是东西分界；入口在南、进门面朝北；footpath 只通西北角。<br>
+**背完这 5 条，每题能省 3–5 秒找图时间——地图题失分多数不是听不懂，是"找不到位置"。**
+
+#### Step 4：落笔前 3 秒自检
+
+① 这个选项的依据是哪一句？② 那句里有 but / Now / in the end 吗？③ 地图题的方位，原点在哪、距离多远？<br>
+**本篇 3 道错题，全部卡在第 ② 和第 ③ 问上。**
+
+---
+
+### Part 2 必背改写对（16 组）
+
+| # | 题干 / 选项（考官） | 原文（录音） | 改写类型 | 中文对照 |
+| :--- | :--- | :--- | :--- | :--- |
+| 1 | C changes in the type of traffic | the increasing number of heavy vehicles using our local roads to avoid traffic elsewhere | 场景→上位类别 | 重型车越来越多、为绕开别处拥堵开进本地 ⇄ 车流类型变了 |
+| 2 | B poor maintenance of roads（**诱饵**） | one or two complaints about potholes | 词对得顺+数量不符 | 一两个关于路面坑洞的投诉 ⇄ 道路养护差（个别量，非主因） |
+| 3 | A cuts to public transport（**诱饵**） | We'd expected more complaints … about the reduction in the train service, but it doesn't seem to have affected people much | 预期落空 | 本以为会抱怨火车减班，但似乎没什么影响 |
+| 4 | A It will be widened | add a bit on the side to make it wider | 同族词 | 在边上加一点让它更宽 ⇄ 加宽 |
+| 5 | C It will be resurfaced（**已发生**） | the surface was improved last year | 时态错位 | 路面去年翻新过 |
+| 6 | B It will be extended（**远期**） | At some stage we'd like to extend … but that won't be happening in the immediate future | 时态错位 | 将来想延伸，但短期内不会做 |
+| 7 | postponed | have had to be put on hold for the time being | 同义短语 | 只能暂时搁置 |
+| 8 | B the proposed location is unsafe | it would be dangerous … as there's a bend in the road there | 原因→结论 | 那里有弯道所以危险 ⇄ 拟建位置不安全 |
+| 9 | A the Post Office has moved（**撤销**） | rumours that the post office was going to move + Now they've confirmed that they're staying | 假设+撤销 | 曾传邮局要搬，现确认原地不动 |
+| 10 | C funding is not available（**反向**） | We'd budgeted for this to be done this financial year | 反向 | 本财年已经编好预算 |
+| 11 | notices have been erected | we've now got signs up | 同义 | 竖起了告示牌 |
+| 12 | B asking motorists to switch off engines | requesting them not to leave their engines running at that time | 反义转换 | 要求别让引擎一直转 ⇄ 请关引擎 |
+| 13 | A telling cyclists not to leave bikes（**错项**） | the station has agreed to provide bike racks | 方向相反 | 车站提供车架（不是竖牌禁止） |
+| 14 | C warning pedestrians to leave enough time（**错项**） | This means pedestrians … don't have to breathe in car fumes | 结果≠内容 | 行人不用吸尾气（这是关引擎的结果） |
+| 15 | 15 New car park → C | on the opposite side of the community hall, right next to it | 方位 | 大厅另一侧、紧挨着 |
+| 16 | 16 cricket pitch → F / 17 playground → A / 18 ramp → I / 19 pavilion → E / 20 notice board → H | beyond the trees / footpath + alongside the river / southeast corner near the road / stay where it is + left of the trees + near the river / directly on people's right as they go in | 方位六连 | 树线以东 / 步道可达且沿河 / 东南角靠路 / 原地不动＋树线左侧＋靠河 / 一进门右手边 |
+
+---
+
+---
+
+## 篇章三：Part 4（Q31 - Q40）The Extinction of the Dodo 渡渡鸟的灭绝
 
 *卷面要求：Write **ONE WORD ONLY** for each answer.*  
 *本次战绩：**4 / 10**（答对：Q32, Q33, Q36, Q38；错题：Q31, Q34, Q35, Q37, Q39, Q40）*  

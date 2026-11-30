@@ -632,7 +632,35 @@
             padding-bottom: 20px;
         }
     </style>
+
+
+    <style id="p2-theme">
+        /* ===== Part 2 · Croft Valley Park 主题（与 C15T1/T2/T3 保持一致） ===== */
+        .tag-p2 { background: rgba(192, 132, 252, 0.2); color: var(--accent-purple, #c084fc); border: 1px solid rgba(192, 132, 252, 0.45); }
+        .hl-loc { color: var(--accent-blue, #38bdf8); border-bottom: 2px solid var(--accent-blue, #38bdf8); font-weight: 700; padding: 0 2px; }
+        .hl-ans { color: #34d399; font-weight: 700; background: rgba(52, 211, 153, 0.15); padding: 1px 5px; border-radius: 4px; }
+        .hl-trap { color: #f87171; font-weight: 700; text-decoration: line-through; background: rgba(248, 113, 113, 0.15); padding: 1px 5px; border-radius: 4px; }
+        .spk-ann { background: rgba(148, 163, 184, 0.2); color: #cbd5e1; }
+        .divider-card { border-left: 5px solid var(--accent-purple, #c084fc); background: rgba(192, 132, 252, 0.08); }
+        .legend-card { border-left: 5px solid var(--accent-blue, #38bdf8); background: rgba(56, 189, 248, 0.07); }
+        .legend-row { display: flex; flex-direction: column; align-items: flex-start; gap: 9px; margin-top: 10px; }
+        .legend-row > span { font-size: .88rem; line-height: 1.6; }
+        .legend-row .hl-trap { text-decoration: none; }
+        .prompt-box { background: rgba(15, 23, 42, 0.6); border: 1px solid rgba(255, 255, 255, 0.08); border-radius: 10px; padding: 12px 16px; font-size: 0.98rem; margin-bottom: 12px; }
+        .prompt-label { font-size: 0.78rem; color: var(--accent-blue, #38bdf8); font-weight: 700; text-transform: uppercase; margin-bottom: 6px; letter-spacing: .03em; }
+        .prompt-text { color: #cbd5e1; line-height: 2.1; }
+        .prompt-cn { font-size: 0.88rem; color: var(--text-muted, #94a3b8); margin-top: 8px; border-top: 1px dashed rgba(255, 255, 255, 0.1); padding-top: 8px; line-height: 1.8; }
+        .path-list { margin: 8px 0 0 0; padding-left: 20px; }
+        .path-list li { margin-bottom: 10px; line-height: 1.85; font-size: 0.93rem; color: #cbd5e1; }
+        .path-list li strong { color: #e2e8f0; }
+        .diagnosis-box { background: rgba(248, 113, 113, 0.08); border: 1px solid rgba(248, 113, 113, 0.25); border-radius: 10px; padding: 13px 16px; font-size: 0.9rem; color: #fca5a5; line-height: 1.85; margin-top: 12px; }
+        .diagnosis-box strong { color: #fecaca; }
+        .keep-box { background: rgba(52, 211, 153, 0.08); border: 1px solid rgba(52, 211, 153, 0.25); border-radius: 10px; padding: 13px 16px; font-size: 0.9rem; color: #86efac; line-height: 1.85; margin-top: 12px; }
+        .keep-box strong { color: #bbf7d0; }
+        .map-cue { background: rgba(56, 189, 248, 0.08); border: 1px dashed rgba(56, 189, 248, 0.35); border-radius: 8px; padding: 8px 12px; margin-top: 8px; font-size: 0.85rem; color: #7dd3fc; line-height: 1.7; }
+    </style>
 </head>
+
 <body>
 
 <div class="container">
@@ -643,8 +671,8 @@
     </div>
 
     <header>
-        <h1>🎧 剑桥雅思 15 Test 4 Part 1 + Part 4 听力错题切片与考点点播台</h1>
-        <p>Part 1: Customer Satisfaction Survey（客户满意度调查）· Part 4: How the Industrial Revolution affected life in Britain（工业革命如何改变英国生活）· 靶向攻克修饰抢跑、定语拦截与答案前置盲区</p>
+        <h1>🎧 剑桥雅思 15 Test 4 Part 1 + Part 2 + Part 4 听力错题切片与考点点播台</h1>
+        <p>Part 1: Customer Satisfaction Survey（客户满意度调查）· Part 2: Croft Valley Park（公园改造说明会 · 地图标注）· Part 4: How the Industrial Revolution affected life in Britain（工业革命如何改变英国生活）· 靶向攻克修饰抢跑、定语拦截、地图方位与答案前置盲区</p>
     </header>
 
     <!-- Sticky Audio Player -->
@@ -673,15 +701,17 @@
 
     <!-- 4-step Guide -->
     <div class="tips-panel">
-        <div class="tips-title">💡 本套题 7 大核心漏洞靶向精练指南（Part 1 四坑 + Part 4 三坑）</div>
+        <div class="tips-title">💡 本套题 9 大核心漏洞靶向精练指南（Part 1 四坑 + Part 2 两坑 + Part 4 三坑）</div>
         <ol class="tips-list">
             <li><strong>Step 1 破除定语抢跑（P1 Q4 normal vs return）</strong>：题干已有 <em>Standard</em>，录音念 <em>normal</em> 属于已给词同义改写，强制笔尖悬停半秒，等核心票种名词 <em>return</em>！</li>
             <li><strong>Step 2 脱敏长难抱怨句（P1 Q6 machine vs online）</strong>：Sophie 大段吐槽售票机属于纯排他垃圾信息，保持耐力，只等收束引语 <em>So to answer your question... online</em>！</li>
             <li><strong>Step 3 抓牢绝对时间限定词（P1 Q2 shopping vs work）</strong>：题干限定 <em>today</em>，排除转折后带 <em>sometimes</em> 的习惯表达，绝不改错为 <em>work</em>！</li>
             <li><strong>Step 4 激活空前语法预判（P1 Q8 information vs time）</strong>：看到 <em>how much</em> 立刻锁定不可数名词，对应 <em>the amount of information</em>，绝不盲抓修饰短语 <em>train times</em>！</li>
-            <li><strong>Step 5 强调句与长主语不迷路（P4 Q31 wealth）</strong>：听到 <em>it was in the 19th century that...</em> 立刻把注意力推到 <em>that</em> 之后，「the quantity and quality of people's <em>possessions</em>」这种双词 of 长主语，定位词永远在 of 后面最后一个名词！</li>
-            <li><strong>Step 6 A of B 取本体、材料词忍住（P4 Q33 power / Q39 windows）</strong>：<em>new sources of ____</em> 填 <em>power</em> 不填 sources；<em>plate glass</em> 只是手段，等 <em>which</em> 从句里的 <em>windows</em>，并用卷面 <em>were</em> 做单复数质检！</li>
-            <li><strong>Step 7 别被标题词和结尾举例骗走（P4 Q32 technology / Q40 advertising）</strong>：句尾 <em>several key areas</em> 撞大标题不是「区域结束」；<em>Previously ... now ...</em> 里 <em>now</em> 后第一句就是答案，讲座结尾 <em>sugar / cutlery</em> 一字不写！</li>
+            <li><strong>Step 5 地图题先判"变没变"（P2 Q11-Q16）</strong>：设施名一出现，先等 <em>still / used to…but now / hoping to / at present</em> 四个词之一 —— <em>still in the same place</em>（Q11 原地没动）、<em>hoping to change</em>（Q12 的"中心"是计划，不进地图）、<em>used to be behind the old museum, but now</em>（Q13 旧位置专门用来钓手快的）！</li>
+            <li><strong>Step 6 撑住 ask sb not to 的宾语（P2 Q17）</strong>：<em>we do ask adults not to leave them on their own</em> —— 主语是 <em>we</em>，<em>adults</em> 是"被要求的人"，不是句子在讲的人；同句前半的 <em>irrespective of their age</em>（不论年龄）才是 C「只给小小孩」的反证，正解是 A「孩子必须有人看管」！</li>
+            <li><strong>Step 7 强调句与长主语不迷路（P4 Q31 wealth）</strong>：听到 <em>it was in the 19th century that...</em> 立刻把注意力推到 <em>that</em> 之后，「the quantity and quality of people's <em>possessions</em>」这种双词 of 长主语，定位词永远在 of 后面最后一个名词！</li>
+            <li><strong>Step 8 A of B 取本体、材料词忍住（P4 Q33 power / Q39 windows）</strong>：<em>new sources of ____</em> 填 <em>power</em> 不填 sources；<em>plate glass</em> 只是手段，等 <em>which</em> 从句里的 <em>windows</em>，并用卷面 <em>were</em> 做单复数质检！</li>
+            <li><strong>Step 9 别被标题词和结尾举例骗走（P4 Q32 technology / Q40 advertising）</strong>：句尾 <em>several key areas</em> 撞大标题不是「区域结束」；<em>Previously ... now ...</em> 里 <em>now</em> 后第一句就是答案，讲座结尾 <em>sugar / cutlery</em> 一字不写！</li>
         </ol>
     </div>
 
@@ -698,10 +728,11 @@
 
     <!-- Filter Tabs -->
     <div class="filter-tabs">
-        <button class="tab-btn active" onclick="filterCategory('all', this)">全部切片 (23)</button>
-        <button class="tab-btn" onclick="filterCategory('wrong', this)">错题与陷阱剖析 (9: P1 Q2/Q4/Q6/Q8 + P4 Q31/Q32/Q33/Q39/Q40)</button>
-        <button class="tab-btn" onclick="filterCategory('correct', this)">答对稳固题 (11)</button>
-        <button class="tab-btn" onclick="filterCategory('full', this)">完整音频 (2)</button>
+        <button class="tab-btn active" onclick="filterCategory('all', this)">全部切片 (35)</button>
+        <button class="tab-btn" onclick="filterCategory('wrong', this)">错题与陷阱剖析 (10: P1 Q2/Q4/Q6/Q8 + P2 Q17 + P4 Q31/Q32/Q33/Q39/Q40)</button>
+        <button class="tab-btn" onclick="filterCategory('correct', this)">答对稳固题 (18)</button>
+        <button class="tab-btn" onclick="filterCategory('full', this)">完整音频 (3)</button>
+        <button class="tab-btn" onclick="filterCategory('part2', this)" style="color: #c084fc;">🌳 篇章二：Part 2 Croft Valley Park (12)</button>
         <button class="tab-btn" onclick="filterCategory('part4', this)" style="color: #c084fc;">🏭 Part 4：工业革命讲座 (Q31-Q40)</button>
     </div>
 
@@ -1610,6 +1641,810 @@
         </div>
     </div>
 
+        <!-- ======== PART 2 SECTION DIVIDER ======== -->
+        <div class="slice-card divider-card" data-category="part2" id="card-p2-divider">
+            <div class="card-header">
+                <div>
+                    <span class="card-tag tag-p2">篇章二 · Part 2</span>
+                    <span class="card-tag tag-p1">Q11-Q20 · 8 个切片</span>
+                    <h3 class="card-title">🌳 Croft Valley Park · 公园改造说明会（地图标注 + 两组五选二）</h3>
+                </div>
+                <div class="card-actions">
+                    <button class="play-card-btn" onclick="playAudio('Part2_Full_Croft_Valley_Park.mp3', 'Part 2 完整录音 · Croft Valley Park')">▶ 播放 Part 2 全文（5分54秒）</button>
+                </div>
+            </div>
+            <div class="card-body">
+                <p style="color:#cbd5e1; line-height:1.9; font-size:0.95rem;">
+                    本篇章为 <strong>Part 2 完整录音（466–820 秒，5 分 54 秒）</strong>。说话人是 <strong>镇议会公园设施小组委员会主席</strong>，向议会汇报 Croft Valley Park 最近的改造。
+                    结构：<strong>Q11-Q16 地图标注</strong>（六处设施的方位）＋ <strong>Q17-Q18 五选二</strong>（冒险乐园）＋ <strong>Q19-Q20 五选二</strong>（玻璃温室）。
+                </p>
+                <p style="color:#cbd5e1; line-height:1.9; font-size:0.95rem; margin-top:10px;">
+                    <strong>地图题的特殊性：</strong>Q11-Q16 的答案不是"词"，是<strong>图上字母</strong>，判据全在<strong>方位词</strong>（next to / near / by / to the right of / at the end of / on a bend / just south of）与<strong>时态词</strong>（still / used to ... but now / hoping to）。下面的卡按这个逻辑写，每题的"翻译"译的是方位关系，不是单词。
+                </p>
+                <div class="map-cue">📌 <strong>图上字母以卷面地图为准。</strong>下面六题给的是<strong>官方字母答案 + 录音里的方位判断链</strong>：先按判断链在地图上点出位置，再核对字母。B、F 两个字母本题不用。</div>
+            </div>
+        </div>
+
+        <!-- ======== LEGEND ======== -->
+        <div class="slice-card legend-card" data-category="part2">
+            <div class="card-header">
+                <div>
+                    <span class="card-tag tag-p1">五色标注图例</span>
+                    <h3 class="card-title">🔍 五种标记怎么看</h3>
+                </div>
+            </div>
+            <div class="card-body">
+                <div class="legend-row">
+                    <span><span class="hl-loc">定位词</span> 蓝色 + 下划线 —— 卷面与录音里同一个词（café / toilets / formal gardens / outdoor gym / skateboard ramp / wild flowers）</span>
+                    <span><span class="hl-swap">改写替换</span> 琥珀虚线框 —— 题干与原文换了说法的地方，也是方位关系的落点</span>
+                    <span><span class="hl-conn">逻辑词</span> 粉色 —— still / but / now / though / although / at present 这类决定"取哪一句"的词</span>
+                    <span><span class="hl-ans">答案</span> 绿色 —— 落在切线内、决定那个字母的那一处方位信息</span>
+                    <span><span class="hl-trap">陷阱干扰</span> 红色删除线 —— 原文出现但被时态否掉、被转折推翻、或属于别处的信息</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- ===== Q11 ===== -->
+        <div class="slice-card" data-category="part2 correct" id="card_q11">
+            <div class="card-header">
+                <div>
+                    <span class="card-tag tag-p1">答对稳固 · Q11</span>
+                    <span class="card-tag tag-p2">地图题 ① 变没变：still 就是答案</span>
+                    <h3 class="card-title">café ⇄ still in the same place, next to the old museum</h3>
+                </div>
+                <div class="card-actions">
+                    <button class="play-card-btn" onclick="playAudio('11_Q11_咖啡厅cafe仍在原处临湖邻老博物馆.mp3', 'Q11 · 咖啡厅：原地未动，看湖、挨着老博物馆')">▶ 播放切片</button>
+                    <button class="record-card-btn" id="rec-btn-card_q11" onclick="handleRecBtnClick('card_q11')">🎙️ 录音跟读</button>
+                </div>
+            </div>
+
+            <div class="user-rec-panel" id="user-rec-panel-card_q11" style="display: none;">
+                <div class="rec-panel-info">
+                    <span class="rec-status-dot" id="rec-dot-card_q11"></span>
+                    <span class="rec-status-text" id="rec-status-card_q11">🎧 我的跟读录音</span>
+                    <span class="rec-timer-badge" id="rec-time-card_q11">00:00</span>
+                </div>
+                <div class="rec-panel-btns" style="display: none;">
+                    <button class="rec-btn-pill btn-play-user" id="play-user-btn-card_q11" onclick="playUserRecording('card_q11')">▶ 试听跟读</button>
+                    <button class="rec-btn-pill btn-compare" onclick="compareOfficial('card_q11')">👂 对比原声</button>
+                    <button class="rec-btn-pill btn-rerecord" onclick="toggleRecording('card_q11')">🔄 重新跟读</button>
+                    <button class="rec-btn-pill btn-del" onclick="deleteRecording('card_q11')">🗑️ 清除</button>
+                </div>
+            </div>
+            <div class="card-body">
+                <div class="prompt-box">
+                    <div class="prompt-label">卷面题干 / 选项</div>
+                    <div class="prompt-text"><span class="hl-loc">11 café</span> ......... <span class="hl-ans">[ D ]</span><br>
+                    <span style="color:#94a3b8; font-size:.85rem;">Label the map below. Write the correct letter, A-H, next to Questions 11-16.</span></div>
+                    <div class="prompt-cn">在地图上标出咖啡厅的位置，填字母 A–H。答案 <strong>D</strong>。</div>
+                </div>
+
+                <div class="transcript-box">"CHAIR: The <span class="hl-loc">café</span> continues to serve an assortment of drinks and snacks, and is <span class="hl-conn">still</span> in the <span class="hl-ans">same place</span>, <span class="hl-swap">looking out over the lake</span> and <span class="hl-swap">next to the old museum</span>."</div>
+
+                <div class="analysis-box">
+                    <strong>🎯 考点拆解与定位路径</strong>
+                    <ol class="path-list">
+                    <li><strong>定位词：</strong>卷面只有一个词 <span class="hl-loc">café</span>，录音里 café 一出现就是切线起点。<strong>地图题的定位词永远是"设施名"，答案永远在它后面的方位句里。</strong></li>
+                    <li><strong>改写对照（中文意思）：</strong><br>① café <span class="hl-conn">still</span> in the same place ⇄ 咖啡厅<strong>还在原来的位置</strong>（位置空缺填的就是"没动"）<br>② <span class="hl-swap">looking out over the lake</span> ⇄ <strong>面朝 / 俯瞰着湖</strong>（图上必须紧贴湖）<br>③ <span class="hl-swap">next to the old museum</span> ⇄ <strong>紧挨着老博物馆</strong>（图上必须贴博物馆）</li>
+                    <li><strong>逻辑信号：</strong><span class="hl-conn">still</span>（仍然）是本题唯一的逻辑词，<strong>它一句话否定了"位置变了"</strong>；<span class="hl-conn">continues to serve</span>（继续提供）说的是营业内容，与位置无关。</li>
+                    <li><strong>避坑：</strong><code>an assortment of drinks and snacks</code>（各式饮料小吃）是一串响亮的实词，最容易让你以为"这里在讲新设施"。<strong>地图题只认方位词和时态词，其余全是噪音。</strong></li>
+                    </ol>
+                    <div class="keep-box"><strong>你答对了，把这个动作固化下来：</strong>听到设施名之后，<strong>先等 still / used to / now 这三个词里的一个</strong>，再决定"图上按现状标还是按计划标"。这题 still 一出，就只剩"找湖 + 找博物馆"两件事。</div>
+                </div>
+
+                <details class="bilingual-details">
+                    <summary class="bilingual-summary">
+                        <span class="summary-tag">📜 查看本切片完整听力原文与逐句翻译 <span class="toggle-badge">默认隐藏 · 盲听时收起</span></span>
+                        <span class="toggle-icon">▼</span>
+                    </summary>
+                    <div class="bilingual-body">
+                        <div class="dialog-turn">
+                            <div class="en-line"><span class="speaker-tag spk-woman">CHAIR</span> So, the <span class="hl-swap">basic arrangement</span> of the park <span class="hl-trap">hasn't changed</span>. It still has <span class="hl-loc">two gates, north and south</span>, and a <span class="hl-loc">lake in the middle</span>.</div>
+                            <div class="cn-line">所以公园的<strong>基本布局没有变</strong>。它仍然有两个门，一南一北，中间有一个<strong>湖</strong>。</div>
+                        </div>
+                        <div class="dialog-turn">
+                            <div class="en-line"><span class="speaker-tag spk-woman">CHAIR</span> The <span class="hl-loc">café</span> continues to serve an assortment of drinks and snacks, and is <span class="hl-conn">still</span> in the <span class="hl-ans">same place</span>, <span class="hl-swap">looking out over the lake</span> and <span class="hl-swap">next to the old museum</span>. [Q11 → D]</div>
+                            <div class="cn-line"><strong>咖啡厅</strong>继续供应各式饮料和小吃，位置<strong>仍在原处</strong>：<strong>面朝湖</strong>，<strong>紧挨着老博物馆</strong>。［Q11 → D］</div>
+                        </div>
+                    </div>
+                </details>
+            </div>
+        </div>
+
+        <!-- ===== Q12 ===== -->
+        <div class="slice-card" data-category="part2 correct" id="card_q12">
+            <div class="card-header">
+                <div>
+                    <span class="card-tag tag-p1">答对稳固 · Q12</span>
+                    <span class="card-tag tag-p2">地图题 ② 现在 vs 计划：at present 钉时态</span>
+                    <h3 class="card-title">toilets ⇄ out of the way at present, in the corner of your map</h3>
+                </div>
+                <div class="card-actions">
+                    <button class="play-card-btn" onclick="playAudio('12_Q12_厕所toilets未来移至公园中心靠冒险乐园.mp3', 'Q12 · 厕所：现在在角落，将来才搬到中心')">▶ 播放切片</button>
+                    <button class="record-card-btn" id="rec-btn-card_q12" onclick="handleRecBtnClick('card_q12')">🎙️ 录音跟读</button>
+                </div>
+            </div>
+
+            <div class="user-rec-panel" id="user-rec-panel-card_q12" style="display: none;">
+                <div class="rec-panel-info">
+                    <span class="rec-status-dot" id="rec-dot-card_q12"></span>
+                    <span class="rec-status-text" id="rec-status-card_q12">🎧 我的跟读录音</span>
+                    <span class="rec-timer-badge" id="rec-time-card_q12">00:00</span>
+                </div>
+                <div class="rec-panel-btns" style="display: none;">
+                    <button class="rec-btn-pill btn-play-user" id="play-user-btn-card_q12" onclick="playUserRecording('card_q12')">▶ 试听跟读</button>
+                    <button class="rec-btn-pill btn-compare" onclick="compareOfficial('card_q12')">👂 对比原声</button>
+                    <button class="rec-btn-pill btn-rerecord" onclick="toggleRecording('card_q12')">🔄 重新跟读</button>
+                    <button class="rec-btn-pill btn-del" onclick="deleteRecording('card_q12')">🗑️ 清除</button>
+                </div>
+            </div>
+            <div class="card-body">
+                <div class="prompt-box">
+                    <div class="prompt-label">卷面题干 / 选项</div>
+                    <div class="prompt-text"><span class="hl-loc">12 toilets</span> ......... <span class="hl-ans">[ C ]</span></div>
+                    <div class="prompt-cn">在地图上标出<strong>厕所</strong>的位置，填字母 A–H。答案 <strong>C</strong>。</div>
+                </div>
+
+                <div class="transcript-box">"CHAIR: We're <span class="hl-conn">hoping to change</span> the location of the <span class="hl-loc">toilets</span>, and <span class="hl-trap">bring them nearer to the centre of the park</span> as they're a bit <span class="hl-swap">out of the way</span> <span class="hl-conn">at present</span>, <span class="hl-swap">near the adventure playground</span>, <span class="hl-ans">in the corner of your map</span>."</div>
+
+                <div class="analysis-box">
+                    <strong>🎯 考点拆解与定位路径</strong>
+                    <ol class="path-list">
+                    <li><strong>定位词：</strong><span class="hl-loc">toilets</span>。<strong>但这一题的胜负手不是定位词，是谓语</strong> —— <code>hoping to change</code>（打算改）说明"中心"是<u>计划</u>，图上要标的是<u>现状</u>。</li>
+                    <li><strong>改写对照（中文意思）：</strong><br>① <span class="hl-swap">out of the way</span> ⇄ <strong>偏僻、不在顺路上</strong>（对应"角落"）<br>② <span class="hl-swap">near the adventure playground</span> ⇄ <strong>挨着冒险乐园</strong>（图上必须贴冒险乐园）<br>③ <span class="hl-ans">in the corner of your map</span> ⇄ <strong>就在你地图的角落里</strong>（说话人直接给坐标）</li>
+                    <li><strong>逻辑信号：</strong><span class="hl-conn">at present</span>（目前）把整句钉在现在时；<span class="hl-conn">hoping to</span>（打算）把 <code>centre of the park</code> 推到将来。<strong>一句里两个时态，取 at present 那一半。</strong></li>
+                    <li><strong>避坑：</strong><code>centre of the park</code> 是最响的词，但它是"打算搬去的地方"，<strong>图上根本没有"公园中心"这个点</strong>。真正的位置由 corner + near the adventure playground 两个方位词锁死。</li>
+                    </ol>
+                    <div class="keep-box"><strong>把这条记成地图题的固定动作：</strong>听到 <code>hoping to / planning to / going to</code>，立刻在草稿上打个叉 —— <strong>凡"打算改"的内容一律不进地图</strong>，只取 at present / at the moment 之后的现状。</div>
+                </div>
+
+                <details class="bilingual-details">
+                    <summary class="bilingual-summary">
+                        <span class="summary-tag">📜 查看本切片完整听力原文与逐句翻译 <span class="toggle-badge">默认隐藏 · 盲听时收起</span></span>
+                        <span class="toggle-icon">▼</span>
+                    </summary>
+                    <div class="bilingual-body">
+                        <div class="dialog-turn">
+                            <div class="en-line"><span class="speaker-tag spk-woman">CHAIR</span> We're <span class="hl-conn">hoping to change</span> the location of the <span class="hl-loc">toilets</span>, and <span class="hl-trap">bring them nearer to the centre of the park</span> as they're a bit <span class="hl-swap">out of the way</span> <span class="hl-conn">at present</span>, <span class="hl-swap">near the adventure playground</span>, <span class="hl-ans">in the corner of your map</span>. [Q12 → C]</div>
+                            <div class="cn-line">我们<strong>打算改变厕所的位置</strong>，把它们<strong>挪到公园中心附近</strong>，因为<strong>目前</strong>它们有点<strong>偏僻</strong>——<strong>靠近冒险乐园</strong>，<strong>就在你地图的角落里</strong>。［Q12 → C］</div>
+                        </div>
+                    </div>
+                </details>
+            </div>
+        </div>
+
+        <!-- ===== Q13 ===== -->
+        <div class="slice-card" data-category="part2 correct" id="card_q13">
+            <div class="card-header">
+                <div>
+                    <span class="card-tag tag-p1">答对稳固 · Q13</span>
+                    <span class="card-tag tag-p2">地图题 ③ used to ... but now：旧位置是陷阱</span>
+                    <h3 class="card-title">formal gardens ⇄ used to be behind the old museum, but now near the south gate</h3>
+                </div>
+                <div class="card-actions">
+                    <button class="play-card-btn" onclick="playAudio('13_Q13_正式花园formal_gardens移到南门旁小路之间.mp3', 'Q13 · 正式花园：曾经在博物馆后，现在南门旁')">▶ 播放切片</button>
+                    <button class="record-card-btn" id="rec-btn-card_q13" onclick="handleRecBtnClick('card_q13')">🎙️ 录音跟读</button>
+                </div>
+            </div>
+
+            <div class="user-rec-panel" id="user-rec-panel-card_q13" style="display: none;">
+                <div class="rec-panel-info">
+                    <span class="rec-status-dot" id="rec-dot-card_q13"></span>
+                    <span class="rec-status-text" id="rec-status-card_q13">🎧 我的跟读录音</span>
+                    <span class="rec-timer-badge" id="rec-time-card_q13">00:00</span>
+                </div>
+                <div class="rec-panel-btns" style="display: none;">
+                    <button class="rec-btn-pill btn-play-user" id="play-user-btn-card_q13" onclick="playUserRecording('card_q13')">▶ 试听跟读</button>
+                    <button class="rec-btn-pill btn-compare" onclick="compareOfficial('card_q13')">👂 对比原声</button>
+                    <button class="rec-btn-pill btn-rerecord" onclick="toggleRecording('card_q13')">🔄 重新跟读</button>
+                    <button class="rec-btn-pill btn-del" onclick="deleteRecording('card_q13')">🗑️ 清除</button>
+                </div>
+            </div>
+            <div class="card-body">
+                <div class="prompt-box">
+                    <div class="prompt-label">卷面题干 / 选项</div>
+                    <div class="prompt-text"><span class="hl-loc">13 formal gardens</span> ......... <span class="hl-ans">[ G ]</span></div>
+                    <div class="prompt-cn">在地图上标出<strong>正式花园</strong>的位置，填字母 A–H。答案 <strong>G</strong>。</div>
+                </div>
+
+                <div class="transcript-box">"CHAIR: They <span class="hl-trap">used to be behind the old museum</span>, <span class="hl-conn">but</span> we've <span class="hl-conn">now</span> used the <span class="hl-ans">space near the south gate</span> – <span class="hl-swap">between the park boundary and the path that goes past the lake towards the old museum</span>."</div>
+
+                <div class="analysis-box">
+                    <strong>🎯 考点拆解与定位路径</strong>
+                    <ol class="path-list">
+                    <li><strong>定位词：</strong>上一句已经给出 <span class="hl-loc">formal gardens</span>（`have been replanted` 重新种过）；<strong>本题真正的考点在下一句的两个时态词。</strong></li>
+                    <li><strong>改写对照（中文意思）：</strong><br>① <span class="hl-trap">used to be behind the old museum</span> ⇄ <strong>以前在老博物馆后面</strong>（曾经的，不是现在）<br>② <span class="hl-ans">space near the south gate</span> ⇄ <strong>南门旁边的空地</strong><br>③ <span class="hl-swap">between the park boundary and the path that goes past the lake towards the old museum</span> ⇄ <strong>在公园边界和"绕湖通往老博物馆的那条路"之间</strong>（两条线夹出来的那块）</li>
+                    <li><strong>逻辑信号：</strong><code>used to ... <span class="hl-conn">but</span> ... <span class="hl-conn">now</span> ...</code> 是"旧位置 vs 新位置"的标准结构，<strong>答案永远落在 now 之后</strong>。</li>
+                    <li><strong>避坑：</strong><code>behind the old museum</code> 出现得更早、更具体，手会先动。<strong>先记住"博物馆后面"这个叉，等 but now 再落笔。</strong>这也是全篇最容易丢的一分。</li>
+                    </ol>
+                    <div class="keep-box"><strong>地图题第二大陷阱就是"曾经在哪"。</strong>只要听到 used to / it was previously / they've moved，<strong>立刻在草稿上写"旧"字，不图上标</strong>；等 but / now 出现再标。这题你过了，说明这个动作已经有了。</div>
+                </div>
+
+                <details class="bilingual-details">
+                    <summary class="bilingual-summary">
+                        <span class="summary-tag">📜 查看本切片完整听力原文与逐句翻译 <span class="toggle-badge">默认隐藏 · 盲听时收起</span></span>
+                        <span class="toggle-icon">▼</span>
+                    </summary>
+                    <div class="bilingual-body">
+                        <div class="dialog-turn">
+                            <div class="en-line"><span class="speaker-tag spk-woman">CHAIR</span> The <span class="hl-loc">formal gardens</span> have been <span class="hl-swap">replanted</span> and should be <span class="hl-swap">at their best</span> in a month or two.</div>
+                            <div class="cn-line"><strong>正式花园</strong>已经<strong>重新种植</strong>过，再过一两个月应该是<strong>最好看</strong>的时候。</div>
+                        </div>
+                        <div class="dialog-turn">
+                            <div class="en-line"><span class="speaker-tag spk-woman">CHAIR</span> They <span class="hl-trap">used to be behind the old museum</span>, <span class="hl-conn">but</span> we've <span class="hl-conn">now</span> used the <span class="hl-ans">space near the south gate</span> – <span class="hl-swap">between the park boundary and the path that goes past the lake towards the old museum</span>. [Q13 → G]</div>
+                            <div class="cn-line">它们<strong>以前在老博物馆后面</strong>，但我们现在用的是<strong>南门旁边的空地</strong>——就在<strong>公园边界</strong>和<strong>那条绕湖通往老博物馆的小路</strong>之间。［Q13 → G］</div>
+                        </div>
+                    </div>
+                </details>
+            </div>
+        </div>
+
+        <!-- ===== Q14 ===== -->
+        <div class="slice-card" data-category="part2 correct" id="card_q14">
+            <div class="card-header">
+                <div>
+                    <span class="card-tag tag-p1">答对稳固 · Q14</span>
+                    <span class="card-tag tag-p2">地图题 ④ 以"路线"为参照：to the right of the path</span>
+                    <h3 class="card-title">outdoor gym ⇄ by the glass houses, to the right of the path from the south gate</h3>
+                </div>
+                <div class="card-actions">
+                    <button class="play-card-btn" onclick="playAudio('14_Q14_户外健身房outdoor_gym玻璃房旁小路右侧.mp3', 'Q14 · 户外健身房：玻璃房旁，南门小路的右手边')">▶ 播放切片</button>
+                    <button class="record-card-btn" id="rec-btn-card_q14" onclick="handleRecBtnClick('card_q14')">🎙️ 录音跟读</button>
+                </div>
+            </div>
+
+            <div class="user-rec-panel" id="user-rec-panel-card_q14" style="display: none;">
+                <div class="rec-panel-info">
+                    <span class="rec-status-dot" id="rec-dot-card_q14"></span>
+                    <span class="rec-status-text" id="rec-status-card_q14">🎧 我的跟读录音</span>
+                    <span class="rec-timer-badge" id="rec-time-card_q14">00:00</span>
+                </div>
+                <div class="rec-panel-btns" style="display: none;">
+                    <button class="rec-btn-pill btn-play-user" id="play-user-btn-card_q14" onclick="playUserRecording('card_q14')">▶ 试听跟读</button>
+                    <button class="rec-btn-pill btn-compare" onclick="compareOfficial('card_q14')">👂 对比原声</button>
+                    <button class="rec-btn-pill btn-rerecord" onclick="toggleRecording('card_q14')">🔄 重新跟读</button>
+                    <button class="rec-btn-pill btn-del" onclick="deleteRecording('card_q14')">🗑️ 清除</button>
+                </div>
+            </div>
+            <div class="card-body">
+                <div class="prompt-box">
+                    <div class="prompt-label">卷面题干 / 选项</div>
+                    <div class="prompt-text"><span class="hl-loc">14 outdoor gym</span> ......... <span class="hl-ans">[ H ]</span></div>
+                    <div class="prompt-cn">在地图上标出<strong>户外健身房</strong>的位置，填字母 A–H。答案 <strong>H</strong>。</div>
+                </div>
+
+                <div class="transcript-box">"CHAIR: We have a new <span class="hl-loc">outdoor gym</span> for adults and children, which is already proving very popular. It's <span class="hl-ans">by the glass houses</span>, <span class="hl-swap">just to the right of the path from the south gate</span>. You have to look for it as it's a bit <span class="hl-swap">hidden in the trees</span>."</div>
+
+                <div class="analysis-box">
+                    <strong>🎯 考点拆解与定位路径</strong>
+                    <ol class="path-list">
+                    <li><strong>定位词：</strong><span class="hl-loc">outdoor gym</span>。<strong>但定死字母的是两个方位短语，缺一不可</strong>：先找参照物（玻璃温室），再定方向（南门那条路的右手边）。</li>
+                    <li><strong>改写对照（中文意思）：</strong><br>① <span class="hl-ans">by the glass houses</span> ⇄ <strong>在玻璃温室旁边</strong>（参照物）<br>② <span class="hl-swap">just to the right of the path from the south gate</span> ⇄ <strong>从南门进来的那条路的右手边</strong>（right 是以"从南门往里走"的方向为参照，不是以你看图的方向为参照）<br>③ <span class="hl-swap">hidden in the trees</span> ⇄ <strong>藏在树丛里</strong>（补充说明为什么图上不显眼）</li>
+                    <li><strong>逻辑信号：</strong>这题没有 but / though，逻辑词换成<strong>两个方位介词连用</strong>：<code>by</code> 定参照物，<code>to the right of</code> 定方向。<strong>地图题里"介词就是逻辑词"。</strong></li>
+                    <li><strong>避坑：</strong><code>for adults and children</code> 里提前出现了 adults —— <strong>它不是 Q17/18 的伏笔，只是使用人群</strong>；别在这里预支后面的选项。</li>
+                    </ol>
+                    <div class="keep-box"><strong>动作固化：</strong>地图题凡是出现 <code>to the right / left of the path</code>，<strong>先在图上画出那条路的方向</strong>（从哪个门进来？往哪走？），再判断左右。<strong>不画路直接判左右，是地图题最常见的错法。</strong></div>
+                </div>
+
+                <details class="bilingual-details">
+                    <summary class="bilingual-summary">
+                        <span class="summary-tag">📜 查看本切片完整听力原文与逐句翻译 <span class="toggle-badge">默认隐藏 · 盲听时收起</span></span>
+                        <span class="toggle-icon">▼</span>
+                    </summary>
+                    <div class="bilingual-body">
+                        <div class="dialog-turn">
+                            <div class="en-line"><span class="speaker-tag spk-woman">CHAIR</span> We have a new <span class="hl-loc">outdoor gym</span> for <span class="hl-trap">adults and children</span>, which is <span class="hl-swap">already proving very popular</span>.</div>
+                            <div class="cn-line">我们新添了一个<strong>户外健身房</strong>，<strong>大人小孩</strong>都能用，<strong>已经很受欢迎</strong>了。</div>
+                        </div>
+                        <div class="dialog-turn">
+                            <div class="en-line"><span class="speaker-tag spk-woman">CHAIR</span> It's <span class="hl-ans">by the glass houses</span>, <span class="hl-swap">just to the right of the path from the south gate</span>.</div>
+                            <div class="cn-line">它<strong>在玻璃温室旁边</strong>，<strong>就在南门过来那条小路的右手边</strong>。</div>
+                        </div>
+                        <div class="dialog-turn">
+                            <div class="en-line"><span class="speaker-tag spk-woman">CHAIR</span> You have to look for it as it's a bit <span class="hl-swap">hidden in the trees</span>. [Q14 → H]</div>
+                            <div class="cn-line">你得仔细找，因为它有点<strong>藏在树丛里</strong>。［Q14 → H］</div>
+                        </div>
+                    </div>
+                </details>
+            </div>
+        </div>
+
+        <!-- ===== Q15 ===== -->
+        <div class="slice-card" data-category="part2 correct" id="card_q15">
+            <div class="card-header">
+                <div>
+                    <span class="card-tag tag-p1">答对稳固 · Q15</span>
+                    <span class="card-tag tag-p2">地图题 ⑤ 岔路尽头：at the end of a little path</span>
+                    <h3 class="card-title">skateboard ramp ⇄ near the old museum, at the end of a little path</h3>
+                </div>
+                <div class="card-actions">
+                    <button class="play-card-btn" onclick="playAudio('15_Q15_滑板坡道skateboard_ramp老博物馆旁小径尽头.mp3', 'Q15 · 滑板坡道：老博物馆旁，一条小岔路的尽头')">▶ 播放切片</button>
+                    <button class="record-card-btn" id="rec-btn-card_q15" onclick="handleRecBtnClick('card_q15')">🎙️ 录音跟读</button>
+                </div>
+            </div>
+
+            <div class="user-rec-panel" id="user-rec-panel-card_q15" style="display: none;">
+                <div class="rec-panel-info">
+                    <span class="rec-status-dot" id="rec-dot-card_q15"></span>
+                    <span class="rec-status-text" id="rec-status-card_q15">🎧 我的跟读录音</span>
+                    <span class="rec-timer-badge" id="rec-time-card_q15">00:00</span>
+                </div>
+                <div class="rec-panel-btns" style="display: none;">
+                    <button class="rec-btn-pill btn-play-user" id="play-user-btn-card_q15" onclick="playUserRecording('card_q15')">▶ 试听跟读</button>
+                    <button class="rec-btn-pill btn-compare" onclick="compareOfficial('card_q15')">👂 对比原声</button>
+                    <button class="rec-btn-pill btn-rerecord" onclick="toggleRecording('card_q15')">🔄 重新跟读</button>
+                    <button class="rec-btn-pill btn-del" onclick="deleteRecording('card_q15')">🗑️ 清除</button>
+                </div>
+            </div>
+            <div class="card-body">
+                <div class="prompt-box">
+                    <div class="prompt-label">卷面题干 / 选项</div>
+                    <div class="prompt-text"><span class="hl-loc">15 skateboard ramp</span> ......... <span class="hl-ans">[ A ]</span></div>
+                    <div class="prompt-cn">在地图上标出<strong>滑板坡道</strong>的位置，填字母 A–H。答案 <strong>A</strong>。</div>
+                </div>
+
+                <div class="transcript-box">"CHAIR: It's <span class="hl-ans">near the old museum</span>, <span class="hl-swap">at the end of a little path that leads off from the main path between the lake and the museum</span>."</div>
+
+                <div class="analysis-box">
+                    <strong>🎯 考点拆解与定位路径</strong>
+                    <ol class="path-list">
+                    <li><strong>定位词：</strong><span class="hl-loc">skateboard ramp</span>（上一句已给）。<strong>本题的难点是"路的层级"</strong>：主路 → 岔出的小路 → 小路尽头。</li>
+                    <li><strong>改写对照（中文意思）：</strong><br>① <span class="hl-ans">near the old museum</span> ⇄ <strong>老博物馆附近</strong>（大范围锚点）<br>② <span class="hl-swap">at the end of a little path</span> ⇄ <strong>一条小路的尽头</strong>（不是主路边！）<br>③ <span class="hl-swap">leads off from the main path between the lake and the museum</span> ⇄ <strong>从"湖与博物馆之间那条主路"上岔出去</strong></li>
+                    <li><strong>逻辑信号：</strong>无转折词，靠<strong>介词层级</strong>：<code>at the end of</code>（尽头）＋ <code>leads off from</code>（从…岔出）。<strong>两个词合起来才排除"主路边"那几个字母。</strong></li>
+                    <li><strong>避坑：</strong><code>in constant use during the evenings and holidays</code>（晚上和假日一直有人用）是使用频率，纯噪音；听到 use 别往"facility 用途"上联想。</li>
+                    </ol>
+                    <div class="keep-box"><strong>动作固化：</strong>地图题出现 <code>path / little path / track</code> 时，<strong>先在图上把所有线找出来，分清"主路"和"岔路"</strong>，再听 at the end of 落在哪条上。这一步做完，Q13 / Q14 / Q15 三题会一起变快。</div>
+                </div>
+
+                <details class="bilingual-details">
+                    <summary class="bilingual-summary">
+                        <span class="summary-tag">📜 查看本切片完整听力原文与逐句翻译 <span class="toggle-badge">默认隐藏 · 盲听时收起</span></span>
+                        <span class="toggle-icon">▼</span>
+                    </summary>
+                    <div class="bilingual-body">
+                        <div class="dialog-turn">
+                            <div class="en-line"><span class="speaker-tag spk-woman">CHAIR</span> One <span class="hl-swap">very successful introduction</span> has been our <span class="hl-loc">skateboard ramp</span>. It's <span class="hl-trap">in constant use during the evenings and holidays</span>.</div>
+                            <div class="cn-line">我们<strong>引进得很成功</strong>的一项设施是<strong>滑板坡道</strong>。<strong>晚上和假日一直有人在用</strong>。</div>
+                        </div>
+                        <div class="dialog-turn">
+                            <div class="en-line"><span class="speaker-tag spk-woman">CHAIR</span> It's <span class="hl-ans">near the old museum</span>, <span class="hl-swap">at the end of a little path that leads off from the main path between the lake and the museum</span>. [Q15 → A]</div>
+                            <div class="cn-line">它<strong>在老博物馆附近</strong>，<strong>就在一条小岔路的尽头——那条小路是从"湖和博物馆之间那条主路"上分出来的</strong>。［Q15 → A］</div>
+                        </div>
+                    </div>
+                </details>
+            </div>
+        </div>
+
+        <!-- ===== Q16 ===== -->
+        <div class="slice-card" data-category="part2 correct" id="card_q16">
+            <div class="card-header">
+                <div>
+                    <span class="card-tag tag-p1">答对稳固 · Q16</span>
+                    <span class="card-tag tag-p2">地图题 ⑥ 转弯处 + 相对方位：on a bend, just south of</span>
+                    <h3 class="card-title">wild flowers ⇄ on a bend in the path round the east side of the lake</h3>
+                </div>
+                <div class="card-actions">
+                    <button class="play-card-btn" onclick="playAudio('16_Q16_野花区wild_flowers环湖东侧小径转弯处.mp3', 'Q16 · 野花区：环湖东侧小路的转弯处，冒险乐园正南')">▶ 播放切片</button>
+                    <button class="record-card-btn" id="rec-btn-card_q16" onclick="handleRecBtnClick('card_q16')">🎙️ 录音跟读</button>
+                </div>
+            </div>
+
+            <div class="user-rec-panel" id="user-rec-panel-card_q16" style="display: none;">
+                <div class="rec-panel-info">
+                    <span class="rec-status-dot" id="rec-dot-card_q16"></span>
+                    <span class="rec-status-text" id="rec-status-card_q16">🎧 我的跟读录音</span>
+                    <span class="rec-timer-badge" id="rec-time-card_q16">00:00</span>
+                </div>
+                <div class="rec-panel-btns" style="display: none;">
+                    <button class="rec-btn-pill btn-play-user" id="play-user-btn-card_q16" onclick="playUserRecording('card_q16')">▶ 试听跟读</button>
+                    <button class="rec-btn-pill btn-compare" onclick="compareOfficial('card_q16')">👂 对比原声</button>
+                    <button class="rec-btn-pill btn-rerecord" onclick="toggleRecording('card_q16')">🔄 重新跟读</button>
+                    <button class="rec-btn-pill btn-del" onclick="deleteRecording('card_q16')">🗑️ 清除</button>
+                </div>
+            </div>
+            <div class="card-body">
+                <div class="prompt-box">
+                    <div class="prompt-label">卷面题干 / 选项</div>
+                    <div class="prompt-text"><span class="hl-loc">16 wild flowers</span> ......... <span class="hl-ans">[ E ]</span></div>
+                    <div class="prompt-cn">在地图上标出<strong>野花区</strong>的位置，填字母 A–H。答案 <strong>E</strong>。</div>
+                </div>
+
+                <div class="transcript-box">"CHAIR: We've <span class="hl-conn">also</span> introduced a new area for <span class="hl-loc">wild flowers</span>, <span class="hl-trap">to attract bees and butterflies</span>. It's <span class="hl-ans">on a bend in the path that goes round the east side of the lake</span>, <span class="hl-swap">just south of the adventure playground</span>."</div>
+
+                <div class="analysis-box">
+                    <strong>🎯 考点拆解与定位路径</strong>
+                    <ol class="path-list">
+                    <li><strong>定位词：</strong><span class="hl-loc">wild flowers</span>。<strong>本题给了两个独立坐标，任意一个都能定字母</strong> —— 这正是地图题最稳的题型。</li>
+                    <li><strong>改写对照（中文意思）：</strong><br>① <span class="hl-ans">on a bend in the path that goes round the east side of the lake</span> ⇄ <strong>在环湖东侧那条小路的转弯处</strong>（"bend"＝转弯，图上那段弧线）<br>② <span class="hl-swap">just south of the adventure playground</span> ⇄ <strong>冒险乐园的正南边</strong>（南北是绝对方向，不受行进方向影响）</li>
+                    <li><strong>逻辑信号：</strong><span class="hl-conn">also</span>（也）说明这是与滑板坡道<strong>并列的第二处新增</strong>，两句要分开记，别把 Q15 的位置挪到 Q16。</li>
+                    <li><strong>避坑：</strong><code>to attract bees and butterflies</code>（吸引蜜蜂蝴蝶）是<strong>目的</strong>，不是位置。目的状语在地图题里一律不参与定位。</li>
+                    </ol>
+                    <div class="keep-box"><strong>动作固化：</strong>凡听到 <strong>east / west / north / south of X</strong>，这是<u>绝对方向</u>，比 left / right 可靠得多 —— <strong>先用绝对方向缩到一半，再用相对方位微调</strong>。这题你用 just south of 一次就锁死了。</div>
+                </div>
+
+                <details class="bilingual-details">
+                    <summary class="bilingual-summary">
+                        <span class="summary-tag">📜 查看本切片完整听力原文与逐句翻译 <span class="toggle-badge">默认隐藏 · 盲听时收起</span></span>
+                        <span class="toggle-icon">▼</span>
+                    </summary>
+                    <div class="bilingual-body">
+                        <div class="dialog-turn">
+                            <div class="en-line"><span class="speaker-tag spk-woman">CHAIR</span> We've <span class="hl-conn">also</span> introduced a new area for <span class="hl-loc">wild flowers</span>, <span class="hl-trap">to attract bees and butterflies</span>.</div>
+                            <div class="cn-line">我们<strong>还</strong>新辟了一块<strong>野花</strong>区，<strong>用来吸引蜜蜂和蝴蝶</strong>。</div>
+                        </div>
+                        <div class="dialog-turn">
+                            <div class="en-line"><span class="speaker-tag spk-woman">CHAIR</span> It's <span class="hl-ans">on a bend in the path that goes round the east side of the lake</span>, <span class="hl-swap">just south of the adventure playground</span>. [Q16 → E]</div>
+                            <div class="cn-line">它<strong>在环湖东侧那条小路的转弯处</strong>，<strong>就在冒险乐园的正南边</strong>。［Q16 → E］</div>
+                        </div>
+                    </div>
+                </details>
+            </div>
+        </div>
+
+        <!-- ===== Q17-Q18 ===== -->
+        <div class="slice-card" data-category="part2 wrong" id="card_q17">
+            <div class="card-header">
+                <div>
+                    <span class="card-tag tag-wrong">错题剖析 · Q17（Q17-18 五选二）</span>
+                    <span class="card-tag tag-p2">⑦ 句意听错：adults 是"被要求的人"，不是"主语"</span>
+                    <h3 class="card-title">adventure playground ⇄ free entrance + adults must stay</h3>
+                </div>
+                <div class="card-actions">
+                    <button class="play-card-btn" onclick="playAudio('17_Q18_冒险乐园免费开放与须成人看管.mp3', 'Q17-18 · 冒险乐园：免费 + 要求成人看管')">▶ 播放切片</button>
+                    <button class="record-card-btn" id="rec-btn-card_q17" onclick="handleRecBtnClick('card_q17')">🎙️ 录音跟读</button>
+                </div>
+            </div>
+
+            <div class="user-rec-panel" id="user-rec-panel-card_q17" style="display: none;">
+                <div class="rec-panel-info">
+                    <span class="rec-status-dot" id="rec-dot-card_q17"></span>
+                    <span class="rec-status-text" id="rec-status-card_q17">🎧 我的跟读录音</span>
+                    <span class="rec-timer-badge" id="rec-time-card_q17">00:00</span>
+                </div>
+                <div class="rec-panel-btns" style="display: none;">
+                    <button class="rec-btn-pill btn-play-user" id="play-user-btn-card_q17" onclick="playUserRecording('card_q17')">▶ 试听跟读</button>
+                    <button class="rec-btn-pill btn-compare" onclick="compareOfficial('card_q17')">👂 对比原声</button>
+                    <button class="rec-btn-pill btn-rerecord" onclick="toggleRecording('card_q17')">🔄 重新跟读</button>
+                    <button class="rec-btn-pill btn-del" onclick="deleteRecording('card_q17')">🗑️ 清除</button>
+                </div>
+            </div>
+            <div class="card-body">
+                <div class="prompt-box">
+                    <div class="prompt-label">卷面题干 / 选项</div>
+                    <div class="prompt-text"><span class="hl-loc">What does the speaker say about the adventure playground?</span><br>
+                    A Children <span class="hl-ans">must be supervised</span>.<br>
+                    B It <span class="hl-trap">costs more in winter</span>.<br>
+                    C Some activities are <span class="hl-trap">only for younger children</span>.　← 你选了 C<br>
+                    D <span class="hl-ans">No payment is required</span>.<br>
+                    E It was <span class="hl-trap">recently expanded</span>.</div>
+                    <div class="prompt-cn">关于冒险乐园，说话人说了什么？<br>A 孩子必须有大人看管；B 冬天收费更高；C 有些活动只给更小的孩子；D 不需要付费；E 它是最近扩建的。<br><strong>答案 A + D（两组各选两个）。</strong></div>
+                </div>
+
+                <div class="transcript-box">"CHAIR: It's open year-round, <span class="hl-conn">though</span> it <span class="hl-trap">closes early in the winter months</span>, and <span class="hl-ans">entrance is completely free</span>.　Children can choose whatever activities they want to do, <span class="hl-trap">irrespective of their age</span>, <span class="hl-conn">but</span> we do <span class="hl-ans">ask adults not to leave them on their own there</span>."</div>
+
+                <div class="analysis-box">
+                    <strong>🎯 考点拆解与定位路径</strong>
+                    <ol class="path-list">
+                    <li><strong>定位词：</strong><span class="hl-loc">adventure playground</span>。段首 <code>One of our most exciting developments</code> 之后才出现，<strong>听到它就要准备好"接下来两句全是这个乐园的属性"</strong>。</li>
+                    <li><strong>改写对照（中文意思）：</strong><br>① <span class="hl-ans">entrance is completely free</span> ⇄ <span class="hl-ans">No payment is required</span> —— <strong>入口完全免费 ⇄ 不需要付费</strong>（D）<br>② <span class="hl-ans">we do ask adults not to leave them on their own there</span> ⇄ <span class="hl-ans">Children must be supervised</span> —— <strong>我们要求大人不要把孩子单独留在那儿 ⇄ 孩子必须有人看管</strong>（A）<br>③ <span class="hl-trap">irrespective of their age</span> ⇄ <span class="hl-trap">only for younger children</span> —— <strong>"不论年龄" ⇄ "只给更小的孩子"：意思正好相反</strong>（C 的反证）<br>④ <span class="hl-trap">completely new facility</span> ⇄ <span class="hl-trap">recently expanded</span> —— <strong>"全新建的" ⇄ "扩建的"：新建≠扩建</strong>（E 的反证）</li>
+                    <li><strong>逻辑信号：</strong><span class="hl-conn">though</span>（虽然）后面接 <code>closes early in the winter months</code> —— <strong>冬天提前关门 ≠ 冬天涨价</strong>，B 就是靠这个"半真"设的；<span class="hl-conn">but</span> 才是本题的分界线：but 前是"孩子随便玩"，<strong>but 后是"大人必须留下"</strong>。</li>
+                    <li><strong>避坑：</strong>五选二的两个答案<strong>分居两句</strong>：D 在第一句句末，A 在第二句 but 之后，中间隔着 <code>Children can choose whatever activities they want to do</code>。<strong>听完一句就落笔，必然只拿到一个。</strong></li>
+                    </ol>
+                    <div class="diagnosis-box"><strong>你的错因（句意听错，不是没听到）：</strong>你选了 C，自述"听成了成年人怎么怎么"。这一句的真正结构是——<br>
+                    <code>we <u>do ask</u> <u>adults</u> <u>not to leave them</u> on their own there</code><br>
+                    主语是 <strong>we（公园管理方）</strong>，谓语是 <strong>ask sb not to do sth（要求某人不要做某事）</strong>，<code>adults</code> 只是<strong>被要求的对象</strong>。<br>
+                    <strong>你听到 adults 就把它当成了句子主语</strong>，于是理解成"这是成年人的活动 / 有的大人才能玩"，再一联想年龄，就落到 C 上。<br>
+                    <strong>而 C 的唯一证据句是 <code>irrespective of their age</code>（不论年龄），它恰恰是把 C 否掉的。</strong><br>
+                    <strong>判据：<code>ask sb not to do</code> 后面的 sb 永远是"被管的人"，不是"句子在讲的人"。</strong>同义句：家长必须陪着 → 孩子必须有大人看管 → 这正是 A。</div>
+                </div>
+
+                <details class="bilingual-details">
+                    <summary class="bilingual-summary">
+                        <span class="summary-tag">📜 查看本切片完整听力原文与逐句翻译 <span class="toggle-badge">默认隐藏 · 盲听时收起</span></span>
+                        <span class="toggle-icon">▼</span>
+                    </summary>
+                    <div class="bilingual-body">
+                        <div class="dialog-turn">
+                            <div class="en-line"><span class="speaker-tag spk-woman">CHAIR</span> Now let me tell you a bit more about some of the <span class="hl-swap">changes</span> to Croft Valley Park. One of our most exciting developments has been the <span class="hl-loc">adventure playground</span>.</div>
+                            <div class="cn-line">现在我多讲一点 Croft Valley Park 的<strong>变化</strong>。我们最令人兴奋的一项成果，就是<strong>冒险乐园</strong>。</div>
+                        </div>
+                        <div class="dialog-turn">
+                            <div class="en-line"><span class="speaker-tag spk-woman">CHAIR</span> We were aware that we had <span class="hl-swap">nowhere for children to let off steam</span>, and decided to use our available funds to set up a <span class="hl-trap">completely new facility</span> in a large space <span class="hl-swap">to the north of the park</span>.</div>
+                            <div class="cn-line">我们意识到<strong>孩子们没有地方撒欢</strong>，于是决定把可用资金用于在<strong>公园北边</strong>一大片空地上建一处<strong>全新的设施</strong>。</div>
+                        </div>
+                        <div class="dialog-turn">
+                            <div class="en-line"><span class="speaker-tag spk-woman">CHAIR</span> It's open <span class="hl-swap">year-round</span>, <span class="hl-conn">though</span> it <span class="hl-trap">closes early in the winter months</span>, and <span class="hl-ans">entrance is completely free</span>. [Q17/18 → D]</div>
+                            <div class="cn-line">它<strong>全年开放</strong>，<strong>不过</strong>冬天那几个月<strong>关门早</strong>，而且<strong>入场完全免费</strong>。［Q17/18 → D］</div>
+                        </div>
+                        <div class="dialog-turn">
+                            <div class="en-line"><span class="speaker-tag spk-woman">CHAIR</span> Children can choose whatever activities they want to do, <span class="hl-trap">irrespective of their age</span>, <span class="hl-conn">but</span> we do <span class="hl-ans">ask adults not to leave them on their own there</span>. [Q17/18 → A]</div>
+                            <div class="cn-line">孩子们想玩什么就玩什么，<strong>不论年龄</strong>，<strong>但</strong>我们<strong>要求大人不要把他们单独留在那儿</strong>。［Q17/18 → A］</div>
+                        </div>
+                        <div class="dialog-turn">
+                            <div class="en-line"><span class="speaker-tag spk-woman">CHAIR</span> There are plenty of seats where parents can relax and <span class="hl-swap">keep an eye on</span> their children at the same time.</div>
+                            <div class="cn-line">那里有很多座位，家长可以坐下来休息，同时<strong>照看着</strong>孩子。</div>
+                        </div>
+                    </div>
+                </details>
+            </div>
+        </div>
+
+        <!-- ===== Q19-Q20 ===== -->
+        <div class="slice-card" data-category="part2 correct" id="card_q19">
+            <div class="card-header">
+                <div>
+                    <span class="card-tag tag-p1">答对稳固 · Q19（Q19-20 五选二）</span>
+                    <span class="card-tag tag-p2">⑧ 五个选项四个"半真"：钱花了、树没种、周末没开</span>
+                    <h3 class="card-title">glass houses ⇄ badly damaged by fire + closed at weekends</h3>
+                </div>
+                <div class="card-actions">
+                    <button class="play-card-btn" onclick="playAudio('19_Q20_玻璃房火灾损毁与周末关闭.mp3', 'Q19-20 · 玻璃温室：火灾损毁 + 周末仍关闭')">▶ 播放切片</button>
+                    <button class="record-card-btn" id="rec-btn-card_q19" onclick="handleRecBtnClick('card_q19')">🎙️ 录音跟读</button>
+                </div>
+            </div>
+
+            <div class="user-rec-panel" id="user-rec-panel-card_q19" style="display: none;">
+                <div class="rec-panel-info">
+                    <span class="rec-status-dot" id="rec-dot-card_q19"></span>
+                    <span class="rec-status-text" id="rec-status-card_q19">🎧 我的跟读录音</span>
+                    <span class="rec-timer-badge" id="rec-time-card_q19">00:00</span>
+                </div>
+                <div class="rec-panel-btns" style="display: none;">
+                    <button class="rec-btn-pill btn-play-user" id="play-user-btn-card_q19" onclick="playUserRecording('card_q19')">▶ 试听跟读</button>
+                    <button class="rec-btn-pill btn-compare" onclick="compareOfficial('card_q19')">👂 对比原声</button>
+                    <button class="rec-btn-pill btn-rerecord" onclick="toggleRecording('card_q19')">🔄 重新跟读</button>
+                    <button class="rec-btn-pill btn-del" onclick="deleteRecording('card_q19')">🗑️ 清除</button>
+                </div>
+            </div>
+            <div class="card-body">
+                <div class="prompt-box">
+                    <div class="prompt-label">卷面题干 / 选项</div>
+                    <div class="prompt-text"><span class="hl-loc">What does the speaker say about the glass houses?</span><br>
+                    A They are <span class="hl-ans">closed at weekends</span>.<br>
+                    B <span class="hl-trap">Volunteers are needed</span> to work there.<br>
+                    C They were <span class="hl-ans">badly damaged by fire</span>.<br>
+                    D <span class="hl-trap">More money is needed</span> to repair some of the glass.<br>
+                    E Visitors can <span class="hl-trap">see palm trees from tropical regions</span>.</div>
+                    <div class="prompt-cn">关于玻璃温室，说话人说了什么？<br>A 周末关闭；B 需要志愿者去那儿干活；C 被大火严重损毁；D 修一部分玻璃还需要更多钱；E 游客能看到来自热带地区的棕榈树。<br><strong>答案 A + C。</strong></div>
+                </div>
+
+                <div class="transcript-box">"CHAIR: A huge amount of work has been done on them to repair the damage following the <span class="hl-ans">disastrous fire</span> that recently <span class="hl-swap">destroyed their western side</span>.　<span class="hl-swap">Over £80,000 was spent on</span> replacing the <span class="hl-trap">glass walls</span> and the metal supports, <span class="hl-conn">although</span>, unfortunately, the collection of <span class="hl-trap">tropical palm trees</span> has proved <span class="hl-swap">too expensive to replace</span> up to now.　At present the glass houses are open from 10am to 3pm <span class="hl-ans">Mondays to Thursdays</span>, and it's <span class="hl-swap">hoped to extend this to the weekend soon</span>."</div>
+
+                <div class="analysis-box">
+                    <strong>🎯 考点拆解与定位路径</strong>
+                    <ol class="path-list">
+                    <li><strong>定位词：</strong><span class="hl-loc">glass houses</span> —— 段首 <code>Lastly, the glass houses.</code> 单独一句点题，<strong>听到 Lastly 就知道这是最后一组，后面全是它的属性</strong>。</li>
+                    <li><strong>改写对照（中文意思）：</strong><br>① <span class="hl-ans">disastrous fire ... destroyed their western side</span> ⇄ <span class="hl-ans">badly damaged by fire</span> —— <strong>大火烧毁了整个西侧 ⇄ 被火严重损毁</strong>（C）<br>② <span class="hl-ans">open ... Mondays to Thursdays</span> ＋ <span class="hl-swap">hoped to extend this to the weekend soon</span> ⇄ <span class="hl-ans">closed at weekends</span> —— <strong>现在只开到周四、周末"希望"很快能开 ⇄ 周末（目前）关闭</strong>（A，一个"还没有"的答案）</li>
+                    <li><strong>三个干扰项各错在哪（全是"半真"）：</strong><br>· B 志愿者 ← <code>We're grateful to all those who helped us by contributing their time and money</code>：<strong>这是在谢已经出钱出力的人，不是招募</strong><br>· D 修玻璃还要钱 ← <code>Over £80,000 was spent on replacing the glass walls</code>：<strong>玻璃墙已经花钱换好了</strong>；钱不够的是<strong>棕榈树</strong>，不是玻璃<br>· E 能看到热带棕榈 ← <code>too expensive to replace</code>：<strong>棕榈树毁于火灾、贵到没重种</strong>，所以看不到</li>
+                    <li><strong>逻辑信号：</strong><span class="hl-conn">although</span>（虽然）后面接的是"唯一还没解决的"——<strong>但注意，although 后面不一定是答案</strong>；本题答案 A 落在 <code>At present</code>（目前）那半句，靠时态锁死。</li>
+                    </ol>
+                    <div class="keep-box"><strong>你答对了，把这个动作记住：</strong>五选二里凡出现<strong>数字 / 钱 / 时间</strong>，逐个核对"这个数字花在什么上"。<strong>£80,000 花在玻璃墙（已修），不是花在棕榈树（没修）</strong> —— D 和 E 就是靠这一层错位设的。同理"开到周四 + 希望周末"＝ A，而不是"周末也开"。</div>
+                </div>
+
+                <details class="bilingual-details">
+                    <summary class="bilingual-summary">
+                        <span class="summary-tag">📜 查看本切片完整听力原文与逐句翻译 <span class="toggle-badge">默认隐藏 · 盲听时收起</span></span>
+                        <span class="toggle-icon">▼</span>
+                    </summary>
+                    <div class="bilingual-body">
+                        <div class="dialog-turn">
+                            <div class="en-line"><span class="speaker-tag spk-woman">CHAIR</span> <span class="hl-conn">Lastly</span>, the <span class="hl-loc">glass houses</span>.</div>
+                            <div class="cn-line"><strong>最后</strong>说说<strong>玻璃温室</strong>。</div>
+                        </div>
+                        <div class="dialog-turn">
+                            <div class="en-line"><span class="speaker-tag spk-woman">CHAIR</span> A huge amount of work has been done on them to <span class="hl-swap">repair the damage</span> following the <span class="hl-ans">disastrous fire</span> that recently <span class="hl-swap">destroyed their western side</span>. [Q19/20 → C]</div>
+                            <div class="cn-line">为了<strong>修复</strong>最近<strong>烧毁西侧</strong>的那场<strong>灾难性大火</strong>造成的损坏，已经做了大量工作。［Q19/20 → C］</div>
+                        </div>
+                        <div class="dialog-turn">
+                            <div class="en-line"><span class="speaker-tag spk-woman">CHAIR</span> <span class="hl-swap">Over £80,000 was spent on</span> replacing the <span class="hl-trap">glass walls</span> and the metal supports, <span class="hl-conn">as well as</span> the plants that had been destroyed,</div>
+                            <div class="cn-line">花在更换<strong>玻璃墙</strong>、金属支架以及被毁植物上的钱<strong>超过 8 万英镑</strong>，</div>
+                        </div>
+                        <div class="dialog-turn">
+                            <div class="en-line"><span class="speaker-tag spk-woman">CHAIR</span> <span class="hl-conn">although</span>, unfortunately, the collection of <span class="hl-trap">tropical palm trees</span> has proved <span class="hl-swap">too expensive to replace</span> up to now.</div>
+                            <div class="cn-line"><strong>不过</strong>遗憾的是，那批<strong>热带棕榈树</strong>至今仍<strong>贵到无法补种</strong>。</div>
+                        </div>
+                        <div class="dialog-turn">
+                            <div class="en-line"><span class="speaker-tag spk-woman">CHAIR</span> At present the glass houses are open from 10am to 3pm <span class="hl-ans">Mondays to Thursdays</span>, and it's <span class="hl-swap">hoped to extend this to the weekend soon</span>. [Q19/20 → A]</div>
+                            <div class="cn-line"><strong>目前</strong>玻璃温室的开放时间是周一到周四上午 10 点到下午 3 点，<strong>希望很快能延长到周末</strong>。［Q19/20 → A］</div>
+                        </div>
+                        <div class="dialog-turn">
+                            <div class="en-line"><span class="speaker-tag spk-woman">CHAIR</span> We're <span class="hl-trap">grateful to all those who helped us</span> by contributing their time and money to this achievement.</div>
+                            <div class="cn-line">我们<strong>感谢所有出力出钱</strong>帮助我们完成这件事的人。</div>
+                        </div>
+                    </div>
+                </details>
+            </div>
+        </div>
+
+        <!-- ===== PART 2 REVIEW ===== -->
+        <div class="slice-card" data-category="part2" id="card-p2-review">
+            <div class="card-header">
+                <div>
+                    <span class="card-tag tag-p2">篇章二复盘</span>
+                    <span class="card-tag tag-p1">本次 9 / 10</span>
+                    <h3 class="card-title">📊 Croft Valley Park 10 题战报与病根</h3>
+                </div>
+            </div>
+            <div class="card-body">
+                <div class="prompt-box">
+                    <div class="prompt-label">答案</div>
+                    <div class="prompt-text">
+                    11 <span class="hl-ans">D</span> café　·　12 <span class="hl-ans">C</span> toilets　·　13 <span class="hl-ans">G</span> formal gardens　·　14 <span class="hl-ans">H</span> outdoor gym　·　15 <span class="hl-ans">A</span> skateboard ramp　·　16 <span class="hl-ans">E</span> wild flowers<br>
+                    17-18 <span class="hl-ans">A + D</span>（孩子须有人看管 · 不需付费）　·　19-20 <span class="hl-ans">A + C</span>（周末关闭 · 被火损毁）</div>
+                    <div class="prompt-cn">对：Q11 / Q12 / Q13 / Q14 / Q15 / Q16 / Q18(D) / Q19(A) / Q20(C)　错：<strong>Q17（选了 C）</strong>。<br>地图题 6/6 全对，这是这套最值钱的地方。</div>
+                </div>
+
+                <div class="analysis-box">
+                    <strong>三类病根（按失分原因归堆）</strong>
+                    <ol class="path-list">
+                    <li><strong>句意听错：<code>ask sb not to do</code> 的宾语被当成主语（Q17）</strong>：<code>we do ask adults not to leave them on their own</code> —— 主语是 we，adults 是<strong>被要求的对象</strong>。你听到 adults 就以为"这句在讲成年人"，再往"年龄"上联想，落到 C。而 C 的反证句 <code>irrespective of their age</code> 就在前半句。<strong>训练动作：</strong>听到 <strong>ask / tell / allow / want sb to do</strong>，先把 sb 圈成"被管的人"，句子主语永远在动词前。</li>
+                    <li><strong>五选二的两个答案分居两句，听完一句就落笔会漏</strong>：Q17/18 的 D 在第一句句末（<code>entrance is completely free</code>），A 在第二句 but 之后（<code>we do ask adults not to…</code>），中间隔着一整句。<strong>训练动作：</strong>五选二一律等<strong>两组句子</strong>讲完再勾，勾完再回看有没有第二个。</li>
+                    <li><strong>"半真"干扰：钱花了 ≠ 问题解决了（Q19/20）</strong>：<code>£80,000</code> 花在<strong>玻璃墙</strong>上（已换好），钱不够的是<strong>棕榈树</strong>（没补种）；<code>Mondays to Thursdays</code> ＋ <code>hoped to extend</code> ＝ <strong>周末目前关闭</strong>。你这两题全对，说明"半真项要拆开核"这个动作你已经有了。</li>
+                    </ol>
+
+                    <div class="keep-box" style="margin-top:14px;"><strong>加分区（你这次做对的、值得固化的三个动作）</strong><br>
+                    · <strong>地图题的"时态筛"</strong>：Q12 的 <code>hoping to change</code>、Q13 的 <code>used to … but now</code>、Q11 的 <code>still</code> —— 三题都是靠<strong>先判"变没变"</strong>拿下的，这是地图题最高效的一刀。<br>
+                    · <strong>方位介词分层</strong>：Q15 的 <code>at the end of a little path that leads off from the main path</code>（主路 → 岔路 → 尽头）你听清了，这是本题最难的一处。<br>
+                    · <strong>绝对方向优先</strong>：Q16 用 <code>just south of</code> 一次锁死，比 left / right 可靠。</div>
+
+                    <div class="diagnosis-box"><strong>下次遇到"说明会 / 导览"类 Part 2，按这四步走：</strong><br>
+                    ① <strong>前 20 秒建图</strong>：听到 <code>two gates, north and south, and a lake in the middle</code> 就把方位框架画在草稿上，后面所有方位词都往这个框架上挂。<br>
+                    ② <strong>每个设施名一出现，先等时态词</strong>（still / used to / now / hoping to / at present），再决定标"现状"还是"计划"。<br>
+                    ③ <strong>五选二听完两组句子再勾</strong>，勾完回看有没有第二个；凡是数字、钱、时间，逐个问"这个数花在什么上"。<br>
+                    ④ <strong>句意卡住时，先找句子主语</strong>：<code>ask / tell / allow sb to do</code> 里 sb 不是主语。</div>
+                </div>
+            </div>
+        </div>
+
+        <!-- ===== PART 2 FULL ===== -->
+        <div class="slice-card" data-category="part2 full" id="full-p2">
+            <div class="card-header">
+                <div>
+                    <span class="card-tag tag-p2">完整音频</span>
+                    <span class="card-tag tag-p1">31 句逐句双语</span>
+                    <h3 class="card-title">🎧 Part 2 全文（466–820 秒）· 五色逐句标注</h3>
+                </div>
+                <div class="card-actions">
+                    <button class="play-card-btn" onclick="playAudio('Part2_Full_Croft_Valley_Park.mp3', 'Part 2 完整录音 · Croft Valley Park')">▶ 播放 Part 2 全文</button>
+                </div>
+            </div>
+            <div class="card-body">
+                <details class="bilingual-details">
+                    <summary class="bilingual-summary">
+                        <span class="summary-tag">📜 展开 Part 2 全文 31 句（英文五色 + 中文逐句）</span>
+                        <span class="toggle-icon">▼</span>
+                    </summary>
+                    <div class="bilingual-body">
+                        <div class="dialog-turn">
+                            <div class="en-line"><span class="speaker-tag spk-ann">ANNOUNCER</span> Part 2. You will hear <span class="hl-swap">the chair of a committee on park facilities</span> addressing her local town council about <span class="hl-swap">changes that have been made to the park</span>.</div>
+                            <div class="cn-line">第二部分。你将听到<strong>公园设施委员会主席</strong>向本地镇议会介绍<strong>公园已经做出的各项改动</strong>。</div>
+                        </div>
+                        <div class="dialog-turn">
+                            <div class="en-line"><span class="speaker-tag spk-ann">ANNOUNCER</span> First, you have some time to look at <span class="hl-loc">questions 11 to 16</span>. Now listen carefully and answer questions 11 to 16.</div>
+                            <div class="cn-line">首先，你有一些时间看<strong>第 11 到 16 题</strong>。现在仔细听，回答第 11 到 16 题。</div>
+                        </div>
+                        <div class="dialog-turn">
+                            <div class="en-line"><span class="speaker-tag spk-woman">CHAIR</span> As Chair of the <span class="hl-loc">Town Council Subcommittee on Park Facilities</span>, I'd like to <span class="hl-swap">bring you up to date on</span> some of the changes that have been made recently to the <span class="hl-loc">Croft Valley Park</span>.</div>
+                            <div class="cn-line">作为<strong>镇议会公园设施小组委员会主席</strong>，我想向大家<strong>通报一下</strong> Croft Valley Park 最近做的一些改动。</div>
+                        </div>
+                        <div class="dialog-turn">
+                            <div class="en-line"><span class="speaker-tag spk-woman">CHAIR</span> So if you could just <span class="hl-loc">take a look at the map</span> I handed out, let's begin with a <span class="hl-swap">general overview</span>.</div>
+                            <div class="cn-line">所以请大家<strong>看一下我发的地图</strong>，我们先做个<strong>总体概览</strong>。</div>
+                        </div>
+                        <div class="dialog-turn">
+                            <div class="en-line"><span class="speaker-tag spk-woman">CHAIR</span> So, the <span class="hl-swap">basic arrangement</span> of the park <span class="hl-trap">hasn't changed</span>. It still has <span class="hl-ans">two gates, north and south</span>, and a <span class="hl-ans">lake in the middle</span>.</div>
+                            <div class="cn-line">公园的<strong>基本布局没有变</strong>。它仍然有<strong>南北两个门</strong>，中间有一个<strong>湖</strong>。</div>
+                        </div>
+                        <div class="dialog-turn">
+                            <div class="en-line"><span class="speaker-tag spk-woman">CHAIR</span> The <span class="hl-loc">café</span> continues to serve an assortment of drinks and snacks, and is <span class="hl-conn">still</span> in the <span class="hl-ans">same place</span>, <span class="hl-swap">looking out over the lake</span> and <span class="hl-swap">next to the old museum</span>. [Q11 → D]</div>
+                            <div class="cn-line"><strong>咖啡厅</strong>继续供应各式饮料小吃，位置<strong>仍在原处</strong>：<strong>面朝湖</strong>、<strong>紧挨老博物馆</strong>。［Q11 → D］</div>
+                        </div>
+                        <div class="dialog-turn">
+                            <div class="en-line"><span class="speaker-tag spk-woman">CHAIR</span> We're <span class="hl-conn">hoping to change</span> the location of the <span class="hl-loc">toilets</span>, and <span class="hl-trap">bring them nearer to the centre of the park</span> as they're a bit <span class="hl-swap">out of the way</span> <span class="hl-conn">at present</span>, <span class="hl-swap">near the adventure playground</span>, <span class="hl-ans">in the corner of your map</span>. [Q12 → C]</div>
+                            <div class="cn-line">我们<strong>打算改变厕所的位置</strong>，<strong>挪到公园中心附近</strong>，因为<strong>目前</strong>它们有点<strong>偏僻</strong>——<strong>靠近冒险乐园</strong>，<strong>就在地图的角落里</strong>。［Q12 → C］</div>
+                        </div>
+                        <div class="dialog-turn">
+                            <div class="en-line"><span class="speaker-tag spk-woman">CHAIR</span> The <span class="hl-loc">formal gardens</span> have been <span class="hl-swap">replanted</span> and should be <span class="hl-swap">at their best</span> in a month or two.</div>
+                            <div class="cn-line"><strong>正式花园</strong>已<strong>重新种植</strong>，再过一两个月应该<strong>最好看</strong>。</div>
+                        </div>
+                        <div class="dialog-turn">
+                            <div class="en-line"><span class="speaker-tag spk-woman">CHAIR</span> They <span class="hl-trap">used to be behind the old museum</span>, <span class="hl-conn">but</span> we've <span class="hl-conn">now</span> used the <span class="hl-ans">space near the south gate</span> – <span class="hl-swap">between the park boundary and the path that goes past the lake towards the old museum</span>. [Q13 → G]</div>
+                            <div class="cn-line">它们<strong>以前在老博物馆后面</strong>，但我们现在用的是<strong>南门旁的空地</strong>——<strong>在公园边界和"绕湖通往老博物馆的那条小路"之间</strong>。［Q13 → G］</div>
+                        </div>
+                        <div class="dialog-turn">
+                            <div class="en-line"><span class="speaker-tag spk-woman">CHAIR</span> We have a new <span class="hl-loc">outdoor gym</span> for <span class="hl-trap">adults and children</span>, which is <span class="hl-swap">already proving very popular</span>.</div>
+                            <div class="cn-line">我们新添了一个<strong>户外健身房</strong>，<strong>大人小孩</strong>都能用，<strong>已经很受欢迎</strong>。</div>
+                        </div>
+                        <div class="dialog-turn">
+                            <div class="en-line"><span class="speaker-tag spk-woman">CHAIR</span> It's <span class="hl-ans">by the glass houses</span>, <span class="hl-swap">just to the right of the path from the south gate</span>.</div>
+                            <div class="cn-line">它<strong>在玻璃温室旁边</strong>，<strong>就在南门过来那条小路的右手边</strong>。</div>
+                        </div>
+                        <div class="dialog-turn">
+                            <div class="en-line"><span class="speaker-tag spk-woman">CHAIR</span> You have to look for it as it's a bit <span class="hl-swap">hidden in the trees</span>. [Q14 → H]</div>
+                            <div class="cn-line">你得仔细找，因为它有点<strong>藏在树丛里</strong>。［Q14 → H］</div>
+                        </div>
+                        <div class="dialog-turn">
+                            <div class="en-line"><span class="speaker-tag spk-woman">CHAIR</span> One <span class="hl-swap">very successful introduction</span> has been our <span class="hl-loc">skateboard ramp</span>. It's <span class="hl-trap">in constant use during the evenings and holidays</span>.</div>
+                            <div class="cn-line">我们<strong>引进得很成功</strong>的一项设施是<strong>滑板坡道</strong>，<strong>晚上和假日一直有人用</strong>。</div>
+                        </div>
+                        <div class="dialog-turn">
+                            <div class="en-line"><span class="speaker-tag spk-woman">CHAIR</span> It's <span class="hl-ans">near the old museum</span>, <span class="hl-swap">at the end of a little path that leads off from the main path between the lake and the museum</span>. [Q15 → A]</div>
+                            <div class="cn-line">它<strong>在老博物馆附近</strong>，<strong>就在一条小岔路的尽头——那条小路是从"湖与博物馆之间的主路"上分出来的</strong>。［Q15 → A］</div>
+                        </div>
+                        <div class="dialog-turn">
+                            <div class="en-line"><span class="speaker-tag spk-woman">CHAIR</span> We've <span class="hl-conn">also</span> introduced a new area for <span class="hl-loc">wild flowers</span>, <span class="hl-trap">to attract bees and butterflies</span>.</div>
+                            <div class="cn-line">我们<strong>还</strong>新辟了一块<strong>野花</strong>区，<strong>用来吸引蜜蜂和蝴蝶</strong>。</div>
+                        </div>
+                        <div class="dialog-turn">
+                            <div class="en-line"><span class="speaker-tag spk-woman">CHAIR</span> It's <span class="hl-ans">on a bend in the path that goes round the east side of the lake</span>, <span class="hl-swap">just south of the adventure playground</span>. [Q16 → E]</div>
+                            <div class="cn-line">它<strong>在环湖东侧那条小路的转弯处</strong>，<strong>就在冒险乐园正南边</strong>。［Q16 → E］</div>
+                        </div>
+                        <div class="dialog-turn">
+                            <div class="en-line"><span class="speaker-tag spk-ann">ANNOUNCER</span> Before you hear the rest of the presentation, you have some time to look at <span class="hl-loc">questions 17 to 20</span>. Now listen and answer questions 17 to 20.</div>
+                            <div class="cn-line">在听后半部分之前，你有一些时间看<strong>第 17 到 20 题</strong>。现在听并回答第 17 到 20 题。</div>
+                        </div>
+                        <div class="dialog-turn">
+                            <div class="en-line"><span class="speaker-tag spk-woman">CHAIR</span> Now let me tell you a bit more about some of the <span class="hl-swap">changes</span> to Croft Valley Park.</div>
+                            <div class="cn-line">现在我多讲一点 Croft Valley Park 的<strong>变化</strong>。</div>
+                        </div>
+                        <div class="dialog-turn">
+                            <div class="en-line"><span class="speaker-tag spk-woman">CHAIR</span> One of our <span class="hl-swap">most exciting developments</span> has been the <span class="hl-loc">adventure playground</span>.</div>
+                            <div class="cn-line">我们<strong>最令人兴奋的成果</strong>之一，就是<strong>冒险乐园</strong>。</div>
+                        </div>
+                        <div class="dialog-turn">
+                            <div class="en-line"><span class="speaker-tag spk-woman">CHAIR</span> We were aware that we had <span class="hl-swap">nowhere for children to let off steam</span>, and decided to use our available funds to set up a <span class="hl-trap">completely new facility</span> in a large space <span class="hl-swap">to the north of the park</span>.</div>
+                            <div class="cn-line">我们意识到<strong>孩子们没地方撒欢</strong>，于是决定用可用资金在<strong>公园北边</strong>一大片空地上建一处<strong>全新设施</strong>。</div>
+                        </div>
+                        <div class="dialog-turn">
+                            <div class="en-line"><span class="speaker-tag spk-woman">CHAIR</span> It's open <span class="hl-swap">year-round</span>, <span class="hl-conn">though</span> it <span class="hl-trap">closes early in the winter months</span>, and <span class="hl-ans">entrance is completely free</span>. [Q17/18 → D]</div>
+                            <div class="cn-line">它<strong>全年开放</strong>，<strong>不过</strong>冬天那几个月<strong>关门早</strong>，而且<strong>入场完全免费</strong>。［Q17/18 → D］</div>
+                        </div>
+                        <div class="dialog-turn">
+                            <div class="en-line"><span class="speaker-tag spk-woman">CHAIR</span> Children can choose whatever activities they want to do, <span class="hl-trap">irrespective of their age</span>, <span class="hl-conn">but</span> we do <span class="hl-ans">ask adults not to leave them on their own there</span>. [Q17/18 → A]</div>
+                            <div class="cn-line">孩子想玩什么就玩什么，<strong>不论年龄</strong>，<strong>但</strong>我们<strong>要求大人不要把他们单独留在那儿</strong>。［Q17/18 → A］</div>
+                        </div>
+                        <div class="dialog-turn">
+                            <div class="en-line"><span class="speaker-tag spk-woman">CHAIR</span> There are plenty of seats where parents can relax and <span class="hl-swap">keep an eye on</span> their children at the same time.</div>
+                            <div class="cn-line">那里有很多座位，家长可以坐下休息，同时<strong>照看</strong>孩子。</div>
+                        </div>
+                        <div class="dialog-turn">
+                            <div class="en-line"><span class="speaker-tag spk-woman">CHAIR</span> <span class="hl-conn">Lastly</span>, the <span class="hl-loc">glass houses</span>.</div>
+                            <div class="cn-line"><strong>最后</strong>说说<strong>玻璃温室</strong>。</div>
+                        </div>
+                        <div class="dialog-turn">
+                            <div class="en-line"><span class="speaker-tag spk-woman">CHAIR</span> A huge amount of work has been done on them to <span class="hl-swap">repair the damage</span> following the <span class="hl-ans">disastrous fire</span> that recently <span class="hl-swap">destroyed their western side</span>. [Q19/20 → C]</div>
+                            <div class="cn-line">为<strong>修复</strong>最近<strong>烧毁西侧</strong>的那场<strong>灾难性大火</strong>造成的损坏，已经做了大量工作。［Q19/20 → C］</div>
+                        </div>
+                        <div class="dialog-turn">
+                            <div class="en-line"><span class="speaker-tag spk-woman">CHAIR</span> <span class="hl-swap">Over £80,000 was spent on</span> replacing the <span class="hl-trap">glass walls</span> and the metal supports, <span class="hl-conn">as well as</span> the plants that had been destroyed,</div>
+                            <div class="cn-line"><strong>更换玻璃墙</strong>、金属支架以及被毁植物<strong>花了 8 万多英镑</strong>，</div>
+                        </div>
+                        <div class="dialog-turn">
+                            <div class="en-line"><span class="speaker-tag spk-woman">CHAIR</span> <span class="hl-conn">although</span>, unfortunately, the collection of <span class="hl-trap">tropical palm trees</span> has proved <span class="hl-swap">too expensive to replace</span> up to now.</div>
+                            <div class="cn-line"><strong>不过</strong>遗憾的是，那批<strong>热带棕榈树</strong>至今<strong>贵到无法补种</strong>。</div>
+                        </div>
+                        <div class="dialog-turn">
+                            <div class="en-line"><span class="speaker-tag spk-woman">CHAIR</span> At present the glass houses are open from 10am to 3pm <span class="hl-ans">Mondays to Thursdays</span>, and it's <span class="hl-swap">hoped to extend this to the weekend soon</span>. [Q19/20 → A]</div>
+                            <div class="cn-line"><strong>目前</strong>开放时间是<strong>周一到周四</strong> 10 点到 15 点，<strong>希望很快能延长到周末</strong>。［Q19/20 → A］</div>
+                        </div>
+                        <div class="dialog-turn">
+                            <div class="en-line"><span class="speaker-tag spk-woman">CHAIR</span> We're <span class="hl-trap">grateful to all those who helped us</span> by contributing their time and money to this achievement.</div>
+                            <div class="cn-line">我们<strong>感谢所有出力出钱</strong>帮助我们完成这件事的人。</div>
+                        </div>
+                        <div class="dialog-turn">
+                            <div class="en-line"><span class="speaker-tag spk-woman">CHAIR</span> The gardens have <span style="color:#94a3b8;">…（录音在此处截断）</span></div>
+                            <div class="cn-line">花园已经……<span style="color:#94a3b8;">（录音在此处截断）</span></div>
+                        </div>
+                        <div class="dialog-turn">
+                            <div class="en-line"><span class="speaker-tag spk-ann">ANNOUNCER</span> That is the <span class="hl-conn">end of part two</span>. You now have 30 seconds to check your answers to part 2.</div>
+                            <div class="cn-line"><strong>第二部分到此结束</strong>。你现在有 30 秒检查第二部分答案。</div>
+                        </div>
+                    </div>
+                </details>
+            </div>
+        </div>
+
+
         <!-- PART 4 SECTION DIVIDER -->
         <div class="slice-card" data-category="part4" style="border-color: rgba(192, 132, 252, 0.4); background: linear-gradient(135deg, rgba(192,132,252,0.08), rgba(56,189,248,0.05));">
             <div class="card-header">
@@ -2395,7 +3230,7 @@
         </div>
 
     <footer>
-        <p>剑桥雅思 15 Test 4 听力 Part 1 + Part 4 核心考点切片系统 · 工业革命讲座五连错题专训 · 雅思听力磨耳朵强化工程</p>
+        <p>剑桥雅思 15 Test 4 听力 Part 1 + Part 2 + Part 4 核心考点切片系统 · 地图方位题与五选二专训 · 雅思听力磨耳朵强化工程</p>
     </footer>
 </div>
 

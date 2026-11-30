@@ -1,4 +1,4 @@
-# 📊 剑桥雅思 17 Test 1 听力 Part 1 + Part 4 复盘表（基于七坑表 + 3+2/9大陷阱体系）
+# 📊 剑桥雅思 17 Test 1 听力 Part 1 + Part 2 + Part 4 复盘表（基于七坑表 + 3+2/9大陷阱体系）
 
 > 🎧 **音频切片点播台直达**：[C17T1_错题切片点播台.html](file:///Users/gtkj/jona/jona-brain/English/雅思/雅思听力/练习/C17T1_错题音频切片/C17T1_错题切片点播台.html) ｜ 📂 [切片总目录](file:///Users/gtkj/jona/jona-brain/English/雅思/雅思听力/练习/切片/index.html) ｜ 📊 [剑16 Test 4 复盘表](file:///Users/gtkj/jona/jona-brain/English/雅思/雅思听力/练习/剑桥16_Test4_听力Part1_七坑与3+2复盘汇总表.md)
 >
@@ -142,7 +142,88 @@
 
 ---
 
-## 篇章二：Part 4（Q31 - Q40）Labyrinths 迷径讲座
+## 篇章二：Part 2（Q11 - Q20）Boat Trip round Tasmania 塔斯马尼亚环岛游船
+
+*卷面要求：Q11-14 `Choose the correct letter, A, B or C`；Q15-20 `Choose TWO letters, A–E`（三组五选二）。*  
+*本次战绩：**5 / 10**（答对：Q11、Q14、Q19、Q20；错题：Q12、Q13、Q15、Q17、Q18）*  
+*🎧 配套切片：[C17T1 点播台 · Part 2 区](file:///Users/gtkj/jona/jona-brain/English/雅思/雅思听力/练习/C17T1_错题音频切片/C17T1_错题切片点播台.html)*  
+*录音来源：本地已有 `C17-T1-P2.mp3`（412.5s）→ 已复制为 `Section_2_Full_Boat_Trip_Tasmania.mp3`；做题区间 58s-168s（Q11-14）、220s-374s（Q15-20）。*
+
+| 题号 | 我的答案 | 正确答案 | 结果 | 7坑分类 / 3+2定位 | 答案路径 / 关键录音原文 | 错因分析、认知心理与盲点深度诊断 | 音频切片直达 |
+| :--- | :--- | :--- | :---: | :--- | :--- | :--- | :---: |
+| **Q11** | A (9) | **A (9)** | ✓ | **②数字三坑**<br>【**三个数字各绑一个参照物**】<br>(`P3改写 / A1原词`) | 原文: *"Our boats aren't huge… we can transport a further **15** people… if there are more than **nine** people on either side of the boat, we'll move some of you over, otherwise all **18** of us will end up in the sea."*<br>(卷面: *maximum number of people who can stand on each side of the boat*) | **三个数字没被带偏（✓）**：15 = 可载乘客数（further 15 people）、18 = 全船总数（3 员工 + 15）、9 = 每侧上限。题干 each side 是唯一筛子，原文 on either side 同义复现。改写：maximum number ⇄ *if there are more than nine … we'll move some of you over*（上限 ⇄ 超过就纠正的临界值）。判据永远是数字后面跟的名词，不是数字本身。 | [▶ Q11 音频](file:///Users/gtkj/jona/jona-brain/English/雅思/雅思听力/练习/C17T1_错题音频切片/11_Q11_每侧最多9人与15人18人三个数字.mp3) |
+| **Q12** | B (jet black) | **C (light green)** | ✗ | **①时态坑 + ③句意坑**<br>【**used to be 已撤销 + seats 部件错配**】<br>(`P1原词 / A1原词`) | 原文: *"We've recently upgraded all our boats. They **used to be jet black**, but our new ones now have these comfortable **dark red seats** and a **light green exterior** in order to stand out from others."*<br>(卷面: *What colour are the tour boats?*) | **听到第一个颜色词就落笔**：<br>1. **jet black 前面挂着 used to be**：过去式一律不是答案，三个字就把 B 判死。<br>2. **dark red 后面跟着 seats**：问船的颜色，给座椅的颜色，部件错配。<br>3. **light green 后面跟着 exterior**：只有它和 boat 绑定。改写：colour ⇄ exterior（颜色 ⇄ 外部/外观）。<br>4. **节奏债**：Q11 的数字刚处理完就发呆，回神只抓到句尾 jet black。动作：Q11 写完笔尖立刻下移到 Q12，眼睛读 colour，耳朵等颜色词。 | [▶ Q12 音频](file:///Users/gtkj/jona/jona-brain/English/雅思/雅思听力/练习/C17T1_错题音频切片/12_Q12_新船浅绿light_green与jet_black旧色陷阱.mp3) |
+| **Q13** | C (Lunchbox 3) | **B (Lunchbox 2)** | ✗ | **④词汇缺口（饮食类）**<br>【**meat or fish 是两个排除条件**】<br>(`P3改写 / A1原词`) | 原文: *"Lunchbox 1 contains **ham** and tomato sandwiches, Lunchbox 2 contains a **cheddar cheese** roll, and Lunchbox 3 is **salad based** and also contains eggs and **tuna**."*<br>(卷面: *suitable for someone who doesn't eat meat or fish*) | **一个词不认识，整题翻盘**：<br>1. **ham** 火腿（肉）→ 你听出来了，A 排得对。<br>2. **tuna** 金枪鱼（fish）→ 不认识，于是 3 号盒只剩「沙拉」两个字，被判成最素。<br>3. **cheddar cheese** 切达奶酪（乳制品，素）→ 也不熟，B 没进候选。<br>4. **salad based** = 以沙拉为主，不是「只有沙拉」；同句 *and also contains* 立刻补了鸡蛋和金枪鱼。<br>5. 动作：听到 doesn't eat meat or fish，先在卷面写 ✕meat ✕fish，三盒过完再落笔。 | [▶ Q13 音频](file:///Users/gtkj/jona/jona-brain/English/雅思/雅思听力/练习/C17T1_错题音频切片/13_Q13_素食该选奶酪卷Lunchbox2与tuna金枪鱼陷阱.mp3) |
+| **Q14** | B (staff) | **B (staff)** | ✓ | **⑦否定句 + but 转折**<br>【**选项把被否定的事实写成肯定句**】<br>(`P3改写 / A2改写`) | 原文: *"We **don't have any bins** to put litter in, **but** Jess, myself or Ray, our other guide, **will collect it from you** after lunch and put it all in a large plastic sack."*<br>(卷面: *What should people do with their litter?*) | **否定句顶住了（✓）**：<br>1. C 的 *bins provided on the boat* 被 don't have any bins 当场否认——这是雅思最爱的错项造法（把被否定的事写成肯定选项）。<br>2. staff 在原文一次都没出现，换成了三个人名 + our other guide，要自己归纳。<br>3. 骨架是「没有 A，但有 B」：don't have bins → **but** → will collect it from you。听到 don't have any 立刻给「有」类选项打叉。 | [▶ Q14 音频](file:///Users/gtkj/jona/jona-brain/English/雅思/雅思听力/练习/C17T1_错题音频切片/14_Q14_垃圾交给工作人员与船上没有bins.mp3) |
+| **Q15-16** | B + D | **A + D** | ✗<br>*(1/2)* | **⑤五选二 + ③句意**<br>【**built 只交代时间，回答问题的是 to do**】<br>(`P3改写 / A2改写`) | 原文: *"It was built in **1838** **to protect sailors**, as a number of shipwrecks had led to significant loss of life. The **construction** itself was complicated… These workers were mainly **prison convicts** until the middle of that century when **ordinary families** took over."*<br>(卷面: *Which TWO features of the lighthouse does Lou mention?*) | **实词触发错误联想**：<br>1. **A 漏听**：听到 built 就跳「谁建的 → B」，同时 1838 抢走一秒，*to protect sailors* 已过去。built 在这里只交代时间，回答 why 的是后面的 to do。<br>2. **B 无中生有**：全篇只有 built in 1838（时间）和 construction was complicated（难度），从未出现建造者。<br>3. **E 是钩子**：construction 出现但后面跟 complicated + drawings，没有 stone/brick 任何材料。<br>4. **D 的判据**：workers were mainly prison convicts + ordinary families took over（staffed = 由谁值守）。<br>5. 动作：卷面 B 的关键词不是 built，是 **who**；听到 built 别动，等 to…（why）或 by + 人（who）。 | [▶ Q15-16 音频](file:///Users/gtkj/jona/jona-brain/English/雅思/雅思听力/练习/C17T1_错题音频切片/15_Q15_Q16_灯塔为何建protect_sailors与谁值守convicts.mp3) |
+| **Q17-18** | A + D | **B + C** | ✗<br>*(0/2)* | **⑥断句 / 固定搭配坑**<br>【**come close to 被切成 come close + to**】<br>(`P3改写 / A2改写`) | 原文: *"penguins… they're very shy and tend to **hide from passing boats**… birds **in the distance** such as sea eagles… fur seals… don't be surprised if one **pops up right in front of you**… orca whales… **spotting one of these is rare**… **Dolphins**… can sometimes **approach** … **ride the waves beside us**."*<br>(卷面: *Which TWO types of creature might come close to the boat?*) | **全篇最贵的一次丢分（2 分）**：<br>1. **断句错误**：might come close to the boat 被切成 might come close + to，close 听成动词「关闭」，整句理解成「哪些生物可能是关闭的/看不到的」，于是反选 A、D，把真正靠近的 B、C 排除。<br>2. **读音要分清**：close /kləʊz/ 动词「关闭」；close /kləʊs/ 形容词/副词「近」；come close to = 靠近，不可切。<br>3. **三种否定的形态**：penguins → hide from passing boats（行为否定）；sea eagles → in the distance（距离否定）；orca whales → rare（频率否定）。「会看到」≠「会靠近」。<br>4. **两个正面证据**：fur seals = pops up right in front of you；dolphins = approach + ride the waves beside us。<br>5. 动作：卷面改三列「会出现/会靠近/看不到」；听到 in the distance / rare / hide / shy 立刻打叉。 | [▶ Q17-18 音频](file:///Users/gtkj/jona/jona-brain/English/雅思/雅思听力/练习/C17T1_错题音频切片/17_Q17_Q18_能靠近船的动物fur_seals与dolphins.mp3) |
+| **Q19-20** | D + E | **D + E** | ✓ | **⑤only 排他结构**<br>【**只能海路 ⇄ 不能步行**】<br>(`P2逻辑词 / A2改写`) | 原文: *"They **can only be approached by sea**… you can take a **kayak** into the area on another day… we'll be able to see the **openings** to the caves and **at that point we'll talk to you about what lies beyond**."*<br>(卷面: *Which TWO points does Lou make about the caves?*) | **结构信号抓得准（✓）**：<br>1. E：only + by sea 是排他结构，排掉的就是 on foot（只能海路 ⇄ 不能步行到达）。<br>2. D：at that point we'll talk to you about what lies beyond ⇄ someone will explain what is inside（beyond = 洞里）。<br>3. A 反了：narrow channel 其实是「大船进不去」的证据；C 反了：原文鼓励你自己划 kayak 去；B 无中生有：能看到 openings ≠ 入口常被堵。<br>4. 与 Q17-18 对照：同样是只听到关键词，这题判据对（only → 排他），那题判据错（close 当「关闭」）。**差别不在耳朵，在判据。** | [▶ Q19-20 音频](file:///Users/gtkj/jona/jona-brain/English/雅思/雅思听力/练习/C17T1_错题音频切片/19_Q19_Q20_洞穴只能海路到达与讲解洞内.mp3) |
+
+---
+
+### Part 2 五道错题的三条病根（Q12 / Q13 / Q17-18 为主）
+
+```text
+               ┌── Q12: They used to be [jet black], but … a [light green] exterior
+               │        └─► 形容词一出现就落笔，used to be 与 seats 全没处理
+               │
+Part 2 崩盘链   ├── Q13: Lunchbox 3 … and also contains eggs and [tuna]
+               │        └─► 不认识 tuna＝金枪鱼 → 少了「鱼」这条排除条件
+               │
+               ├── Q15: It was built in 1838 [to protect sailors]
+               │        └─► built 触发「谁建的」联想，目的状语整句放空
+               │
+               └── Q17-18: Which TWO … might [come close to] the boat?
+                        └─► 断成 come close + to，close 当「关闭」→ 反向排除 B、C
+```
+
+#### 病根 1：断句把固定搭配切开（Q17-18，丢 2 分，最贵）
+
+`come close to the boat` 是一个整块，close 读 /kləʊs/（近），不是 /kləʊz/（关闭）。切在介词前，整题语义反转。
+需背成块的：`come close to` / `be made of` / `belong to` / `depend on` / `result in` / `be used for` / `be known as`。
+训练：七个块抄一页，每天出声念 20 遍，念成一个词，中间不换气。
+
+#### 病根 2：词汇缺口直接决定判断（Q13，丢 1 分）
+
+同一个排除动作，ham 认识所以 A 排掉了，tuna 不认识所以 C 留下了。
+必须背的两张表：
+- 食物：ham 火腿 / bacon 培根 / sausage 香肠 / tuna 金枪鱼 / salmon 三文鱼 / cod 鳕鱼 / prawn 虾 / cheddar 切达 / cream cheese 奶油奶酪 / yoghurt 酸奶 / salad-based 以沙拉为主 / vegetarian 素食 / vegan 纯素
+- 动物：fur seal 海狗 / orca (killer whale) 虎鲸 / sea eagle 海雕 / penguin 企鹅 / dolphin 海豚 / seal 海豹
+
+#### 病根 3：听到实词就落笔，不等结构（Q12 / Q15，丢 2 分）
+
+Q12 听到 jet black（颜色 + 选项原词）就写；Q15 听到 built（卷面 B 的原词）就写。两次都是「词命中」而不是「句意命中」。
+动作：落笔前强制问一句「它前面/后面挂的是什么词」——jet black 前挂 used to be、built 后挂 in 1838 to protect。答案永远在中心词 + 修饰语都听完之后。
+
+### Part 2 改写对沉淀（本次新增 14 对）
+
+| # | 卷面 | 原文 | 中文意思差 |
+| :--- | :--- | :--- | :--- |
+| 1 | maximum number on each side | if there are more than nine … we'll move some of you over | 每侧最多 ⇄ 超过九人就调人 |
+| 2 | each side | on either side | 每侧 ⇄ 任意一侧 |
+| 3 | colour of the boats | a light green exterior | 船的颜色 ⇄ 浅绿色的船体外部 |
+| 4 | (旧颜色) | used to be jet black | 过去是乌黑色（已撤销） |
+| 5 | doesn't eat meat or fish | ham / tuna | 不吃肉或鱼 ⇄ 火腿 / 金枪鱼 |
+| 6 | (素食盒) | cheddar cheese roll | 切达奶酪卷 |
+| 7 | hand it to a member of staff | Jess, myself or Ray … will collect it from you | 交给工作人员 ⇄ 三个人来向你收 |
+| 8 | why it was built | to protect sailors | 为什么建 ⇄ 为了保护水手 |
+| 9 | who staffed it | prison convicts / ordinary families took over | 谁值守 ⇄ 囚犯 / 普通家庭接手 |
+| 10 | what it was built with | The construction itself was complicated | 用什么建 ⇄ 建造过程很复杂（没提材料） |
+| 11 | come close to the boat | pops up right in front of you / approach / ride the waves beside us | 靠近船 ⇄ 在正前方冒出 / 靠近 / 在旁边逐浪 |
+| 12 | (sea eagles) | in the distance | 在远处（≠ 靠近） |
+| 13 | cannot be reached on foot | can only be approached by sea | 不能步行到达 ⇄ 只能从海路靠近 |
+| 14 | someone will explain what is inside | we'll talk to you about what lies beyond | 有人讲解里面 ⇄ 我们会讲更远处是什么 |
+
+### Part 2 四步精练（本套专属）
+
+- **Step 1 断句块朗读（3 分钟）**：把 `come close to / be made of / belong to / depend on / result in / be used for / be known as` 七块连读，中间不许停。这是 Q17-18 唯一的解药。
+- **Step 2 词汇闪卡（5 分钟）**：食物 12 词 + 动物 6 词，看英文说中文，错的打星，第二天只过星号。
+- **Step 3 切片盲听（10 分钟）**：Q12 → Q13 → Q17-18 三张卡，每张先盲听一遍写下答案，再展开原文核对。Q17-18 重点听 pops up right in front of you 与 ride the waves beside us 两处。
+- **Step 4 判据默写（2 分钟）**：写下三句条件句——「听到 used to be → 划掉；选项有 only/provided → 等原文说有还是没有；五选二第一空写完 → 心里说还差一个」。
+
+---
+
+## 篇章三：Part 4（Q31 - Q40）Labyrinths 迷径讲座
 
 *卷面要求：Write **ONE WORD ONLY** for each answer.*  
 *本次战绩：**6 / 10**（答对：Q31, Q33, Q34, Q35, Q36, Q37；错题：Q32, Q38, Q39, Q40）*  

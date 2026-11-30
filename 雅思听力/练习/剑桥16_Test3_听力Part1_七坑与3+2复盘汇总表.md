@@ -1,4 +1,4 @@
-# 剑桥雅思 16 Test 3 听力 Part 1 + Part 4 · 七坑与 3+2 复盘汇总表
+# 剑桥雅思 16 Test 3 听力 Part 1 + Part 2 + Part 4 · 七坑与 3+2 复盘汇总表
 
 > 🎧 [C16T3 答案句切片点播台](file:///Users/gtkj/jona/jona-brain/English/雅思/雅思听力/练习/C16T3_错题音频切片/C16T3_错题切片点播台.html) ｜ [完整录音稿](file:///Users/gtkj/jona/jona-brain/English/雅思/雅思听力/练习/C16T3_错题音频切片/c16t3_part1_tapescript.txt) ｜ [参照：剑15 Test 1 复盘表](file:///Users/gtkj/jona/jona-brain/English/雅思/雅思听力/练习/剑桥15_Test1_听力Part1_七坑与3+2复盘汇总表.md)
 >
@@ -54,7 +54,108 @@ Q10 写对 199，排除去年 190
 
 ---
 
-## 篇章二：Part 4（Q31 - Q40）Hand Knitting 手工编织
+## 篇章二：Part 2（Q11 - Q20）AVT Recruitment 农业园艺岗位招聘宣讲
+
+*卷面要求：Q11–Q12 **Choose TWO letters, A–E**（行业**优势**）｜Q13–Q14 **Choose TWO letters, A–E**（户外工作**劣势**）｜Q15–Q20 **Matching，从 A–H 中选六条**（六个岗位）。*  
+*本次战绩：**5 / 10**（Q11–12 拿 C 丢 A；Q13–14 拿 C 丢 B；Q15 D ✓、Q18 H ✓、Q19 C ✓；Q16 写 E 应为 F；Q17 写 E 应为 A；Q20 写 A 应为 G）*  
+*🎧 配套切片：[C16T3 点播台 · Part 2 区](file:///Users/gtkj/jona/jona-brain/English/雅思/雅思听力/练习/C16T3_错题音频切片/C16T3_错题切片点播台.html#card-p2-divider)*
+
+| 题号 | 我的答案 | 正确答案 | 结果 | 7坑分类 / 3+2定位 | 答案路径 / 关键录音原文 | 错因分析、认知心理与盲点深度诊断 | 音频切片直达 |
+| :--- | :--- | :--- | :---: | :--- | :--- | :--- | :---: |
+| **Q11–12** | B + C（对 1） | **A + C** | ◐ | **⑤改写坑** + **④逻辑坑**<br>【**T2 转折 / T7 程度**】<br>(`P1原词` / `A2改写`) | ① *For a start, they often offer **opportunities for those who don't want to be stuck with a 40-hour week, but need to juggle work with other responsibilities such as child care*** → C the flexible working opportunities<br>③ *But there are **certainly health benefits**, especially in jobs where **you're not sitting all day looking at a screen** – a big plus for many people.* → **A the active lifestyle**<br>④ *Salaries can sometimes be good too, **although there's a lot of variety here**.* → B 撤销 | **【A 考的是"翻译整句场景"，不是找词】**<br>1. **A 的改写链**：health benefits + not sitting all day looking at a screen ⇄ the active lifestyle —— "对健康有好处" + "不是整天坐着盯屏幕" ⇄ "积极活动的生活方式"。**原文根本没有 active 或 lifestyle 这两个词**，你必须把"不坐着"翻译成"活动"。<br>2. **B 的死因**：*Salaries can sometimes be good too, although there's a lot of variety here* —— 讲师自己都不保证（can sometimes / a lot of variety），而且这一条是全篇**第四个**讲的，排位最后。<br>3. **你的失手**：C 一听到 40-hour week 就落笔（正确），第二个空被"薪资"这个**最符合常识的优势**占走。**五选二的第一空落笔之后，必须把耳朵重新归零**，否则第二个空永远由常识而不是原文填。<br>4. **铁律**：五选二的两个答案之间一定隔着 1–2 个诱饵，而且诱饵全部带 although / though / can't guarantee。**听到撤销词，选项立刻作废，哪怕它刚被你勾过。** | [▶ Q11-12 音频](file:///Users/gtkj/jona/jona-brain/English/雅思/雅思听力/练习/C16T3_错题音频切片/11-12_Q11-12_农业园艺两大优势flexible与active_lifestyle及薪资自然海外三诱饵.mp3) |
+| **Q13–14** | C + E（对 1） | **B + C** | ◐ | **⑤改写坑** + **④逻辑坑**<br>【**T2 转折 / T1 修正**】<br>(`P1原词` / `A2改写`) | ② *It's fine in summer, **but can be extremely unpleasant when it's cold and windy**.* → C difficult weather conditions at times<br>③ *You may need to be pretty fit for some jobs, **though with modern technology, that's not as important as it once was**.* → **E 当场撤销**<br>⑤ *if you like a lively city environment surrounded by lots of people, these jobs are probably not for you – **they're often in pretty remote areas**.* → **B being in a very quiet location** | **【E 是"程度被降级"，不是"被否定"——最难听出来的一种撤销】**<br>1. **B 的改写链**：pretty remote areas + not for you if you like a lively city ⇄ being in a very quiet location —— "相当偏远的地区" + "喜欢热闹城市的人别来" ⇄ "地点非常安静"。**quiet 和 remote 在中文里不是同义词**，但在这个选项里指的是同一件事：周围没人。<br>2. **E 的死因**：*You may need to be pretty fit ... though with modern technology, that's not as important as it once was* —— 前半句**给了你 fitness 这个词**，所以你觉得"抓到了"；但 though 之后把它降级成"没以前那么重要"。**程度降级 = 撤销。**<br>3. **A 反向**：*standards of health and safety are much higher now, so there are **fewer** work-related accidents* —— 选项说 increasing risk，原文说 fewer，方向相反。<br>4. **D 撤销**：*some people worry about finding somewhere to live, but it usually **turns out fine*** —— 担心被 turns out fine 解掉。<br>5. **判据**：劣势清单里的"担心 / 需要 / 可能"全是引子，答案永远在 but / though 后半句的**结论**上。 | [▶ Q13-14 音频](file:///Users/gtkj/jona/jona-brain/English/雅思/雅思听力/练习/C16T3_错题音频切片/13-14_Q13-14_户外工作两大劣势天气与偏远及体能住房意外三反向陷阱.mp3) |
+| **Q15** | D | **D** | ✓ | **⑤改写坑**<br>【**T3 习语转抽象**】<br>(`P1原词` / `A2改写`) | *They operate in a **very fast-paced environment** with low profit margins – the staff there **work hard, but they play hard** as well, so if you've a **sociable personality** this may be for you.* → **D intensive work but also fun** | **【work hard, play hard 这个习语就是 D】**<br>1. **改写对**：work hard ⇄ intensive work；play hard ⇄ but also fun —— 英文习语"拼命干也拼命玩"直接对成"强度大但有趣"。<br>2. **判据**：听到习语先别管字面，问一句"这是在说工作强度还是说钱/升职/住宿？"——答案只在 D 这一个维度里。<br>3. 这题你答对，说明**习语型改写你能接住**；Q16 的 career ladder、Q17 的 maternity cover 是同一类抽象改写，你却没接住 —— 差别在于那两个是**名词短语**，习语你有画面感。 | [▶ Q15 音频](file:///Users/gtkj/jona/jona-brain/English/雅思/雅思听力/练习/C16T3_错题音频切片/15_Q15_快节奏work_hard但也play_hard与社交性格.mp3) |
+| **Q16** | E（overtime） | **F rapid promotion** | ✗ | **⑤改写坑** + **③句意坑**<br>【**T3 同义替换 / T2 转折**】<br>(`P1原词` / `A2改写`) | *There are **good opportunities for the right person to quickly make their way up the career ladder**, **but** a deep knowledge of the agricultural sector is expected of applicants.* → **F chance for rapid promotion** | **【career ladder 就是"晋升"，你写了一个全文不存在的 overtime】**<br>1. **改写对**：make their way up the career ladder ⇄ rapid promotion —— "沿着职业阶梯快速往上走" ⇄ "快速晋升的机会"。quickly 对 rapid，career ladder 对 promotion，**两个词都必须对上才算**。<br>2. **E 的死因**：全篇 6 分 19 秒里 **overtime 零命中**，hours / extra pay 也没有。你写 E 是因为前面的 Q11–12 讲了 salaries —— **跨题污染**：上一段听到的钱，被带到了下一题。<br>3. **你为什么在这题"听疲"**：agronomist 之后先给了 20 多个词的专业职责（crop nutrition / protection against pests / legislation on farming practices），这一串名词不含任何 A–H 信息。**职责清单永远不参与匹配，可以整句放掉。**<br>4. **铁律**：每个字母都要能指回一句原文；指不回去的，宁可空着。 | [▶ Q16 音频](file:///Users/gtkj/jona/jona-brain/English/雅思/雅思听力/练习/C16T3_错题音频切片/16_Q16_职业阶梯career_ladder与快速晋升及知识门槛排除项.mp3) |
+| **Q17** | E（又写 overtime） | **A not a permanent job** | ✗ | **⑤改写坑** + **⑥审题坑**<br>【**T3 同义替换 / T8 对象**】<br>(`P1原词` / `A2改写`) | *A leading supermarket is looking for a fresh produce buyer **who is available for a 12-month maternity cover contract**. You need to have experience ... and **in return will receive a very competitive salary**.* → **A not a permanent job** | **【答案在第 1 句的定语从句里，你却被第 2 句的 salary 勾走了】**<br>1. **改写对**：12-month maternity cover contract ⇄ not a permanent job —— "12 个月产假替班合同" ⇄ "不是永久性工作"。maternity cover = 有人休产假你去顶班，替班天然临时；12-month 又给了时长上限。<br>2. **E 的死因**：*will receive a very competitive salary* —— 这是**高薪**，不是**加班费**。competitive salary ⇄ 竞争力薪资，overtime ⇄ 加班。**两个都是钱，但不是同一件事**，这是本篇第二次"见钱就落笔"。<br>3. **结构规律**：六个岗位的答案全在"岗位名之后第 1–2 句"，buyer 这题更靠前 —— **who is available for…** 这个定语从句就是答案句，因为招聘广告第一句必须交代岗位性质。<br>4. **修复**：金额 / salary / pay 出现时，先在旁边写"钱"这个字，然后问"选项里哪个是钱？"——只有 E 是钱，但 E 说的是加班，原文没提加班，所以 E 出局。 | [▶ Q17 音频](file:///Users/gtkj/jona/jona-brain/English/雅思/雅思听力/练习/C16T3_错题音频切片/17_Q17_产假替班maternity_cover临时工与高薪加班费陷阱.mp3) |
+| **Q18** | H | **H** | ✓ | **⑤改写坑**<br>【**T3 同义替换 / T8 对象**】<br>(`P1原词` / `A2改写`) | *You will be **visiting centres in the region** to ensure their high levels of customer service are maintained.* → **H local travel involved**<br>*This post is only suitable for someone who is **prepared to live in the region**.* → G 被打掉 | **【visiting + in the region 两个信息拼起来才是 H】**<br>1. **改写对**：visiting centres in the region ⇄ local travel —— "到本地区各家门店去" ⇄ "涉及本地出行"。单看 visiting 不像出差，单看 region 只是地点，**两个必须合成一条**。<br>2. **G 的死因**：*prepared to live in the region* 是**应聘条件**（要求你住过来），G 是**公司福利**（提供住宿）。方向相反 —— 这是本篇最阴的一个形近陷阱。<br>3. 这题你答对，说明"要求 vs 福利"这一层你这次分辨出来了。 | [▶ Q18 音频](file:///Users/gtkj/jona/jona-brain/English/雅思/雅思听力/练习/C16T3_错题音频切片/18_Q18_巡视本地区centres与local_travel及住本区不等于提供住宿.mp3) |
+| **Q19** | C | **C** | ✓ | **⑤改写坑** + **④逻辑坑**<br>【**T1 修正 / T2 转折**】<br>(`P1原词` / `A2改写`) | *A year's experience **would be preferred but** the company **might be prepared to consider someone who has just completed an appropriate training course**.* → **C experience not essential** | **【preferred 是加分项，but 之后才是门槛】**<br>1. **改写对**：would be preferred but ... might consider someone who has just completed a training course ⇄ experience not essential —— "有经验会优先，但刚读完培训课的人也考虑" ⇄ "经验不是必需"。<br>2. **易错点**：第 2 句的 *must have a clean driving licence and training in safety procedures* 会让人以为"门槛很硬"，但 must have 的是**驾照和安全培训**，不是**经验**；经验被第 3 句的 but 降级了。<br>3. **判据**：preferred / desirable / an advantage 全部等于"非必需"；只有 must / essential / required 才是硬门槛 —— 而这题真正 essential 的是驾照，选项里没有。 | [▶ Q19 音频](file:///Users/gtkj/jona/jona-brain/English/雅思/雅思听力/练习/C16T3_错题音频切片/19_Q19_经验preferred但可用培训替代与not_essential.mp3) |
+| **Q20** | A（not a permanent job） | **G accommodation available** | ✗ | **③句意坑** + **⑤改写坑**<br>【**T3 同义替换 / T6 常识补全**】<br>(`P1原词` / `A2改写`) | ***Perks of the job include the possibility of renting a small cottage on the estate***, and the chance to earn a competitive salary. → **G accommodation available** | **【cottage on the estate 就是住宿，A 在这段一个字都没有】**<br>1. **改写对**：perks + renting a small cottage on the estate ⇄ accommodation available —— "额外福利包括可以租住庄园里的一栋小屋" ⇄ "提供住宿"。perks = 福利，cottage = 住处，estate = 庄园。<br>2. **A 的死因**：farm worker 这一段从头到尾没有 season / temporary / contract / months。<br>3. **你的真实动因（这条最值得记）**：不是听错，是**用背景知识补全**——"农场工 = 季节性临时工"这个常识太强，你就把 A 填进去了。**听力匹配题里，凡"常识很顺但原文找不到句子"的选项，一定是错项。**<br>4. **修复动作**：每个字母落笔前出声默念"哪一句？"——说不出来就不写。这题你能指回的唯一一句是 Perks 那一句，而它指向 G。 | [▶ Q20 音频](file:///Users/gtkj/jona/jona-brain/English/雅思/雅思听力/练习/C16T3_错题音频切片/20_Q20_租住庄园小屋cottage住宿福利与高薪临时工诱饵.mp3) |
+
+---
+
+### 篇章二三条病根（五选二两条 + 匹配一条）
+
+#### 病根 1：五选二第一个空落笔后没有"归零"，第二个空由常识填（Q11–12 / Q13–14）
+
+- **现场**：Q11–12 第二空填 B（salaries），Q13–14 第二空填 E（physical fitness）。这两个恰好都是**最符合常识**的答案：农业工作钱多、农活要体力。
+- **机制**：第一空落笔会带来一次"完成感"，注意力从**听原文**切换到**检查已选项**。就在这 2–3 秒里，第二个答案（active lifestyle / remote areas）过去了；等注意力回来，只剩常识可选。
+- **铁律**：五选二**只勾不算完**，落笔后立刻在心里说"还差一个"，把耳朵重新压回原文，直到听见清单结束信号（*Of course, working outdoors does have its challenges* / *Now let me tell you about some of the jobs*）。
+
+#### 病根 2：程度降级 ≠ 否定，你只认否定（Q13–14 的 E）
+
+- **现场**：*You may need to be pretty fit for some jobs, **though with modern technology, that's not as important as it once was***。
+- **机制**：这句话**给了你 fitness 这个词**，比完全没提到更有欺骗性。你的大脑判定"词出现了 = 命中了"，但 though 之后把它降成"没以前重要"，语义上已经不能支撑"required"。
+- **三类撤销词必须背下来**：
+  - **全否**：not / never / no longer / can't guarantee / not for you
+  - **降级**：not as important as it once was / less than / only part of / may / might / sometimes / eventually
+  - **转移**：but / although / though / however / instead / rather than
+- **动作**：听到任一类，立刻在刚勾的选项旁打叉，**不要等听完再回忆**。
+
+#### 病根 3：抽象名词改写没有映射表，见钱就落笔（Q16 / Q17 / Q20）
+
+- **现场**：Q16 career ladder → 写 E（overtime）；Q17 maternity cover → 写 E（又 overtime）；Q20 cottage on the estate → 写 A（not permanent，原文零证据）。
+- **机制**：**你的耳朵抓的是"熟词"，不是"关系"。** overtime 你熟，所以两次都抓到它，尽管原文一次都没说；cottage 你不熟，所以它出现时你在想"这是什么"，接着用"农场工=临时工"的常识补了 A。
+- **本篇抽象改写映射表（必须背）**：
+  - health benefits + not sitting all day → **the active lifestyle**
+  - remote areas + not for you if you like a lively city → **a very quiet location**
+  - make their way up the career ladder → **rapid promotion**
+  - 12-month maternity cover contract → **not a permanent job**
+  - visiting centres in the region → **local travel involved**
+  - perks ... renting a small cottage on the estate → **accommodation available**
+  - prepared to live in the region → **反义：不是 accommodation available**
+
+---
+
+### 🎯 针对 Part 2 的靶向精练四步法（本套专用）
+
+#### Step 1：读题 45 秒，先给 10 题分块
+
+Q11–12 优势五选二｜Q13–14 劣势五选二｜Q15–20 六岗位匹配。<br>
+**分块的意义是给每一块指定一个"唯一动作"**：五选二 = 听完整份清单再勾；匹配 = 岗位名一出现就把手指按在那一行。
+
+#### Step 2：把 A–H 八条各写一个中文短语（90 秒）
+
+非永久 / 带团队 / 经验不重要 / 强度大但有趣 / 加班多挣 / 快速晋升 / 提供住宿 / 本地出差。<br>
+**这八条里，E（加班多挣）在本篇是纯诱饵**——提前写中文就能发现它和"钱"绑得太紧，而"钱"在雅思 Part 2 招聘类独白里几乎从不是正确答案。
+
+#### Step 3：听到撤销词立刻打叉
+
+although / though / but / can't guarantee / not as … as it once was / may / sometimes / turns out fine / prepared to。<br>
+本篇共 9 个撤销词，撤销了 5 个诱饵（natural environment、salaries、fitness、accidents、housing）。**这 5 个诱饵里有 2 个被你选中。**
+
+#### Step 4：每个字母落笔前默念"哪一句？"
+
+说不出来就空着，等下一句。<br>
+**本篇 5 道错题里，4 道是"说不出哪一句"却仍然写了字母。** 这条自检比任何技巧都省分。
+
+---
+
+### Part 2 必背改写对（12 组）
+
+| # | 题干 / 选项（考官） | 原文（录音） | 改写类型 | 中文对照 |
+| :--- | :--- | :--- | :--- | :--- |
+| 1 | C the flexible working opportunities | don't want to be stuck with a 40-hour week, but need to juggle work with other responsibilities | 场景→抽象 | 不想被 40 小时工作制绑死、要兼顾带娃等责任 ⇄ 灵活的工作机会 |
+| 2 | A the active lifestyle | there are certainly health benefits … jobs where you're not sitting all day looking at a screen | 场景→抽象 | 对健康有好处、不是整天坐着盯屏幕 ⇄ 积极活动的生活方式 |
+| 3 | E the chance to be in a natural environment（**撤销**） | Some people like working in a rural setting … **although we can't guarantee that** | 让步撤销 | 有人喜欢田园环境，**但我们保证不了** ⇄ 不成立 |
+| 4 | B the above-average salaries（**撤销**） | Salaries can **sometimes** be good too, **although there's a lot of variety here** | 频率+让步撤销 | 薪水有时不错，但差别很大 ⇄ 不是普遍优势 |
+| 5 | D the opportunities for overseas travel（**撤销**） | a few opportunities to work abroad, **but these are limited** | 让步撤销 | 有少量海外机会，但很有限 ⇄ 不成立 |
+| 6 | C difficult weather conditions at times | It's fine in summer, **but can be extremely unpleasant when it's cold and windy** | 具体→概括 | 夏天还行，但刮风寒冷时极难受 ⇄ 有时天气条件恶劣 |
+| 7 | E the level of physical fitness required（**撤销**） | You may need to be pretty fit … **though with modern technology, that's not as important as it once was** | 程度降级 | 可能要体力好，但有了现代技术已不如从前重要 ⇄ 不成立 |
+| 8 | A the increasing risk of accidents（**反向**） | standards of health and safety are much higher now, so there are **fewer** work-related accidents | 反向 | 安全标准更高了，工伤**更少** ⇄ 风险在增加（错） |
+| 9 | B being in a very quiet location | if you like a lively city … these jobs are **probably not for you** – they're **often in pretty remote areas** | 正话反说 | 喜欢热闹城市的人别来，岗位常在偏远地区 ⇄ 地点很安静 |
+| 10 | D intensive work but also fun | They operate in a very fast-paced environment … the staff **work hard, but they play hard** as well | 习语→抽象 | 节奏极快的环境、拼命干也拼命玩 ⇄ 强度大但有趣 |
+| 11 | F chance for rapid promotion | good opportunities for the right person to **quickly make their way up the career ladder** | 隐喻→抽象 | 快速沿职业阶梯往上走 ⇄ 快速晋升的机会 |
+| 12 | A not a permanent job | a fresh produce buyer who is available for a **12-month maternity cover contract** | 术语→抽象 | 12 个月产假替班合同 ⇄ 不是永久性工作 |
+| 13 | G accommodation available | **Perks** of the job include the possibility of **renting a small cottage on the estate** | 术语→抽象 | 福利包括可租住庄园小屋 ⇄ 提供住宿 |
+| 14 | H local travel involved | You will be **visiting centres in the region** | 动作→抽象 | 到本地区各家门店巡视 ⇄ 涉及本地出行 |
+| 15 | C experience not essential | A year's experience **would be preferred but** … might consider someone who has just completed a training course | 让步降级 | 有经验优先，但也考虑刚读完培训课的人 ⇄ 经验不是必需 |
+| 16 | G accommodation available（**反向排除**） | This post is only suitable for someone who is **prepared to live in the region** | 方向相反 | 要求你住在这个地区（应聘条件）⇄ 提供住宿（公司福利）（错） |
+
+---
+
+---
+
+## 篇章三：Part 4（Q31 - Q40）Hand Knitting 手工编织
 
 *卷面要求：Write **ONE WORD ONLY** for each answer.*  
 *本次战绩：**6 / 10**（答对：Q32, Q33, Q35, Q36, Q37, Q38；错题：Q31, Q34, Q39, Q40）*  

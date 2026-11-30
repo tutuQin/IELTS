@@ -1,4 +1,4 @@
-# 📊 剑桥雅思 17 Test 2 听力 Part 1 + Part 4 复盘表（基于七坑表 + 3+2/9大陷阱体系）
+# 📊 剑桥雅思 17 Test 2 听力 Part 1 + Part 2 + Part 4 复盘表（基于七坑表 + 3+2/9大陷阱体系）
 
 > 🎧 **音频切片点播台直达**：[C17T2_错题切片点播台.html](file:///Users/gtkj/jona/jona-brain/English/雅思/雅思听力/练习/C17T2_错题音频切片/C17T2_错题切片点播台.html) ｜ 📂 [切片总目录](file:///Users/gtkj/jona/jona-brain/English/雅思/雅思听力/练习/切片/index.html) ｜ 📊 [剑17 Test 1 复盘表](file:///Users/gtkj/jona/jona-brain/English/雅思/雅思听力/练习/剑桥17_Test1_听力Part1_七坑与3+2复盘汇总表.md) ｜ [剑17 Test 3 复盘表](file:///Users/gtkj/jona/jona-brain/English/雅思/雅思听力/练习/剑桥17_Test3_听力Part1_七坑与3+2复盘汇总表.md)
 >
@@ -131,7 +131,90 @@ Q1（*one thing you could do is...*）、Q2（*another thing is...*）、Q3（�
 
 ---
 
-## 篇章二：Part 4（Q31 - Q40）The impact of digital technology on the Icelandic language 数字技术对冰岛语的影响
+## 篇章二：Part 2（Q11 - Q20）Oniton Hall 庄园导览（Q11–Q14 三选一 / Q15–Q20 地点配活动 A–H）
+
+*卷面要求：Q11–Q14 Choose the correct letter, **A, B or C**；Q15–Q20 Choose **SIX** answers from the box **A–H**。*
+*本次战绩：**3 / 10**（答对：Q11, Q12, Q15；错题：Q13, Q14, Q16, Q17, Q18, Q19, Q20）*
+*官方答案：`11 B　12 C　13 C　14 B　15 D　16 C　17 G　18 A　19 E　20 F`*
+*🎧 配套切片：[C17T2 点播台 · Part 2 区](file:///Users/gtkj/jona/jona-brain/English/雅思/雅思听力/练习/C17T2_错题音频切片/C17T2_错题切片点播台.html)*
+*录音来源：本地已有 `剑17/听力音频/C17-T2-P2.mp3`（444.1s），已整段复制为 `Section_2_Full_Oniton_Hall.mp3`（7m24s）；导语 0s → 开场 50.1s → 农场段 276.1s → 结束 407.9s。*
+
+| 题号 | 我的答案 | 正确答案 | 结果 | 7坑分类 / 3+2定位 | 答案路径 / 关键录音原文 | 错因分析、认知心理与盲点深度诊断 | 音频切片直达 |
+| :--- | :--- | :--- | :---: | :--- | :--- | :--- | :---: |
+| **Q11** | B | **B** | ✓ | **T8对象** + `P1原词` / `A2改写` | 原文: *"The original house was replaced in the late 17th century and of course it **has had a large number of owners**. Almost all of them have **left their mark** generally by **adding new rooms like the ballroom and conservatory or by demolishing others**. The farm looks much as it's always done although the current owner has done a great deal of work to the flower beds."*<br>(卷面: *Many past owners made changes to ___*) | **三个地点各配一句，你听对了动词（✓）**：<br>1. made changes ⇄ **left their mark**（留下印记）；加建/拆除的对象都是 **rooms**，房间在房子里 → **B the house**。<br>2. C 农场：*looks much as it's always done*＝没变，直接否。<br>3. A 花园：*the **current** owner … the **flower beds*** —— 主体是现任主人（不是 past owners），对象只是花坛（不是整片 gardens），双重不匹配。<br>4. 开场 *the house, gardens, parkland and farm* 是**埋雷句**，三个选项一次性报齐，专门用来骗「听地点名就落笔」的人。 | [▶ Q11 音频](file:///Users/gtkj/jona/jona-brain/English/雅思/雅思听力/练习/C17T2_错题音频切片/11_Q11_历代主人改的是房子而不是农场花园.mp3) |
+| **Q12** | C | **C** | ✓ | **T3原词陷阱 ×2** + `P2逻辑词` / `A2改写` | 原文: *"In the 17th century the estate was owned by a very **wealthy** man called Sir Edward Downes. His **intention** was to **escape from the world of politics** after years as an active politician and to build a new house **worthy of his big collection of books, paintings and sculptures**. He **broke off contact with his former political allies** and **hosted meetings of creative and literary people like painters and poets**."*<br>(卷面: *built Oniton Hall because he wanted ___*) | **三个选项在原文都有原词回声，只有一个是「目的」（✓）**：<br>1. 题干 because he wanted ⇄ 原文 **His intention was to**，答案只在这句及其后一句。<br>2. C 成立：hosted meetings of **creative and literary people like painters and poets** —— artists＝painters，writers＝poets。<br>3. A 讨论政治：politics 出现两次，**两次都是「摆脱、断绝」**（escape from / broke off contact），方向完全相反 → T3 原词陷阱。<br>4. B 炫富：wealthy 是人物背景，worthy of his big collection 说的是「房子要配得上收藏」，**全文没有一个「展示/炫耀」的动作**。<br>5. 这一类题的通法：**听到 intention / wanted / purpose，就把耳朵锁死在「他想干什么」，后面人物背景里的形容词全部当噪音。** | [▶ Q12 音频](file:///Users/gtkj/jona/jona-brain/English/雅思/雅思听力/练习/C17T2_错题音频切片/12_Q12_建宅为招待文人画家而非政治.mp3) |
+| **Q13** | A | **C** | ✗ | **T1修正（时间轴）** + `P2逻辑词` / `A2改写` | 原文: *"Big houses like Oniton had dozens of servants until the 1920s or 30s and we've tried to show what their working lives were like. **Photographs** of course **don't give much of an idea** **so instead** as you go round the house you'll see **volunteers dressed up as 19th century servants going about their work**. They'll explain what they're doing and tell you their recipes or what tools they're using. We've just introduced this feature to **replace the audio guide we used to have available**."*<br>(卷面: *Visitors can learn about the work of servants **in the past** from ___*) | **你写 A 的全过程还原**：<br>1. 题干里的 **in the past 修的是「仆人那份工作」的年代**（19 世纪、1920s–30s），**不是**「过去用什么讲解方式」。你把两个「过去」混成了一个。<br>2. **replace 的方向是新取代旧**：*replace the audio guide we **used to have** available* ＝ 刚推出的新项目（穿古装的志愿者）**取代了**语音导览 → **audio guide 已经下线**，今天来的游客用不上。<br>3. B 被直接否：*Photographs **don't give much of an idea***。<br>4. C 成立：**dressed up as** 19th century servants ＝ **in costume**；而且 *They'll explain…* 说明能讲解的是活人，不是照片、不是机器。<br>5. 铁律：**used to / formerly / no longer / replace / instead 一出现，被指到的选项就是「已废弃」**。 | [▶ Q13 音频](file:///Users/gtkj/jona/jona-brain/English/雅思/雅思听力/练习/C17T2_错题音频切片/13_Q13_穿古装的志愿者取代语音导览.mp3) |
+| **Q14** | C | **B** | ✗ | **T2转折（时态误导）** + `P2逻辑词` / `A2改写` | 原文: *"we have several activities especially for children like **dressing up in the sorts of clothes that children wore in the past**, and **as it's a fine day some of you will probably want to play in the adventure playground**. **Our latest addition is child-sized tractors** that you can drive around the grounds."*<br>(卷面: *What is **new** for children at Oniton Hall?*) | **题干只有一个判据词：new**：<br>1. 只有 **Our latest addition**（最新增加的项目）＝ new → **B mini tractors**（child-sized ＝ mini）。<br>2. C 为什么错：*as it's a fine day some of you **will probably** want to play*** —— 这是**预测游客会干什么**，一个字没说它新不新。**will / probably / might / I expect 后面的信息几乎永远不是答案。**<br>3. A 为什么错：dressing up 属于 *several activities*，是**常规项目**，不是新增。<br>4. 你当时的链条是「听到将来时 → 觉得是重点 → 选 C」。要改的是：**先圈题干判据词（new），再回原文找「新」的标签词（latest addition / just opened / recently built）**。 | [▶ Q14 音频](file:///Users/gtkj/jona/jona-brain/English/雅思/雅思听力/练习/C17T2_错题音频切片/14_Q14_最新增加的是儿童拖拉机.mp3) |
+| **Q15** | D | **D** | ✓ | **T1修正（时间对切）** + `P2逻辑词` / `A2改写` | 原文: *"**Until recently** the **dairy** was where milk from the cows **was turned into cheese**. **It's now** the place to go for **lunch or afternoon tea or just a cup of coffee and a slice of homemade cake**."*<br>(卷面: *15 dairy ______*) | **地点配活动的标准结构：旧功能 → 新功能，答案在新的一半（✓）**：<br>1. **Until recently** 之后是历史：牛奶在这儿做成奶酪；**It's now** 之后才是今天游客能做的事 → **D eating and drinking**（lunch / afternoon tea / coffee / cake 四项全部归口）。<br>2. B watching cows being milked 是**纯诱饵**：原文只说牛奶"被做成奶酪"，**从没提「看挤奶」**，而且那是过去的事。cows＋milk＋cheese 三词并列，最容易骗「听到熟词就落笔」。<br>3. 你这一题做对了，说明「时间词切功能」这个动作你是有的 —— Part 2 后面几题要把它复用。 | [▶ Q15 音频](file:///Users/gtkj/jona/jona-brain/English/雅思/雅思听力/练习/C17T2_错题音频切片/15_Q15_奶房现在是午餐下午茶.mp3) |
+| **Q16** | —（未记录） | **C** | ✗ | **⑤改写（三处同时换）** + **T8对象** + `P3改写` / `A2改写` | 原文: *"The big stone building that dominates the farm is the **large barn**, and in here is our **collection of agricultural tools**. These were **used in the past** to plow the earth, sow seeds, make gates and much more."*<br>(卷面: *16 large barn ______*) | **你自己说「改写没听出来」，这题确实是三处同时换**：<br>1. **agricultural ⇄ farming**（农业的）｜**tools ⇄ equipment**（工具→器械）｜**collection ⇄ seeing**（收藏品→供人观看）→ **C seeing old farming equipment**。<br>2. **old ⇄ used in the past**；后面 plow / sow seeds / make gates 只是解释这些工具**当年干什么**，**不是让游客动手**。<br>3. **H using farming tools 是精确陷阱**：它和 C 只差一个动词 —— C 是「看」，H 是「用」。原文 collection（陈列）＋ used in the past（过去被用）两处都在说"你不能动手"，H 判死。<br>4. 漏听机制：这一句里没有一个是选项原词，耳朵没等到熟词就放空了。改法：**地点名一落，耳朵立刻调到「这里能干什么」的动词上（is / you can / in here is），不要等选项原词。** | [▶ Q16 音频](file:///Users/gtkj/jona/jona-brain/English/雅思/雅思听力/练习/C17T2_错题音频切片/16_Q16_大谷仓农具收藏旧农具.mp3) |
+| **Q17** | —（未记录） | **G** | ✗ | **①词音/词义缺口（groom）** + `P3改写` / `A2改写` | 原文: *"There's a **small barn** also made of stone where you can **groom the donkeys and horses to keep their coats clean**. They really seem to enjoy having it done and children love grooming them."*<br>(卷面: *17 small barn ______*) | **一个动词卡死整题**：<br>1. **groom** /ɡruːm/ *v.* 给（马、狗）**刷毛、梳理皮毛**，引申「打理、修饰」 → 给动物刷毛＝**G helping to look after animals**。<br>2. 你卡住的机制：听到 donkeys and horses 之后在八个选项里找「驴/马」，找不到 → 整题空转。**八个选项里没有动物名，所以要等动词，不能等动物名。**<br>3. **G 与 H 的区分**：两个都是「动手」，靠**宾语**分 —— G 的宾语是**动物**，H 的宾语是**工具**。animal 一词出现，先想 G。<br>4. 农场动词一组：groom 刷毛 ｜ milk 挤奶 ｜ feed 喂 ｜ shear 剪羊毛 ｜ muck out 清厩 ｜ herd 赶牲畜 ｜ plough 犁。**coat 在这里是「皮毛」，不是外套。** | [▶ Q17 音频](file:///Users/gtkj/jona/jona-brain/English/雅思/雅思听力/练习/C17T2_错题音频切片/17_Q17_小谷仓groom驴马刷毛.mp3) |
+| **Q18** | —（未记录） | **A** | ✗ | **T1修正（否定）** + **T2转折（instead）** + `P2逻辑词` / `A2改写` | 原文: *"The horses **no longer** live in the **stables**, **which instead** is the place to go to **buy gifts, books, our own jams and pickles, and clothes and blankets made of wool from our sheep**."*<br>(卷面: *18 stables ______*) | **「否定＋转移」双杀句，两个信号词各管一件事**：<br>1. **no longer** 否掉「马住这儿」：听到 stables 就想马、就找「看动物」，是被词面骗了。<br>2. **instead** 转向：*the place to go to **buy** …*，**buy 一个字锁定 A shopping**。<br>3. 你「雪崩」的直接原因：这句**五个并列名词一次砸下来**（gifts / books / jams / pickles / clothes and blankets），注意力全花在"这都是些什么"上，反而漏掉了最前面的 buy。<br>4. 改法：**并列清单只抓上位范畴** —— 礼品、书、果酱、腌菜、衣服、毯子，全部是"可以买的东西"→ shopping，一个都不需要记住。<br>5. 场景词：jam 果酱 ｜ pickle 腌菜 ｜ blanket 毯子 ｜ wool 羊毛。英国庄园的 gift shop 十词（gifts / souvenirs / postcards / jams / honey / biscuits）几乎每年出现。 | [▶ Q18 音频](file:///Users/gtkj/jona/jona-brain/English/雅思/雅思听力/练习/C17T2_错题音频切片/18_Q18_马厩不再养马改成卖礼品.mp3) |
+| **Q19** | —（未记录） | **E** | ✗ | **⑤改写（具体→抽象）** + **T3原词陷阱（old）** + `P3改写` / `A2改写` | 原文: *"Outside the **shed**, which is the only brick building, you can **climb into a horse-drawn carriage for a lovely relaxing tour of the park and farm**. The carriages are **well over a hundred years old**."*<br>(卷面: *19 shed ______*) | **难不在词，在选项太抽象**：<br>1. **starting a trip** ⇄ *climb into a horse-drawn carriage for a … tour* —— **climb into（上车）＋ for a tour（去游览）＝一段行程的起点**；tour ⇄ trip 同层换词。<br>2. C 为什么会被勾到：*The carriages are **well over a hundred years old*** —— 这句只交代**马车多老**，老的不是农具；而且 **C 已经在 Q16 用掉了，六个地点对应六个不同字母，用过不再回勾**。<br>3. 你滑过去的原因：E 里既没有 carriage 也没有 tour，等不到原词 → 放空；下一句 *And finally, the parkland* 已经在报 Q20。<br>4. **本篇最关键的一条**：六个地点＝六句话，**地点名一出现就必须落一个字母**，落不下也先划掉不可能的。A–H 只有六个会被用到，两个纯诱饵，**每落一个划掉一个，越往后越省力**。 | [▶ Q19 音频](file:///Users/gtkj/jona/jona-brain/English/雅思/雅思听力/练习/C17T2_错题音频切片/19_Q19_棚屋外上马车开始游览.mp3) |
+| **Q20** | —（未记录） | **F** | ✗ | **⑤改写（上位词）** + **T8对象** + `P3改写` / `A2改写` | 原文: *"And finally, the **parkland**, which was **laid out in the 18th century** with a lake and trees that are now well established. You'll see **types of cattle and sheep that are hardly ever found on farms these days**. We're helping to **preserve them to stop their numbers falling further**."*<br>(卷面: *20 parkland ______*) | **两处改写都是「往下走一层」的概括，不是同义词**：<br>1. **F seeing rare breeds of animals**：types ⇄ **breeds**（种类→品种）｜cattle and sheep ⇄ **animals**（具体→上位词）｜hardly ever found ⇄ **rare**（几乎见不到→稀有）。<br>2. 盖章句：preserve them ＋ stop numbers falling ＝ 濒危/稀有，与 rare 同向。<br>3. C 的诱饵：*laid out in the 18th century / now well established* 全是"老"的信息，但**没有农具**，而且 C 已被 Q16 用掉。<br>4. 你的失分链条：Q18 清单没归位 → Q19 抽象选项没接上 → 到 Q20 只剩"牛羊"两个字在响，八个选项里找不到牛/羊，整题空掉。**三题连错的本质不是三题都不会，而是 Q18 那一刻没有落笔。** | [▶ Q20 音频](file:///Users/gtkj/jona/jona-brain/English/雅思/雅思听力/练习/C17T2_错题音频切片/20_Q20_园地看稀有牛羊品种.mp3) |
+
+---
+
+### Part 2 的崩盘链（3 分是前段丢的，后面全在补作业）
+
+```text
+Q13 时间轴读反（A＝过去有、已被 replace 的语音导览）──► 写 A
+Q14 把 will probably（大概会去玩）当成「新增」，漏掉 Our latest addition ──► 写 C
+                    │
+                    ▼  进农场段时已经开始慌
+Q15 ✓ dairy：Until recently / It's now 切得很干净 ──► D（唯一做对的地点题）
+                    │
+Q16 collection of agricultural tools 三处同时改写，没等到原词就放空 ──► 空/错
+Q17 groom 生词卡死，八个选项里没有驴马，整题空转 ──► 空/错
+Q18 no longer / instead 双信号没跟住，五个并列名词吃掉全部注意力 ──► 雪崩起点
+Q19 starting a trip 太抽象，等不到 carriage / tour 原词 ──► 同时 parkland 已开讲
+Q20 只剩「牛羊」两字，八选项里找不到对应 ──► 空题
+```
+
+**分水岭是 Q18。那一刻落笔，19、20 就有余量；那一刻没落笔，后面两题必然连坐。**
+
+---
+
+### Part 2 七道错题的三条病根
+
+| 病根 | 涉及题号 | 丢分 | 机制 |
+| :--- | :--- | :---: | :--- |
+| **① 时间轴三件套分不清** | Q13, Q14 | 2 | *until recently / used to / no longer / replace*（过去·已废弃）｜*now / latest / just introduced*（此刻成立）｜*will probably / might / I expect*（未发生）。你两次都把「过去／将来」的信息当成「现在」，而题干问的恰恰是现在。 |
+| **② 改写往下走一层就断** | Q16, Q19, Q20 | 3 | tools→equipment、types→breeds、hardly ever found→rare、climb into…for a tour→starting a trip、collection→seeing。这些不是同义词，是**「具体→上位概念」的跳级**。你习惯等「选项原词」，一跳级就空。 |
+| **③ 地点配活动题没有「一地点一落笔」的节奏** | Q17, Q18 | 2 | 农场段六个地点平均 15 秒一个、中间不喘气。你的模式是「听完一句再回味」，回过味来时下一句已在报下一个地点。 |
+
+---
+
+### Part 2 改写对沉淀（本篇章 14 对）
+
+| 卷面 | 原文 | 中文对照 |
+| :--- | :--- | :--- |
+| made changes to | left their mark | 留下印记 ＝ 做出改动 |
+| the house | adding new rooms / demolishing others | 加盖房间、拆掉别的房间（房间都在房子里） |
+| because he wanted | His intention was to | 他建宅的意图是 |
+| a place for artists and writers | hosted meetings of creative and literary people like painters and poets | 招待有创作才华的文学艺术界人士（画家、诗人） |
+| people in costume | volunteers dressed up as 19th century servants | 穿成 19 世纪仆人样子的志愿者 |
+| audio guides（过去有） | the audio guide we used to have available / replace | 以前提供的语音导览，已被新项目取代 |
+| new | Our latest addition | 最新增加的项目 |
+| mini tractors | child-sized tractors you can drive | 可以开着的儿童尺寸拖拉机 |
+| eating and drinking | lunch / afternoon tea / coffee and homemade cake | 午饭、下午茶、咖啡配自制蛋糕 |
+| seeing old farming equipment | collection of agricultural tools used in the past | 陈列的、过去使用的农业工具 |
+| helping to look after animals | groom the donkeys and horses to keep their coats clean | 给驴马刷毛、保持皮毛干净 |
+| shopping | the place to go to buy gifts, books, jams… | 去买礼品、书、果酱的地方 |
+| starting a trip | climb into a horse-drawn carriage for a tour | 坐上马车开始游园 |
+| seeing rare breeds of animals | types of cattle and sheep hardly ever found these days | 如今几乎见不到的牛羊品种 |
+
+---
+
+### Part 2 四步精练（本套专属·约 25 分钟）
+
+- **Step 1 时间轴扫读（5 分钟）**：把 Q13、Q14、Q15、Q18 四张卡的原文抄在纸上，只圈时间与转折词（until recently / now / will probably / no longer / instead / replace / latest），然后在每个词旁写「过去／现在／将来」。目标：**见到这七个词，手比耳朵快。**
+- **Step 2 地点配活动分组（5 分钟）**：不播放音频，只看 A–H 八个选项，把它们分成四组——**钱（A）／嘴（B 看挤奶、D 吃喝）／眼（C 农具、F 稀有品种）／手＋脚（E 出发、G 照料、H 用工具）**。再口述 G 与 H 的区别（宾语是动物还是工具）。
+- **Step 3 农场段 AB 循环（10 分钟）**：用 `Section_2_Full_Oniton_Hall.mp3` 的 276s–404s，做两遍：第一遍 0.8x 只听「地点名 + 活动」，每听到一个地点就在纸上写一个字母；第二遍 1.0x 验证。**要求：六个地点六个字母，中途不许回头改。**
+- **Step 4 生词落地（5 分钟）**：把 groom / agricultural / equipment / breeds / hardly ever / preserve / dairy / stables / shed / parkland / jam / pickle 抄一遍并各造一个短句。**本套 7 个错题里有 5 个卡在这些词上，这是投入产出比最高的一块。**
+
+---
+
+## 篇章三：Part 4（Q31 - Q40）The impact of digital technology on the Icelandic language 数字技术对冰岛语的影响
 
 *卷面要求：Write **ONE WORD AND/OR A NUMBER** for each answer.*
 *本次战绩：**5 / 10**（答对：Q31, Q32, Q33, Q39, Q40；错题：Q34, Q35, Q36, Q37, Q38）*

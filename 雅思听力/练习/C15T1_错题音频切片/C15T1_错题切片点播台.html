@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>剑桥雅思 15 Test 1 Part 1 听力错题切片与考点点播台</title>
+    <title>剑桥雅思 15 Test 1 Part 1 / Part 2 / Part 4 听力错题切片与考点点播台</title>
     <style>
         :root {
             --bg-color: #0f172a;
@@ -622,13 +622,36 @@
             color: #fecaca;
         }
     </style>
+    <style id="p2-theme">
+        /* ===== Part 2 五色标注体系（与 C17T3 / C17T4 保持一致） ===== */
+        .hl-loc { color: var(--accent-blue); border-bottom: 2px solid var(--accent-blue); font-weight: 700; padding: 0 2px; }
+        .hl-swap { background: rgba(251, 191, 36, 0.16); color: var(--accent-amber); padding: 1px 5px; border-radius: 4px; border-bottom: 2px dashed var(--accent-amber); font-weight: 600; }
+        .hl-conn { color: #f472b6; font-weight: 700; background: rgba(244, 114, 182, 0.14); padding: 1px 5px; border-radius: 4px; border-bottom: 2px solid #f472b6; }
+        .hl-ans { color: #34d399; font-weight: 700; background: rgba(52, 211, 153, 0.15); padding: 1px 5px; border-radius: 4px; }
+        .hl-trap { color: #f87171; font-weight: 700; text-decoration: line-through; background: rgba(248, 113, 113, 0.15); padding: 1px 5px; border-radius: 4px; }
+        .divider-card { border-left: 5px solid var(--accent-purple); background: rgba(192, 132, 252, 0.08); }
+        .divider-card h2 { margin: 0 0 8px 0; font-size: 1.12rem; color: var(--accent-purple); }
+        .divider-card p { margin: 0; color: var(--text-muted); font-size: .92rem; line-height: 1.75; }
+        .legend-card { border-left: 5px solid var(--accent-blue); background: rgba(56, 189, 248, 0.07); }
+        .legend-row { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 10px; }
+        .legend-row > span { font-size: .84rem; }
+        .legend-row .hl-trap { text-decoration: none; }
+        .blank-answer { display: inline-block; min-width: 74px; text-align: center; border-bottom: 1.5px solid var(--accent-green); color: var(--accent-green); font-weight: 700; padding: 0 6px; }
+        .prompt-box { background: rgba(15, 23, 42, 0.6); border: 1px solid rgba(255, 255, 255, 0.08); border-radius: 10px; padding: 12px 16px; font-size: 0.98rem; margin-bottom: 12px; }
+        .prompt-label { font-size: 0.78rem; color: var(--accent-blue); font-weight: 700; text-transform: uppercase; margin-bottom: 5px; letter-spacing: .03em; }
+        .prompt-text { color: #cbd5e1; line-height: 1.85; }
+        .prompt-text strong { color: #e2e8f0; }
+        .diagnosis-box { background: rgba(30, 41, 59, 0.5); border-radius: 10px; padding: 13px 16px; font-size: 0.9rem; color: var(--text-muted); border: 1px solid rgba(255, 255, 255, 0.05); line-height: 1.8; }
+        .diagnosis-box strong { color: #e2e8f0; }
+        .p4-full-scroll { padding-right: 4px; }
+    </style>
 </head>
 <body>
 
 <div class="container">
     <div class="nav-back-bar">
         <a href="../切片/index.html" class="nav-link">📂 返回切片总目录 (Index)</a>
-        <span style="font-size: 0.85rem; color: var(--text-muted); font-weight: 600;">剑桥雅思 15 · Test 1 Part 1 + Part 4 精听点播台</span>
+        <span style="font-size: 0.85rem; color: var(--text-muted); font-weight: 600;">剑桥雅思 15 · Test 1 Part 1 + Part 2 + Part 4 精听点播台</span>
         <div style="display: flex; gap: 14px;">
             <a href="../剑桥15_Test1_听力Part1_七坑与3+2复盘汇总表.md" class="nav-link">📊 题型错因复盘表 ➔</a>
             <a href="../C7T1_错题音频切片/C7T1_错题切片点播台.html" class="nav-link">前往 剑7 T1 切片 ➔</a>
@@ -636,8 +659,9 @@
     </div>
 
     <header>
-        <h1>剑桥雅思 15 Test 1 Part 1 + Part 4 错题切片点播台</h1>
-        <p>🎯 Part 1 Bankside 求职中介咨询 (Q1-Q10) ｜ Part 4 澳大利亚桉树讲座 The Eucalyptus Tree (Q31-Q40) · 核心考点与陷阱音频靶向切片 · 原生影子跟读录音对比</p>
+        <h1>剑桥雅思 15 Test 1 · Part 1 / Part 2 / Part 4 答案句切片点播台</h1>
+        <p>🎯 Part 1 Bankside 求职中介咨询 (Q1-Q10) ｜ 🏝️ <strong>Part 2 Matthews Island Holidays 马恩岛假日 (Q11-Q20)</strong> ｜ 🌿 Part 4 澳大利亚桉树讲座 The Eucalyptus Tree (Q31-Q40) · 答案句词级时间戳精准切片 · 五色标注（定位 / 改写 / 逻辑 / 答案 / 陷阱）· 原生影子跟读录音<br>
+        <strong>Part 2 战报：10 题对 5 错 5</strong>（对 Q12 / Q13 / Q14 / Q15，Q19 steam 你没提、按对计；错 Q11 原词反义选 C · Q16 1422 写 422 · Q17 用 island 顶替 · Q18 抓 shopping · Q20 从 mediaeval 抠出 evil）</p>
     </header>
 
     <!-- Sticky Audio Player -->
@@ -659,7 +683,7 @@
                 <button class="pill-btn" onclick="setSpeed(1.2, this)">1.2x 提速</button>
             </div>
             <span style="font-size: 0.85rem; color: var(--text-muted); margin-left: auto;">
-                高亮图例：<span class="signal-highlight">■ 定位/逻辑词</span> | <span class="ans-highlight">■ 官方答案词</span> | <span class="trap-highlight">■ 干扰陷阱</span>
+                高亮图例：<span class="hl-loc">■ 定位词</span> | <span class="hl-swap">■ 改写处</span> | <span class="hl-conn">■ 逻辑词</span> | <span class="hl-ans">■ 答案词</span> | <span class="hl-trap">■ 干扰陷阱</span>
             </span>
         </div>
     </div>
@@ -688,10 +712,11 @@
 
     <!-- Filter Tabs -->
     <div class="filter-tabs">
-        <button class="tab-btn active" onclick="filterCategory('all', this)">全部切片 (22)</button>
-        <button class="tab-btn" onclick="filterCategory('wrong', this)">错题与陷阱剖析 (13)</button>
-        <button class="tab-btn" onclick="filterCategory('correct', this)">答对稳固题 (7)</button>
-        <button class="tab-btn" onclick="filterCategory('full', this)">完整音频 (2)</button>
+        <button class="tab-btn active" onclick="filterCategory('all', this)">全部切片 (36)</button>
+        <button class="tab-btn" onclick="filterCategory('part2', this)">Part 2 马恩岛假日 (14)</button>
+        <button class="tab-btn" onclick="filterCategory('wrong', this)">错题与陷阱剖析 (18)</button>
+        <button class="tab-btn" onclick="filterCategory('correct', this)">答对稳固题 (12)</button>
+        <button class="tab-btn" onclick="filterCategory('full', this)">完整音频 (3)</button>
     </div>
 
     <!-- Slice List -->
@@ -744,7 +769,7 @@
                             <div class="cn-line">好的，谢谢。那么那里有什么特定的人是我应该找的吗？</div>
                         </div>
                         <div class="dialog-turn">
-                            <div class="en-line"><span class="speaker-tag spk-man">WILLIAM</span> The agent I always deal with is called Becky Jamieson.</div>
+                            <div class="en-line"><span class="speaker-tag spk-man">WILLIAM</span> The agent I always deal with is called Becky <span class="ans-highlight">Jamieson</span>.</div>
                             <div class="cn-line">我一直联系的那位中介顾问名叫贝基·杰米森（Becky Jamieson）。</div>
                         </div>
                         <div class="dialog-turn">
@@ -752,7 +777,7 @@
                             <div class="cn-line">让我记下来——贝基……</div>
                         </div>
                         <div class="dialog-turn">
-                            <div class="en-line"><span class="speaker-tag spk-man">WILLIAM</span> Jamieson. J-A-M-I-E-S-O-N.</div>
+                            <div class="en-line"><span class="speaker-tag spk-man">WILLIAM</span> <span class="ans-highlight">Jamieson</span>. <span class="signal-highlight">J-A-M-I-</span><span class="trap-highlight">E</span><span class="signal-highlight">-S-O-N</span>.</div>
                             <div class="cn-line">杰米森：J-A-M-I-E-S-O-N。</div>
                         </div>
                     </div>
@@ -807,7 +832,7 @@
                             <div class="cn-line">你有她的直拨电话吗？</div>
                         </div>
                         <div class="dialog-turn">
-                            <div class="en-line"><span class="speaker-tag spk-man">WILLIAM</span> Yes, it's in my contacts somewhere – right, here we are: 078 double 6, 510 triple 3. I wouldn't call her until the afternoon if I were you – she's always really busy in the morning trying to fill last-minute vacancies. She's really helpful and friendly so I'm sure it would be worth getting in touch with her for an informal chat.</div>
+                            <div class="en-line"><span class="speaker-tag spk-man">WILLIAM</span> Yes, it's in my contacts somewhere – right, here we are: 078 double 6, 510 triple 3. <span class="signal-highlight">I wouldn't call her until the</span> <span class="ans-highlight">afternoon</span> if I were you – she's always really busy in the <span class="trap-highlight">morning</span> trying to fill last-minute vacancies. She's really helpful and friendly so I'm sure it would be worth getting in touch with her for an informal chat.</div>
                             <div class="cn-line">有的，在我通讯录的某个地方——对，在这儿：07866 510333。如果我是你，下午之前我是不会给她打电话的——她早上总是非常忙，忙着填补临时紧急空缺。她人非常热心友好，所以我觉得很值得联系她做一次非正式交流。</div>
                         </div>
                     </div>
@@ -870,7 +895,7 @@
                             <div class="cn-line">是的——我只是有点担心，因为我没有什么办公室工作经验。</div>
                         </div>
                         <div class="dialog-turn">
-                            <div class="en-line"><span class="speaker-tag spk-man">WILLIAM</span> I wouldn't worry. They'll probably start you as a receptionist, or something like that. So what's important for that kind of job isn't so much having business skills or knowing lots of different computer systems – it's communication that really matters – so you'd be fine there. And you'll pick up office skills really quickly on the job. It's not that complicated.</div>
+                            <div class="en-line"><span class="speaker-tag spk-man">WILLIAM</span> I wouldn't worry. They'll probably start you as a receptionist, or something like that. So what's important for that kind of job <span class="trap-highlight">isn't so much having business skills</span> or knowing lots of different computer systems – <span class="signal-highlight">it's</span> <span class="ans-highlight">communication</span> <span class="signal-highlight">that really matters</span> – so you'd be fine there. And you'll pick up office skills really quickly on the job. It's not that complicated.</div>
                             <div class="cn-line">别担心。他们很可能会让你从接待员或类似职位做起。所以对于那种工作来说，最重要的倒不是具备商务技能或掌握很多不同的电脑系统——沟通才是真正关键的——所以你完全没问题。而且在实际工作中你会很快掌握办公技能，没那么复杂。</div>
                         </div>
                     </div>
@@ -921,11 +946,11 @@
                     </summary>
                     <div class="bilingual-body">
                         <div class="dialog-turn">
-                            <div class="en-line"><span class="speaker-tag spk-woman">AMBER</span> OK good. So how long do people generally need temporary staff for? It would be great if I could get something lasting at least a month.</div>
+                            <div class="en-line"><span class="speaker-tag spk-woman">AMBER</span> OK good. So how long do people generally need temporary staff for? It would be great if I could get something lasting <span class="trap-highlight">at least a month</span>.</div>
                             <div class="cn-line">好的太棒了。那么通常人们需要临时工多长时间呢？如果我能找到持续至少一个月的工作就太好了。</div>
                         </div>
                         <div class="dialog-turn">
-                            <div class="en-line"><span class="speaker-tag spk-man">WILLIAM</span> That shouldn't be too difficult. But you're more likely to be offered something for a week at first, which might get extended. It's unusual to be sent somewhere for just a day or two.</div>
+                            <div class="en-line"><span class="speaker-tag spk-man">WILLIAM</span> That shouldn't be too difficult. <span class="signal-highlight">But</span> you're more likely to be offered something for a <span class="ans-highlight">week</span> <span class="signal-highlight">at first</span>, which might get extended. It's unusual to be sent somewhere for just a day or two.</div>
                             <div class="cn-line">那应该不难。不过一开始你更有可能接到的工作是一周左右的，之后可能会延长。只被派去工作一两天的情况很不常见。</div>
                         </div>
                     </div>
@@ -980,11 +1005,11 @@
                             <div class="cn-line">对，我听说薪水还不错——比在商店或餐馆打工强。</div>
                         </div>
                         <div class="dialog-turn">
-                            <div class="en-line"><span class="speaker-tag spk-man">WILLIAM</span> Oh yes – definitely. The hourly rate is about 10 pounds, 11 if you're lucky.</div>
+                            <div class="en-line"><span class="speaker-tag spk-man">WILLIAM</span> Oh yes – definitely. <span class="signal-highlight">The hourly rate is about</span> <span class="ans-highlight">10 pounds</span>, 11 if you're lucky.</div>
                             <div class="cn-line">哦对——绝对的。时薪大约是10英镑，如果幸运的话能拿到11镑。</div>
                         </div>
                         <div class="dialog-turn">
-                            <div class="en-line"><span class="speaker-tag spk-woman">AMBER</span> That's pretty good. I was only expecting to get eight or nine pounds an hour.</div>
+                            <div class="en-line"><span class="speaker-tag spk-woman">AMBER</span> That's pretty good. <span class="signal-highlight">I was only expecting to get</span> <span class="trap-highlight">eight</span> or nine pounds an hour.</div>
                             <div class="cn-line">那相当不错了。我本来只指望能拿个八九英镑一小时。</div>
                         </div>
                     </div>
@@ -1035,11 +1060,11 @@
                     </summary>
                     <div class="bilingual-body">
                         <div class="dialog-turn">
-                            <div class="en-line"><span class="speaker-tag spk-woman">AMBER</span> I suppose I should dress smartly if it's for office work – I can probably borrow a suit from Mum.</div>
+                            <div class="en-line"><span class="speaker-tag spk-woman">AMBER</span> <span class="signal-highlight">I suppose I should dress smartly</span> if it's for office work – I can probably borrow a <span class="ans-highlight">suit</span> from Mum.</div>
                             <div class="cn-line">我想既然是办公室工作，我应该穿得正规体面一些——我大概可以找我妈借一套西装。</div>
                         </div>
                         <div class="dialog-turn">
-                            <div class="en-line"><span class="speaker-tag spk-man">WILLIAM</span> Good idea. It's better to look too smart than too casual.</div>
+                            <div class="en-line"><span class="speaker-tag spk-man">WILLIAM</span> Good idea. <span class="signal-highlight">It's better to look too smart than too casual</span>.</div>
                             <div class="cn-line">好主意。穿得过于正式总比穿得太随便要好。</div>
                         </div>
                     </div>
@@ -1090,19 +1115,19 @@
                     </summary>
                     <div class="bilingual-body">
                         <div class="dialog-turn">
-                            <div class="en-line"><span class="speaker-tag spk-woman">AMBER</span> Will I need to bring copies of my exam certificates or anything like that?</div>
+                            <div class="en-line"><span class="speaker-tag spk-woman">AMBER</span> Will I need to bring copies of my <span class="trap-highlight">exam certificates</span> or anything like that?</div>
                             <div class="cn-line">我需要带考试成绩证书的复印件或类似的文件吗？</div>
                         </div>
                         <div class="dialog-turn">
-                            <div class="en-line"><span class="speaker-tag spk-man">WILLIAM</span> No – they don't need to see those, I don't think.</div>
+                            <div class="en-line"><span class="speaker-tag spk-man">WILLIAM</span> <span class="trap-highlight">No – they don't need to see those</span>, I don't think.</div>
                             <div class="cn-line">不用——我想他们不需要看那些。</div>
                         </div>
                         <div class="dialog-turn">
-                            <div class="en-line"><span class="speaker-tag spk-woman">AMBER</span> What about my passport?</div>
+                            <div class="en-line"><span class="speaker-tag spk-woman">AMBER</span> What about my <span class="ans-highlight">passport</span>?</div>
                             <div class="cn-line">那我的护照呢？</div>
                         </div>
                         <div class="dialog-turn">
-                            <div class="en-line"><span class="speaker-tag spk-man">WILLIAM</span> Oh yes – they will ask to see that.</div>
+                            <div class="en-line"><span class="speaker-tag spk-man">WILLIAM</span> <span class="signal-highlight">Oh yes – they will ask to see that</span>.</div>
                             <div class="cn-line">哦需要的——他们会要求查看护照。</div>
                         </div>
                         <div class="dialog-turn">
@@ -1157,7 +1182,7 @@
                     </summary>
                     <div class="bilingual-body">
                         <div class="dialog-turn">
-                            <div class="en-line"><span class="speaker-tag spk-man">WILLIAM</span> I wouldn't get stressed about the interview though. It's just a chance for them to build a relationship with you – so they can try and match you to a job which you'll like. So there are questions about personality that they always ask candidates – fairly basic ones. And they probably won't ask anything too difficult like what your plans are for the future.</div>
+                            <div class="en-line"><span class="speaker-tag spk-man">WILLIAM</span> I wouldn't get stressed about the interview though. It's just a chance for them to build a relationship with you – so they can try and match you to a job which you'll like. So there are <span class="signal-highlight">questions about</span> <span class="ans-highlight">personality</span> <span class="signal-highlight">that they always ask candidates</span> – fairly basic ones. And they probably won't ask anything too difficult like what your plans are for the future.</div>
                             <div class="cn-line">不过面试你也不用感到太紧张。这只是他们和你建立联系的一个机会——这样他们好尽量帮你匹配一个你喜欢的工作。所以他们总会问应聘者一些关于性格特质方面的问题——都是相当基础的。他们大概不会问太难的问题，比如你未来的规划是什么之类的。</div>
                         </div>
                         <div class="dialog-turn">
@@ -1212,7 +1237,7 @@
                     </summary>
                     <div class="bilingual-body">
                         <div class="dialog-turn">
-                            <div class="en-line"><span class="speaker-tag spk-man">WILLIAM</span> Anyway, there are lots of benefits to using an agency – for example, the interview will be useful because they'll give you feedback on your performance so you can improve next time.</div>
+                            <div class="en-line"><span class="speaker-tag spk-man">WILLIAM</span> <span class="signal-highlight">Anyway, there are lots of benefits to using an agency</span> – for example, <span class="signal-highlight">the interview will be useful because</span> they'll give you <span class="ans-highlight">feedback</span> on your performance so you can improve next time.</div>
                             <div class="cn-line">不管怎么说，找中介机构有很多好处——比如，这次面试会很有帮助，因为他们会就你的面试表现给出反馈，以便你下次能够改进。</div>
                         </div>
                     </div>
@@ -1271,7 +1296,7 @@
                             <div class="cn-line">完全正确——大多数临时岗位都是不对外打广告的。</div>
                         </div>
                         <div class="dialog-turn">
-                            <div class="en-line"><span class="speaker-tag spk-woman">AMBER</span> And I expect finding a temporary job this way takes a lot less time – it's much easier than ringing up individual companies.</div>
+                            <div class="en-line"><span class="speaker-tag spk-woman">AMBER</span> And I expect finding a temporary job this way <span class="signal-highlight">takes a lot less</span> <span class="ans-highlight">time</span> – <span class="signal-highlight">it's much easier than</span> ringing up individual companies.</div>
                             <div class="cn-line">而且我估计用这种方式找临时工作能节省很多时间——比挨个给各个公司打电话容易多了。</div>
                         </div>
                         <div class="dialog-turn">
@@ -1546,11 +1571,13 @@
                             <div class="cn-line">铃鸟（bell-miner）是一种鸟，这种病似乎在铃鸟数量多的地方很常见。受影响的又是树叶。</div>
                         </div>
                         <div class="dialog-turn">
-                            <div class="en-line"><span class="speaker-tag spk-man">LECTURER</span> What happens is that <span class="ans-highlight">insects</span> settle on the leaves and eat their way around them, destroying them as they go, and at the same time they secrete a solution which has sugar in it.</div>
+                            <div class="en-line"><span class="speaker-tag spk-man">LECTURER</span> What happens is that <span class="ans-highlight">insects</span> settle on the leaves and eat their way around them, destroying them as they go... The <span class="trap-highlight">bell-miner birds</span> really like this solution, and in order to g</div>
                             <div class="cn-line">实际发生的情况是：<strong>昆虫</strong>落在叶子上，一路啃食，边吃边毁，同时分泌一种含糖的液体。【Q34 答案句 → insects】</div>
                         </div>
                         <div class="dialog-turn">
-                            <div class="en-line"><span class="speaker-tag spk-man">LECTURER</span> The <span class="trap-highlight">bell-miner birds</span> really like this solution, and in order to get as much as possible, they keep away other creatures that might try to get it. So these birds and insects flourish at the expense of other species, and eventually so much damage is done to the leaves that the tree dies.</div>
+                            <div class="en-line"><span class="speaker-tag spk-man">LECTURER</span> The <span class="trap-highlight">bell-miner birds</span> really like this solution, and in order to get as much as possible, they keep away other creatures."
+                   
+                    "If there are <span class="signal-highlight">very frequent</span> bushfires in a region, this encourages <span class="ans-highlight">grass</span> to grow afterwards, while if the bushfires are rather less frequent, this results in the gr</div>
                             <div class="cn-line"><strong>铃鸟</strong>（干扰，不是答案）非常喜欢这种液体，为了尽可能多得，它们赶走其他想来的生物。于是这些鸟和昆虫以牺牲其他物种为代价繁衍，最终树叶受损太严重，树就死了。</div>
                         </div>
                     </div>
@@ -1868,7 +1895,8 @@
                     </summary>
                     <div class="bilingual-body">
                         <div class="dialog-turn">
-                            <div class="en-line"><span class="speaker-tag spk-man">LECTURER</span> The vegetation provides lots of shade, so one species that does find it ideal is the bell-miner bird, which <span class="signal-highlight">builds its</span> <span class="ans-highlight">nests</span> in the undergrowth there. But again that's not helpful for the eucalyptus tree.</div>
+                            <div class="en-line"><span class="speaker-tag spk-man">LECTURER</span> The vegetation provides lots of shade, so one species that does find it ideal is the bell-miner bird, which <span class="signal-highlight">builds its</span> <span class="ans-highlight">nests</span> in the undergrowth there."
+                   We're a <span class="hl-loc">small, family-run company</span>, and we believe in</div>
                             <div class="cn-line">植被提供了大量遮荫，所以有一个物种确实觉得这里理想，那就是铃鸟，它在林下<strong>筑巢</strong>。但这同样对桉树没有帮助。【Q40 答案句 → nests】</div>
                         </div>
                     </div>
@@ -1954,11 +1982,13 @@
                             <div class="cn-line">铃鸟是一种鸟，这种病似乎在铃鸟数量多的地方很常见。受影响的又是树叶。</div>
                         </div>
                         <div class="dialog-turn">
-                            <div class="en-line"><span class="speaker-tag spk-man">LECTURER</span> What happens is that <span class="ans-highlight">insects</span> settle on the leaves and eat their way around them, destroying them as they go, and at the same time they secrete a solution which has sugar in it.</div>
+                            <div class="en-line"><span class="speaker-tag spk-man">LECTURER</span> What happens is that <span class="ans-highlight">insects</span> settle on the leaves and eat their way around them, destroying them as they go... The <span class="trap-highlight">bell-miner birds</span> really like this solution, and in order to g</div>
                             <div class="cn-line">实际情况是：<strong>昆虫</strong>落在叶子上一路啃食、边吃边毁，同时分泌一种含糖液体。【Q34 答案句 → insects】</div>
                         </div>
                         <div class="dialog-turn">
-                            <div class="en-line"><span class="speaker-tag spk-man">LECTURER</span> The <span class="trap-highlight">bell-miner birds</span> really like this solution, and in order to get as much as possible, they keep away other creatures that might try to get it. So these birds and insects flourish at the expense of other species, and eventually so much damage is done to the leaves that the tree dies.</div>
+                            <div class="en-line"><span class="speaker-tag spk-man">LECTURER</span> The <span class="trap-highlight">bell-miner birds</span> really like this solution, and in order to get as much as possible, they keep away other creatures."
+                   
+                    "If there are <span class="signal-highlight">very frequent</span> bushfires in a region, this encourages <span class="ans-highlight">grass</span> to grow afterwards, while if the bushfires are rather less frequent, this results in the gr</div>
                             <div class="cn-line"><strong>铃鸟</strong>（干扰词）非常喜欢这种液体，为了多得，它们赶走其他想来的生物。于是鸟和昆虫以牺牲其他物种为代价繁衍，最终树叶受损太重，树就死了。</div>
                         </div>
                         <div class="dialog-turn">
@@ -1974,7 +2004,7 @@
                             <div class="cn-line">为什么相当频繁的林火反而支持桉树生长？一个原因：火阻止了其他会<strong>消耗水分</strong>的物种生长（正反改写：省下来给桉树的正是 water）。【Q36 答案句 → water】</div>
                         </div>
                         <div class="dialog-turn">
-                            <div class="en-line"><span class="speaker-tag spk-man">LECTURER</span> And there's another reason. If these other quick-growing species of <span class="trap-highlight">bushes</span> and plants are allowed to <span class="trap-highlight">proliferate</span>, they harm the eucalyptus in another way, by affecting the composition of the <span class="ans-highlight">soil</span>, and removing nutrients from it.</div>
+                            <div class="en-line"><span class="speaker-tag spk-man">LECTURER</span> And there's another reason. If these other <span class="signal-highlight">quick-growing</span> species of <span class="trap-highlight">bushes</span> and plants are allowed to <span class="trap-highlight">proliferate</span>, they harm the eucalyptus in another way, by affecting the composition of the <span class="ans-highlight">soil</span>, and removing nutrients from it.</div>
                             <div class="cn-line">还有另一个原因。如果这些速生<strong>灌木</strong>（干扰词）和植物被允许<strong>疯长</strong>（proliferate），它们会以另一种方式伤害桉树：改变<strong>土壤</strong>成分、夺走养分。【Q37 答案句 → soil】</div>
                         </div>
                         <div class="dialog-turn">
@@ -1990,7 +2020,8 @@
                             <div class="cn-line">这种雨林特别在哪？<strong>不像</strong>热带雨林是<strong>物种丰富</strong>（rich 是热带雨林的属性，干扰）的生态系统，这种生态系统通常是<strong>单一</strong>的：植被厚密，但物种种类不多。【Q39 答案句 → simple】</div>
                         </div>
                         <div class="dialog-turn">
-                            <div class="en-line"><span class="speaker-tag spk-man">LECTURER</span> The vegetation provides lots of shade, so one species that does find it ideal is the bell-miner bird, which builds its <span class="ans-highlight">nests</span> in the undergrowth there. But again that's not helpful for the eucalyptus tree.</div>
+                            <div class="en-line"><span class="speaker-tag spk-man">LECTURER</span> The vegetation provides lots of shade, so one species that does find it ideal is the bell-miner bird, which <span class="signal-highlight">builds its</span> <span class="ans-highlight">nests</span> in the undergrowth there."
+                   We're a <span class="hl-loc">small, family-run company</span>, and we believe in</div>
                             <div class="cn-line">植被提供大量遮荫，所以铃鸟觉得这里理想，在林下<strong>筑巢</strong>。但这同样对桉树没帮助。【Q40 答案句 → nests】</div>
                         </div>
                     </div>
@@ -1998,6 +2029,519 @@
             </div>
         </div>
 
+<!-- ==================== PART 2 SECTION ==================== -->
+<div class="slice-card divider-card" data-category="part2" id="card-p2-divider">
+  <h2>🔻 PART 2 · Matthews Island Holidays 马恩岛假日 · 独白介绍（Q11–Q20）</h2>
+  <p>战报：<strong>10 题对 5 错 5</strong>（对 <b>Q12 / Q13 / Q14 / Q15</b>，Q19 steam 你没提，按答对计；错 <b>Q11 / Q16 / Q17 / Q18 / Q20</b>）。三大病灶：<br>
+  ① <strong>原词反义陷阱</strong>（Q11 听到 number of customers 就选 C，忽略前面的 don't 和"我们不做量"——两个干扰项都是"原词 + 否定/小量"）；<br>
+  ② <strong>数字弱读丢音</strong>（Q16 1422 的 /fɔː/ 被吞成 "teen twenty-two" → 写 422；四位数年份必须做"合理性回读"）；<br>
+  ③ <strong>抓下一句的尾巴 / 从生词里抠音</strong>（Q17 用下一步的 island；Q18 用 Or 之后的 shopping；Q20 从 mediaeval 抠出 evil）—— <strong>三题同一个病：答案窗口在换场词处就关了，你还在往前追。</strong></p>
+</div>
+<div class="slice-card legend-card" data-category="part2" id="card-p2-legend">
+  <strong>🎨 Part 2 五色标注图例</strong>
+  <div class="legend-row">
+    <span class="hl-loc">■ 定位词（地名 / 专名 / 数字 / 题干与原文同词锁定）</span>
+    <span class="hl-swap">■ 题干⇄原文替换改写处（中文意思在下方考点拆解里逐对给出）</span>
+    <span class="hl-conn">■ 转折 / 连词 / 换场信号词（but / so / However / and / with / Or…）</span>
+    <span class="hl-ans">■ 官方答案词</span>
+    <span class="hl-trap">■ 干扰陷阱词（听起来最像答案的那一个）</span>
+  </div>
+</div>
+<!-- ============ CARD q11 ============ -->
+<div class="slice-card" data-category="part2 wrong" id="card-q11">
+  <div class="card-header">
+    <div>
+      <span class="card-tag tag-p1">Part 2 · Q11</span>
+      <span class="card-tag tag-wrong">✗ 错选 C</span>
+      <h3 class="card-title">Q11: A —— "比几乎任何一家都久"，不是"客户更多"</h3>
+    </div>
+    <div class="card-actions">
+      <button class="play-card-btn" onclick="playAudio('11_Q11_经营年限最长与客户数量干扰.mp3', 'Q11: 答案句切片')">▶ 播放切片 (28s)</button>
+      <button class="record-card-btn" id="rec-btn-q11" onclick="handleRecBtnClick('q11')">🎙️ 录音跟读</button>
+    </div>
+  </div>
+  <div class="user-rec-panel" id="user-rec-panel-q11" style="display:none;">
+    <div class="rec-panel-info"><span class="rec-status-dot" id="rec-dot-q11"></span><span class="rec-status-text" id="rec-status-q11">🎧 我的跟读录音</span><span class="rec-timer-badge" id="rec-time-q11">00:00</span></div>
+    <div class="rec-panel-btns" hidden><button class="rec-btn-pill btn-play-user" id="play-user-btn-q11" onclick="playUserRecording('q11')">▶ 试听跟读</button><button class="rec-btn-pill btn-compare" onclick="compareOfficial('q11')">👂 对比原声</button><button class="rec-btn-pill btn-rerecord" onclick="handleRecBtnClick('q11')">🔄 重新跟读</button><button class="rec-btn-pill btn-del" onclick="deleteRecording('q11')">🗑️ 清除</button></div>
+  </div>
+  <div class="card-body">
+    <div class="prompt-box">
+      <div class="prompt-label">卷面题干 · 选择题 A / B / C</div>
+      <div class="prompt-text">According to the speaker, the company<br>
+<strong>A</strong> has been <span class="hl-swap">in business for longer</span> than <span class="hl-swap">most of its competitors</span>. <span class="hl-ans">✓ 答案 A</span><br>
+<strong>B</strong> arranges holidays to <span class="hl-swap">more destinations</span> than its competitors.<br>
+<strong>C</strong> has <span class="hl-trap">more customers</span> than its competitors. <span style="color:#f87171;">← 你选的</span></div>
+    </div>
+    <div class="transcript-box">We're a <span class="hl-loc">small, family-run company</span>, and we believe in the importance of the <span class="hl-loc">personal touch</span>, <span class="hl-conn">so</span> we <span class="hl-trap">don't aim to compete</span> with other companies on the <span class="hl-trap">number of customers</span>. <span class="hl-conn">What we do is</span> <span class="hl-swap">build on our many years' experience</span> – <span class="hl-ans">more than almost any other rail holiday company</span> – to ensure we provide perfect holidays in a <span class="hl-trap">small number of destinations</span>, which we've got to know <span class="hl-swap">extremely well</span>.</div>
+    <div class="analysis-box">1. <strong>定位路径</strong>：卷面主语只有 "the company"，三个选项各带一个比较钩子（<em>longer</em> / <em>more destinations</em> / <em>more customers</em>）。原文把这三个钩子<strong>全塞进了同一段</strong>，所以不是"找哪句提到公司"，而是"<strong>看哪个比较级是肯定的</strong>"：<br>
+　· <span class="hl-trap">number of customers</span> 前面是 <span class="hl-trap">don't aim to compete</span>（否定）→ C 死；<br>
+　· <span class="hl-trap">small number of destinations</span>（少，不是多）→ B 死；<br>
+　· <span class="hl-ans">more than almost any other rail holiday company</span>（肯定，比几乎任何一家都多）+ 前面 <span class="hl-swap">many years' experience</span> → <strong>A 活</strong>。<br>
+2. <strong>改写对照（中文意思）</strong>：<span class="hl-swap">has been in business for longer</span> ⇄ <span class="hl-swap">build on our many years' experience</span> —— "经营时间更长" ⇄ "建立在多年经验之上"（<strong>时间长度 ⇄ 经验厚度</strong>）；<span class="hl-swap">most of its competitors</span> ⇄ <span class="hl-ans">almost any other rail holiday company</span> —— "大多数竞争对手" ⇄ "几乎任何另一家铁路度假公司"（<strong>most ⇄ almost any other</strong>，同一个意思换了个说法）；<span class="hl-swap">more destinations</span> ⇄ <span class="hl-trap">small number of destinations</span> —— "目的地更多" ⇄ "只做少数几个目的地"（<strong>正 ⇄ 反</strong>）；<span class="hl-swap">more customers</span> ⇄ <span class="hl-trap">don't aim to compete on the number of customers</span> —— "客户更多" ⇄ "不在客户数量上竞争"（<strong>正 ⇄ 否定</strong>）。<br>
+3. <strong>信号词</strong>：<span class="hl-conn">so</span>（因果，推出"所以我们不走量"）；<span class="hl-conn">What we do is</span>（"我们实际做的是"——<strong>这是换角度重述的信号，答案往往紧跟其后</strong>）；破折号 <em>– more than almost any other … –</em>（插入语，用来加重程度，<strong>P2 里插入语常常就是答案本身</strong>）。<br>
+4. <strong>避坑（你为什么选 C）</strong>：你听到 <span class="hl-trap">number of customers</span> 这个词组，条件反射对上了 C 的 <em>more customers</em>。但原句是否定句：<strong>we don't aim to compete with other companies on the number of customers</strong>（我们<strong>不</strong>在客户数量上跟人比）。<strong>P2 选择题的第一铁律：听到选项里的原词，先看它前面两三个词有没有 don't / no / not / small / less。</strong>这一篇 10 题里有 5 处用的是这一招。</div>
+    <details class="bilingual-details">
+      <summary class="bilingual-summary"><span class="summary-tag">📜 本切片逐句原文与翻译 <span class="toggle-badge">默认隐藏 · 盲听时收起</span></span><span class="toggle-icon">▼</span></summary>
+      <div class="bilingual-body">
+<div class="dialog-turn"><div class="en-line"><span class="speaker-tag spk-woman">ERICA</span> We're a <span class="hl-loc">small, family-run company</span>, and we believe in the importance of the <span class="hl-loc">personal touch</span>, <span class="hl-conn">so</span> we <span class="hl-trap">don't aim to compete</span> with other companies on the <span class="hl-trap">number of customers</span>.</div><div class="cn-line">我们是一家<span class="hl-loc">小型的家族企业</span>，我们相信<span class="hl-loc">人情味</span>的重要，<span class="hl-conn">所以</span>我们<span class="hl-trap">并不打算</span>在<span class="hl-trap">客户数量</span>上与其他公司竞争。</div></div>
+<div class="dialog-turn"><div class="en-line"><span class="speaker-tag spk-woman">ERICA</span> <span class="hl-conn">What we do is</span> <span class="hl-swap">build on our many years' experience</span> – <span class="hl-ans">more than almost any other rail holiday company</span> – to ensure we provide perfect holidays in a <span class="hl-trap">small number of destinations</span>, which we've got to know <span class="hl-swap">extremely well</span>.</div><div class="cn-line"><span class="hl-conn">我们实际做的是</span><span class="hl-swap">凭借多年的经验积累</span>——<span class="hl-ans">比几乎任何另一家铁路度假公司都要多</span>——来确保我们在<span class="hl-trap">少数几个目的地</span>上提供完美的假期，而这些地方我们<span class="hl-swap">了如指掌</span>。【Q11 答案句 → A：经营时间更长】</div></div>
+      </div>
+    </details>
+  </div>
+</div>
+<!-- ============ CARD q12 ============ -->
+<div class="slice-card" data-category="part2 correct" id="card-q12">
+  <div class="card-header">
+    <div>
+      <span class="card-tag tag-p1">Part 2 · Q12</span>
+      <span class="card-tag tag-correct">✓ 答对</span>
+      <h3 class="card-title">Q12: B —— 只有 Heysham 后面跟 "tour manager will meet you"</h3>
+    </div>
+    <div class="card-actions">
+      <button class="play-card-btn" onclick="playAudio('12_Q12_Heysham集合与Luton利物浦干扰.mp3', 'Q12: 答案句切片')">▶ 播放切片 (33s)</button>
+      <button class="record-card-btn" id="rec-btn-q12" onclick="handleRecBtnClick('q12')">🎙️ 录音跟读</button>
+    </div>
+  </div>
+  <div class="user-rec-panel" id="user-rec-panel-q12" style="display:none;">
+    <div class="rec-panel-info"><span class="rec-status-dot" id="rec-dot-q12"></span><span class="rec-status-text" id="rec-status-q12">🎧 我的跟读录音</span><span class="rec-timer-badge" id="rec-time-q12">00:00</span></div>
+    <div class="rec-panel-btns" hidden><button class="rec-btn-pill btn-play-user" id="play-user-btn-q12" onclick="playUserRecording('q12')">▶ 试听跟读</button><button class="rec-btn-pill btn-compare" onclick="compareOfficial('q12')">👂 对比原声</button><button class="rec-btn-pill btn-rerecord" onclick="handleRecBtnClick('q12')">🔄 重新跟读</button><button class="rec-btn-pill btn-del" onclick="deleteRecording('q12')">🗑️ 清除</button></div>
+  </div>
+  <div class="card-body">
+    <div class="prompt-box">
+      <div class="prompt-label">卷面题干 · 选择题 A / B / C</div>
+      <div class="prompt-text">Where can customers meet the tour manager before travelling to the Isle of Man?<br>
+<strong>A</strong> <span class="hl-trap">Liverpool</span>　　<strong>B</strong> <span class="hl-ans">Heysham</span> ✓　　<strong>C</strong> <span class="hl-trap">Luton</span></div>
+    </div>
+    <div class="transcript-box">I'll start with our <span class="hl-loc">six-day Isle of Man holiday</span>. This is a <span class="hl-loc">fascinating island in the Irish Sea</span>, with Wales to the south, England to the east, Scotland to the north and Northern Ireland to the west. Our holiday starts in <span class="hl-ans">Heysham</span>, <span class="hl-conn">where</span> <span class="hl-swap">your tour manager will meet you</span>, <span class="hl-conn">then</span> you'll travel by ferry to the Isle of Man. Some people <span class="hl-conn">prefer</span> to fly from <span class="hl-trap">Luton instead</span>, <span class="hl-conn">and another popular option is</span> to go by train to <span class="hl-trap">Liverpool</span> and take a ferry from there.</div>
+    <div class="analysis-box">1. <strong>定位路径</strong>：真正的定位词不是三个人名地名，而是 <span class="hl-loc">tour manager</span> + <span class="hl-swap">meet</span>。原文三个地点都在，但只有 <span class="hl-ans">Heysham</span> 后面挂了 <span class="hl-swap">your tour manager will meet you</span>；Luton 是"飞过去"的出发机场，Liverpool 是"坐火车到那儿再坐船"，两者都不提导游。<strong>地名是诱饵，人物+动作才是钩子。</strong><br>
+2. <strong>改写对照（中文意思）</strong>：<span class="hl-swap">meet the tour manager</span> ⇄ <span class="hl-swap">your tour manager will meet you</span> —— "见导游" ⇄ "导游会来接你"（<strong>主动 ⇄ 被动视角互换，主语从顾客换成导游</strong>）；<span class="hl-swap">before travelling to the Isle of Man</span> ⇄ <span class="hl-loc">starts in … then you'll travel by ferry to the Isle of Man</span> —— "出发去马恩岛之前" ⇄ "行程从……开始，然后坐渡轮去马恩岛"（<strong>时间先后 ⇄ then 的语序</strong>）。<br>
+3. <strong>信号词</strong>：<span class="hl-conn">where</span>（非限定定语从句，<strong>紧跟在 Heysham 后面，等于给答案盖了个章</strong>）；<span class="hl-conn">then</span>（先集合、后出发，帮你确认 Heysham 是"出发前"的地点）；<span class="hl-conn">instead</span>（"改成、转而"——标记 Luton 是别人的替代选择，不是集合点）；<span class="hl-conn">another popular option is</span>（"另一个受欢迎的选择是"——听到这句就知道又抛出一个地名，且仍是"选项"而非"集合点"）。<br>
+4. <strong>避坑／这题为什么你能对</strong>：因为你押的是"tour manager 在哪"，而不是"听到了哪几个地名"。<strong>把这一招固化成动作：P2 地图/地点题，先在题干里圈出"人 + 动作"（谁在哪儿干什么），再回录音里找这个组合，地名只是坐标。</strong></div>
+    <details class="bilingual-details">
+      <summary class="bilingual-summary"><span class="summary-tag">📜 本切片逐句原文与翻译 <span class="toggle-badge">默认隐藏 · 盲听时收起</span></span><span class="toggle-icon">▼</span></summary>
+      <div class="bilingual-body">
+<div class="dialog-turn"><div class="en-line"><span class="speaker-tag spk-woman">ERICA</span> I'll start with our <span class="hl-loc">six-day Isle of Man holiday</span>.</div><div class="cn-line">我先从我们的<span class="hl-loc">六天马恩岛假期</span>说起。</div></div>
+<div class="dialog-turn"><div class="en-line"><span class="speaker-tag spk-woman">ERICA</span> This is a <span class="hl-loc">fascinating island in the Irish Sea</span>, with Wales to the south, England to the east, Scotland to the north and Northern Ireland to the west.</div><div class="cn-line">这是爱尔兰海中一座迷人的岛，南边是威尔士，东边是英格兰，北边是苏格兰，西边是北爱尔兰。（方位罗列，纯背景，不设题）</div></div>
+<div class="dialog-turn"><div class="en-line"><span class="speaker-tag spk-woman">ERICA</span> Our holiday starts in <span class="hl-ans">Heysham</span>, <span class="hl-conn">where</span> <span class="hl-swap">your tour manager will meet you</span>, <span class="hl-conn">then</span> you'll travel by ferry to the Isle of Man.</div><div class="cn-line">我们的行程从<span class="hl-ans">希舍姆（Heysham）</span>开始，<span class="hl-conn">在那里</span><span class="hl-swap">你们的导游会来接你们</span>，<span class="hl-conn">然后</span>乘渡轮前往马恩岛。【Q12 答案句 → Heysham】</div></div>
+<div class="dialog-turn"><div class="en-line"><span class="speaker-tag spk-woman">ERICA</span> Some people <span class="hl-conn">prefer</span> to fly from <span class="hl-trap">Luton instead</span>, <span class="hl-conn">and another popular option is</span> to go by train to <span class="hl-trap">Liverpool</span> and take a ferry from there.</div><div class="cn-line">有些人<span class="hl-conn">更喜欢</span><span class="hl-trap">改从卢顿（Luton）坐飞机</span>，<span class="hl-conn">另一个受欢迎的选择是</span>坐火车到<span class="hl-trap">利物浦（Liverpool）</span>再从那里坐渡轮。（两个干扰项，都不提导游）</div></div>
+      </div>
+    </details>
+  </div>
+</div>
+<!-- ============ CARD q13 ============ -->
+<div class="slice-card" data-category="part2 correct" id="card-q13">
+  <div class="card-header">
+    <div>
+      <span class="card-tag tag-p1">Part 2 · Q13</span>
+      <span class="card-tag tag-correct">✓ 答对</span>
+      <h3 class="card-title">Q13: A —— five 是"床位/早晚餐"的数，lunch 只有 three</h3>
+    </div>
+    <div class="card-actions">
+      <button class="play-card-btn" onclick="playAudio('13_Q13_含餐数three与Day4自理.mp3', 'Q13: 答案句切片')">▶ 播放切片 (16s)</button>
+      <button class="record-card-btn" id="rec-btn-q13" onclick="handleRecBtnClick('q13')">🎙️ 录音跟读</button>
+    </div>
+  </div>
+  <div class="user-rec-panel" id="user-rec-panel-q13" style="display:none;">
+    <div class="rec-panel-info"><span class="rec-status-dot" id="rec-dot-q13"></span><span class="rec-status-text" id="rec-status-q13">🎧 我的跟读录音</span><span class="rec-timer-badge" id="rec-time-q13">00:00</span></div>
+    <div class="rec-panel-btns" hidden><button class="rec-btn-pill btn-play-user" id="play-user-btn-q13" onclick="playUserRecording('q13')">▶ 试听跟读</button><button class="rec-btn-pill btn-compare" onclick="compareOfficial('q13')">👂 对比原声</button><button class="rec-btn-pill btn-rerecord" onclick="handleRecBtnClick('q13')">🔄 重新跟读</button><button class="rec-btn-pill btn-del" onclick="deleteRecording('q13')">🗑️ 清除</button></div>
+  </div>
+  <div class="card-body">
+    <div class="prompt-box">
+      <div class="prompt-label">卷面题干 · 选择题 A / B / C</div>
+      <div class="prompt-text">How many lunches are included in the price of the holiday?<br>
+<strong>A</strong> <span class="hl-ans">three</span> ✓　　<strong>B</strong> <span class="hl-trap">four</span>　　<strong>C</strong> <span class="hl-trap">five</span></div>
+    </div>
+    <div class="transcript-box">You have <span class="hl-trap">five nights</span> in the hotel, <span class="hl-conn">and</span> the price covers <span class="hl-trap">five breakfasts and dinners</span>, <span class="hl-conn">and</span> lunch on the <span class="hl-ans">three days</span> <span class="hl-conn">when</span> there are <span class="hl-loc">organised trips</span>. <span class="hl-loc">Day four</span> is free, <span class="hl-conn">and</span> most people have <span class="hl-trap">lunch in a cafe or restaurant</span> in Douglas.</div>
+    <div class="analysis-box">1. <strong>定位路径</strong>：题干问的是 <span class="hl-loc">lunches</span> 的数量。原文里 lunch 出现两次：第一次 <span class="hl-ans">lunch on the three days when there are organised trips</span>（含在价里），第二次 <span class="hl-trap">most people have lunch in a cafe or restaurant</span>（Day 4 自费）。<strong>含在价里的只有第一次 → three。</strong><br>
+2. <strong>改写对照（中文意思）</strong>：<span class="hl-swap">included in the price</span> ⇄ <span class="hl-swap">the price covers</span> —— "包含在价格中" ⇄ "价格涵盖"（<strong>被动 ⇄ 主动，同一个"包"字</strong>）；<span class="hl-swap">How many lunches</span> ⇄ <span class="hl-ans">lunch on the three days</span> —— "几顿午餐" ⇄ "在那三天的午餐"（<strong>数量 ⇄ 时间范围</strong>，这是数字题最常见的换法：不直接说数字，而是给"哪几天"）。<br>
+3. <strong>信号词</strong>：<span class="hl-conn">and</span>（第一处并列早餐晚餐，第二处并列午餐——<strong>每跨一个 and 就换一个计费项目，数字要跟着换</strong>）；<span class="hl-conn">when</span>（限定条件：只有有组织行程的那天才管饭）；<span class="hl-loc">Day four is free</span>（明确告诉你第四天不包饭）。<br>
+4. <strong>避坑</strong>：<span class="hl-trap">five</span> 在句子里出现了两次，而且第二次紧挨着 lunch（<em>five breakfasts and dinners, and lunch</em>），<strong>"就近原则"会让你把 five 直接扣到 lunch 头上</strong>。防线是：<strong>数字属于它后面紧跟的那个名词</strong>——five nights / five breakfasts and dinners；lunch 后面跟的是 <em>on the three days</em>。B 的 four 来自 Day 4，也是同一招。</div>
+    <details class="bilingual-details">
+      <summary class="bilingual-summary"><span class="summary-tag">📜 本切片逐句原文与翻译 <span class="toggle-badge">默认隐藏 · 盲听时收起</span></span><span class="toggle-icon">▼</span></summary>
+      <div class="bilingual-body">
+<div class="dialog-turn"><div class="en-line"><span class="speaker-tag spk-woman">ERICA</span> You have <span class="hl-trap">five nights</span> in the hotel, <span class="hl-conn">and</span> the price covers <span class="hl-trap">five breakfasts and dinners</span>, <span class="hl-conn">and</span> lunch on the <span class="hl-ans">three days</span> <span class="hl-conn">when</span> there are <span class="hl-loc">organised trips</span>.</div><div class="cn-line">你们在酒店住<span class="hl-trap">五晚</span>，<span class="hl-conn">而且</span>价格涵盖<span class="hl-trap">五顿早餐和五顿晚餐</span>，<span class="hl-conn">以及</span>有<span class="hl-loc">组织行程</span>的那<span class="hl-ans">三天</span>的午餐。【Q13 答案句 → three】</div></div>
+<div class="dialog-turn"><div class="en-line"><span class="speaker-tag spk-woman">ERICA</span> <span class="hl-loc">Day four</span> is free, <span class="hl-conn">and</span> most people have <span class="hl-trap">lunch in a cafe or restaurant</span> in Douglas.</div><div class="cn-line"><span class="hl-loc">第四天</span>是自由活动，<span class="hl-conn">而且</span>大多数人会在道格拉斯（Douglas）的<span class="hl-trap">咖啡馆或餐厅吃午饭</span>。（自费，不算进价格）</div></div>
+      </div>
+    </details>
+  </div>
+</div>
+<!-- ============ CARD q14 ============ -->
+<div class="slice-card" data-category="part2 correct" id="card-q14">
+  <div class="card-header">
+    <div>
+      <span class="card-tag tag-p1">Part 2 · Q14</span>
+      <span class="card-tag tag-correct">✓ 答对</span>
+      <h3 class="card-title">Q14: C —— 全段只有一处 "extra"：改期要收 administrative fee</h3>
+    </div>
+    <div class="card-actions">
+      <button class="play-card-btn" onclick="playAudio('14_Q14_改期收行政费与单间补差干扰.mp3', 'Q14: 答案句切片')">▶ 播放切片 (29s)</button>
+      <button class="record-card-btn" id="rec-btn-q14" onclick="handleRecBtnClick('q14')">🎙️ 录音跟读</button>
+    </div>
+  </div>
+  <div class="user-rec-panel" id="user-rec-panel-q14" style="display:none;">
+    <div class="rec-panel-info"><span class="rec-status-dot" id="rec-dot-q14"></span><span class="rec-status-text" id="rec-status-q14">🎧 我的跟读录音</span><span class="rec-timer-badge" id="rec-time-q14">00:00</span></div>
+    <div class="rec-panel-btns" hidden><button class="rec-btn-pill btn-play-user" id="play-user-btn-q14" onclick="playUserRecording('q14')">▶ 试听跟读</button><button class="rec-btn-pill btn-compare" onclick="compareOfficial('q14')">👂 对比原声</button><button class="rec-btn-pill btn-rerecord" onclick="handleRecBtnClick('q14')">🔄 重新跟读</button><button class="rec-btn-pill btn-del" onclick="deleteRecording('q14')">🗑️ 清除</button></div>
+  </div>
+  <div class="card-body">
+    <div class="prompt-box">
+      <div class="prompt-label">卷面题干 · 选择题 A / B / C</div>
+      <div class="prompt-text">Customers have to pay extra for<br>
+<strong>A</strong> <span class="hl-trap">guaranteeing themselves a larger room</span>.<br>
+<strong>B</strong> <span class="hl-trap">booking at short notice</span>.<br>
+<strong>C</strong> <span class="hl-ans">transferring to another date</span>. ✓</div>
+    </div>
+    <div class="transcript-box"><span class="hl-conn">Incidentally</span>, we try to make booking our holidays as <span class="hl-loc">simple and fair</span> as possible, <span class="hl-conn">so</span> <span class="hl-conn">unlike with many companies</span>, the price is <span class="hl-trap">the same</span> <span class="hl-conn">whether</span> you book <span class="hl-trap">six months in advance</span> or at the <span class="hl-trap">last minute</span>, <span class="hl-conn">and</span> there's <span class="hl-trap">no supplement for single rooms</span> in hotels. <span class="hl-conn">If</span> you make a booking <span class="hl-conn">then</span> need to <span class="hl-swap">change the start date</span>, <span class="hl-loc">for example because of illness</span>, you're welcome to <span class="hl-swap">change to an alternative date</span> or a different tour <span class="hl-ans">for a small administrative fee</span>.</div>
+    <div class="analysis-box">1. <strong>定位路径</strong>：题干 <span class="hl-loc">pay extra</span> 往下找"钱"的词。整段共三处涉及收费，正好对应三个选项，靠三个否定词判生死：<br>
+　· A ⇄ <span class="hl-trap">no supplement for single rooms</span>（单间<strong>不</strong>加价，而且卷面写的是 larger room，原文是 single room，概念就错）；<br>
+　· B ⇄ the price is <span class="hl-trap">the same</span> whether … at the <span class="hl-trap">last minute</span>（临时订<strong>同价</strong>）；<br>
+　· C ⇄ <span class="hl-ans">for a small administrative fee</span>（<strong>要收一小笔手续费</strong>）→ 唯一"要额外付钱"的。<br>
+2. <strong>改写对照（中文意思）</strong>：<span class="hl-swap">pay extra</span> ⇄ <span class="hl-ans">for a small administrative fee</span> —— "额外付费" ⇄ "付一小笔管理费"（<strong>抽象 ⇄ 具体</strong>）；<span class="hl-swap">transferring to another date</span> ⇄ <span class="hl-swap">change to an alternative date</span> —— "改到另一个日期" ⇄ "改到另一个日期"（<strong>transfer ⇄ change to，同义动词</strong>）；<span class="hl-swap">booking at short notice</span> ⇄ booking at the <span class="hl-trap">last minute</span> —— "临时短通知预订" ⇄ "最后一刻订"（<strong>同义，但被 the same 否掉</strong>）；<span class="hl-swap">guaranteeing a larger room</span> ⇄ <span class="hl-trap">no supplement for single rooms</span> —— "保证大房间" ⇄ "单间不收补差"（<strong>换概念 + 全盘否定</strong>）。<br>
+3. <strong>信号词</strong>：<span class="hl-conn">so</span>（推出政策）；<span class="hl-conn">unlike with many companies</span>（"跟很多公司不一样"——<strong>对比信号，听到就知道接下来要反着说</strong>）；<span class="hl-conn">whether … or …</span>（两个条件都同价，直接把 B 按死）；<span class="hl-conn">and</span>（并列第二项政策：单间不补差，按死 A）；<span class="hl-conn">If</span>（条件句，<strong>答案在条件句的"结果"里</strong>，不在条件里）。<br>
+4. <strong>避坑</strong>：这一题的正确率来自"<strong>三个否定词全部听清</strong>"。P2 的付费题几乎从不直接说 pay，而是用 <em>no supplement / the same / free / included / for a small fee</em> 五种说法。<strong>做这种题先在题干旁写"要钱 / 不要钱"两栏，听到一个政策就打一个勾。</strong></div>
+    <details class="bilingual-details">
+      <summary class="bilingual-summary"><span class="summary-tag">📜 本切片逐句原文与翻译 <span class="toggle-badge">默认隐藏 · 盲听时收起</span></span><span class="toggle-icon">▼</span></summary>
+      <div class="bilingual-body">
+<div class="dialog-turn"><div class="en-line"><span class="speaker-tag spk-woman">ERICA</span> <span class="hl-conn">Incidentally</span>, we try to make booking our holidays as <span class="hl-loc">simple and fair</span> as possible, <span class="hl-conn">so</span> <span class="hl-conn">unlike with many companies</span>, the price is <span class="hl-trap">the same</span> <span class="hl-conn">whether</span> you book <span class="hl-trap">six months in advance</span> or at the <span class="hl-trap">last minute</span>, <span class="hl-conn">and</span> there's <span class="hl-trap">no supplement for single rooms</span> in hotels.</div><div class="cn-line"><span class="hl-conn">顺便说一句</span>，我们尽量让预订我们的假期<span class="hl-loc">简单又公平</span>，<span class="hl-conn">所以</span><span class="hl-conn">跟很多公司不一样</span>，不管你<span class="hl-trap">提前六个月</span>订还是<span class="hl-trap">最后一刻</span>订，价格都<span class="hl-trap">一样</span>，<span class="hl-conn">而且</span>酒店<span class="hl-trap">单间不收补差</span>。（B、A 双双被否）</div></div>
+<div class="dialog-turn"><div class="en-line"><span class="speaker-tag spk-woman">ERICA</span> <span class="hl-conn">If</span> you make a booking <span class="hl-conn">then</span> need to <span class="hl-swap">change the start date</span>, <span class="hl-loc">for example because of illness</span>, you're welcome to <span class="hl-swap">change to an alternative date</span> or a different tour <span class="hl-ans">for a small administrative fee</span>.</div><div class="cn-line"><span class="hl-conn">如果</span>你订好之后<span class="hl-conn">又</span>需要<span class="hl-swap">改出发日期</span>，<span class="hl-loc">比如因为生病</span>，欢迎你<span class="hl-swap">改到另一个日期</span>或者换一个团，<span class="hl-ans">只需付一小笔管理费</span>。【Q14 答案句 → C】</div></div>
+      </div>
+    </details>
+  </div>
+</div>
+<!-- ============ CARD q15 ============ -->
+<div class="slice-card" data-category="part2 correct" id="card-q15">
+  <div class="card-header">
+    <div>
+      <span class="card-tag tag-p1">Part 2 · Q15</span>
+      <span class="card-tag tag-correct">✓ 答对</span>
+      <h3 class="card-title">Q15: river —— "looks out at" 后面的才是景色，harbour 是河的流向</h3>
+    </div>
+    <div class="card-actions">
+      <button class="play-card-btn" onclick="playAudio('15_Q15_餐厅望河river.mp3', 'Q15: 答案句切片')">▶ 播放切片 (20s)</button>
+      <button class="record-card-btn" id="rec-btn-q15" onclick="handleRecBtnClick('q15')">🎙️ 录音跟读</button>
+    </div>
+  </div>
+  <div class="user-rec-panel" id="user-rec-panel-q15" style="display:none;">
+    <div class="rec-panel-info"><span class="rec-status-dot" id="rec-dot-q15"></span><span class="rec-status-text" id="rec-status-q15">🎧 我的跟读录音</span><span class="rec-timer-badge" id="rec-time-q15">00:00</span></div>
+    <div class="rec-panel-btns" hidden><button class="rec-btn-pill btn-play-user" id="play-user-btn-q15" onclick="playUserRecording('q15')">▶ 试听跟读</button><button class="rec-btn-pill btn-compare" onclick="compareOfficial('q15')">👂 对比原声</button><button class="rec-btn-pill btn-rerecord" onclick="handleRecBtnClick('q15')">🔄 重新跟读</button><button class="rec-btn-pill btn-del" onclick="deleteRecording('q15')">🗑️ 清除</button></div>
+  </div>
+  <div class="card-body">
+    <div class="prompt-box">
+      <div class="prompt-label">卷面表格 · Day 1 行</div>
+      <div class="prompt-text"><strong>Day 1｜Arrive</strong>　Notes：Introduction by manager ／ Hotel dining room has view of the <span class="blank-answer">15</span><br>
+<span style="color:#94a3b8;">（Write ONE WORD AND/OR A NUMBER）</span></div>
+    </div>
+    <div class="transcript-box"><span class="hl-conn">OK, so</span> what does the holiday consist of? <span class="hl-conn">Well</span>, <span class="hl-loc">on day one</span> you'll arrive in time for a <span class="hl-swap">short introduction</span> <span class="hl-loc">by your tour manager</span>, <span class="hl-conn">followed by</span> dinner in the hotel. <span class="hl-loc">The dining room</span> <span class="hl-swap">looks out at</span> the <span class="hl-ans">river</span>, <span class="hl-swap">close to where it flows into</span> the <span class="hl-trap">harbour</span>, <span class="hl-conn">and</span> there's usually <span class="hl-loc">plenty of activity</span> going on.</div>
+    <div class="analysis-box">1. <strong>定位路径</strong>：表格左侧 <span class="hl-loc">Day 1</span> + 右侧 <span class="hl-loc">Hotel dining room</span> 两个钩子同时命中，全篇只有这一句。<strong>答案紧跟在 view of 的对应结构后面。</strong><br>
+2. <strong>改写对照（中文意思）</strong>：<span class="hl-swap">has view of the ___</span> ⇄ <span class="hl-swap">looks out at the ___</span> —— "能看到……" ⇄ "望出去是……"（<strong>名词短语 ⇄ 动词短语，这是 P2 表格题最高频的换法</strong>）；<span class="hl-swap">Hotel dining room</span> ⇄ <span class="hl-loc">The dining room</span>（省掉 hotel，靠 Day 1 的"酒店"语境补回）；<span class="hl-swap">Introduction by manager</span> ⇄ <span class="hl-swap">short introduction by your tour manager</span>（同义，只多了 short 和 your）。<br>
+3. <strong>信号词</strong>：<span class="hl-conn">OK, so / Well</span>（口头开场，标记"正题开始"）；<span class="hl-conn">followed by</span>（"接着是"——<strong>表格里 Day 1 有两件事，followed by 帮你把两行对齐</strong>）；<span class="hl-conn">and</span>（再补一句闲话，<strong>答案永远在 and 之前</strong>）。<br>
+4. <strong>避坑</strong>：<span class="hl-trap">harbour</span>（港口）在 river 后面，离"view of"更远但听起来更像"风景"。结构上它是 <em>close to where it flows into the harbour</em> —— "靠近河流入港的地方"，<strong>是从句里的补充说明</strong>，looks out at 的直接宾语只有 river。<strong>判据：介词 at 后面紧跟的名词 = 答案；后面再出现的地名/物名都是"补充坐标"。</strong></div>
+    <details class="bilingual-details">
+      <summary class="bilingual-summary"><span class="summary-tag">📜 本切片逐句原文与翻译 <span class="toggle-badge">默认隐藏 · 盲听时收起</span></span><span class="toggle-icon">▼</span></summary>
+      <div class="bilingual-body">
+<div class="dialog-turn"><div class="en-line"><span class="speaker-tag spk-woman">ERICA</span> <span class="hl-conn">OK, so</span> what does the holiday consist of? <span class="hl-conn">Well</span>, <span class="hl-loc">on day one</span> you'll arrive in time for a <span class="hl-swap">short introduction</span> <span class="hl-loc">by your tour manager</span>, <span class="hl-conn">followed by</span> dinner in the hotel.</div><div class="cn-line"><span class="hl-conn">好，那么</span>这个假期包含什么呢？<span class="hl-conn">嗯</span>，<span class="hl-loc">第一天</span>你会及时抵达，先听<span class="hl-loc">导游</span>做一个<span class="hl-swap">简短介绍</span>，<span class="hl-conn">接着</span>在酒店吃晚餐。</div></div>
+<div class="dialog-turn"><div class="en-line"><span class="speaker-tag spk-woman">ERICA</span> <span class="hl-loc">The dining room</span> <span class="hl-swap">looks out at</span> the <span class="hl-ans">river</span>, <span class="hl-swap">close to where it flows into</span> the <span class="hl-trap">harbour</span>, <span class="hl-conn">and</span> there's usually <span class="hl-loc">plenty of activity</span> going on.</div><div class="cn-line"><span class="hl-loc">餐厅</span><span class="hl-swap">望出去是</span><span class="hl-ans">河</span>，<span class="hl-swap">靠近河流入</span><span class="hl-trap">港口</span>的地方，<span class="hl-conn">而且</span>那儿通常<span class="hl-loc">很热闹</span>。【Q15 答案句 → river】</div></div>
+      </div>
+    </details>
+  </div>
+</div>
+<!-- ============ CARD q16 ============ -->
+<div class="slice-card" data-category="part2 wrong" id="card-q16">
+  <div class="card-header">
+    <div>
+      <span class="card-tag tag-p1">Part 2 · Q16</span>
+      <span class="card-tag tag-wrong">✗ 写成 422</span>
+      <h3 class="card-title">Q16: 1422 —— However 之后的数字才是答案，979 是"它宣称的"</h3>
+    </div>
+    <div class="card-actions">
+      <button class="play-card-btn" onclick="playAudio('16_Q16_廷瓦尔德1422与979干扰.mp3', 'Q16: 答案句切片')">▶ 播放切片 (35s)</button>
+      <button class="record-card-btn" id="rec-btn-q16" onclick="handleRecBtnClick('q16')">🎙️ 录音跟读</button>
+    </div>
+  </div>
+  <div class="user-rec-panel" id="user-rec-panel-q16" style="display:none;">
+    <div class="rec-panel-info"><span class="rec-status-dot" id="rec-dot-q16"></span><span class="rec-status-text" id="rec-status-q16">🎧 我的跟读录音</span><span class="rec-timer-badge" id="rec-time-q16">00:00</span></div>
+    <div class="rec-panel-btns" hidden><button class="rec-btn-pill btn-play-user" id="play-user-btn-q16" onclick="playUserRecording('q16')">▶ 试听跟读</button><button class="rec-btn-pill btn-compare" onclick="compareOfficial('q16')">👂 对比原声</button><button class="rec-btn-pill btn-rerecord" onclick="handleRecBtnClick('q16')">🔄 重新跟读</button><button class="rec-btn-pill btn-del" onclick="deleteRecording('q16')">🗑️ 清除</button></div>
+  </div>
+  <div class="card-body">
+    <div class="prompt-box">
+      <div class="prompt-label">卷面表格 · Day 2 行</div>
+      <div class="prompt-text"><strong>Day 2｜Tynwald Exhibition and Peel</strong>　Notes：Tynwald <span class="hl-swap">may have been founded</span> in <span class="blank-answer">16</span>, <span class="hl-conn">not</span> <span class="hl-trap">979</span>.</div>
+    </div>
+    <div class="transcript-box"><span class="hl-loc">On day two</span> you'll take the coach to the <span class="hl-loc">small town of Peel</span>, <span class="hl-conn">on the way</span> calling in at the <span class="hl-loc">Tynwald Exhibition</span>. The Isle of Man isn't part of the United Kingdom, <span class="hl-conn">and</span> it has its own <span class="hl-loc">parliament</span>, called Tynwald. <span class="hl-swap">It's claimed that</span> this is the world's oldest parliament that's still functioning, <span class="hl-conn">and that</span> it <span class="hl-swap">dates back to</span> <span class="hl-trap">979</span>. <span class="hl-conn">However</span>, the <span class="hl-loc">earliest surviving reference</span> to it is from <span class="hl-ans">1422</span>, <span class="hl-conn">so</span> perhaps it <span class="hl-swap">isn't quite as old as it claims</span>.</div>
+    <div class="analysis-box">1. <strong>定位路径</strong>：卷面 <span class="hl-swap">may have been founded in ___</span> 对应原文 <span class="hl-swap">It's claimed that … dates back to</span>。注意卷面已经写了 <span class="hl-conn">not</span> <span class="hl-trap">979</span> —— <strong>979 在卷面上是被否掉的那个数，所以答案必须是原文里"另一个年"</strong>，也就是 However 之后的 <span class="hl-ans">1422</span>。<br>
+2. <strong>改写对照（中文意思）</strong>：<span class="hl-swap">may have been founded in</span> ⇄ <span class="hl-swap">It's claimed that … dates back to</span> —— "可能建于" ⇄ "据称可追溯到"（<strong>may（可能）⇄ It's claimed（据称），两个词都在表达"不确定"</strong>）；<span class="hl-swap">not 979</span> ⇄ <span class="hl-swap">However, the earliest surviving reference … is from 1422</span> —— "不是 979" ⇄ "然而现存最早的记载是 1422 年"（<strong>"实际证据"推翻"宣称"</strong>）；<span class="hl-swap">isn't quite as old as it claims</span> ⇄ 卷面的 not —— "没它宣称的那么古老" ⇄ "不是"。<br>
+3. <strong>信号词</strong>：<span class="hl-conn">It's claimed that</span>（据称——<strong>看到它就等于看到"这句话不算数"</strong>）；<span class="hl-conn">and that</span>（并列第二个宣称：dating back to 979）；<span class="hl-conn">However</span>（<strong>转折，答案永远在 However 后面</strong>）；<span class="hl-conn">so</span>（因果收尾，给"没那么老"下结论）。<br>
+4. <strong>避坑（你为什么写 422）</strong>：<span class="hl-ans">1422</span> 读作 /fɔː tiːn twenti tuː/，<strong>fourteen 的 /fɔː/ 在快速连读里极轻，几乎只剩 "teen twenty-two"</strong>，于是你听到的是 "…teen twenty-two" → 脑子里拼成 422。三条防线：<br>
+　① <strong>-teen 前面必须有一个数字</strong>：听到 teen 就说明是"十几"，缺了前面那一截说明你漏了 /fɔː/；<br>
+　② <strong>同一栏里已有 979（三位数）</strong>，另一个年份按惯例也是四位数；<br>
+　③ <strong>逻辑校验</strong>：卷面写 "not 979"，答案要比 979 <strong>更晚</strong>（1422 年确实晚于 979 年），422 年比 979 年还早，逻辑上就自相矛盾。<strong>数字题永远做这一步"合理性回读"。</strong></div>
+    <details class="bilingual-details">
+      <summary class="bilingual-summary"><span class="summary-tag">📜 本切片逐句原文与翻译 <span class="toggle-badge">默认隐藏 · 盲听时收起</span></span><span class="toggle-icon">▼</span></summary>
+      <div class="bilingual-body">
+<div class="dialog-turn"><div class="en-line"><span class="speaker-tag spk-woman">ERICA</span> <span class="hl-loc">On day two</span> you'll take the coach to the <span class="hl-loc">small town of Peel</span>, <span class="hl-conn">on the way</span> calling in at the <span class="hl-loc">Tynwald Exhibition</span>.</div><div class="cn-line"><span class="hl-loc">第二天</span>你们坐大巴去<span class="hl-loc">皮尔（Peel）小镇</span>，<span class="hl-conn">路上</span>顺道参观<span class="hl-loc">廷瓦尔德展馆</span>。</div></div>
+<div class="dialog-turn"><div class="en-line"><span class="speaker-tag spk-woman">ERICA</span> The Isle of Man isn't part of the United Kingdom, <span class="hl-conn">and</span> it has its own <span class="hl-loc">parliament</span>, called Tynwald.</div><div class="cn-line">马恩岛不属于联合王国，<span class="hl-conn">而且</span>它有自己的<span class="hl-loc">议会</span>，叫廷瓦尔德（Tynwald）。</div></div>
+<div class="dialog-turn"><div class="en-line"><span class="speaker-tag spk-woman">ERICA</span> <span class="hl-swap">It's claimed that</span> this is the world's oldest parliament that's still functioning, <span class="hl-conn">and that</span> it <span class="hl-swap">dates back to</span> <span class="hl-trap">979</span>.</div><div class="cn-line"><span class="hl-swap">据称</span>这是世界上仍在运作的最古老的议会，<span class="hl-conn">并且</span>它<span class="hl-swap">可追溯到</span><span class="hl-trap">979 年</span>。（「据称」——这句的数字不算数）</div></div>
+<div class="dialog-turn"><div class="en-line"><span class="speaker-tag spk-woman">ERICA</span> <span class="hl-conn">However</span>, the <span class="hl-loc">earliest surviving reference</span> to it is from <span class="hl-ans">1422</span>, <span class="hl-conn">so</span> perhaps it <span class="hl-swap">isn't quite as old as it claims</span>.</div><div class="cn-line"><span class="hl-conn">然而</span>，关于它<span class="hl-loc">现存最早的记载</span>出自<span class="hl-ans">1422 年</span>，<span class="hl-conn">所以</span>它也许<span class="hl-swap">并没有它宣称的那么古老</span>。【Q16 答案句 → 1422】</div></div>
+      </div>
+    </details>
+  </div>
+</div>
+<!-- ============ CARD q17 ============ -->
+<div class="slice-card" data-category="part2 wrong" id="card-q17">
+  <div class="card-header">
+    <div>
+      <span class="card-tag tag-p1">Part 2 · Q17</span>
+      <span class="card-tag tag-wrong">✗ 写成 island</span>
+      <h3 class="card-title">Q17: top —— 第三步的终点，island 是下一句（Lunch）的尾巴</h3>
+    </div>
+    <div class="card-actions">
+      <button class="play-card-btn" onclick="playAudio('17_Q17_山顶top与Laxey干扰.mp3', 'Q17: 答案句切片')">▶ 播放切片 (29s)</button>
+      <button class="record-card-btn" id="rec-btn-q17" onclick="handleRecBtnClick('q17')">🎙️ 录音跟读</button>
+    </div>
+  </div>
+  <div class="user-rec-panel" id="user-rec-panel-q17" style="display:none;">
+    <div class="rec-panel-info"><span class="rec-status-dot" id="rec-dot-q17"></span><span class="rec-status-text" id="rec-status-q17">🎧 我的跟读录音</span><span class="rec-timer-badge" id="rec-time-q17">00:00</span></div>
+    <div class="rec-panel-btns" hidden><button class="rec-btn-pill btn-play-user" id="play-user-btn-q17" onclick="playUserRecording('q17')">▶ 试听跟读</button><button class="rec-btn-pill btn-compare" onclick="compareOfficial('q17')">👂 对比原声</button><button class="rec-btn-pill btn-rerecord" onclick="handleRecBtnClick('q17')">🔄 重新跟读</button><button class="rec-btn-pill btn-del" onclick="deleteRecording('q17')">🗑️ 清除</button></div>
+  </div>
+  <div class="card-body">
+    <div class="prompt-box">
+      <div class="prompt-label">卷面表格 · Day 3 行</div>
+      <div class="prompt-text"><strong>Day 3｜Trip to Snaefell</strong>　Notes：Travel along promenade in a tram; train to Laxey; train to the <span class="blank-answer">17</span> of Snaefell</div>
+    </div>
+    <div class="transcript-box"><span class="hl-loc">Day three</span> we have a <span class="hl-loc">trip to the mountain Snaefell</span>. <span class="hl-conn">This begins with</span> a <span class="hl-swap">leisurely ride</span> along the <span class="hl-loc">promenade</span> in Douglas in a <span class="hl-loc">horse-drawn tram</span>. <span class="hl-conn">Then</span> you <span class="hl-swap">board</span> an <span class="hl-loc">electric train</span> which takes you to the <span class="hl-loc">fishing village of Laxey</span>. <span class="hl-conn">From there</span>, it's an <span class="hl-swap">eight-kilometre ride</span> in the <span class="hl-loc">Snaefell Mountain Railway</span> <span class="hl-swap">to the</span> <span class="hl-ans">top</span>. <span class="hl-loc">Lunch</span> will be in the <span class="hl-trap">cafe</span>, giving you spectacular views of the <span class="hl-trap">island</span>.</div>
+    <div class="analysis-box">1. <strong>定位路径</strong>：表格 Day 3 那一行本身就是一条三步链条（<span class="hl-loc">promenade</span> → <span class="hl-loc">Laxey</span> → <span class="hl-loc">the ___ of Snaefell</span>），原文用三步信号词一一对上：<span class="hl-conn">This begins with</span>（第一步）→ <span class="hl-conn">Then</span>（第二步）→ <span class="hl-conn">From there</span>（第三步）。<strong>走到第三步 "to the ___" 时，宾语就是答案。</strong><br>
+2. <strong>改写对照（中文意思）</strong>：<span class="hl-swap">train to Laxey</span> ⇄ <span class="hl-swap">board an electric train which takes you to … Laxey</span> —— "开往 Laxey 的火车" ⇄ "登上把你送到 Laxey 的电车"（<strong>名词短语 ⇄ 动词从句</strong>）；<span class="hl-swap">train to the ___ of Snaefell</span> ⇄ <span class="hl-swap">an eight-kilometre ride in the Snaefell Mountain Railway to the top</span> —— "火车开到 Snaefell 的 ___" ⇄ "坐八公里的山地铁路到山顶"（<strong>卷面把"到哪儿"单独拎成一个空，原文把"怎么去"和"到哪儿"放在一句里</strong>）；<span class="hl-swap">travel along promenade in a tram</span> ⇄ <span class="hl-swap">a leisurely ride along the promenade … in a horse-drawn tram</span>（加了 leisurely 和 horse-drawn，不影响答案）。<br>
+3. <strong>信号词</strong>：<span class="hl-conn">This begins with</span>／<span class="hl-conn">Then</span>／<span class="hl-conn">From there</span>（三步推进，<strong>表格题就是靠这三个词一句一句往下踩</strong>）；<span class="hl-loc">Lunch</span>（第四步开始——<strong>听到 Lunch 就说明 Q17 的时间窗口已经关闭</strong>）。<br>
+4. <strong>避坑（你为什么写 island）</strong>：island 出现在最后一句 <span class="hl-trap">spectacular views of the island</span>，<strong>那是"第四步（Lunch）"的内容，不是第三步的终点</strong>。你抓的是离耳朵最近的尾巴，而表格要的是"步骤 3 的目的地"。两条判据：<br>
+　① 卷面已经给了 <em>of Snaefell</em>，空里只可能填 <span class="hl-ans">top / summit</span> 这种"山的部位词"，不可能填 island（island 会把 Snaefell 变成岛的附属）；<br>
+　② <strong>三步链条里，每一步的动词后面跟的宾语才是答案（ride → top）</strong>；一旦听到换场词 <em>Lunch</em>，立刻停笔。</div>
+    <details class="bilingual-details">
+      <summary class="bilingual-summary"><span class="summary-tag">📜 本切片逐句原文与翻译 <span class="toggle-badge">默认隐藏 · 盲听时收起</span></span><span class="toggle-icon">▼</span></summary>
+      <div class="bilingual-body">
+<div class="dialog-turn"><div class="en-line"><span class="speaker-tag spk-woman">ERICA</span> <span class="hl-loc">Day three</span> we have a <span class="hl-loc">trip to the mountain Snaefell</span>. <span class="hl-conn">This begins with</span> a <span class="hl-swap">leisurely ride</span> along the <span class="hl-loc">promenade</span> in Douglas in a <span class="hl-loc">horse-drawn tram</span>.</div><div class="cn-line"><span class="hl-loc">第三天</span>我们去<span class="hl-loc">斯奈菲尔山（Snaefell）</span>。<span class="hl-conn">先是</span>在道格拉斯坐<span class="hl-loc">马拉电车</span>沿<span class="hl-loc">海滨大道</span><span class="hl-swap">悠闲地走一段</span>。</div></div>
+<div class="dialog-turn"><div class="en-line"><span class="speaker-tag spk-woman">ERICA</span> <span class="hl-conn">Then</span> you <span class="hl-swap">board</span> an <span class="hl-loc">electric train</span> which takes you to the <span class="hl-loc">fishing village of Laxey</span>.</div><div class="cn-line"><span class="hl-conn">然后</span>你们<span class="hl-swap">登上</span><span class="hl-loc">电动火车</span>，到<span class="hl-loc">渔村拉克斯（Laxey）</span>。</div></div>
+<div class="dialog-turn"><div class="en-line"><span class="speaker-tag spk-woman">ERICA</span> <span class="hl-conn">From there</span>, it's an <span class="hl-swap">eight-kilometre ride</span> in the <span class="hl-loc">Snaefell Mountain Railway</span> <span class="hl-swap">to the</span> <span class="hl-ans">top</span>.</div><div class="cn-line"><span class="hl-conn">从那里</span>，再坐<span class="hl-loc">斯奈菲尔山地铁路</span><span class="hl-swap">走八公里</span><span class="hl-swap">到</span><span class="hl-ans">山顶</span>。【Q17 答案句 → top】</div></div>
+<div class="dialog-turn"><div class="en-line"><span class="speaker-tag spk-woman">ERICA</span> <span class="hl-loc">Lunch</span> will be in the <span class="hl-trap">cafe</span>, giving you spectacular views of the <span class="hl-trap">island</span>.</div><div class="cn-line">午餐在<span class="hl-trap">咖啡馆</span>吃，可以欣赏到全<span class="hl-trap">岛</span>的壮丽景色。（第四步，Q17 已结束；island 是干扰）</div></div>
+      </div>
+    </details>
+  </div>
+</div>
+<!-- ============ CARD q18 ============ -->
+<div class="slice-card" data-category="part2 wrong" id="card-q18">
+  <div class="card-header">
+    <div>
+      <span class="card-tag tag-p1">Part 2 · Q18</span>
+      <span class="card-tag tag-wrong">✗ 听到 shopping</span>
+      <h3 class="card-title">Q18: pass —— "公司给"的东西，只出现在 we'll give you 那句</h3>
+    </div>
+    <div class="card-actions">
+      <button class="play-card-btn" onclick="playAudio('18_Q18_通行证pass与shopping干扰.mp3', 'Q18: 答案句切片')">▶ 播放切片 (18s)</button>
+      <button class="record-card-btn" id="rec-btn-q18" onclick="handleRecBtnClick('q18')">🎙️ 录音跟读</button>
+    </div>
+  </div>
+  <div class="user-rec-panel" id="user-rec-panel-q18" style="display:none;">
+    <div class="rec-panel-info"><span class="rec-status-dot" id="rec-dot-q18"></span><span class="rec-status-text" id="rec-status-q18">🎧 我的跟读录音</span><span class="rec-timer-badge" id="rec-time-q18">00:00</span></div>
+    <div class="rec-panel-btns" hidden><button class="rec-btn-pill btn-play-user" id="play-user-btn-q18" onclick="playUserRecording('q18')">▶ 试听跟读</button><button class="rec-btn-pill btn-compare" onclick="compareOfficial('q18')">👂 对比原声</button><button class="rec-btn-pill btn-rerecord" onclick="handleRecBtnClick('q18')">🔄 重新跟读</button><button class="rec-btn-pill btn-del" onclick="deleteRecording('q18')">🗑️ 清除</button></div>
+  </div>
+  <div class="card-body">
+    <div class="prompt-box">
+      <div class="prompt-label">卷面表格 · Day 4 行</div>
+      <div class="prompt-text"><strong>Day 4｜Free day</strong>　Notes：Company provides a <span class="blank-answer">18</span> for local transport and heritage sites.</div>
+    </div>
+    <div class="transcript-box"><span class="hl-loc">Day four</span> is free for you to explore, <span class="hl-swap">using the</span> <span class="hl-ans">pass</span> <span class="hl-swap">which we'll give you</span>. <span class="hl-conn">So</span> you <span class="hl-swap">won't have to pay</span> for <span class="hl-loc">travel on local transport</span> <span class="hl-conn">or for</span> <span class="hl-loc">entrance to the island's heritage sites</span>. <span class="hl-conn">Or</span> you might just want to <span class="hl-swap">take it easy</span> in Douglas <span class="hl-conn">and</span> perhaps <span class="hl-swap">do a little light</span> <span class="hl-trap">shopping</span>.</div>
+    <div class="analysis-box">1. <strong>定位路径</strong>：卷面 <span class="hl-swap">Company provides a ___</span> 找"提供 / 给"的动词。原文的"给"是 <span class="hl-swap">which we'll give you</span>，它前面的名词 <span class="hl-ans">pass</span> 就是答案。后面的 <span class="hl-loc">local transport</span> 和 <span class="hl-loc">heritage sites</span> 正好跟卷面后半句对上，<strong>证明你找对了句子</strong>。<br>
+2. <strong>改写对照（中文意思）</strong>：<span class="hl-swap">Company provides a ___</span> ⇄ <span class="hl-swap">the pass which we'll give you</span> —— "公司提供一张 ___" ⇄ "我们会给你的那张通行证"（<strong>provide ⇄ give，主句 ⇄ 定语从句</strong>）；<span class="hl-swap">for local transport and heritage sites</span> ⇄ <span class="hl-swap">won't have to pay for travel on local transport or for entrance to … heritage sites</span> —— "用于本地交通和古迹" ⇄ "本地交通和古迹门票都不用付钱"（<strong>用途 ⇄ 免费的效果</strong>）；<span class="hl-swap">Free day</span> ⇄ <span class="hl-loc">Day four is free for you to explore</span>（同词照搬）。<br>
+3. <strong>信号词</strong>：<span class="hl-conn">So</span>（结果——"所以不用付钱"，<strong>用来验证 pass 的用途</strong>）；<span class="hl-conn">or for</span>（并列第二个免费项 heritage sites）；<span class="hl-conn">Or</span>（<strong>换话题！"或者你也可以……"——这一句开始已经跟"公司提供什么"无关了</strong>）；<span class="hl-conn">and perhaps</span>（"也许还可以"——更是纯建议）。<br>
+4. <strong>避坑（你为什么抓 shopping）</strong>：shopping 在句末、读得最重、还能听清，<strong>但它在 Or 引出的"另一个选择"里</strong>——那不是说"公司提供什么"，是说"你自己想干嘛"。两条判据：<br>
+　① <strong>主语判据</strong>：卷面主语是 <em>Company</em>，答案必须落在 <em>we / company + give / provide / offer</em> 的那一句里；<br>
+　② <strong>信号词判据</strong>：听到 <span class="hl-conn">Or</span> 就说明"公司清单"讲完了，后面全是闲话。<strong>P2 表格题的最后一句几乎永远是废话，专治"抓尾巴"。</strong></div>
+    <details class="bilingual-details">
+      <summary class="bilingual-summary"><span class="summary-tag">📜 本切片逐句原文与翻译 <span class="toggle-badge">默认隐藏 · 盲听时收起</span></span><span class="toggle-icon">▼</span></summary>
+      <div class="bilingual-body">
+<div class="dialog-turn"><div class="en-line"><span class="speaker-tag spk-woman">ERICA</span> <span class="hl-loc">Day four</span> is free for you to explore, <span class="hl-swap">using the</span> <span class="hl-ans">pass</span> <span class="hl-swap">which we'll give you</span>.</div><div class="cn-line"><span class="hl-loc">第四天</span>是自由活动，你可以<span class="hl-swap">用我们发的</span><span class="hl-ans">通行证</span><span class="hl-swap">去逛</span>。【Q18 答案句 → pass】</div></div>
+<div class="dialog-turn"><div class="en-line"><span class="speaker-tag spk-woman">ERICA</span> <span class="hl-conn">So</span> you <span class="hl-swap">won't have to pay</span> for <span class="hl-loc">travel on local transport</span> <span class="hl-conn">or for</span> <span class="hl-loc">entrance to the island's heritage sites</span>.</div><div class="cn-line"><span class="hl-conn">所以</span>你<span class="hl-swap">不用花钱</span>坐<span class="hl-loc">本地公共交通</span>，<span class="hl-conn">也不用花钱</span>买<span class="hl-loc">岛上古迹的门票</span>。</div></div>
+<div class="dialog-turn"><div class="en-line"><span class="speaker-tag spk-woman">ERICA</span> <span class="hl-conn">Or</span> you might just want to <span class="hl-swap">take it easy</span> in Douglas <span class="hl-conn">and</span> perhaps <span class="hl-swap">do a little light</span> <span class="hl-trap">shopping</span>.</div><div class="cn-line"><span class="hl-conn">或者</span>你也可以就在道格拉斯<span class="hl-swap">放松一下</span>，<span class="hl-conn">顺便</span><span class="hl-swap">逛逛小店</span>买点<span class="hl-trap">东西</span>。（换话题的闲话，不是「公司提供」）</div></div>
+      </div>
+    </details>
+  </div>
+</div>
+<!-- ============ CARD q19 ============ -->
+<div class="slice-card" data-category="part2 correct" id="card-q19">
+  <div class="card-header">
+    <div>
+      <span class="card-tag tag-p1">Part 2 · Q19</span>
+      <span class="card-tag tag-correct">✓ 答对</span>
+      <h3 class="card-title">Q19: steam —— 卷面已经给了 railway，缺的只是"哪种"railway</h3>
+    </div>
+    <div class="card-actions">
+      <button class="play-card-btn" onclick="playAudio('19_Q19_蒸汽火车steam.mp3', 'Q19: 答案句切片')">▶ 播放切片 (21s)</button>
+      <button class="record-card-btn" id="rec-btn-q19" onclick="handleRecBtnClick('q19')">🎙️ 录音跟读</button>
+    </div>
+  </div>
+  <div class="user-rec-panel" id="user-rec-panel-q19" style="display:none;">
+    <div class="rec-panel-info"><span class="rec-status-dot" id="rec-dot-q19"></span><span class="rec-status-text" id="rec-status-q19">🎧 我的跟读录音</span><span class="rec-timer-badge" id="rec-time-q19">00:00</span></div>
+    <div class="rec-panel-btns" hidden><button class="rec-btn-pill btn-play-user" id="play-user-btn-q19" onclick="playUserRecording('q19')">▶ 试听跟读</button><button class="rec-btn-pill btn-compare" onclick="compareOfficial('q19')">👂 对比原声</button><button class="rec-btn-pill btn-rerecord" onclick="handleRecBtnClick('q19')">🔄 重新跟读</button><button class="rec-btn-pill btn-del" onclick="deleteRecording('q19')">🗑️ 清除</button></div>
+  </div>
+  <div class="card-body">
+    <div class="prompt-box">
+      <div class="prompt-label">卷面表格 · Day 5 行</div>
+      <div class="prompt-text"><strong>Day 5｜Take the <span class="blank-answer">19</span> railway train from Douglas to Port Erin</strong>　Notes：Free time, then coach to Castletown</div>
+    </div>
+    <div class="transcript-box"><span class="hl-loc">The last full day, day five</span>, is for some people the <span class="hl-swap">highlight of the holiday</span>, <span class="hl-conn">with</span> a <span class="hl-swap">ride on the</span> <span class="hl-ans">steam</span> <span class="hl-loc">railway</span>, <span class="hl-loc">Douglas to Port Erin</span>. <span class="hl-conn">After some time to explore</span>, a <span class="hl-loc">coach</span> will take you to the <span class="hl-loc">headland</span> that overlooks the <span class="hl-loc">Calf of Man</span>, a small island just off the coast.</div>
+    <div class="analysis-box">1. <strong>定位路径</strong>：卷面 <span class="hl-loc">Douglas to Port Erin</span> 是罕见的双地名，原文原词照搬，一句就锁定。空的位置在 railway 前面，<strong>所以只需要一个"修饰 railway 的词"</strong>。<br>
+2. <strong>改写对照（中文意思）</strong>：<span class="hl-swap">Take the ___ railway train</span> ⇄ <span class="hl-swap">a ride on the ___ railway</span> —— "乘坐 ___ 铁路列车" ⇄ "坐一趟 ___ 铁路"（<strong>take a train ⇄ have a ride on，动词换、名词留存</strong>）；<span class="hl-swap">the highlight of the holiday</span>（原文多给的一个评价，卷面没有，属白送信息）。<br>
+3. <strong>信号词</strong>：<span class="hl-conn">with</span>（伴随——<strong>"这一天最精彩的部分就是……"，with 后面直接挂答案</strong>）；<span class="hl-conn">After some time to explore</span>（换场：从这里开始讲下一件事，也就是 Q20 的 Castletown）。<br>
+4. <strong>避坑</strong>：本篇出现的交通工具一共有 <span class="hl-trap">horse-drawn tram</span>、<span class="hl-trap">electric train</span>、<span class="hl-trap">Snaefell Mountain Railway</span>、<span class="hl-ans">steam railway</span> 四种，<strong>全靠 Day 3 / Day 5 的行号区分</strong>。你已经锁定地名 Douglas → Port Erin，所以不用怕串味。<strong>这一类"形容词空"的通用动作：先看空后面那个名词是什么（railway），再想"哪一种 railway"。</strong></div>
+    <details class="bilingual-details">
+      <summary class="bilingual-summary"><span class="summary-tag">📜 本切片逐句原文与翻译 <span class="toggle-badge">默认隐藏 · 盲听时收起</span></span><span class="toggle-icon">▼</span></summary>
+      <div class="bilingual-body">
+<div class="dialog-turn"><div class="en-line"><span class="speaker-tag spk-woman">ERICA</span> <span class="hl-loc">The last full day, day five</span>, is for some people the <span class="hl-swap">highlight of the holiday</span>, <span class="hl-conn">with</span> a <span class="hl-swap">ride on the</span> <span class="hl-ans">steam</span> <span class="hl-loc">railway</span>, <span class="hl-loc">Douglas to Port Erin</span>.</div><div class="cn-line">最后<span class="hl-loc">一整天、也就是第五天</span>，对有些人来说是<span class="hl-swap">整个假期的亮点</span>：<span class="hl-conn">坐一趟</span><span class="hl-ans">蒸汽</span><span class="hl-loc">火车</span>，<span class="hl-loc">从道格拉斯到皮尔港（Port Erin）</span>。【Q19 答案句 → steam】</div></div>
+<div class="dialog-turn"><div class="en-line"><span class="speaker-tag spk-woman">ERICA</span> <span class="hl-conn">After some time to explore</span>, a <span class="hl-loc">coach</span> will take you to the <span class="hl-loc">headland</span> that overlooks the <span class="hl-loc">Calf of Man</span>, a small island just off the coast.</div><div class="cn-line"><span class="hl-conn">逛一段时间之后</span>，大巴会把你们送到<span class="hl-loc">海岬</span>，俯瞰<span class="hl-loc">马恩小牛岛（Calf of Man）</span>——一座离岸不远的小岛。（已进入 Q20 区域）</div></div>
+      </div>
+    </details>
+  </div>
+</div>
+<!-- ============ CARD q20 ============ -->
+<div class="slice-card" data-category="part2 wrong" id="card-q20">
+  <div class="card-header">
+    <div>
+      <span class="card-tag tag-p1">Part 2 · Q20</span>
+      <span class="card-tag tag-wrong">✗ 抓了 evil</span>
+      <h3 class="card-title">Q20: capital —— 你抓的 evil 是 me·di·eval 的后半截</h3>
+    </div>
+    <div class="card-actions">
+      <button class="play-card-btn" onclick="playAudio('20_Q20_首府capital与medieval陷阱.mp3', 'Q20: 答案句切片')">▶ 播放切片 (17s)</button>
+      <button class="record-card-btn" id="rec-btn-q20" onclick="handleRecBtnClick('q20')">🎙️ 录音跟读</button>
+    </div>
+  </div>
+  <div class="user-rec-panel" id="user-rec-panel-q20" style="display:none;">
+    <div class="rec-panel-info"><span class="rec-status-dot" id="rec-dot-q20"></span><span class="rec-status-text" id="rec-status-q20">🎧 我的跟读录音</span><span class="rec-timer-badge" id="rec-time-q20">00:00</span></div>
+    <div class="rec-panel-btns" hidden><button class="rec-btn-pill btn-play-user" id="play-user-btn-q20" onclick="playUserRecording('q20')">▶ 试听跟读</button><button class="rec-btn-pill btn-compare" onclick="compareOfficial('q20')">👂 对比原声</button><button class="rec-btn-pill btn-rerecord" onclick="handleRecBtnClick('q20')">🔄 重新跟读</button><button class="rec-btn-pill btn-del" onclick="deleteRecording('q20')">🗑️ 清除</button></div>
+  </div>
+  <div class="card-body">
+    <div class="prompt-box">
+      <div class="prompt-label">卷面表格 · Day 5 行</div>
+      <div class="prompt-text"><strong>Day 5｜… coach to Castletown</strong>　Notes：<span class="hl-swap">former</span> <span class="blank-answer">20</span> has <span class="hl-swap">old</span> castle.</div>
+    </div>
+    <div class="transcript-box"><span class="hl-conn">From there</span>, you continue to <span class="hl-loc">Castletown</span>, <span class="hl-conn">which</span> <span class="hl-swap">used to be the</span> <span class="hl-ans">capital</span> of the Isle of Man <span class="hl-conn">and</span> its <span class="hl-trap">mediaeval</span> <span class="hl-swap">castle</span>. <span class="hl-conn">And on day six</span> it's back to the <span class="hl-loc">ferry</span>, <span class="hl-conn">or</span> the <span class="hl-loc">airport</span>, if you flew to the island, <span class="hl-conn">and</span> time to go home.</div>
+    <div class="analysis-box">1. <strong>定位路径</strong>：卷面 <span class="hl-loc">Castletown</span> 是专名，一句锁定。<span class="hl-swap">former ___</span> 对应 <span class="hl-swap">used to be the ___</span>，中间那个名词就是答案 <span class="hl-ans">capital</span>。<br>
+2. <strong>改写对照（中文意思）</strong>：<span class="hl-swap">former</span> ⇄ <span class="hl-swap">used to be the</span> —— "昔日的" ⇄ "过去是"（<strong>形容词 ⇄ 动词短语，这一步是本篇最干净的一次替换</strong>）；<span class="hl-swap">old castle</span> ⇄ <span class="hl-swap">mediaeval castle</span> —— "老城堡" ⇄ "中世纪城堡"（<strong>old ⇄ mediaeval，这一对是"帮你确认句子找对了"的奖励，不是答案</strong>）；<span class="hl-swap">has</span> ⇄ <span class="hl-conn">and its</span>（"有" ⇄ "以及它的"，<strong>并列结构</strong>）。<br>
+3. <strong>信号词</strong>：<span class="hl-conn">From there</span>（承接上一句的海岬，继续前进）；<span class="hl-conn">which</span>（非限定定语从句，<strong>修饰 Castletown → 答案一定在 which 后面</strong>）；<span class="hl-conn">and</span>（并列第二个信息 = 卷面的 has old castle，<strong>用来验证</strong>）；<span class="hl-conn">And on day six</span>（<strong>Day 6 开始，Q20 窗口关闭</strong>）。<br>
+4. <strong>避坑（你为什么抓 evil）</strong>：<span class="hl-trap">mediaeval</span> 读 /ˌmediˈiːvl/，前后两截里 <strong>/ˈiːvl/ 听起来就是一个独立的 "evil"</strong>。你不认识这个词，耳朵就从里面"抠"出一个认识的音 —— 这是"<strong>生词拆音</strong>"型错误，比听错更隐蔽。<br>
+　三条判据：<br>
+　① <strong>词性判据</strong>：卷面是 <em>former ___</em>，前面是形容词，后面必须是<strong>身份/地位名词</strong>（capital / capital city），不可能是形容词 evil；<br>
+　② <strong>重复判据</strong>：卷面已经用 <em>old</em> 把 mediaeval 对应掉了（has old castle），<strong>同一句话里不会有两个空要同一个词</strong>；<br>
+　③ <strong>常识判据</strong>：Castletown 的名字就是"城堡镇"，马恩岛的古都正是它 —— <em>the former capital</em> 是唯一说得通的搭配。</div>
+    <details class="bilingual-details">
+      <summary class="bilingual-summary"><span class="summary-tag">📜 本切片逐句原文与翻译 <span class="toggle-badge">默认隐藏 · 盲听时收起</span></span><span class="toggle-icon">▼</span></summary>
+      <div class="bilingual-body">
+<div class="dialog-turn"><div class="en-line"><span class="speaker-tag spk-woman">ERICA</span> <span class="hl-conn">From there</span>, you continue to <span class="hl-loc">Castletown</span>, <span class="hl-conn">which</span> <span class="hl-swap">used to be the</span> <span class="hl-ans">capital</span> of the Isle of Man <span class="hl-conn">and</span> its <span class="hl-trap">mediaeval</span> <span class="hl-swap">castle</span>.</div><div class="cn-line"><span class="hl-conn">从那里</span>继续前往<span class="hl-loc">卡斯尔敦（Castletown）</span>，<span class="hl-conn">它</span><span class="hl-swap">曾经是</span>马恩岛的<span class="hl-ans">首府</span>，<span class="hl-conn">还有</span>它那座<span class="hl-trap">中世纪</span><span class="hl-swap">城堡</span>。【Q20 答案句 → capital】</div></div>
+<div class="dialog-turn"><div class="en-line"><span class="speaker-tag spk-woman">ERICA</span> <span class="hl-conn">And on day six</span> it's back to the <span class="hl-loc">ferry</span>, <span class="hl-conn">or</span> the <span class="hl-loc">airport</span>, if you flew to the island, <span class="hl-conn">and</span> time to go home.</div><div class="cn-line"><span class="hl-conn">第六天</span>就坐<span class="hl-loc">渡轮</span>回去，<span class="hl-conn">或者</span>去<span class="hl-loc">机场</span>——如果你是坐飞机来的——然后就是回家的时候了。（换场，Q20 结束）</div></div>
+      </div>
+    </details>
+  </div>
+</div>
+<!-- ============ PART 2 复盘 ============ -->
+<div class="slice-card" data-category="part2" id="card-p2-review">
+  <div class="card-header"><div>
+    <span class="card-tag tag-p1">Part 2 · 复盘</span>
+    <h3 class="card-title">🩺 五个错 = 三个病根：原词反义 · 数字丢音 · 答案窗口已关还在追</h3>
+  </div></div>
+  <div class="card-body">
+    <div class="diagnosis-box analysis-box"><strong>① Q11｜原词反义陷阱（最危险）</strong>：你听到 <em>number of customers</em>，条件反射对上了 C 的 <em>more customers</em>。可原句是 <strong>we DON'T aim to compete … on the number of customers</strong>，而 B 的 <em>destinations</em> 前面也是 <em>small number of</em>。<strong>三个选项的原词全在原文，靠两个否定/小量词判生死。</strong><br>
+    　<strong>动作</strong>：P2 选择题，凡在原文听到选项原词，<strong>先回看它前面 2–3 个词</strong>（don't / no / not / small / less / only）。这一招在本篇救了 Q13（five 不是 lunch 的）、Q14（no supplement / the same）。<br>
+    <strong>② Q16｜数字弱读丢音</strong>：<span class="hl-ans">1422</span> = /fɔː tiːn twenti tuː/，<strong>/fɔː/ 在连读里几乎听不见</strong>，你抓到 "teen twenty-two" → 422。<br>
+    　<strong>三道防线</strong>：① 听到 <em>-teen</em> 就说明是"十几"，前面缺一截＝漏了 /fɔː/；② 同栏已有 979（三位数），另一个年份按惯例是四位数；③ <strong>合理性回读</strong>——卷面写 "not 979"，答案必须比 979 晚，422 年比 979 年还早，逻辑上就不成立。<br>
+    <strong>③ Q17 / Q18 / Q20｜答案窗口已经关了，你还在往前追</strong>：三题三个变种，同一个病——<br>
+    　· <strong>Q17</strong>：表格 Day 3 是三步链条（promenade → Laxey → the ___ of Snaefell），你抓了第四步 Lunch 那句的 <em>island</em>；<br>
+    　· <strong>Q18</strong>：卷面主语是 Company，答案只能落在 <em>we'll give you</em> 那句；你抓了 <em>Or</em> 之后纯建议句的 <em>shopping</em>；<br>
+    　· <strong>Q20</strong>：<em>mediaeval</em> /ˌmediˈiːvl/ 不认识，耳朵从里面抠出一个认识的音 <em>evil</em>。<br>
+    　<strong>动作</strong>：<strong>听到换场词立刻停笔</strong>——<span class="hl-conn">Lunch</span>／<span class="hl-conn">Or</span>／<span class="hl-conn">And on day six</span>／<span class="hl-conn">After some time to explore</span> 都是"下一题/废话"的开关。<strong>P2 的最后一句几乎永远是废话，专治抓尾巴。</strong></div>
+    <div class="analysis-box" style="margin-top:12px;"><strong>🔁 本篇必背改写（12 组）</strong><br>
+    1. has been in business for longer ⇄ build on our many years' experience（经营更久 ⇄ 靠多年经验）<br>
+    2. most of its competitors ⇄ almost any other rail holiday company（大多数竞争对手 ⇄ 几乎任何另一家）<br>
+    3. meet the tour manager ⇄ your tour manager will meet you（见导游 ⇄ 导游来接你）<br>
+    4. included in the price ⇄ the price covers（包含在价内 ⇄ 价格涵盖）<br>
+    5. have to pay extra ⇄ for a small administrative fee（要额外付钱 ⇄ 付一小笔管理费）<br>
+    6. transferring to another date ⇄ change to an alternative date（改到另一日期 ⇄ 改到另一日期）<br>
+    7. has view of the ___ ⇄ looks out at the ___（能看到 ⇄ 望出去是）<br>
+    8. may have been founded in ⇄ It's claimed that … dates back to（可能建于 ⇄ 据称可追溯到）<br>
+    9. train to Laxey ⇄ board an electric train which takes you to Laxey（去 Laxey 的火车 ⇄ 坐上把你送到 Laxey 的电车）<br>
+    10. Company provides a ___ ⇄ the pass which we'll give you（公司提供 ⇄ 我们会给你）<br>
+    11. won't have to pay for ⇄ 免费（否定 ⇄ 免费，同一个意思）<br>
+    12. former ___ ⇄ used to be the ___；old castle ⇄ mediaeval castle（昔日的 ⇄ 过去是；老城堡 ⇄ 中世纪城堡）<br>
+    <strong>另加三组"信号词"必背</strong>：<span class="hl-conn">However</span>（答案在后面）｜<span class="hl-conn">instead / another popular option</span>（都是干扰项，不是答案）｜<span class="hl-conn">followed by / Then / From there</span>（三步推进，表格逐行踩）。</div>
+    <div class="analysis-box" style="margin-top:12px;"><strong>🎯 四步精练（20 分钟）</strong><br>
+    <strong>Step 1 盲听定位（5 分钟）</strong>：只听 Q11–Q20 十个切片各一遍，每听一题先写下"定位词 + 空要什么词性/几个词"，<strong>不写答案</strong>。<br>
+    <strong>Step 2 逐片精听（8 分钟）</strong>：重点重听 Q11（don't aim / small number）、Q16（/fɔː tiːn/）、Q20（/ˌmediˈiːvl/），每片 3 遍，<strong>把这三个词单独抠出来反复听</strong>。<br>
+    <strong>Step 3 跟读（5 分钟）</strong>：点每张卡的「🎙️ 录音跟读」，专读答案句，回放对比 <em>more than almost any other</em> / <em>from 1422</em> / <em>used to be the capital</em> 三处的重音落点。<br>
+    <strong>Step 4 遮中文口述（2 分钟）</strong>：把上面 12 组改写遮住右边，口述中文意思，说不出就回卡片看一遍。</div>
+  </div>
+</div>
+<!-- ============ PART 2 FULL AUDIO ============ -->
+<div class="slice-card" data-category="part2 full" id="full-p2">
+  <div class="card-header"><div>
+    <span class="card-tag tag-p1">Part 2 · 完整音频</span>
+    <h3 class="card-title">完整 Part 2 全文精听（6 分 25 秒 · Matthews Island Holidays 马恩岛假日）· 附全文原文</h3>
+  </div>
+  <div class="card-actions">
+    <button class="play-card-btn" onclick="playAudio('Part2_Full_马恩岛假日.mp3', 'Part 2 完整音频：马恩岛假日 Matthews Island Holidays')">▶ 播放完整 Part 2</button>
+  </div></div>
+  <div class="card-body">
+    <div class="transcript-box">用法：10 个切片全部过关后，用本段做「全真模拟」——只听一遍，笔尖跟号法逐题作答（Q11→Q20 顺序推进，中间不回看）。音频从「Part 2. You will hear a woman giving a presentation…」开始，含约 55 秒看题停顿，到「That is the end of Part 2」结束。<strong>注意 Q15 前有 30 秒看题停顿、Part 2 中间没有第二次停顿，Q11–Q14 与 Q15–Q20 是同一条独白。</strong></div>
+    <div class="analysis-box"><strong>结构提示：</strong>独白按"公司介绍 → 六天行程"两级展开，<strong>题号顺序＝说话顺序，绝不回头</strong>。<br>
+    ① 512–560s｜公司定位：家族企业、人情味、不做量（<strong>Q11</strong>）<br>
+    ② 558–607s｜六天马恩岛团概况：集合点 Heysham（<strong>Q12</strong>）→ 含餐数（<strong>Q13</strong>）<br>
+    ③ 616–645s｜预订政策三条：同价、单间不补差、改期收费（<strong>Q14</strong>）<br>
+    ④ 692–712s｜Day 1：酒店餐厅望河（<strong>Q15</strong>）<br>
+    ⑤ 713–748s｜Day 2：Tynwald 与 1422（<strong>Q16</strong>）<br>
+    ⑥ 748–777s｜Day 3：马拉电车 → 电车 → 山地铁路到山顶（<strong>Q17</strong>）<br>
+    ⑦ 778–796s｜Day 4：pass 与 shopping 干扰（<strong>Q18</strong>）<br>
+    ⑧ 797–817s｜Day 5：蒸汽火车（<strong>Q19</strong>）<br>
+    ⑨ 817–835s｜Castletown 与 capital（<strong>Q20</strong>）→ Day 6 返程</div>
+    <div class="analysis-box" style="margin-top:10px;"><strong>笔尖跟号法（本段唯一要求）：</strong>听之前把 Q11–Q20 的十个空编号写在草稿纸左边缘，<strong>每听到一个答案就划掉一个号</strong>。P2 的独白<strong>不给你喘息</strong>：Q14 到 Q15 之间只有 30 秒看题，Q15 之后全速推进，<strong>一旦回头改前面的题，后面两题必丢</strong>——本篇 Q17 用 island 顶替、Q18 抓 shopping，都是"上一题还没放下"的连锁反应。</div>
+    <details class="bilingual-details" open>
+      <summary class="bilingual-summary"><span class="summary-tag">📜 Part 2 全文原文 · 逐句翻译 · 五色标注（无删减 · 6 分 25 秒）<span class="toggle-badge">蓝＝定位 ｜ 黄＝改写 ｜ 粉＝逻辑 ｜ 绿＝答案 ｜ 红＝陷阱</span></span><span class="toggle-icon">▼</span></summary>
+      <div class="bilingual-body p4-full-scroll">
+        <div class="dialog-turn"><div class="en-line"><span class="speaker-tag spk-woman">ERICA</span> Part 2. You will hear a woman giving a presentation about a <span class="hl-loc">holiday on an island in Britain</span> that her company organises.</div><div class="cn-line">第二部分。你将听到一位女士介绍她公司组织的一个<span class="hl-loc">英国海岛假期</span>。</div></div>
+        <div class="dialog-turn"><div class="en-line"><span class="speaker-tag spk-woman">ERICA</span> <span class="hl-conn">First</span>, you have some time to look at <span class="hl-loc">questions 11 to 14</span>.</div><div class="cn-line"><span class="hl-conn">首先</span>，你有一些时间看<span class="hl-loc">第 11 到 14 题</span>。</div></div>
+        <div class="dialog-turn"><div class="en-line"><span class="speaker-tag spk-woman">ERICA</span> <span class="hl-conn">Now listen carefully</span> and answer <span class="hl-loc">questions 11 to 14</span>.</div><div class="cn-line"><span class="hl-conn">现在仔细听</span>，回答<span class="hl-loc">第 11 到 14 题</span>。</div></div>
+        <div class="dialog-turn"><div class="en-line"><span class="speaker-tag spk-woman">ERICA</span> <span class="hl-conn">Good morning</span>. My name's <span class="hl-loc">Erica Matthews</span> and I'm the owner of <span class="hl-loc">Matthews Island Holidays</span>, a company set up by my parents.</div><div class="cn-line"><span class="hl-conn">早上好</span>。我叫<span class="hl-loc">埃丽卡·马修斯</span>，是<span class="hl-loc">马修斯海岛假期</span>的老板，这家公司是我父母创办的。</div></div>
+        <div class="dialog-turn"><div class="en-line"><span class="speaker-tag spk-woman">ERICA</span> Thank you for coming to this presentation, in which I hope to <span class="hl-swap">interest you in</span> what we have to offer.</div><div class="cn-line">感谢各位来听这场介绍，希望我能让大家对我们提供的东西<span class="hl-swap">感兴趣</span>。</div></div>
+        <div class="dialog-turn"><div class="en-line"><span class="speaker-tag spk-woman">ERICA</span> We're a <span class="hl-loc">small, family-run company</span>, and we believe in the importance of the <span class="hl-loc">personal touch</span>, <span class="hl-conn">so</span> we <span class="hl-trap">don't aim to compete</span> with other companies on the <span class="hl-trap">number of customers</span>.</div><div class="cn-line">我们是一家<span class="hl-loc">小型的家族企业</span>，我们看重<span class="hl-loc">人情味</span>，<span class="hl-conn">所以</span>我们<span class="hl-trap">并不打算</span>在<span class="hl-trap">客户数量</span>上跟别家竞争。【Q11：C 的陷阱句】</div></div>
+        <div class="dialog-turn"><div class="en-line"><span class="speaker-tag spk-woman">ERICA</span> <span class="hl-conn">What we do is</span> <span class="hl-swap">build on our many years' experience</span> – <span class="hl-ans">more than almost any other rail holiday company</span> – to ensure we provide perfect holidays in a <span class="hl-trap">small number of destinations</span>, which we've got to know <span class="hl-swap">extremely well</span>.</div><div class="cn-line"><span class="hl-conn">我们实际做的</span>是<span class="hl-swap">凭借多年的经验积累</span>——<span class="hl-ans">比几乎任何另一家铁路度假公司都久</span>——来确保我们在<span class="hl-trap">少数几个目的地</span>上提供完美的假期，而这些地方我们<span class="hl-swap">了如指掌</span>。【Q11 答案句 → A】</div></div>
+        <div class="dialog-turn"><div class="en-line"><span class="speaker-tag spk-woman">ERICA</span> I'll start with our <span class="hl-loc">six-day Isle of Man holiday</span>.</div><div class="cn-line">我先从我们的<span class="hl-loc">六天马恩岛假期</span>说起。</div></div>
+        <div class="dialog-turn"><div class="en-line"><span class="speaker-tag spk-woman">ERICA</span> This is a fascinating island in the <span class="hl-loc">Irish Sea</span>, with <span class="hl-loc">Wales</span> to the south, <span class="hl-loc">England</span> to the east, <span class="hl-loc">Scotland</span> to the north and <span class="hl-loc">Northern Ireland</span> to the west.</div><div class="cn-line">这是爱尔兰海中一座迷人的岛，南边是<span class="hl-loc">威尔士</span>，东边是<span class="hl-loc">英格兰</span>，北边是<span class="hl-loc">苏格兰</span>，西边是<span class="hl-loc">北爱尔兰</span>。（纯背景，不设题）</div></div>
+        <div class="dialog-turn"><div class="en-line"><span class="speaker-tag spk-woman">ERICA</span> Our holiday starts in <span class="hl-ans">Heysham</span>, <span class="hl-conn">where</span> <span class="hl-swap">your tour manager will meet you</span>, <span class="hl-conn">then</span> you'll travel by ferry to the Isle of Man.</div><div class="cn-line">行程从<span class="hl-ans">希舍姆</span>开始，<span class="hl-conn">在那里</span><span class="hl-swap">导游会来接你们</span>，<span class="hl-conn">然后</span>坐渡轮去马恩岛。【Q12 答案句 → Heysham】</div></div>
+        <div class="dialog-turn"><div class="en-line"><span class="speaker-tag spk-woman">ERICA</span> Some people <span class="hl-conn">prefer</span> to fly from <span class="hl-trap">Luton instead</span>, <span class="hl-conn">and another popular option is</span> to go by train to <span class="hl-trap">Liverpool</span> and take a ferry from there.</div><div class="cn-line">有些人<span class="hl-conn">更喜欢</span><span class="hl-trap">改从卢顿坐飞机</span>，<span class="hl-conn">另一个受欢迎的选择</span>是坐火车到<span class="hl-trap">利物浦</span>再从那儿坐渡轮。（两个干扰项）</div></div>
+        <div class="dialog-turn"><div class="en-line"><span class="speaker-tag spk-woman">ERICA</span> You have <span class="hl-trap">five nights</span> in the hotel, <span class="hl-conn">and</span> the price covers <span class="hl-trap">five breakfasts and dinners</span>, <span class="hl-conn">and</span> lunch on the <span class="hl-ans">three days</span> <span class="hl-conn">when</span> there are <span class="hl-loc">organised trips</span>.</div><div class="cn-line">在酒店住<span class="hl-trap">五晚</span>，价格含<span class="hl-trap">五顿早餐和晚餐</span>，<span class="hl-conn">以及</span>有<span class="hl-loc">组织行程</span>的那<span class="hl-ans">三天</span>的午餐。【Q13 答案句 → three】</div></div>
+        <div class="dialog-turn"><div class="en-line"><span class="speaker-tag spk-woman">ERICA</span> <span class="hl-loc">Day four</span> is free, <span class="hl-conn">and</span> most people have <span class="hl-trap">lunch in a cafe or restaurant</span> in Douglas.</div><div class="cn-line"><span class="hl-loc">第四天</span>自由活动，多数人在道格拉斯的<span class="hl-trap">咖啡馆或餐厅吃午饭</span>。（自费）</div></div>
+        <div class="dialog-turn"><div class="en-line"><span class="speaker-tag spk-woman">ERICA</span> The price of the holiday includes the <span class="hl-loc">ferry</span> to the Isle of Man, all <span class="hl-loc">travel on the island</span>, the <span class="hl-loc">hotel</span>, <span class="hl-conn">and</span> the meals I've mentioned.</div><div class="cn-line">价格包含去马恩岛的<span class="hl-loc">渡轮</span>、<span class="hl-loc">岛上所有交通</span>、<span class="hl-loc">酒店</span>，<span class="hl-conn">以及</span>我刚说的那些餐食。</div></div>
+        <div class="dialog-turn"><div class="en-line"><span class="speaker-tag spk-woman">ERICA</span> <span class="hl-conn">Incidentally</span>, we try to make booking our holidays as <span class="hl-loc">simple and fair</span> as possible, <span class="hl-conn">so</span> <span class="hl-conn">unlike with many companies</span>, the price is <span class="hl-trap">the same</span> <span class="hl-conn">whether</span> you book <span class="hl-trap">six months in advance</span> or at the <span class="hl-trap">last minute</span>, <span class="hl-conn">and</span> there's <span class="hl-trap">no supplement for single rooms</span> in hotels.</div><div class="cn-line"><span class="hl-conn">顺便说</span>，我们尽量让预订<span class="hl-loc">简单又公平</span>，<span class="hl-conn">所以</span><span class="hl-conn">跟很多公司不同</span>，提前六个月订还是最后一刻订价格都<span class="hl-trap">一样</span>，<span class="hl-conn">而且</span>酒店<span class="hl-trap">单间不收补差</span>。【Q14：B、A 双双被否】</div></div>
+        <div class="dialog-turn"><div class="en-line"><span class="speaker-tag spk-woman">ERICA</span> <span class="hl-conn">If</span> you make a booking <span class="hl-conn">then</span> need to <span class="hl-swap">change the start date</span>, <span class="hl-loc">for example because of illness</span>, you're welcome to <span class="hl-swap">change to an alternative date</span> or a different tour <span class="hl-ans">for a small administrative fee</span>.</div><div class="cn-line"><span class="hl-conn">如果</span>订好之后<span class="hl-conn">又</span>要<span class="hl-swap">改出发日期</span>，<span class="hl-loc">比如因为生病</span>，欢迎<span class="hl-swap">改到别的日期</span>或换团，<span class="hl-ans">只需付一小笔管理费</span>。【Q14 答案句 → C】</div></div>
+        <div class="dialog-turn"><div class="en-line"><span class="speaker-tag spk-woman">ERICA</span> Before you hear the rest of the talk, you have some time to look at <span class="hl-loc">questions 15 to 20</span>.</div><div class="cn-line">在听下半段之前，你有一些时间看<span class="hl-loc">第 15 到 20 题</span>。</div></div>
+        <div class="dialog-turn"><div class="en-line"><span class="speaker-tag spk-woman">ERICA</span> <span class="hl-conn">Now listen and answer</span> <span class="hl-loc">questions 15 to 20</span>.</div><div class="cn-line"><span class="hl-conn">现在听并回答</span><span class="hl-loc">第 15 到 20 题</span>。</div></div>
+        <div class="dialog-turn"><div class="en-line"><span class="speaker-tag spk-woman">ERICA</span> <span class="hl-conn">OK, so</span> what does the holiday <span class="hl-swap">consist of</span>? <span class="hl-conn">Well</span>, <span class="hl-loc">on day one</span> you'll arrive in time for a <span class="hl-swap">short introduction</span> <span class="hl-loc">by your tour manager</span>, <span class="hl-conn">followed by</span> dinner in the hotel.</div><div class="cn-line"><span class="hl-conn">那么</span>这个假期<span class="hl-swap">包含什么</span>？<span class="hl-conn">嗯</span>，<span class="hl-loc">第一天</span>及时抵达，先听<span class="hl-loc">导游</span><span class="hl-swap">简短介绍</span>，<span class="hl-conn">接着</span>在酒店晚餐。（Day 1 行已给）</div></div>
+        <div class="dialog-turn"><div class="en-line"><span class="speaker-tag spk-woman">ERICA</span> <span class="hl-loc">The dining room</span> <span class="hl-swap">looks out at</span> the <span class="hl-ans">river</span>, <span class="hl-swap">close to where it flows into</span> the <span class="hl-trap">harbour</span>, <span class="hl-conn">and</span> there's usually <span class="hl-loc">plenty of activity</span> going on.</div><div class="cn-line"><span class="hl-loc">餐厅</span><span class="hl-swap">望出去是</span><span class="hl-ans">河</span>，<span class="hl-swap">靠近它流入</span><span class="hl-trap">港口</span>的地方，<span class="hl-conn">而且</span>通常很<span class="hl-loc">热闹</span>。【Q15 答案句 → river】</div></div>
+        <div class="dialog-turn"><div class="en-line"><span class="speaker-tag spk-woman">ERICA</span> <span class="hl-loc">On day two</span> you'll take the coach to the <span class="hl-loc">small town of Peel</span>, <span class="hl-conn">on the way</span> calling in at the <span class="hl-loc">Tynwald Exhibition</span>.</div><div class="cn-line"><span class="hl-loc">第二天</span>坐大巴去<span class="hl-loc">皮尔小镇</span>，<span class="hl-conn">路上</span>参观<span class="hl-loc">廷瓦尔德展馆</span>。</div></div>
+        <div class="dialog-turn"><div class="en-line"><span class="speaker-tag spk-woman">ERICA</span> The Isle of Man isn't part of the <span class="hl-loc">United Kingdom</span>, <span class="hl-conn">and</span> it has its own <span class="hl-loc">parliament</span>, called <span class="hl-loc">Tynwald</span>.</div><div class="cn-line">马恩岛不属于<span class="hl-loc">联合王国</span>，<span class="hl-conn">而且</span>它有自己的<span class="hl-loc">议会</span>，叫<span class="hl-loc">廷瓦尔德</span>。</div></div>
+        <div class="dialog-turn"><div class="en-line"><span class="speaker-tag spk-woman">ERICA</span> <span class="hl-swap">It's claimed that</span> this is the world's oldest parliament that's still functioning, <span class="hl-conn">and that</span> it <span class="hl-swap">dates back to</span> <span class="hl-trap">979</span>.</div><div class="cn-line"><span class="hl-swap">据称</span>这是世界上仍在运作的最古老议会，<span class="hl-conn">并且</span>可<span class="hl-swap">追溯到</span><span class="hl-trap">979 年</span>。（「据称」——这个数字不算数）</div></div>
+        <div class="dialog-turn"><div class="en-line"><span class="speaker-tag spk-woman">ERICA</span> <span class="hl-conn">However</span>, the <span class="hl-loc">earliest surviving reference</span> to it is from <span class="hl-ans">1422</span>, <span class="hl-conn">so</span> perhaps it <span class="hl-swap">isn't quite as old as it claims</span>.</div><div class="cn-line"><span class="hl-conn">然而</span>，关于它<span class="hl-loc">现存最早的记载</span>出自<span class="hl-ans">1422 年</span>，<span class="hl-conn">所以</span>它也许<span class="hl-swap">没宣称的那么古老</span>。【Q16 答案句 → 1422】</div></div>
+        <div class="dialog-turn"><div class="en-line"><span class="speaker-tag spk-woman">ERICA</span> <span class="hl-loc">Day three</span> we have a <span class="hl-loc">trip to the mountain Snaefell</span>. <span class="hl-conn">This begins with</span> a <span class="hl-swap">leisurely ride</span> along the <span class="hl-loc">promenade</span> in Douglas in a <span class="hl-loc">horse-drawn tram</span>.</div><div class="cn-line"><span class="hl-loc">第三天</span>去<span class="hl-loc">斯奈菲尔山</span>。<span class="hl-conn">先是</span>在道格拉斯坐<span class="hl-loc">马拉电车</span>沿<span class="hl-loc">海滨大道</span><span class="hl-swap">悠闲走一段</span>。（第 1 步）</div></div>
+        <div class="dialog-turn"><div class="en-line"><span class="speaker-tag spk-woman">ERICA</span> <span class="hl-conn">Then</span> you <span class="hl-swap">board</span> an <span class="hl-loc">electric train</span> which takes you to the <span class="hl-loc">fishing village of Laxey</span>.</div><div class="cn-line"><span class="hl-conn">然后</span><span class="hl-swap">登上</span><span class="hl-loc">电动火车</span>，到<span class="hl-loc">渔村拉克斯</span>。（第 2 步）</div></div>
+        <div class="dialog-turn"><div class="en-line"><span class="speaker-tag spk-woman">ERICA</span> <span class="hl-conn">From there</span>, it's an <span class="hl-swap">eight-kilometre ride</span> in the <span class="hl-loc">Snaefell Mountain Railway</span> <span class="hl-swap">to the</span> <span class="hl-ans">top</span>.</div><div class="cn-line"><span class="hl-conn">从那里</span>，再坐<span class="hl-loc">斯奈菲尔山地铁路</span><span class="hl-swap">走八公里</span><span class="hl-swap">到</span><span class="hl-ans">山顶</span>。【Q17 答案句 → top】</div></div>
+        <div class="dialog-turn"><div class="en-line"><span class="speaker-tag spk-woman">ERICA</span> <span class="hl-loc">Lunch</span> will be in the <span class="hl-trap">cafe</span>, giving you spectacular views of the <span class="hl-trap">island</span>.</div><div class="cn-line">午餐在<span class="hl-trap">咖啡馆</span>吃，能欣赏全<span class="hl-trap">岛</span>景色。（第 4 步——Q17 的窗口到此关闭）</div></div>
+        <div class="dialog-turn"><div class="en-line"><span class="speaker-tag spk-woman">ERICA</span> <span class="hl-loc">Day four</span> is free for you to explore, <span class="hl-swap">using the</span> <span class="hl-ans">pass</span> <span class="hl-swap">which we'll give you</span>.</div><div class="cn-line"><span class="hl-loc">第四天</span>自由活动，用我们发的<span class="hl-ans">通行证</span><span class="hl-swap">去逛</span>。【Q18 答案句 → pass】</div></div>
+        <div class="dialog-turn"><div class="en-line"><span class="speaker-tag spk-woman">ERICA</span> <span class="hl-conn">So</span> you <span class="hl-swap">won't have to pay</span> for <span class="hl-loc">travel on local transport</span>, <span class="hl-conn">or for</span> <span class="hl-loc">entrance to the island's heritage sites</span>.</div><div class="cn-line"><span class="hl-conn">所以</span><span class="hl-loc">本地公交</span>和<span class="hl-loc">岛上古迹门票</span>都<span class="hl-swap">不用花钱</span>。</div></div>
+        <div class="dialog-turn"><div class="en-line"><span class="speaker-tag spk-woman">ERICA</span> <span class="hl-conn">Or</span> you might just want to <span class="hl-swap">take it easy</span> in Douglas <span class="hl-conn">and</span> perhaps <span class="hl-swap">do a little light</span> <span class="hl-trap">shopping</span>.</div><div class="cn-line"><span class="hl-conn">或者</span>就在道格拉斯<span class="hl-swap">放松一下</span>，<span class="hl-conn">顺便</span><span class="hl-swap">逛逛小店</span>买点<span class="hl-trap">东西</span>。（换话题的闲话）</div></div>
+        <div class="dialog-turn"><div class="en-line"><span class="speaker-tag spk-woman">ERICA</span> <span class="hl-loc">The last full day, day five</span>, is for some people the <span class="hl-swap">highlight of the holiday</span>, <span class="hl-conn">with</span> a <span class="hl-swap">ride on the</span> <span class="hl-ans">steam</span> <span class="hl-loc">railway</span>, <span class="hl-loc">Douglas to Port Erin</span>.</div><div class="cn-line">最后<span class="hl-loc">一整天、第五天</span>，对有些人是<span class="hl-swap">假期亮点</span>：<span class="hl-conn">坐</span><span class="hl-ans">蒸汽</span><span class="hl-loc">火车</span>从<span class="hl-loc">道格拉斯到皮尔港</span>。【Q19 答案句 → steam】</div></div>
+        <div class="dialog-turn"><div class="en-line"><span class="speaker-tag spk-woman">ERICA</span> <span class="hl-conn">After some time to explore</span>, a <span class="hl-loc">coach</span> will take you to the <span class="hl-loc">headland</span> that overlooks the <span class="hl-loc">Calf of Man</span>, a small island just off the coast.</div><div class="cn-line"><span class="hl-conn">逛一阵之后</span>，大巴把你们送到<span class="hl-loc">海岬</span>，俯瞰<span class="hl-loc">马恩小牛岛</span>——一座离岸小岛。（换场）</div></div>
+        <div class="dialog-turn"><div class="en-line"><span class="speaker-tag spk-woman">ERICA</span> <span class="hl-conn">From there</span> you continue to <span class="hl-loc">Castletown</span>, <span class="hl-conn">which</span> <span class="hl-swap">used to be the</span> <span class="hl-ans">capital</span> of the Isle of Man, <span class="hl-conn">and</span> its <span class="hl-trap">mediaeval</span> <span class="hl-swap">castle</span>.</div><div class="cn-line"><span class="hl-conn">从那里</span>继续前往<span class="hl-loc">卡斯尔敦</span>，<span class="hl-conn">它</span><span class="hl-swap">曾是</span>马恩岛的<span class="hl-ans">首府</span>，<span class="hl-conn">还有</span>它那座<span class="hl-trap">中世纪</span><span class="hl-swap">城堡</span>。【Q20 答案句 → capital】</div></div>
+        <div class="dialog-turn"><div class="en-line"><span class="speaker-tag spk-woman">ERICA</span> <span class="hl-conn">And on day six</span> it's back to the <span class="hl-loc">ferry</span> – <span class="hl-conn">or</span> the <span class="hl-loc">airport</span>, if you flew to the island – <span class="hl-conn">and</span> time to go home.</div><div class="cn-line"><span class="hl-conn">第六天</span>回到<span class="hl-loc">渡轮</span>——<span class="hl-conn">或者</span>去<span class="hl-loc">机场</span>，如果你是坐飞机来的——然后回家。（换场，Q20 结束）</div></div>
+        <div class="dialog-turn"><div class="en-line"><span class="speaker-tag spk-woman">ERICA</span> <span class="hl-conn">Now</span> I'd like to tell you a bit more …</div><div class="cn-line"><span class="hl-conn">现在</span>我想再多讲一些……（录音到此切断）</div></div>
+      </div>
+    </details>
+  </div>
+</div>
     </div>
 </div>
 
@@ -2062,10 +2606,8 @@
 
         const cards = document.querySelectorAll('.slice-card');
         cards.forEach(card => {
-            const cardCat = card.getAttribute('data-category');
-            if (cat === 'all') {
-                card.style.display = 'block';
-            } else if (cat === cardCat) {
+            const cardCat = (card.getAttribute('data-category') || '').split(/\s+/);
+            if (cat === 'all' || cardCat.indexOf(cat) !== -1) {
                 card.style.display = 'block';
             } else {
                 card.style.display = 'none';

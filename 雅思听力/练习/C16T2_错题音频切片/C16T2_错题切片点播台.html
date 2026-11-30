@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>剑桥雅思 16 Test 2 Part 1 听力错题切片与考点点播台</title>
+    <title>剑桥雅思 16 Test 2 Part 1 + Part 2 + Part 4 听力错题切片与考点点播台</title>
     <style>
         :root {
             --bg-color: #0f172a;
@@ -725,8 +725,8 @@
     </div>
 
     <header>
-        <h1>剑桥雅思 16 Test 2 Part 1 + Part 4 · 听力错题切片与考点点播台</h1>
-        <p>Part 1 老照片数字化咨询 + Part 4 Health Benefits of Dance（舞蹈的健康益处）· 专攻数字轰炸 / 预判失真 / 定位词改写识别失败 / 题序错位连错</p>
+        <h1>剑桥雅思 16 Test 2 Part 1 + Part 2 + Part 4 · 听力错题切片与考点点播台</h1>
+        <p>Part 1 老照片数字化咨询 · Part 2 Minster Park 校园变更与 Food Hall（Q11–Q20 单选 + 匹配 + 五选二）· Part 4 Health Benefits of Dance（舞蹈的健康益处）· 专攻数字轰炸 / but 取消句漏听 / 地址对调伪造 / acting⇄drama 同义识别</p>
     </header>
 
     <!-- Global Full Audio Banner -->
@@ -783,11 +783,12 @@
 
     <!-- Filter Tabs -->
     <div class="filter-tabs">
-        <button class="tab-btn active" onclick="filterCategory('all', this)">全部切片与完整录音 (23)</button>
+        <button class="tab-btn active" onclick="filterCategory('all', this)">全部切片与完整录音 (37)</button>
+        <button class="tab-btn" onclick="filterCategory('part2', this)" style="color:#38bdf8;">🏫 篇章二 · Part 2 切片 (13)</button>
         <button class="tab-btn" onclick="filterCategory('part4', this)" style="color:#c084fc;">📚 Part 4 讲座切片 (12)</button>
-        <button class="tab-btn" onclick="filterCategory('full', this)">🎧 完整录音 (2)</button>
-        <button class="tab-btn" onclick="filterCategory('wrong', this)">🔴 错题精练 (13题)</button>
-        <button class="tab-btn" onclick="filterCategory('correct', this)">🟢 答对巩固 (7题)</button>
+        <button class="tab-btn" onclick="filterCategory('full', this)">🎧 完整录音 (3)</button>
+        <button class="tab-btn" onclick="filterCategory('wrong', this)">🔴 错题精练 (19题)</button>
+        <button class="tab-btn" onclick="filterCategory('correct', this)">🟢 答对巩固 (10题)</button>
         <button class="tab-btn" onclick="filterCategory('cat-number', this)">⚡ 数字轰炸 (Q2, Q3)</button>
         <button class="tab-btn" onclick="filterCategory('cat-predict', this)">🎯 预判纠偏 (Q4, Q9)</button>
         <button class="tab-btn" onclick="filterCategory('cat-logic', this)">🛡️ 否定与逻辑 (Q1, Q10)</button>
@@ -1722,6 +1723,759 @@
             <li><strong>Step 7：整句改写一个原词不留（Q35 work faster ⇄ process things more quickly）</strong>：<em>improves brain function</em> 被拆成 <em>forces their brain to…</em>，<em>work faster</em> 换成 <em>process things more quickly</em>。这类题只能靠 <strong>especially / because</strong> 定位答案句、靠句意兜底，不能等原词。</li>
             <li><strong>Step 8：结尾段的强调 + 结果句式（Q40 More importantly … so…that）</strong>：独白结尾段 <em>More importantly</em> 一出口就是最后一题的开始；<em>became a habit ⇄ made it a habit</em> 是句式改写，别等 became 原词。</li>
         </ul>
+        <!-- PART 2 SECTION DIVIDER -->
+        <div class="slice-card divider-card" data-category="part2" id="card-p2-divider">
+            <h2>🔻 PART 2 · Minster Park 校园变更与 Food Hall · 校长对家长独白</h2>
+            <p>战报：10 题对 4 错 6（错 Q11 / Q12 / Q14 / Q15 / Q17 / Q20）· 两大病灶：① <strong>but 之后的「取消信息」没接住</strong>——Q11 的 but he died、A 计划 didn't come about，Q15 的 Eventually ... but first，都是「先递给你一个选项，再当场否掉」；② <strong>选项三型改写没识别</strong>——Q12 两个校区地址对调、Q14 的 no change / everything will be healthy 双重否定、Q20 的 acting ⇄ drama classes（还要靠 start / already teach 定新旧）</p>
+        </div>
+
+        <!-- PART 2 LEGEND -->
+        <div class="slice-card legend-card" data-category="part2" id="card-p2-legend">
+            <strong>🎨 Part 2 五色标注图例</strong>
+            <div class="legend-row">
+                <span class="hl-loc">■ 定位词（题干⇄原文同词锁定）</span>
+                <span class="hl-swap">■ 题干⇄原文替换改写</span>
+                <span class="hl-conn">■ 转折/连词/强调信号</span>
+                <span class="hl-ans">■ 官方答案词</span>
+                <span class="hl-trap">■ 干扰陷阱词</span>
+            </div>
+        </div>
+
+        <!-- Q11 Card (Part 2) -->
+        <div class="slice-card" data-category="wrong part2" id="card-q11">
+            <div class="card-header">
+                <div>
+                    <span class="card-tag tag-wrong">Q11 · 答错 ✗</span>
+                    <span class="card-tag tag-p1">④逻辑坑 + ⑤改写坑</span>
+                    <span class="card-tag" style="background:rgba(251,191,36,0.2); color:#fbbf24; border:1px solid rgba(251,191,36,0.4);">but 取消句 + 两个选项当场被否</span>
+                    <h3 class="card-title">Q11: Dartfield House 原为市政办公楼 C，私宅 B 与游客中心 A 双双被 but 否掉</h3>
+                </div>
+                <div class="card-actions">
+                    <button class="play-card-btn" onclick="playAudio('11_Q11_Dartfield原为市政办公楼council与私宅游客中心双陷阱.mp3', 'Q11: Dartfield House 原为市政办公楼 C，私宅 B 与游客中心 A 双双被 but 否掉')">▶ 播放切片 (30s)</button>
+                    <button class="record-card-btn" id="rec-btn-q11" onclick="handleRecBtnClick('q11')">🎙️ 录音跟读</button>
+                </div>
+            </div>
+
+            <div class="user-rec-panel" id="user-rec-panel-q11" style="display:none;">
+                <div class="rec-panel-info">
+                    <span class="rec-status-dot"></span>
+                    <span class="rec-status-text">🔴 正在录制你的跟读...</span>
+                    <span class="rec-timer-badge" id="rec-time-q11">00:00</span>
+                </div>
+                <div class="rec-panel-btns">
+                    <button class="rec-btn-pill btn-play-user" onclick="playUserRecording('q11')">▶ 听我的跟读</button>
+                    <button class="rec-btn-pill btn-compare" onclick="compareOfficial('q11')">🔄 对比原声</button>
+                    <button class="rec-btn-pill btn-del" onclick="deleteRecording('q11')">🗑️ 删除</button>
+                </div>
+            </div>
+
+            <div class="card-body">
+                <div class="prompt-box">
+                    <div class="prompt-label">卷面题干 (Question)</div>
+                    <div class="prompt-text">Dartfield House school used to be<br>A a tourist information centre.　B a <span class="hl-trap">private home</span>.　C a <span class="hl-ans">local council building</span>.</div>
+                </div>
+
+                <div class="transcript-box">
+                    <strong>录音原文（答案句切片）：</strong><br>
+                    <span class="hl-loc">Dartfield House</span> is over a century old. It was commissioned by a businessman, Neville Richards, and <span class="hl-swap">intended as his family home</span>, <span class="hl-conn">but</span> he <span class="hl-trap">died before it was completed</span>. His heir chose to <span class="hl-swap">sell it to the local council</span>, <span class="hl-conn">who turned it into</span> <span class="hl-ans">offices [Q11 = C]</span>. A later plan to convert it into a <span class="hl-trap">tourist information centre</span> <span class="hl-conn">didn't come about</span> through lack of money, and instead it formed the nucleus of this school when it opened forty years ago.
+                </div>
+
+                <div class="diagnosis-box">
+                    <strong>🎯 考点拆解与定位路径（你的复盘：but 没抓）：</strong><br>
+1. <strong>定位路径</strong>：<span class="hl-loc">Dartfield House</span>（专有名词，全篇只出现这一次）→ 紧跟的 <em>over a century old</em> 告诉你这段在讲「历史」，而题干 <em>used to be</em> 要的正是历史；<br>
+2. <strong>改写对照（附中文）</strong>：used to be（曾经是）⇄ <span class="hl-swap">intended as his family home</span>（本来打算做他家的住宅，<strong>但从未实现</strong>）+ <span class="hl-swap">turned it into offices</span>（把它改成了办公楼）；「市政办公楼」⇄ <em>the local council ... offices</em>（地方议会把它改成办公室）。<strong>注意：intended 是「打算」，不是「曾经是」——这一层要是听错，B 就稳了。</strong><br>
+3. <strong>信号词（本题的命门）</strong>：这一句里有<strong>两处「取消」</strong>——① <span class="hl-conn">but</span> he died before it was completed：<strong>否掉 B（私宅）</strong>，房子没建成、没人住过；② <span class="hl-conn">didn't come about</span>：<strong>否掉 A（游客中心）</strong>，那个计划因为没钱没实现。<strong>三个选项，两个被当场取消，只剩 C。</strong><br>
+4. <strong>避坑（你说「but 没抓」）</strong>：你的耳朵停在了 <em>intended as his family home</em> 这个最像答案的名词短语上。<strong>听到 intended / planned / hoped / was going to，大脑要立刻挂一个问号：后来到底做了没有？</strong>答案永远在后面的 but / however / didn't / never 里。<strong>本题要练的语感：先听「取消」，再听「落实」。</strong>
+                </div>
+
+                <details class="bilingual-details">
+                    <summary class="bilingual-summary">
+                        <span class="summary-tag">📜 查看本切片完整听力原文与逐句翻译 <span class="toggle-badge">默认隐藏 · 盲听时收起</span></span>
+                        <span class="toggle-icon">▼</span>
+                    </summary>
+                    <div class="bilingual-body">
+                        <div class="dialog-turn">
+                            <div class="en-line"><span class="speaker-tag spk-man">HEAD</span> It was commissioned by a businessman, Neville Richards, and <span class="hl-swap">intended as his family home</span>, <span class="hl-conn">but</span> he <span class="hl-trap">died before it was completed</span>.</div>
+                            <div class="cn-line">它是由商人内维尔·理查兹出资建造的，<strong>本打算做他家的住宅</strong>，<strong>但</strong>房子还没建成他就<strong>去世了</strong>。【intended 只是打算；but he died = 当场否掉 B 私宅，因为从来没有住过人】</div>
+                        </div>
+                        <div class="dialog-turn">
+                            <div class="en-line"><span class="speaker-tag spk-man">HEAD</span> His heir chose to <span class="hl-swap">sell it to the local council</span>, <span class="hl-conn">who turned it into</span> <span class="hl-ans">offices [Q11]</span>.</div>
+                            <div class="cn-line">他的继承人把它<strong>卖给了地方议会</strong>，议会<strong>把它改成了办公楼</strong>。【Q11 → C：local council building ⇄ the local council ... turned it into offices；「卖 + 改建」这条动作链才是「曾经是」的实证】</div>
+                        </div>
+                        <div class="dialog-turn">
+                            <div class="en-line"><span class="speaker-tag spk-man">HEAD</span> A later plan to convert it into a <span class="hl-trap">tourist information centre</span> <span class="hl-conn">didn't come about</span> through lack of money, and instead it formed the nucleus of this school when it opened forty years ago.</div>
+                            <div class="cn-line">后来有个把它改成<strong>游客信息中心</strong>的计划，因为缺钱<strong>没能实现</strong>；它反而成了这所学校 40 年前创办时的核心建筑。【didn't come about = 第二个取消句，专杀 A；tourist information centre 前面就挂着 didn't，千万别选】</div>
+                        </div>
+                    </div>
+                </details>
+            </div>
+        </div>
+
+        <!-- Q12 Card (Part 2) -->
+        <div class="slice-card" data-category="wrong part2" id="card-q12">
+            <div class="card-header">
+                <div>
+                    <span class="card-tag tag-wrong">Q12 · 答错 ✗</span>
+                    <span class="card-tag tag-p1">⑥审题坑 + ④逻辑坑</span>
+                    <span class="card-tag" style="background:rgba(251,191,36,0.2); color:#fbbf24; border:1px solid rgba(251,191,36,0.4);">两个校区地址对调</span>
+                    <h3 class="card-title">Q12: 低年级校区原址要建住宅 B，C 把两个校区的地址对调了</h3>
+                </div>
+                <div class="card-actions">
+                    <button class="play-card-btn" onclick="playAudio('12_Q12_低年级校区原址建住宅与两校区对调陷阱.mp3', 'Q12: 低年级校区原址要建住宅 B，C 把两个校区的地址对调了')">▶ 播放切片 (42s)</button>
+                    <button class="record-card-btn" id="rec-btn-q12" onclick="handleRecBtnClick('q12')">🎙️ 录音跟读</button>
+                </div>
+            </div>
+
+            <div class="user-rec-panel" id="user-rec-panel-q12" style="display:none;">
+                <div class="rec-panel-info">
+                    <span class="rec-status-dot"></span>
+                    <span class="rec-status-text">🔴 正在录制你的跟读...</span>
+                    <span class="rec-timer-badge" id="rec-time-q12">00:00</span>
+                </div>
+                <div class="rec-panel-btns">
+                    <button class="rec-btn-pill btn-play-user" onclick="playUserRecording('q12')">▶ 听我的跟读</button>
+                    <button class="rec-btn-pill btn-compare" onclick="compareOfficial('q12')">🔄 对比原声</button>
+                    <button class="rec-btn-pill btn-del" onclick="deleteRecording('q12')">🗑️ 删除</button>
+                </div>
+            </div>
+
+            <div class="card-body">
+                <div class="prompt-box">
+                    <div class="prompt-label">卷面题干 (Question)</div>
+                    <div class="prompt-text">What is planned with regard to the <span class="hl-loc">lower school</span>?<br>A All buildings on the <span class="hl-trap">main site</span> will be improved.　B The <span class="hl-ans">lower school site</span> will be used for <span class="hl-ans">new homes</span>.　C Additional school buildings will be constructed on the <span class="hl-trap">lower school site</span>.</div>
+                </div>
+
+                <div class="transcript-box">
+                    <strong>录音原文（答案句切片）：</strong><br>
+                    The school has grown as the local population has increased, and I can now give you some news about the <span class="hl-loc">lower school site</span>, which is separated from the <span class="hl-loc">main site</span> by a road. Planning permission has been granted for development of both sites. The lower school <span class="hl-swap">will move to new buildings that will be constructed on the <span class="hl-loc">main site</span></span>. <span class="hl-conn">Developers will construct</span> <span class="hl-ans">houses on the existing lower school site [Q12 = B]</span>. Work on the new school buildings should start within the next few months.
+                </div>
+
+                <div class="diagnosis-box">
+                    <strong>🎯 考点拆解与定位路径（你的复盘：没看懂）：</strong><br>
+1. <strong>定位路径</strong>：<span class="hl-loc">lower school</span>（题干原词）→ 原文立刻出现 <span class="hl-loc">lower school site</span>，紧跟 <em>which is separated from the main site by a road</em>——<strong>这句是在帮你把两个校区「摆到地图上」，不是答案</strong>，答案在下面两句；<br>
+2. <strong>改写对照（附中文）</strong>：必须把两句话成对读——<br>
+　① <span class="hl-swap">The lower school will move to new buildings on the main site</span>（低年级部会<strong>搬到主校区</strong>的新楼）＝ 学生搬走；<br>
+　② <span class="hl-swap">Developers will construct houses on the existing lower school site</span>（开发商会<strong>在现有低年级校区</strong>建<strong>住宅</strong>）＝ 原地块变成房子。<br>
+　<strong>B 的 new homes ⇄ houses；the lower school site ⇄ the existing lower school site——这是唯一正确的配对。</strong><br>
+3. <strong>信号词</strong>：<span class="hl-conn">Developers will construct</span>——<strong>「开发商 + 建」一出现，答案必在这半句</strong>；前半句讲「学校搬去哪」，后半句才讲「原地变成什么」；<br>
+4. <strong>避坑（你说「没看懂」，其实是选项在做地址对调）</strong>：C 把①②两句的<strong>地点互换</strong>了——它说「新校舍建在低年级校区」，而原文是「低年级部搬到主校区、原地建住宅」。<strong>A 的 improved 也是伪造：原文是 construct new buildings，不是 improve 旧楼。</strong><br>
+　<strong>做这类「两个地点 + 两个动作」的题，草稿上画一个 2×2 表：主校区 / 低年级校区，各填一个动作，填完再看选项，对调型错误立刻现形。</strong>
+                </div>
+
+                <details class="bilingual-details">
+                    <summary class="bilingual-summary">
+                        <span class="summary-tag">📜 查看本切片完整听力原文与逐句翻译 <span class="toggle-badge">默认隐藏 · 盲听时收起</span></span>
+                        <span class="toggle-icon">▼</span>
+                    </summary>
+                    <div class="bilingual-body">
+                        <div class="dialog-turn">
+                            <div class="en-line"><span class="speaker-tag spk-man">HEAD</span> The school has grown as the local population has increased, and I can now give you some news about the <span class="hl-loc">lower school site</span>, which is separated from the <span class="hl-loc">main site</span> by a road.</div>
+                            <div class="cn-line">随着当地人口增长学校也在扩大；现在我要讲讲<strong>低年级校区</strong>的消息，它和<strong>主校区</strong>之间隔着一条马路。【两个校区第一次同时出现：这是「建地图」句，先记住低年级校区在马路另一侧】</div>
+                        </div>
+                        <div class="dialog-turn">
+                            <div class="en-line"><span class="speaker-tag spk-man">HEAD</span> Planning permission has been granted for development of both sites.</div>
+                            <div class="cn-line">两个校区的开发都已获得规划许可。【both sites = 两块地都要动，所以下面一定有两句话分别说这两块地】</div>
+                        </div>
+                        <div class="dialog-turn">
+                            <div class="en-line"><span class="speaker-tag spk-man">HEAD</span> The lower school <span class="hl-swap">will move to new buildings that will be constructed on the <span class="hl-loc">main site</span></span>.</div>
+                            <div class="cn-line">低年级部将<strong>搬到主校区新建的校舍</strong>。【动作①：学生 → 主校区；注意是「新建」，不是「改善旧楼」，A 出局】</div>
+                        </div>
+                        <div class="dialog-turn">
+                            <div class="en-line"><span class="speaker-tag spk-man">HEAD</span> <span class="hl-conn">Developers will construct</span> <span class="hl-ans">houses on the existing lower school site [Q12]</span>.</div>
+                            <div class="cn-line">开发商会<strong>在现有的低年级校区建住宅</strong>。【Q12 → B：houses ⇄ new homes；动作②：原地 → 住宅。B 与 C 的区别就在「哪块地建什么」】</div>
+                        </div>
+                        <div class="dialog-turn">
+                            <div class="en-line"><span class="speaker-tag spk-man">HEAD</span> Work on the new school buildings should start within the next few months.</div>
+                            <div class="cn-line">新校舍的工程将在几个月内开工。【时间信息，纯陪衬；听到这里说明上一句已经结束，不要回头改答案】</div>
+                        </div>
+                    </div>
+                </details>
+            </div>
+        </div>
+
+        <!-- Q13 Card (Part 2) -->
+        <div class="slice-card" data-category="correct part2" id="card-q13">
+            <div class="card-header">
+                <div>
+                    <span class="card-tag tag-correct">Q13 · 答对 ✓</span>
+                    <span class="card-tag tag-p1">④逻辑坑</span>
+                    <span class="card-tag" style="background:rgba(52,211,153,0.18); color:#34d399; border:1px solid rgba(52,211,153,0.4);">But → So 因果链框住答案</span>
+                    <h3 class="card-title">Q13: 餐饮改革是因为排队太久 A，C 选项与原文完全相反</h3>
+                </div>
+                <div class="card-actions">
+                    <button class="play-card-btn" onclick="playAudio('13_Q13_餐饮改革因为排队长与菜单不满反向陷阱.mp3', 'Q13: 餐饮改革是因为排队太久 A，C 选项与原文完全相反')">▶ 播放切片 (29s)</button>
+                    <button class="record-card-btn" id="rec-btn-q13" onclick="handleRecBtnClick('q13')">🎙️ 录音跟读</button>
+                </div>
+            </div>
+
+            <div class="user-rec-panel" id="user-rec-panel-q13" style="display:none;">
+                <div class="rec-panel-info">
+                    <span class="rec-status-dot"></span>
+                    <span class="rec-status-text">🔴 正在录制你的跟读...</span>
+                    <span class="rec-timer-badge" id="rec-time-q13">00:00</span>
+                </div>
+                <div class="rec-panel-btns">
+                    <button class="rec-btn-pill btn-play-user" onclick="playUserRecording('q13')">▶ 听我的跟读</button>
+                    <button class="rec-btn-pill btn-compare" onclick="compareOfficial('q13')">🔄 对比原声</button>
+                    <button class="rec-btn-pill btn-del" onclick="deleteRecording('q13')">🗑️ 删除</button>
+                </div>
+            </div>
+
+            <div class="card-body">
+                <div class="prompt-box">
+                    <div class="prompt-label">卷面题干 (Question)</div>
+                    <div class="prompt-text">The catering has been changed because of<br>A <span class="hl-ans">long queuing times</span>.　B changes to the <span class="hl-trap">school timetable</span>.　C <span class="hl-trap">dissatisfaction with the menus</span>.</div>
+                </div>
+
+                <div class="transcript-box">
+                    <strong>录音原文（答案句切片）：</strong><br>
+                    The canteen is always very busy throughout the lunch period. <span class="hl-conn">In fact</span>, it's often <span class="hl-swap">full to capacity</span>, <span class="hl-conn">because</span> a lot of our pupils <span class="hl-trap">like the food</span> that's on offer there. <span class="hl-conn">But</span> there's only <span class="hl-loc">one serving point</span>, <span class="hl-conn">so</span> most pupils have to <span class="hl-ans">wait a considerable time to be served [Q13 = A]</span>. This is obviously unsatisfactory, as they may have hardly finished their lunch before afternoon lessons start.
+                </div>
+
+                <div class="diagnosis-box">
+                    <strong>🎯 考点拆解与定位路径（你的复盘：这题答对了，值得固化）：</strong><br>
+1. <strong>定位路径</strong>：题干 <em>catering has been changed</em> → 原文这一段通篇在讲食堂为什么挤，<strong>一个 catering 都没有，但整段都在回答「为什么要改」</strong>；<br>
+2. <strong>改写对照（附中文）</strong>：long queuing times（排队时间长）⇄ <span class="hl-swap">wait a considerable time to be served</span>（要等相当长时间才轮到被服务）。<strong>queuing ⇄ wait to be served，long ⇄ a considerable time，两组同义替换叠在一起，这是本题唯一的难点。</strong><br>
+3. <strong>信号词</strong>：<span class="hl-conn">In fact</span>（把「很忙」升级为「满员」）→ <span class="hl-conn">because</span>（满员的原因：大家喜欢这儿的饭）→ <span class="hl-conn">But</span>（转折：只有一个供餐点）→ <span class="hl-conn">so</span>（结论：所以要等很久）。<strong>But … so … 这一对连词框住的那半句，就是答案。</strong><br>
+4. <strong>避坑（你答对的原因）</strong>：C 说「对菜单不满」，而原文明确 <span class="hl-trap">a lot of our pupils like the food</span>——<strong>这是反向陷阱，选项和原文正好相反</strong>。B 的 timetable 只出现在下一句 <em>before afternoon lessons start</em>，<strong>那是排队的后果，不是改革的原因</strong>。<br>
+　<strong>判据：because of 后面只能接「原因」；凡是以「后果」身份出现在句中的词，一律不选。</strong>
+                </div>
+
+                <details class="bilingual-details">
+                    <summary class="bilingual-summary">
+                        <span class="summary-tag">📜 查看本切片完整听力原文与逐句翻译 <span class="toggle-badge">默认隐藏 · 盲听时收起</span></span>
+                        <span class="toggle-icon">▼</span>
+                    </summary>
+                    <div class="bilingual-body">
+                        <div class="dialog-turn">
+                            <div class="en-line"><span class="speaker-tag spk-man">HEAD</span> The canteen is always very busy throughout the lunch period.</div>
+                            <div class="cn-line">食堂在整个午餐时段总是很忙。【场景铺垫，无答案】</div>
+                        </div>
+                        <div class="dialog-turn">
+                            <div class="en-line"><span class="speaker-tag spk-man">HEAD</span> <span class="hl-conn">In fact</span>, it's often <span class="hl-swap">full to capacity</span>, <span class="hl-conn">because</span> a lot of our pupils <span class="hl-trap">like the food</span> that's on offer there.</div>
+                            <div class="cn-line"><strong>事实上</strong>它经常<strong>满员</strong>，<strong>因为</strong>很多学生<strong>喜欢</strong>那里供应的饭菜。【full to capacity = 满员；这句明确说「喜欢饭菜」，直接把 C（对菜单不满）否掉】</div>
+                        </div>
+                        <div class="dialog-turn">
+                            <div class="en-line"><span class="speaker-tag spk-man">HEAD</span> <span class="hl-conn">But</span> there's only <span class="hl-loc">one serving point</span>, <span class="hl-conn">so</span> most pupils have to <span class="hl-ans">wait a considerable time to be served [Q13]</span>.</div>
+                            <div class="cn-line"><strong>但</strong>这里只有<strong>一个供餐点</strong>，<strong>所以</strong>大多数学生都得<strong>等相当长的时间</strong>才打到饭。【Q13 → A：long queuing times ⇄ wait a considerable time to be served；But 抛问题，so 给答案】</div>
+                        </div>
+                        <div class="dialog-turn">
+                            <div class="en-line"><span class="speaker-tag spk-man">HEAD</span> This is obviously unsatisfactory, as they may have hardly finished their lunch before afternoon lessons start.</div>
+                            <div class="cn-line">这显然令人不满，因为他们常常还没吃完午饭，下午的课就开始了。【lessons / timetable 在这里是「后果」，B 就是拿这个词骗你的，不能当原因】</div>
+                        </div>
+                    </div>
+                </details>
+            </div>
+        </div>
+
+        <!-- Q14 Card (Part 2) -->
+        <div class="slice-card" data-category="wrong part2" id="card-q14">
+            <div class="card-header">
+                <div>
+                    <span class="card-tag tag-wrong">Q14 · 答错 ✗</span>
+                    <span class="card-tag tag-p1">⑤改写坑 + ⑥审题坑</span>
+                    <span class="card-tag" style="background:rgba(251,191,36,0.2); color:#fbbf24; border:1px solid rgba(251,191,36,0.4);">no change / will be healthy 双重否定诱饵</span>
+                    <h3 class="card-title">Q14: 家长要提前定好去哪个供餐点 A，付款与健康两句都是「不变」</h3>
+                </div>
+                <div class="card-actions">
+                    <button class="play-card-btn" onclick="playAudio('14_Q14_家长早上先定供餐点与付款健康双诱饵.mp3', 'Q14: 家长要提前定好去哪个供餐点 A，付款与健康两句都是「不变」')">▶ 播放切片 (42s)</button>
+                    <button class="record-card-btn" id="rec-btn-q14" onclick="handleRecBtnClick('q14')">🎙️ 录音跟读</button>
+                </div>
+            </div>
+
+            <div class="user-rec-panel" id="user-rec-panel-q14" style="display:none;">
+                <div class="rec-panel-info">
+                    <span class="rec-status-dot"></span>
+                    <span class="rec-status-text">🔴 正在录制你的跟读...</span>
+                    <span class="rec-timer-badge" id="rec-time-q14">00:00</span>
+                </div>
+                <div class="rec-panel-btns">
+                    <button class="rec-btn-pill btn-play-user" onclick="playUserRecording('q14')">▶ 听我的跟读</button>
+                    <button class="rec-btn-pill btn-compare" onclick="compareOfficial('q14')">🔄 对比原声</button>
+                    <button class="rec-btn-pill btn-del" onclick="deleteRecording('q14')">🗑️ 删除</button>
+                </div>
+            </div>
+
+            <div class="card-body">
+                <div class="prompt-box">
+                    <div class="prompt-label">卷面题干 (Question)</div>
+                    <div class="prompt-text">Parents are asked to<br>A <span class="hl-ans">help their children to decide in advance which serving point to use</span>.　B <span class="hl-trap">make sure their children have enough money for food</span>.　C <span class="hl-trap">advise their children on healthy food to eat</span>.</div>
+                </div>
+
+                <div class="transcript-box">
+                    <strong>录音原文（答案句切片）：</strong><br>
+                    It'll have several serving areas, and I'll give you more details about those in a minute, <span class="hl-conn">but</span> one thing we <span class="hl-loc">ask you to do</span>, to help in the smooth running of the food hall, is to <span class="hl-swap">discuss with your children each morning which type of food they want to eat that day</span>, <span class="hl-conn">so</span> they can go <span class="hl-ans">straight to the relevant serving point [Q14 = A]</span>. There won't be <span class="hl-trap">any junk food</span> – <span class="hl-trap">everything on offer will be healthy</span> – and there's <span class="hl-trap">no change to the current system of paying</span> for lunches by topping up your child's electronic payment card online.
+                </div>
+
+                <div class="diagnosis-box">
+                    <strong>🎯 考点拆解与定位路径（你的复盘：掉进陷阱）：</strong><br>
+1. <strong>定位路径</strong>：<span class="hl-loc">we ask you to do</span>（我们请你们做一件事）——<strong>题干 Parents are asked to 就是这句的被动改写，一个字都不用猜</strong>；<br>
+2. <strong>改写对照（附中文）</strong>：decide in advance（提前决定）⇄ <span class="hl-swap">discuss with your children each morning which type of food they want to eat that day</span>（每天早上和孩子商量当天想吃什么）；which serving point to use（用哪个供餐点）⇄ <span class="hl-ans">go straight to the relevant serving point</span>（直接去对应的供餐点）。<strong>「提前」在原文里被拆成两个具体动作：早上 + 当天。</strong><br>
+3. <strong>信号词</strong>：<span class="hl-conn">so</span> they can go straight to...——<strong>so 前面是「家长要做的」，so 后面是「做这件事的目的」</strong>；题干问「被要求做什么」，只取 so 前面那半句；<br>
+4. <strong>避坑（你说「掉进陷阱」，掉的就是下面这两个否定句）</strong>：<br>
+　· <strong>B 的陷阱</strong>：<span class="hl-trap">there's no change to the current system of paying</span>——付款方式<strong>不变</strong>，所以根本没人要求家长「确保孩子带够钱」，B 是把「提到了付款」当成「要求付款」；<br>
+　· <strong>C 的陷阱</strong>：<span class="hl-trap">There won't be any junk food – everything on offer will be healthy</span>——<strong>学校已经保证全部健康</strong>，不需要家长再「建议吃健康食品」，C 是把「结果」倒推成「家长的任务」。<br>
+　<strong>铁律：题干问 asked / required / recommended 时，只在「要求句」里取动作；凡是 no change / there won't be / already 这类现状陈述，都不是要求。</strong>
+                </div>
+
+                <details class="bilingual-details">
+                    <summary class="bilingual-summary">
+                        <span class="summary-tag">📜 查看本切片完整听力原文与逐句翻译 <span class="toggle-badge">默认隐藏 · 盲听时收起</span></span>
+                        <span class="toggle-icon">▼</span>
+                    </summary>
+                    <div class="bilingual-body">
+                        <div class="dialog-turn">
+                            <div class="en-line"><span class="speaker-tag spk-man">HEAD</span> So, we've had a new food hall built, and this will come into use next week.</div>
+                            <div class="cn-line">所以我们新盖了一个 Food Hall，下周启用。【场景切换句，从这里开始进入 Food Hall 话题】</div>
+                        </div>
+                        <div class="dialog-turn">
+                            <div class="en-line"><span class="speaker-tag spk-man">HEAD</span> It'll have several serving areas, and I'll give you more details about those in a minute, <span class="hl-conn">but</span> one thing we <span class="hl-loc">ask you to do</span>, to help in the smooth running of the food hall, is to <span class="hl-swap">discuss with your children each morning which type of food they want to eat that day</span>, <span class="hl-conn">so</span> they can go <span class="hl-ans">straight to the relevant serving point [Q14]</span>.</div>
+                            <div class="cn-line">它会有好几个供餐区，细节我稍后讲；<strong>但</strong>有一件事我们<strong>请你们</strong>做，好让 Food Hall 运转顺畅，那就是<strong>每天早上和孩子商量当天想吃什么</strong>，这样他们就能<strong>直接去对应的供餐点</strong>。【Q14 → A：decide in advance ⇄ discuss each morning ... that day；which serving point to use ⇄ go straight to the relevant serving point】</div>
+                        </div>
+                        <div class="dialog-turn">
+                            <div class="en-line"><span class="speaker-tag spk-man">HEAD</span> There won't be <span class="hl-trap">any junk food</span> – <span class="hl-trap">everything on offer will be healthy</span> – and there's <span class="hl-trap">no change to the current system of paying</span> for lunches by topping up your child's electronic payment card online.</div>
+                            <div class="cn-line"><strong>不会</strong>有任何垃圾食品——<strong>供应的全部都健康</strong>——而且付款方式<strong>不变</strong>，仍然是线上给孩子电子支付卡充值。【两句都是「现状/保证」，不是「要求」：C（建议吃健康食品）被 everything will be healthy 否掉，B（确保带够钱）被 no change to payment 否掉】</div>
+                        </div>
+                    </div>
+                </details>
+            </div>
+        </div>
+
+        <!-- Q15 Card (Part 2) -->
+        <div class="slice-card" data-category="wrong part2" id="card-q15">
+            <div class="card-header">
+                <div>
+                    <span class="card-tag tag-wrong">Q15 · 答错 ✗</span>
+                    <span class="card-tag tag-p1">④逻辑坑 + ⑤改写坑</span>
+                    <span class="card-tag" style="background:rgba(251,191,36,0.2); color:#fbbf24; border:1px solid rgba(251,191,36,0.4);">served ≠ eat：A 是「供餐」陷阱</span>
+                    <h3 class="card-title">Q15: 旧食堂可以带饭进去吃 C，A 的「仍供餐」与 storage 都是坑</h3>
+                </div>
+                <div class="card-actions">
+                    <button class="play-card-btn" onclick="playAudio('15_Q15_旧食堂可带饭进入与仅存桌椅和储物误导.mp3', 'Q15: 旧食堂可以带饭进去吃 C，A 的「仍供餐」与 storage 都是坑')">▶ 播放切片 (22s)</button>
+                    <button class="record-card-btn" id="rec-btn-q15" onclick="handleRecBtnClick('q15')">🎙️ 录音跟读</button>
+                </div>
+            </div>
+
+            <div class="user-rec-panel" id="user-rec-panel-q15" style="display:none;">
+                <div class="rec-panel-info">
+                    <span class="rec-status-dot"></span>
+                    <span class="rec-status-text">🔴 正在录制你的跟读...</span>
+                    <span class="rec-timer-badge" id="rec-time-q15">00:00</span>
+                </div>
+                <div class="rec-panel-btns">
+                    <button class="rec-btn-pill btn-play-user" onclick="playUserRecording('q15')">▶ 听我的跟读</button>
+                    <button class="rec-btn-pill btn-compare" onclick="compareOfficial('q15')">🔄 对比原声</button>
+                    <button class="rec-btn-pill btn-del" onclick="deleteRecording('q15')">🗑️ 删除</button>
+                </div>
+            </div>
+
+            <div class="card-body">
+                <div class="prompt-box">
+                    <div class="prompt-label">卷面题干 (Question)</div>
+                    <div class="prompt-text">What does the speaker say about the existing canteen?<br>A <span class="hl-trap">Food will still be served there</span>.　B <span class="hl-trap">Only staff will have access to it</span>.　C <span class="hl-ans">Pupils can take their food into it</span>.</div>
+                </div>
+
+                <div class="transcript-box">
+                    <strong>录音原文（答案句切片）：</strong><br>
+                    You may be wondering <span class="hl-loc">what will happen to the old canteen</span>. <span class="hl-ans">We'll still have tables and chairs in there</span>, and <span class="hl-swap">pupils can eat food</span> from the food hall <span class="hl-conn">or</span> lunch they've brought from home. <span class="hl-conn">Eventually</span>, we may use <span class="hl-trap">part of</span> the canteen for <span class="hl-trap">storage</span>, <span class="hl-conn">but first</span> we'll see how many pupils go in there at lunchtime.
+                </div>
+
+                <div class="diagnosis-box">
+                    <strong>🎯 考点拆解与定位路径（你的复盘：听错，捕捉 storage 选了 A）：</strong><br>
+1. <strong>定位路径</strong>：<span class="hl-loc">what will happen to the old canteen</span>——<strong>题干 the existing canteen 就是 old canteen 的同义改写</strong>，听到这句就知道整段都在回答本题；<br>
+2. <strong>改写对照（附中文）</strong>：pupils can take their food into it（学生可以把食物带进去）⇄ <span class="hl-swap">pupils can eat food from the food hall or lunch they've brought from home</span>（学生可以在那儿吃 Food Hall 的饭，或者自己从家带的饭）。<strong>eat 换成 take … into，是「在里吃」换成「带进去」，意思完全一样。</strong><br>
+3. <strong>信号词</strong>：<span class="hl-ans">We'll still have tables and chairs</span>（still = 还保留，所以人还能进去）→ <span class="hl-conn">or</span>（两种来源：买来的 / 自带的）→ <span class="hl-conn">Eventually … but first</span>（最终可能改用途，但现在先看人流）——<strong>but first 一出现，就把前面「可能改储物」降级成「以后的事」</strong>；<br>
+4. <strong>避坑（你听到 storage 就选了 A，问题出在 served 这个词）</strong>：<strong>A 说的是「还会在那儿供餐」（food will still be <u>served</u>），原文说的是「学生可以在那儿吃」（pupils can <u>eat</u>）。</strong>serve = 有供餐点卖饭给你；eat = 你拿着饭在那儿吃——<strong>这是「供给侧」和「消费侧」的区别，也是本题唯一的杀点。</strong><br>
+　另外两条：<strong>storage 前面有 part of（只有一部分）和 Eventually（最终可能），后面还紧跟 but first</strong>，三重降级，绝推不出 B（只给员工用）或 A（还在供餐）。<strong>看到 Eventually / may / part of / but first，一律当「未定」，不能拿来当答案。</strong>
+                </div>
+
+                <details class="bilingual-details">
+                    <summary class="bilingual-summary">
+                        <span class="summary-tag">📜 查看本切片完整听力原文与逐句翻译 <span class="toggle-badge">默认隐藏 · 盲听时收起</span></span>
+                        <span class="toggle-icon">▼</span>
+                    </summary>
+                    <div class="bilingual-body">
+                        <div class="dialog-turn">
+                            <div class="en-line"><span class="speaker-tag spk-man">HEAD</span> You may be wondering <span class="hl-loc">what will happen to the old canteen</span>.</div>
+                            <div class="cn-line">你们可能想知道旧食堂会怎么样。【题干 the existing canteen 的同义改写就在这句：old canteen = existing canteen】</div>
+                        </div>
+                        <div class="dialog-turn">
+                            <div class="en-line"><span class="speaker-tag spk-man">HEAD</span> <span class="hl-ans">We'll still have tables and chairs in there</span>, and <span class="hl-swap">pupils can eat food</span> from the food hall <span class="hl-conn">or</span> lunch they've brought from home.</div>
+                            <div class="cn-line">我们<strong>还会在那儿保留桌椅</strong>，学生可以在那儿吃 Food Hall 的饭，<strong>或者</strong>自己从家里带来的午饭。【Q15 → C：take their food into it ⇄ eat food ... or lunch they've brought from home；still 只说明空间继续开放，不是「供餐」】</div>
+                        </div>
+                        <div class="dialog-turn">
+                            <div class="en-line"><span class="speaker-tag spk-man">HEAD</span> <span class="hl-conn">Eventually</span>, we may use <span class="hl-trap">part of</span> the canteen for <span class="hl-trap">storage</span>, <span class="hl-conn">but first</span> we'll see how many pupils go in there at lunchtime.</div>
+                            <div class="cn-line"><strong>最终</strong>我们<strong>可能</strong>把食堂的<strong>一部分</strong>用来<strong>储物</strong>，<strong>但首先</strong>要看午餐时间有多少学生进去。【三个降级词叠在一起：Eventually + may + part of，后面还有 but first；这么弱的表述推不出任何确定选项，你被「最后一个实词」带走了】</div>
+                        </div>
+                    </div>
+                </details>
+            </div>
+        </div>
+        <!-- Q16 Card (Part 2) -->
+        <div class="slice-card" data-category="correct part2" id="card-q16">
+            <div class="card-header">
+                <div>
+                    <span class="card-tag tag-correct">Q16 · 答对 ✓</span>
+                    <span class="card-tag tag-p1">⑤改写坑</span>
+                    <span class="card-tag" style="background:rgba(52,211,153,0.18); color:#34d399; border:1px solid rgba(52,211,153,0.4);">each day ⇄ daily，每周只是「排菜单」</span>
+                    <h3 class="card-title">Q16: World Adventures 每天换一国菜 → D daily change in menu</h3>
+                </div>
+                <div class="card-actions">
+                    <button class="play-card-btn" onclick="playAudio('16_Q16_World_Adventures每日换一国菜与每周菜单陷阱.mp3', 'Q16: World Adventures 每天换一国菜 → D daily change in menu')">▶ 播放切片 (22s)</button>
+                    <button class="record-card-btn" id="rec-btn-q16" onclick="handleRecBtnClick('q16')">🎙️ 录音跟读</button>
+                </div>
+            </div>
+
+            <div class="user-rec-panel" id="user-rec-panel-q16" style="display:none;">
+                <div class="rec-panel-info">
+                    <span class="rec-status-dot"></span>
+                    <span class="rec-status-text">🔴 正在录制你的跟读...</span>
+                    <span class="rec-timer-badge" id="rec-time-q16">00:00</span>
+                </div>
+                <div class="rec-panel-btns">
+                    <button class="rec-btn-pill btn-play-user" onclick="playUserRecording('q16')">▶ 听我的跟读</button>
+                    <button class="rec-btn-pill btn-compare" onclick="compareOfficial('q16')">🔄 对比原声</button>
+                    <button class="rec-btn-pill btn-del" onclick="deleteRecording('q16')">🗑️ 删除</button>
+                </div>
+            </div>
+
+            <div class="card-body">
+                <div class="prompt-box">
+                    <div class="prompt-label">卷面题干 (Question)</div>
+                    <div class="prompt-text"><strong>16 World Adventures</strong> —— 从 A–D 中选一条评论：<br>A pupils help to plan menus.　B only vegetarian food.　C different food every week.　D <span class="hl-ans">daily change in menu</span>.</div>
+                </div>
+
+                <div class="transcript-box">
+                    <strong>录音原文（答案句切片）：</strong><br>
+                    One serving point we call <span class="hl-loc">World Adventures</span>. This will serve <span class="hl-ans">a different country's cuisine each day [Q16 = D]</span>, maybe Chinese one day and Lebanese the next. <span class="hl-conn">The menus will be planned for a week at a time</span>, so pupils will know what's going to be available the whole of that week.
+                </div>
+
+                <div class="diagnosis-box">
+                    <strong>🎯 考点拆解与定位路径（你的复盘：这题答对了）：</strong><br>
+1. <strong>定位路径</strong>：<span class="hl-loc">World Adventures</span> 是专有名词，<strong>听到就对上了 16 题</strong>，不用等题干任何一个词；<br>
+2. <strong>改写对照（附中文）</strong>：daily change in menu（菜单每天变）⇄ <span class="hl-ans">a different country's cuisine each day</span>（每天供应一个不同国家的菜）。<strong>each day ⇄ daily，different cuisine ⇄ change in menu（换菜系 = 换菜单）</strong>；<br>
+3. <strong>信号词</strong>：<span class="hl-conn">The menus will be planned for a week at a time</span>——<strong>这句是给 C（different food every week）准备的诱饵</strong>：一周一订的是「排菜单的计划周期」，不是「换菜频率」；<br>
+4. <strong>避坑（C 与 D 的唯一区别）</strong>：<strong>C 说「每周换一次」，D 说「每天换」。</strong>原文 <em>each day</em> 在第 2 句、<em>a week at a time</em> 在第 3 句，两个时间词前后夹击。<strong>判据：问「变多快」只看频率副词（each day / every day / daily），而「plan for a week」是管理动作，不是频率。</strong>这条判据同样能救 Q17。
+                </div>
+
+                <details class="bilingual-details">
+                    <summary class="bilingual-summary">
+                        <span class="summary-tag">📜 查看本切片完整听力原文与逐句翻译 <span class="toggle-badge">默认隐藏 · 盲听时收起</span></span>
+                        <span class="toggle-icon">▼</span>
+                    </summary>
+                    <div class="bilingual-body">
+                        <div class="dialog-turn">
+                            <div class="en-line"><span class="speaker-tag spk-man">HEAD</span> One serving point we call <span class="hl-loc">World Adventures</span>.</div>
+                            <div class="cn-line">有一个供餐点我们叫它 <strong>World Adventures</strong>。【专有名词定位，16 题从这里开始】</div>
+                        </div>
+                        <div class="dialog-turn">
+                            <div class="en-line"><span class="speaker-tag spk-man">HEAD</span> This will serve <span class="hl-ans">a different country's cuisine each day [Q16]</span>, maybe Chinese one day and Lebanese the next.</div>
+                            <div class="cn-line">它<strong>每天</strong>供应<strong>一个不同国家的菜</strong>，也许今天中餐、明天黎巴嫩菜。【Q16 → D：each day ⇄ daily；different country's cuisine ⇄ change in menu；后半个例子句是在帮你确认「每天换」】</div>
+                        </div>
+                        <div class="dialog-turn">
+                            <div class="en-line"><span class="speaker-tag spk-man">HEAD</span> <span class="hl-conn">The menus will be planned for a week at a time</span>, so pupils will know what's going to be available the whole of that week.</div>
+                            <div class="cn-line"><strong>菜单一次排一周</strong>，这样学生就能知道整周有什么。【这是 C（每周换菜）的诱饵：一周一订是「排菜单」，不是「换菜」；听到 week 不要急着选 C】</div>
+                        </div>
+                    </div>
+                </details>
+            </div>
+        </div>
+
+        <!-- Q17 Card (Part 2) -->
+        <div class="slice-card" data-category="wrong part2" id="card-q17">
+            <div class="card-header">
+                <div>
+                    <span class="card-tag tag-wrong">Q17 · 答错 ✗</span>
+                    <span class="card-tag tag-p1">⑤改写坑 + ③句意坑</span>
+                    <span class="card-tag" style="background:rgba(251,191,36,0.2); color:#fbbf24; border:1px solid rgba(251,191,36,0.4);">make suggestions ⇄ help to plan menus</span>
+                    <h3 class="card-title">Q17: Street Life 让学生提建议 → A pupils help to plan menus</h3>
+                </div>
+                <div class="card-actions">
+                    <button class="play-card-btn" onclick="playAudio('17_Q17_Street_Life让学生提建议与每周轮换诱饵.mp3', 'Q17: Street Life 让学生提建议 → A pupils help to plan menus')">▶ 播放切片 (22s)</button>
+                    <button class="record-card-btn" id="rec-btn-q17" onclick="handleRecBtnClick('q17')">🎙️ 录音跟读</button>
+                </div>
+            </div>
+
+            <div class="user-rec-panel" id="user-rec-panel-q17" style="display:none;">
+                <div class="rec-panel-info">
+                    <span class="rec-status-dot"></span>
+                    <span class="rec-status-text">🔴 正在录制你的跟读...</span>
+                    <span class="rec-timer-badge" id="rec-time-q17">00:00</span>
+                </div>
+                <div class="rec-panel-btns">
+                    <button class="rec-btn-pill btn-play-user" onclick="playUserRecording('q17')">▶ 听我的跟读</button>
+                    <button class="rec-btn-pill btn-compare" onclick="compareOfficial('q17')">🔄 对比原声</button>
+                    <button class="rec-btn-pill btn-del" onclick="deleteRecording('q17')">🗑️ 删除</button>
+                </div>
+            </div>
+
+            <div class="card-body">
+                <div class="prompt-box">
+                    <div class="prompt-label">卷面题干 (Question)</div>
+                    <div class="prompt-text"><strong>17 Street Life</strong> —— 从 A–D 中选一条评论：<br>A <span class="hl-ans">pupils help to plan menus</span>.　B only vegetarian food.　C <span class="hl-trap">different food every week</span>.　D daily change in menu.</div>
+                </div>
+
+                <div class="transcript-box">
+                    <strong>录音原文（答案句切片）：</strong><br>
+                    <span class="hl-loc">Street Life</span> is also international, with food from <span class="hl-trap">three particular cultures</span>. <span class="hl-conn">We'll ask pupils to</span> <span class="hl-ans">make suggestions [Q17 = A]</span>, so perhaps sometimes there'll be food from Thailand, Ethiopia and Mexico, and then <span class="hl-trap">one of them will be replaced by Jamaican food for a week or two</span>.
+                </div>
+
+                <div class="diagnosis-box">
+                    <strong>🎯 考点拆解与定位路径（你的复盘：捕捉丢失）：</strong><br>
+1. <strong>定位路径</strong>：<span class="hl-loc">Street Life</span> 专有名词，听到即锁 17 题；紧跟 <em>also international</em>（也是国际风味）——<strong>注意这个 also：它在提醒你「和上一家 World Adventures 同属国际路线」，所以别把 D（每天换）再给一家</strong>；<br>
+2. <strong>改写对照（附中文）</strong>：pupils help to plan menus（学生参与策划菜单）⇄ <span class="hl-ans">We'll ask pupils to make suggestions</span>（我们会请学生提建议）。<strong>「提建议」＝参与决定菜单，这是本题唯一需要跨的一层抽象。</strong><br>
+3. <strong>信号词</strong>：<span class="hl-conn">We'll ask pupils to</span>——<strong>ask sb to do 一出现，说明「有人被邀请参与」，而 A 是全篇唯一以 pupils 开头的选项</strong>；主语对上了，答案就定了；<br>
+4. <strong>避坑（你说「捕捉丢失」）</strong>：你听到 <em>three particular cultures</em> 就开始猜 B（只有素食）或 C（每周换菜），<strong>结果把后面真正的主句 ask pupils to make suggestions 整句滑过去了</strong>。而 C 的诱饵是句尾 <em>for a week or two</em>——<strong>注意它说的是「其中一种被牙买加菜替换一两周」，不是「每周全换」</strong>。<br>
+　<strong>匹配题的正确姿势：本句的主句动词（ask）永远比修饰成分（three cultures / a week or two）重要。</strong>
+                </div>
+
+                <details class="bilingual-details">
+                    <summary class="bilingual-summary">
+                        <span class="summary-tag">📜 查看本切片完整听力原文与逐句翻译 <span class="toggle-badge">默认隐藏 · 盲听时收起</span></span>
+                        <span class="toggle-icon">▼</span>
+                    </summary>
+                    <div class="bilingual-body">
+                        <div class="dialog-turn">
+                            <div class="en-line"><span class="speaker-tag spk-man">HEAD</span> <span class="hl-loc">Street Life</span> is also international, with food from <span class="hl-trap">three particular cultures</span>.</div>
+                            <div class="cn-line"><strong>Street Life</strong> 也是国际风味，供应<strong>三种特定文化</strong>的食物。【三种文化是背景，不是选项；also 说明它和上一家同属国际路线】</div>
+                        </div>
+                        <div class="dialog-turn">
+                            <div class="en-line"><span class="speaker-tag spk-man">HEAD</span> <span class="hl-conn">We'll ask pupils to</span> <span class="hl-ans">make suggestions [Q17]</span>, so perhaps sometimes there'll be food from Thailand, Ethiopia and Mexico, and then <span class="hl-trap">one of them will be replaced by Jamaican food for a week or two</span>.</div>
+                            <div class="cn-line">我们<strong>会请学生提建议</strong>，所以有时会有泰国、埃塞俄比亚和墨西哥菜，然后<strong>其中一种会被牙买加菜替换一两周</strong>。【Q17 → A：make suggestions ⇄ help to plan menus；for a week or two 是「替换周期」，不是「每周全换」，C 是这里来的】</div>
+                        </div>
+                    </div>
+                </details>
+            </div>
+        </div>
+
+        <!-- Q18 Card (Part 2) -->
+        <div class="slice-card" data-category="correct part2" id="card-q18">
+            <div class="card-header">
+                <div>
+                    <span class="card-tag tag-correct">Q18 · 答对 ✓</span>
+                    <span class="card-tag tag-p1">⑤改写坑</span>
+                    <span class="card-tag" style="background:rgba(52,211,153,0.18); color:#34d399; border:1px solid rgba(52,211,153,0.4);">don't eat meat or fish ⇄ vegetarian</span>
+                    <h3 class="card-title">Q18: Speedy Italian 只供素食 → B only vegetarian food</h3>
+                </div>
+                <div class="card-actions">
+                    <button class="play-card-btn" onclick="playAudio('18_Q18_Speedy_Italian只供素食与不吃肉鱼改写.mp3', 'Q18: Speedy Italian 只供素食 → B only vegetarian food')">▶ 播放切片 (20s)</button>
+                    <button class="record-card-btn" id="rec-btn-q18" onclick="handleRecBtnClick('q18')">🎙️ 录音跟读</button>
+                </div>
+            </div>
+
+            <div class="user-rec-panel" id="user-rec-panel-q18" style="display:none;">
+                <div class="rec-panel-info">
+                    <span class="rec-status-dot"></span>
+                    <span class="rec-status-text">🔴 正在录制你的跟读...</span>
+                    <span class="rec-timer-badge" id="rec-time-q18">00:00</span>
+                </div>
+                <div class="rec-panel-btns">
+                    <button class="rec-btn-pill btn-play-user" onclick="playUserRecording('q18')">▶ 听我的跟读</button>
+                    <button class="rec-btn-pill btn-compare" onclick="compareOfficial('q18')">🔄 对比原声</button>
+                    <button class="rec-btn-pill btn-del" onclick="deleteRecording('q18')">🗑️ 删除</button>
+                </div>
+            </div>
+
+            <div class="card-body">
+                <div class="prompt-box">
+                    <div class="prompt-label">卷面题干 (Question)</div>
+                    <div class="prompt-text"><strong>18 Speedy Italian</strong> —— 从 A–D 中选一条评论：<br>A pupils help to plan menus.　B <span class="hl-ans">only vegetarian food</span>.　C different food every week.　D daily change in menu.</div>
+                </div>
+
+                <div class="transcript-box">
+                    <strong>录音原文（答案句切片）：</strong><br>
+                    The <span class="hl-loc">Speedy Italian</span> Serving Point will cater particularly for the many pupils who <span class="hl-swap">don't eat meat or fish [Q18 = B]</span>. They can be sure that <span class="hl-ans">all the food served there is suitable for them</span>. There'll be <span class="hl-trap">plenty of variety</span>, so they shouldn't get bored with the food.
+                </div>
+
+                <div class="diagnosis-box">
+                    <strong>🎯 考点拆解与定位路径（你的复盘：这题答对了）：</strong><br>
+1. <strong>定位路径</strong>：<span class="hl-loc">Speedy Italian</span> 专有名词，一出现即锁 18 题；<br>
+2. <strong>改写对照（附中文）</strong>：only vegetarian food（只有素食）⇄ <span class="hl-swap">pupils who don't eat meat or fish</span>（不吃肉也不吃鱼的学生）+ <span class="hl-ans">all the food served there is suitable for them</span>（那儿供应的所有食物都适合他们）。<strong>「不吃肉和鱼」＝素食者；「全部都适合他们」＝只有素食（only）</strong>——<strong>这是「双向定义」：先用否定定义人，再用「全部」定义供给。</strong><br>
+3. <strong>信号词</strong>：<span class="hl-conn">all the food served there</span>——<strong>all 是 only 的同义改写</strong>，看到 all + suitable，就等于看到 only；<br>
+4. <strong>避坑（这题的诱饵是句尾的 variety）</strong>：<em>plenty of variety, so they shouldn't get bored</em>——<strong>「种类多」很容易让人误选 C（每周换）或 D（每天换）</strong>，但 variety 只是「菜色丰富」，既没说每天换、也没说每周换。<strong>判据：variety / choice / range 只表示「多」，不表示「变」；表示「变」必须出现 change / different + 时间词。</strong>
+                </div>
+
+                <details class="bilingual-details">
+                    <summary class="bilingual-summary">
+                        <span class="summary-tag">📜 查看本切片完整听力原文与逐句翻译 <span class="toggle-badge">默认隐藏 · 盲听时收起</span></span>
+                        <span class="toggle-icon">▼</span>
+                    </summary>
+                    <div class="bilingual-body">
+                        <div class="dialog-turn">
+                            <div class="en-line"><span class="speaker-tag spk-man">HEAD</span> The <span class="hl-loc">Speedy Italian</span> Serving Point will cater particularly for the many pupils who <span class="hl-swap">don't eat meat or fish [Q18]</span>.</div>
+                            <div class="cn-line"><strong>Speedy Italian</strong> 供餐点主要服务那些<strong>不吃肉也不吃鱼</strong>的学生。【Q18 → B：don't eat meat or fish ⇄ vegetarian；cater for = 专门服务】</div>
+                        </div>
+                        <div class="dialog-turn">
+                            <div class="en-line"><span class="speaker-tag spk-man">HEAD</span> They can be sure that <span class="hl-ans">all the food served there is suitable for them</span>.</div>
+                            <div class="cn-line">他们可以确定，<strong>那儿供应的所有食物都适合他们</strong>。【all + suitable = only，这一句把「素食者可吃」升级为「只供素食」，B 的 only 就在这里】</div>
+                        </div>
+                        <div class="dialog-turn">
+                            <div class="en-line"><span class="speaker-tag spk-man">HEAD</span> There'll be <span class="hl-trap">plenty of variety</span>, so they shouldn't get bored with the food.</div>
+                            <div class="cn-line">会有<strong>很多种类</strong>，所以他们不会吃腻。【variety 只表示「多」，不表示「换」——C / D 的诱饵就藏在这里】</div>
+                        </div>
+                    </div>
+                </details>
+            </div>
+        </div>
+
+        <!-- Q19-20 Card (Part 2) -->
+        <div class="slice-card" data-category="wrong part2" id="card-q19-20">
+            <div class="card-header">
+                <div>
+                    <span class="card-tag tag-wrong">Q19-20 · 答错 1/2 ✗</span>
+                    <span class="card-tag tag-p1">⑤改写坑 + ⑥审题坑</span>
+                    <span class="card-tag" style="background:rgba(251,191,36,0.2); color:#fbbf24; border:1px solid rgba(251,191,36,0.4);">acting ⇄ drama classes，靠动词定新旧</span>
+                    <h3 class="card-title">Q19-20: 新增课后班 = piano + acting(drama)，游泳/骑行/声光是「已有」</h3>
+                </div>
+                <div class="card-actions">
+                    <button class="play-card-btn" onclick="playAudio('19-20_Q19-20_新增课后班drama与piano和游泳骑行声光干扰.mp3', 'Q19-20: 新增课后班 = piano + acting(drama)，游泳/骑行/声光是「已有」')">▶ 播放切片 (66s)</button>
+                    <button class="record-card-btn" id="rec-btn-q19-20" onclick="handleRecBtnClick('q19-20')">🎙️ 录音跟读</button>
+                </div>
+            </div>
+
+            <div class="user-rec-panel" id="user-rec-panel-q19-20" style="display:none;">
+                <div class="rec-panel-info">
+                    <span class="rec-status-dot"></span>
+                    <span class="rec-status-text">🔴 正在录制你的跟读...</span>
+                    <span class="rec-timer-badge" id="rec-time-q19-20">00:00</span>
+                </div>
+                <div class="rec-panel-btns">
+                    <button class="rec-btn-pill btn-play-user" onclick="playUserRecording('q19-20')">▶ 听我的跟读</button>
+                    <button class="rec-btn-pill btn-compare" onclick="compareOfficial('q19-20')">🔄 对比原声</button>
+                    <button class="rec-btn-pill btn-del" onclick="deleteRecording('q19-20')">🗑️ 删除</button>
+                </div>
+            </div>
+
+            <div class="card-body">
+                <div class="prompt-box">
+                    <div class="prompt-label">卷面题干 (Question)</div>
+                    <div class="prompt-text">Which <strong>TWO</strong> optional after-school lessons are <strong>new</strong>?（A–E 选两个）<br>A <span class="hl-trap">swimming</span>　B <span class="hl-ans">piano</span>　C <span class="hl-ans">acting</span>　D <span class="hl-trap">cycling</span>　E <span class="hl-trap">theatre sound and lighting</span></div>
+                </div>
+
+                <div class="transcript-box">
+                    <strong>录音原文（答案句切片）：</strong><br>
+                    Now, after-school lessons. These are very popular with pupils, <span class="hl-trap">particularly swimming</span>. In fact, there's a <span class="hl-trap">waiting list</span> for lessons. <span class="hl-trap">Cycling</span> is another favourite … <span class="hl-conn">As you know</span>, we have a well-equipped performance centre, and <span class="hl-conn">we're going to start</span> <span class="hl-ans">drama classes [Q20 = C acting]</span> in there too. … We <span class="hl-trap">already teach</span> a number of pupils to use the <span class="hl-trap">sound and lighting</span> systems in the centre, and <span class="hl-conn">a former pupil has given</span> a magnificent grand <span class="hl-ans">piano [Q19 = B]</span> to the school, so a few pupils will be able to learn at the school instead of going to the local college.
+                </div>
+
+                <div class="diagnosis-box">
+                    <strong>🎯 考点拆解与定位路径（你的复盘：acting 同义替换 drama 没反应过来）：</strong><br>
+1. <strong>定位路径</strong>：题干 <em>after-school lessons</em> → 原文 <em>Now, after-school lessons.</em> 原词直呼，<strong>这是本节的开场路标</strong>；<br>
+2. <strong>改写对照（附中文）</strong>：<span class="hl-ans">acting（表演）⇄ drama classes（戏剧课）</span>——这是本题唯一需要跨的抽象层；<strong>piano ⇄ a magnificent grand piano ... a few pupils will be able to learn</strong>（有人捐了三角钢琴，所以少数学生能在校内学）——「piano 课」在原文里根本没有 lesson 这个词，<strong>得靠「given a piano → learn at the school」推出来</strong>；<br>
+3. <strong>信号词（新旧的分水岭，全在这四个动词上）</strong>：<br>
+　· <span class="hl-conn">we're going to start</span> drama classes → <strong>要开始 = 新增</strong>；<br>
+　· <span class="hl-conn">a former pupil has given</span> a grand piano → <strong>刚捐来 = 因此新增</strong>；<br>
+　· <span class="hl-trap">already teach</span> sound and lighting → <strong>已经在教 = 旧</strong>；<br>
+　· <span class="hl-trap">particularly swimming / wait list / Cycling is another favourite</span> → <strong>正在火爆 = 旧</strong>；<br>
+4. <strong>避坑（你只勾了 piano，漏了 acting）</strong>：<strong>漏的原因不是没听见 drama，而是听见了没把它翻译成 acting。</strong>选项用 <em>acting</em>（动名词，指「表演」这门课），原文用 <em>drama classes</em>（戏剧课）——<strong>「戏剧课」和「表演课」在你的中文词库里是两个词，但在考场上是同一件事。</strong><br>
+　<strong>修复动作：听到任何「课/活动」的名词，立刻在心里列一遍同义家族——drama = acting = theatre；piano = music；swimming = pool。选项里出现家族成员，就是它。</strong>
+                </div>
+
+                <details class="bilingual-details">
+                    <summary class="bilingual-summary">
+                        <span class="summary-tag">📜 查看本切片完整听力原文与逐句翻译 <span class="toggle-badge">默认隐藏 · 盲听时收起</span></span>
+                        <span class="toggle-icon">▼</span>
+                    </summary>
+                    <div class="bilingual-body">
+                        <div class="dialog-turn">
+                            <div class="en-line"><span class="speaker-tag spk-man">HEAD</span> Now, after-school lessons. These are very popular with pupils, <span class="hl-trap">particularly swimming</span>. In fact, there's a <span class="hl-trap">waiting list</span> for lessons.</div>
+                            <div class="cn-line">接下来是课后班。这些课很受学生欢迎，<strong>尤其是游泳</strong>，甚至还有<strong>等候名单</strong>。【swimming 是「已经在火爆」的旧课，A 出局；waiting list 说明需求大，不是新开】</div>
+                        </div>
+                        <div class="dialog-turn">
+                            <div class="en-line"><span class="speaker-tag spk-man">HEAD</span> <span class="hl-trap">Cycling</span> is another favourite, and I'm delighted that dozens of pupils make use of the chance to learn to ride in off-road conditions.</div>
+                            <div class="cn-line"><strong>骑行</strong>是另一个热门项目，我很高兴有几十个学生利用这个机会学习越野骑行。【D 出局：another favourite = 又一个已有的热门课】</div>
+                        </div>
+                        <div class="dialog-turn">
+                            <div class="en-line"><span class="speaker-tag spk-man">HEAD</span> <span class="hl-conn">As you know</span>, we have a well-equipped performance centre, and <span class="hl-conn">we're going to start</span> <span class="hl-ans">drama classes [Q20 = C]</span> in there too.</div>
+                            <div class="cn-line"><strong>如你们所知</strong>，我们有一个设备齐全的表演中心，我们<strong>还将在那里开设戏剧课</strong>。【Q20 → C acting：drama classes ⇄ acting；going to start = 新增的信号动词；As you know 只是铺垫，别把它当「已有」】</div>
+                        </div>
+                        <div class="dialog-turn">
+                            <div class="en-line"><span class="speaker-tag spk-man">HEAD</span> Pupils will be able to join in just for fun or work up to taking part in a play. We hope to put on at least one a year.</div>
+                            <div class="cn-line">学生可以只为好玩而参加，也可以一步步练到参演一部戏。我们希望每年至少上演一部。【play 是「戏剧课」的补充说明，不是新选项；这里没有新信息，不用落笔】</div>
+                        </div>
+                        <div class="dialog-turn">
+                            <div class="en-line"><span class="speaker-tag spk-man">HEAD</span> We <span class="hl-trap">already teach</span> a number of pupils to use the <span class="hl-trap">sound and lighting</span> systems in the centre, and <span class="hl-conn">a former pupil has given</span> a magnificent grand <span class="hl-ans">piano [Q19 = B]</span> to the school, so a few pupils will be able to learn at the school instead of going to the local college, as many of them do at the moment.</div>
+                            <div class="cn-line">我们<strong>已经在教</strong>一些学生使用中心的<strong>声光系统</strong>；而且<strong>一位校友刚刚捐赠</strong>了一架气派的三角<strong>钢琴</strong>，所以少数学生将能在校内学习，而不必像现在很多人那样去当地学院上课。【Q19 → B：given a piano → learn at the school；E 出局：already teach = 已有；「instead of going to the local college」说明以前只能去外面学，现在校内有 = 新增】</div>
+                        </div>
+                    </div>
+                </details>
+            </div>
+        </div>
+
+        <!-- PART 2 FULL AUDIO -->
+        <div class="slice-card" data-category="full part2" id="card-full2">
+            <div class="card-header">
+                <div>
+                    <span class="card-tag tag-correct">完整精听 · Part 2 全篇</span>
+                    <span class="card-tag tag-p1">连贯语流 · 转折词抗漂移训练</span>
+                    <h3 class="card-title">Part 2 完整录音（Q11–Q20 Minster Park 校园变更与 Food Hall）</h3>
+                </div>
+                <div class="card-actions">
+                    <button class="play-card-btn" onclick="playAudio('Section_2_Full_Minster_Park校园变更与Food_Hall.mp3', 'Part 2 完整录音：Minster Park 校园变更与 Food Hall')">▶ 播放完整 Part 2</button>
+                    <button class="record-card-btn" id="rec-btn-full2" onclick="handleRecBtnClick('full2')">🎙️ 录音跟读</button>
+                </div>
+            </div>
+
+            <div class="user-rec-panel" id="user-rec-panel-full2" style="display:none;">
+                <div class="rec-panel-info">
+                    <span class="rec-status-dot"></span>
+                    <span class="rec-status-text">🔴 正在录制你的跟读...</span>
+                    <span class="rec-timer-badge" id="rec-time-full2">00:00</span>
+                </div>
+                <div class="rec-panel-btns">
+                    <button class="rec-btn-pill btn-play-user" onclick="playUserRecording('full2')">▶ 听我的跟读</button>
+                    <button class="rec-btn-pill btn-compare" onclick="compareOfficial('full2')">🔄 对比原声</button>
+                    <button class="rec-btn-pill btn-del" onclick="deleteRecording('full2')">🗑️ 删除</button>
+                </div>
+            </div>
+
+            <div class="card-body">
+                <div class="transcript-box" style="font-size:0.98rem; max-height:280px; overflow-y:auto;">
+                    <strong>【完整音频实战目标】</strong>：约 7 分 14 秒（397s–831s），含报站、读题停顿、独白与检查时间。<strong>三遍法：</strong><br>
+                    <strong>第 1 遍（盲听 + 只记转折）</strong>：拿一张纸，分成两栏「被否掉的 / 被确认的」，<strong>每听到 but / however / didn't / never / no change，就在左栏记一个词</strong>——本套 6 道错题里有 4 道是「听到了、但没接住否定」；<br>
+                    <strong>第 2 遍（写答案）</strong>：正常做题，但要求每题落笔前说出「依据动词」——Q11 是 turned into、Q12 是 construct、Q15 是 eat、Q17 是 ask、Q20 是 start / already teach；<br>
+                    <strong>第 3 遍（对答案 + 回听错点）</strong>：把 Q11、Q15 的 but 句、Q17 的 ask 句、Q20 的 drama 句各回放两遍，<strong>只听动词，不听名词</strong>。<br>
+                    <strong>冲刺要求：</strong>Q11–Q15 五道单选必须在「转折词落地后 3 秒内」落笔，不许在选择间反复比较——本篇的错题全部产生于「反复比较」的那几秒。
+                </div>
+            </div>
+        </div>
+
+        <!-- PART 2 REVIEW -->
+        <div class="slice-card" data-category="part2" id="card-p2-review">
+            <div class="card-header">
+                <div>
+                    <span class="card-tag" style="background:rgba(251,191,36,0.2); color:#fbbf24; border:1px solid rgba(251,191,36,0.4);">🏁 篇章二复盘</span>
+                    <h3 class="card-title">Minster Park 三条病根：but 取消句 / 地址对调 / 靠名词猜改写</h3>
+                </div>
+            </div>
+            <div class="card-body">
+                <div class="diagnosis-box">
+                    <strong>病根 1：but 之后的「取消」没接住（Q11、Q15）</strong><br>
+                    ① Q11：<em>intended as his family home, <strong>but</strong> he died before it was completed</em> —— 房子从没建成、没人住过，B 被这句话取消；<br>
+                    ② Q11 第二层：<em>a later plan … <strong>didn't come about</strong></em> —— A 也被取消；<br>
+                    ③ Q15：<em><strong>Eventually</strong> … may … <strong>part of</strong> … for storage, <strong>but first</strong> …</em> —— 三重降级 + but first，storage 根本不能当结论。<br>
+                    <strong>修复：每听到 intended / planned / may / eventually / part of，立刻在选项旁打「?」；听到 but / didn't / never / no change，立刻在选项旁打「✗」。等 ✗ 全部打完，剩下的那个才是答案。</strong>
+                </div>
+                <div class="diagnosis-box">
+                    <strong>病根 2：选项在做「地址对调」（Q12）</strong><br>
+                    原文两句：低年级部 → <strong>搬到主校区</strong>（新楼）；开发商 → <strong>在低年级校区原址建住宅</strong>。<br>
+                    C 把两句的地点<strong>互换</strong>：「新校舍建在低年级校区」。<strong>这是雅思听力最爱的伪造方式——动作都对、地点对调。</strong><br>
+                    <strong>修复：凡出现两个地点 + 两个动作，草稿上画 2×2 表（地点 × 动作），先填满再读选项；对调型错误立刻现形。</strong>
+                </div>
+                <div class="diagnosis-box">
+                    <strong>病根 3：匹配题靠名词猜，不听动词（Q17、Q20）</strong><br>
+                    ① Q17 你抓住了 <em>three particular cultures</em>，却漏了主句 <em>We'll ask pupils to make suggestions</em> → A；<br>
+                    ② Q20 你听见了 <em>drama classes</em>，但没把它翻译成选项里的 <em>acting</em>，只勾了 piano。<br>
+                    <strong>修复：匹配题的答案永远是「主句动词 + 它的宾语」，修饰成分（三种文化、一两周、every week）只负责造诱饵。听到名词先别落笔，等动词。</strong>
+                </div>
+                <div class="diagnosis-box">
+                    <strong>四步精练（下一篇 Part 2 照这个走）</strong><br>
+                    <strong>Step 1</strong> 读题 45 秒：把 11–15 的题干动词圈出来（used to be / planned / changed because of / asked to / say about），<strong>五道单选全是「动词题」，动词就是定位器</strong>；<br>
+                    <strong>Step 2</strong> 16–18 匹配题先在选项旁写中文：A 学生参与定菜单 / B 只素食 / C 每周换 / D 每天换，<strong>四个选项必须能一句话说清，否则听的时候来不及比</strong>；<br>
+                    <strong>Step 3</strong> 19–20 五选二：<strong>先在草稿上把 A–E 全写下来，听到一个划一个</strong>，不要只在脑子里记——你漏 acting 就是因为脑子里同时挂着五个词；<br>
+                    <strong>Step 4</strong> 落笔前 3 秒自检：这个选项的依据是哪个<strong>动词</strong>？如果找不到动词，只是「好像听到了这个词」，就先空着，等下一句。
+                </div>
+            </div>
+        </div>
         <!-- PART 4 SECTION DIVIDER -->
         <div class="slice-card divider-card" data-category="part4" id="card-p4-divider">
             <h2>🔻 PART 4 · Health Benefits of Dance 舞蹈的健康益处 · 学术独白讲座</h2>

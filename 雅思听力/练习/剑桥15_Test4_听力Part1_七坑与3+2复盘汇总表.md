@@ -1,4 +1,4 @@
-# 📊 剑桥雅思 15 Test 4 听力 Part 1 + Part 4 复盘表（基于七坑表 + 3+2/9大陷阱体系）
+# 📊 剑桥雅思 15 Test 4 听力 Part 1 + Part 2 + Part 4 复盘表（基于七坑表 + 3+2/9大陷阱体系）
 
 > 🎧 **音频切片点播台直达**：[C15T4_错题切片点播台.html](file:///Users/gtkj/jona/jona-brain/English/雅思/雅思听力/练习/C15T4_错题音频切片/C15T4_错题切片点播台.html) ｜ 📂 [切片总目录](file:///Users/gtkj/jona/jona-brain/English/雅思/雅思听力/练习/切片/index.html) ｜ 📊 [剑15 Test 3 复盘表](file:///Users/gtkj/jona/jona-brain/English/雅思/雅思听力/练习/剑桥15_Test3_听力Part1_七坑与3+2复盘汇总表.md) ｜ 📊 [剑15 Test 2 复盘表](file:///Users/gtkj/jona/jona-brain/English/雅思/雅思听力/练习/剑桥15_Test2_听力Part1_七坑与3+2复盘汇总表.md) ｜ 📊 [剑15 Test 1 复盘表](file:///Users/gtkj/jona/jona-brain/English/雅思/雅思听力/练习/剑桥15_Test1_听力Part1_七坑与3+2复盘汇总表.md)
 >
@@ -144,7 +144,119 @@
 
 ---
 
-## 篇章二：Part 4（Q31 - Q40）How the Industrial Revolution affected life in Britain 工业革命如何改变英国生活
+## 篇章二：Part 2（Q11 - Q20）Croft Valley Park 公园改造说明会（地图标注 + 两组五选二）
+
+*卷面要求：Questions 11-16 **Label the map below（Write the correct letter, A-H）**；Questions 17-18、19-20 **Choose TWO letters, A-E**。*
+*本次模考战绩：**9 / 10**（答对：Q11 D, Q12 C, Q13 G, Q14 H, Q15 A, Q16 E, Q18 D, Q19 A, Q20 C；错题：**Q17**，你选了 C）*
+*结构：六道**地图标注** + 两组**五选二**。**地图题 6/6 全对** —— 这是这套最值钱的地方；唯一失分是 Q17 **句意听错**（把 `ask adults not to…` 的宾语当成主语，听成「成年人怎么样」）。*
+*（「我的答案」一栏按你的口述还原；若与当时填涂不同请自行订正。）*
+
+**图上字母说明**：本表给的是**官方字母答案 + 录音里的方位判断链**。地图题真正的判据是方位词（next to / near / by / to the right of / at the end of / on a bend / just south of）与时态词（still / used to…but now / hoping to / at present），字母只是这些关系的结果。B、F 两个字母本题不用。
+
+| 题号 | 我的答案 | 正确答案 | 结果 | 7坑分类 / 3+2定位 | 答案路径 / 关键录音原文 | 错因分析、认知心理与盲点深度诊断 | 音频切片直达 |
+| :--- | :--- | :--- | :---: | :--- | :--- | :--- | :---: |
+| **Q11** | D | **D** | ✓ | **⑤方位改写**<br>【**T7程度** / **T3原词陷阱**】<br>(`P2逻辑` / `A2改写`) | 原文: *"The **café** continues to serve an assortment of drinks and snacks, and is **still in the same place**, **looking out over the lake** and **next to the old museum**."* | **地图题第一刀：still = 位置没变。** still 一出口就否掉"搬家"的可能，只剩两个方位词：`over the lake`（面朝/俯瞰湖）+ `next to the old museum`（紧贴老博物馆）。**assortment of drinks and snacks 是纯噪音** —— 听到一串实词容易以为在讲新设施。 | [▶ Q11 音频](file:///Users/gtkj/jona/jona-brain/English/雅思/雅思听力/练习/C15T4_错题音频切片/11_Q11_咖啡厅cafe仍在原处临湖邻老博物馆.mp3) |
+| **Q12** | C | **C** | ✓ | **④时态钉死**<br>【**T2转折** / **T7程度**】<br>(`P2逻辑` / `A2改写`) | 原文: *"We're **hoping to change** the location of the **toilets**, and **bring them nearer to the centre of the park** as they're a bit **out of the way** **at present**, **near the adventure playground**, **in the corner of your map**."* | **一句两个时态，取 at present 那一半。** `hoping to` 之后的 centre of the park 是**计划**，图上根本没有"中心"这个点；现状由 `out of the way`（偏僻）+ `near the adventure playground` + `in the corner of your map`（说话人直接给坐标）三重锁死。**铁律：hoping to / planning to / going to 之后的内容一律不进地图。** | [▶ Q12 音频](file:///Users/gtkj/jona/jona-brain/English/雅思/雅思听力/练习/C15T4_错题音频切片/12_Q12_厕所toilets未来移至公园中心靠冒险乐园.mp3) |
+| **Q13** | G | **G** | ✓ | **②旧位置陷阱**<br>【**T2转折** / **T1修正**】<br>(`P2逻辑` / `A2改写`) | 原文: *"They **used to be behind the old museum**, **but** we've **now** used the **space near the south gate** – **between the park boundary and the path that goes past the lake towards the old museum**."* | **used to … but now … = 旧 vs 新，答案永远在 now 之后。** `behind the old museum` 出现更早、更具体，手会先动 —— 这是全篇最容易丢的一分。新位置是"两条线夹出来的一块"：公园边界 + 绕湖通往博物馆的那条小路之间。**动作：听到 used to 先在草稿写"旧"，不图上标。** | [▶ Q13 音频](file:///Users/gtkj/jona/jona-brain/English/雅思/雅思听力/练习/C15T4_错题音频切片/13_Q13_正式花园formal_gardens移到南门旁小路之间.mp3) |
+| **Q14** | H | **H** | ✓ | **⑤介词分层**<br>【**T8对象** / **T9并列**】<br>(`P2逻辑` / `A2改写`) | 原文: *"It's **by the glass houses**, **just to the right of the path from the south gate**. You have to look for it as it's a bit **hidden in the trees**."* | **两个方位短语缺一不可**：`by the glass houses` 定参照物，`just to the right of the path from the south gate` 定方向。**right 以"从南门往里走"为参照**，不是以看图方向为参照 —— 不画路直接判左右，是地图题最常见的错法。`for adults and children` 只是使用人群，不是 Q17/18 的伏笔。 | [▶ Q14 音频](file:///Users/gtkj/jona/jona-brain/English/雅思/雅思听力/练习/C15T4_错题音频切片/14_Q14_户外健身房outdoor_gym玻璃房旁小路右侧.mp3) |
+| **Q15** | A | **A** | ✓ | **⑤路径层级**<br>【**T8对象**】<br>(`P3改写` / `A2改写`) | 原文: *"It's **near the old museum**, **at the end of a little path that leads off from the main path between the lake and the museum**."* | **难点是"路的层级"：主路 → 岔出的小路 → 小路尽头。** `at the end of a little path`（不是主路边）+ `leads off from the main path`（从主路岔出）两个词合起来，才排除掉"主路边"那几个字母。`in constant use during the evenings and holidays` 是使用频率，纯噪音。 | [▶ Q15 音频](file:///Users/gtkj/jona/jona-brain/English/雅思/雅思听力/练习/C15T4_错题音频切片/15_Q15_滑板坡道skateboard_ramp老博物馆旁小径尽头.mp3) |
+| **Q16** | E | **E** | ✓ | **④绝对方向优先**<br>【**T9并列**】<br>(`P2逻辑` / `A2改写`) | 原文: *"It's **on a bend in the path that goes round the east side of the lake**, **just south of the adventure playground**."* | **两个独立坐标，任意一个都能定字母。** `on a bend`（转弯处）＋ `east side of the lake`（环湖东侧）是相对路线的描述，`just south of` 是**绝对方向**、最可靠。`to attract bees and butterflies` 是目的状语，不参与定位。**also 提示这是与滑板坡道并列的第二处新增，两句要分开记。** | [▶ Q16 音频](file:///Users/gtkj/jona/jona-brain/English/雅思/雅思听力/练习/C15T4_错题音频切片/16_Q16_野花区wild_flowers环湖东侧小径转弯处.mp3) |
+| **Q17** | **C**（只给更小的孩子） | **A**（孩子必须有人看管） | ✗ | **③句意听错** + **④主语漂移**<br>【**T8对象** / **T2转折**】<br>(`P3改写` / `A2改写`) | 原文: *"Children can choose whatever activities they want to do, **irrespective of their age**, **but** we do **ask adults not to leave them on their own there**."* | **你把 `ask sb not to do` 的宾语当成了主语。** 句子结构是 `we（主语）+ do ask（强调谓语）+ adults（宾语）+ not to leave them…`，<strong>adults 是"被要求的人"，不是"句子在讲的人"</strong>。听到 adults 就往"成年人 / 年龄"上联想，于是落到 C；而 C 的唯一证据句 `irrespective of their age`（不论年龄）就在前半句，**恰恰把 C 否掉**。正确项 A ⇄ `ask adults not to leave them on their own`（要求大人不要把孩子单独留下 = 孩子必须有人看管）。 | [▶ Q17-Q18 音频](file:///Users/gtkj/jona/jona-brain/English/雅思/雅思听力/练习/C15T4_错题音频切片/17_Q18_冒险乐园免费开放与须成人看管.mp3) |
+| **Q18** | D | **D** | ✓ | **⑤同义替换**<br>【**T3原词陷阱**】<br>(`P2改写` / `A1原词`) | 原文: *"It's open **year-round**, **though** it **closes early in the winter months**, and **entrance is completely free**."* | **`entrance is completely free` ⇄ No payment is required**（入场完全免费 ⇄ 不需要付费）。**though 后面是 B 的诱饵**：`closes early in the winter months` 是**提前关门**，不是"冬天涨价"。同一个五选二里，D 在第一句句末、A 在第二句 but 之后，**中间隔着一整句 —— 听完一句就落笔，必然只拿到一个。** | [▶ Q17-Q18 音频](file:///Users/gtkj/jona/jona-brain/English/雅思/雅思听力/练习/C15T4_错题音频切片/17_Q18_冒险乐园免费开放与须成人看管.mp3) |
+| **Q19** | A | **A** | ✓ | **④时态 + 半真项**<br>【**T1修正** / **T7程度**】<br>(`P2逻辑` / `A2改写`) | 原文: *"**At present** the glass houses are open from 10am to 3pm **Mondays to Thursdays**, and it's **hoped to extend this to the weekend soon**."* | **`周一到周四` + `希望很快延到周末` ⇄ 周末（目前）关闭。** 这是一个"还没有"的答案：hoped to extend 说明**周末还没开**。同段的 `We're grateful to all those who helped us` 是**感谢已出力出钱的人，不是招募志愿者**（B 的坑）。 | [▶ Q19-Q20 音频](file:///Users/gtkj/jona/jona-brain/English/雅思/雅思听力/练习/C15T4_错题音频切片/19_Q20_玻璃房火灾损毁与周末关闭.mp3) |
+| **Q20** | C | **C** | ✓ | **⑤同义替换**<br>【**T3原词陷阱** / **T7程度**】<br>(`P2改写` / `A2改写`) | 原文: *"A huge amount of work has been done on them to repair the damage following the **disastrous fire** that recently **destroyed their western side**. **Over £80,000 was spent on** replacing the glass walls… **although** … the collection of **tropical palm trees** has proved **too expensive to replace** up to now."* | **`disastrous fire destroyed their western side` ⇄ badly damaged by fire。** 两个"半真"陷阱都在钱上：`£80,000` 花在**玻璃墙（已换好）**，钱不够的是**棕榈树（没补种）** —— 所以 D（修玻璃还要钱）和 E（能看到热带棕榈）都错。**凡听到数字，逐个问"这笔钱花在什么上"。** | [▶ Q19-Q20 音频](file:///Users/gtkj/jona/jona-brain/English/雅思/雅思听力/练习/C15T4_错题音频切片/19_Q20_玻璃房火灾损毁与周末关闭.mp3) |
+
+---
+
+## 💡 Part 2 深度诊断：三类缺陷（一个真错，两个可固化）
+
+### 缺陷一：句意听错 —— `ask sb not to do` 的宾语被当成主语（Q17）
+
+这是本次唯一的真错，也是最值钱的一条。
+
+| 你听到的 | 句子的真实结构 |
+| :--- | :--- |
+| "adults …" → 以为在讲**成年人** | `we`（主语，公园管理方） + `do ask`（强调谓语） + `adults`（**宾语，被要求的人**） + `not to leave them on their own` |
+
+因为主语听成了 adults，整句就被理解成"这是成年人的事 / 有的大人才能玩"，再一联想年龄，就选到 C（Some activities are only for younger children）。
+
+**而 C 的反证句就在同一句的前半段**：`irrespective of their age`（不论年龄）—— 它把 C 直接否掉。
+
+**正确项 A** ⇄ `we do ask adults not to leave them on their own there` = 我们要求大人不要把孩子单独留下 = **孩子必须有人看管**。
+
+> **规则**：`ask / tell / allow / want / encourage sb to do` —— **sb 永远是"被管的人"，句子的主语永远在动词前面**。听到这类动词，先把 sb 圈起来，再找主语。
+
+### 缺陷二：五选二的两个答案分居两句，听完一句就落笔会漏（Q17-18 / Q19-20）
+
+- Q17/18：D 在第一句句末（`entrance is completely free`），A 在第二句 `but` 之后（`we do ask adults not to…`），中间隔着一整句 `Children can choose whatever activities…`；
+- Q19/20：C 在第一段（`disastrous fire`），A 在第三段（`At present … Mondays to Thursdays`），跨了三句。
+
+**规则：五选二一律等两组句子讲完再勾，勾完回看有没有第二个。**
+
+### 缺陷三："半真"干扰 —— 钱花了 ≠ 问题解决了（Q19/20，你已拿下）
+
+- `£80,000` 花在**玻璃墙**（已换）上，钱不够的是**棕榈树**（没补种）→ D、E 都错；
+- `Mondays to Thursdays` + `hoped to extend` = **周末目前关闭** → A 对；
+- `grateful to all those who helped us` = **感谢已捐款出力的人**，不是招募 → B 错。
+
+**这一组你全对，说明"半真项要拆开核"这个动作你已经有，继续保持。**
+
+---
+
+## 🎯 Part 2 靶向精练四步法
+
+### Step 1：地图方位三件套默写 · 10 分钟
+
+0.8x 听 Q11-Q16，只写三栏：
+
+| 时态词 | 参照物 | 方向介词 |
+| :--- | :--- | :--- |
+| still / used to…now / hoping to / at present | lake · gates · museum · playground · glass houses | next to / by / to the right of / at the end of / on a bend / just south of |
+
+写完对照六题答案，看哪一栏漏了就补哪一栏。**六题全对说明三栏都对，只需缩短反应时间。**
+
+### Step 2：`ask sb not to do` 句型专练 · 10 分钟
+
+把 Q17 那一句拆成四段默写：
+
+```
+we  |  do ask  |  adults  |  not to leave them on their own there
+主语   强调谓语    宾语         宾语补足语
+```
+
+再换三个动词各造一句（tell / allow / want），确保"sb 不是主语"这条固化。
+
+### Step 3：五选二"两句一勾"训练 · 10 分钟
+
+听 Q17-18 与 Q19-20 两段，**第一遍只在听完两组句子后勾一次**；第二遍允许边听边勾，对比两次结果。目标：两次一致。
+
+### Step 4：数字与钱归属核对 · 5 分钟
+
+把 Part 2 里所有数字抄下来，逐个标"花在什么上 / 指什么时间"：
+`£80,000 → 玻璃墙`、`10am-3pm → 开放时段`、`Mondays to Thursdays → 一周开放几天`、`30 seconds → 检查答案时间`。
+
+---
+
+## 📝 Part 2 必背 12 词
+
+| 词 | 释义 | 出现在 |
+| :--- | :--- | :--- |
+| still in the same place | 仍在原处 | Q11 答案句 |
+| look out over | 面朝 / 俯瞰 | Q11 方位句 |
+| out of the way | 偏僻、不在顺路上 | Q12 答案句 |
+| at present | 目前（钉现在时） | Q12 / Q19 答案句 |
+| used to be | 曾经是（旧位置信号） | Q13 陷阱句 |
+| to the right of | 在……右手边 | Q14 方位句 |
+| lead off from | 从……岔出去 | Q15 方位句 |
+| on a bend | 在转弯处 | Q16 方位句 |
+| irrespective of | 不论…… | Q17 反证句（否掉 C） |
+| supervise | 看管、监督 | Q17 正确项 A |
+| disastrous fire | 灾难性大火 | Q20 答案句 |
+| too expensive to replace | 贵到无法更换 | Q19/20 干扰反证 |
+
+---
+
+## 篇章三：Part 4（Q31 - Q40）How the Industrial Revolution affected life in Britain 工业革命如何改变英国生活
 
 *卷面要求：Write **ONE WORD ONLY** for each answer.*  
 *本次战绩：**5 / 10**（答对：Q34, Q35, Q36, Q37, Q38；错题：Q31, Q32, Q33, Q39, Q40）*  

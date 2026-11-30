@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>剑桥雅思 15 Test 2 Part 1 听力错题切片与考点点播台</title>
+    <title>剑桥雅思 15 Test 2 Part 1 / Part 2 / Part 4 听力错题切片与考点点播台</title>
     <style>
         :root {
             --bg-color: #0f172a;
@@ -622,13 +622,35 @@
             color: #fecaca;
         }
     </style>
+    <style id="p2-theme">
+        /* ===== Part 2 五色标注体系（与 C17T3 / C17T4 / C15T1 保持一致） ===== */
+        .hl-loc { color: var(--accent-blue); border-bottom: 2px solid var(--accent-blue); font-weight: 700; padding: 0 2px; }
+        .hl-swap { background: rgba(251, 191, 36, 0.16); color: var(--accent-amber); padding: 1px 5px; border-radius: 4px; border-bottom: 2px dashed var(--accent-amber); font-weight: 600; }
+        .hl-conn { color: #f472b6; font-weight: 700; background: rgba(244, 114, 182, 0.14); padding: 1px 5px; border-radius: 4px; border-bottom: 2px solid #f472b6; }
+        .hl-ans { color: #34d399; font-weight: 700; background: rgba(52, 211, 153, 0.15); padding: 1px 5px; border-radius: 4px; }
+        .hl-trap { color: #f87171; font-weight: 700; text-decoration: line-through; background: rgba(248, 113, 113, 0.15); padding: 1px 5px; border-radius: 4px; }
+        .divider-card { border-left: 5px solid var(--accent-purple); background: rgba(192, 132, 252, 0.08); }
+        .legend-card { border-left: 5px solid var(--accent-blue); background: rgba(56, 189, 248, 0.07); }
+        .legend-row { display: flex; flex-direction: column; align-items: flex-start; gap: 9px; margin-top: 8px; }
+        .legend-row > span { font-size: .85rem; line-height: 1.6; }
+        .legend-row .hl-trap { text-decoration: none; }
+        .prompt-box { background: rgba(15, 23, 42, 0.6); border: 1px solid rgba(255, 255, 255, 0.08); border-radius: 10px; padding: 12px 16px; font-size: 0.98rem; margin-bottom: 12px; }
+        .prompt-label { font-size: 0.78rem; color: var(--accent-blue); font-weight: 700; text-transform: uppercase; margin-bottom: 6px; letter-spacing: .03em; }
+        .prompt-text { color: #cbd5e1; line-height: 2; }
+        .prompt-cn { font-size: 0.88rem; color: var(--text-muted); margin-top: 8px; border-top: 1px dashed rgba(255, 255, 255, 0.1); padding-top: 8px; line-height: 1.8; }
+        .path-list { margin: 8px 0 0 0; padding-left: 20px; }
+        .path-list li { margin-bottom: 10px; line-height: 1.85; font-size: 0.93rem; color: #cbd5e1; }
+        .path-list li strong { color: #e2e8f0; }
+        .diagnosis-box { background: rgba(248, 113, 113, 0.08); border: 1px solid rgba(248, 113, 113, 0.25); border-radius: 10px; padding: 13px 16px; font-size: 0.9rem; color: #fca5a5; line-height: 1.85; }
+        .diagnosis-box strong { color: #fecaca; }
+    </style>
 </head>
 <body>
 
 <div class="container">
     <div class="nav-back-bar">
         <a href="../切片/index.html" class="nav-link">📂 返回切片总目录 (Index)</a>
-        <span style="font-size: 0.85rem; color: var(--text-muted); font-weight: 600;">剑桥雅思 15 · Test 2 Part 1 + Part 4 精听点播台</span>
+        <span style="font-size: 0.85rem; color: var(--text-muted); font-weight: 600;">剑桥雅思 15 · Test 2 Part 1 + Part 2 + Part 4 精听点播台</span>
         <div style="display: flex; gap: 14px;">
             <a href="../剑桥15_Test2_听力Part1_七坑与3+2复盘汇总表.md" class="nav-link">📊 题型错因复盘表 ➔</a>
             <a href="../C15T1_错题音频切片/C15T1_错题切片点播台.html" class="nav-link">前往 剑15 T1 切片 ➔</a>
@@ -636,8 +658,9 @@
     </div>
 
     <header>
-        <h1>剑桥雅思 15 Test 2 Part 1 + Part 4 错题切片点播台</h1>
-        <p>🎯 Part 1 Festival Information 艺术节咨询 (Q1-Q10) ｜ Part 4 莫桑比克农业项目讲座 Agricultural programme in Mozambique (Q31-Q40) · 答案句精准切片 · 破除认知死锁与预判固化</p>
+        <h1>剑桥雅思 15 Test 2 · Part 1 / Part 2 / Part 4 答案句切片点播台</h1>
+        <p>🎯 Part 1 Festival Information 艺术节咨询 (Q1-Q10) ｜ 🏞️ <strong>Part 2 Minster Park 公园改造演讲 (Q11-Q20)</strong> ｜ 🌾 Part 4 莫桑比克农业项目讲座 Agricultural programme in Mozambique (Q31-Q40) · 答案句词级时间戳精准切片 · 五色标注（定位 / 改写 / 逻辑 / 答案 / 陷阱）<br>
+        <strong>Part 2 战报：10 题对 4 错 6</strong>（对 Q15 E / Q16 C / Q17 B / Q20 D；错 Q11 选 A · Q12 选 B · Q13 选 A · Q14 选 A · Q18 / Q19 因「南北」一秒钟走神连坐）</p>
     </header>
 
     <!-- Sticky Audio Player -->
@@ -659,19 +682,21 @@
                 <button class="pill-btn" onclick="setSpeed(1.2, this)">1.2x 提速</button>
             </div>
             <span style="font-size: 0.85rem; color: var(--text-muted); margin-left: auto;">
-                高亮图例：<span class="signal-highlight">■ 定位/逻辑词</span> | <span class="ans-highlight">■ 官方答案词</span> | <span class="trap-highlight">■ 干扰陷阱</span>
+                高亮图例：<span class="hl-loc">■ 定位词</span> | <span class="hl-swap">■ 改写处</span> | <span class="hl-conn">■ 逻辑词</span> | <span class="hl-ans">■ 答案词</span> | <span class="hl-trap">■ 陷阱</span>
             </span>
         </div>
     </div>
 
     <!-- 4-step Guide -->
     <div class="tips-panel">
-        <div class="tips-title">💡 针对本套题 4 大核心漏洞靶向精练指南</div>
+        <div class="tips-title">💡 针对本套题 6 大核心漏洞靶向精练指南（Part 1 四点 + Part 2 两点）</div>
         <ol class="tips-list">
             <li><strong>Step 1 扫除生词脱敏</strong>：认清 <em>carpentry</em>、<em>chisels</em> 纯属背景铺垫生词，紧咬介词短语 <em>out of wood</em>（对应题干 <em>from [ 7 ]</em>）。</li>
             <li><strong>Step 2 清空死锁预设</strong>：做 Q6 时切断 Q5 的“美食惯性”，只预判“手工作品名词”，听见 <em>posters</em> 绝不质疑它能不能吃！</li>
             <li><strong>Step 3 抓牢转折词 BUT</strong>：Q2 听到 <em>I haven't seen it myself</em> 瞬间神经紧绷，死咬 <em>BUT the review</em>，绝不把 <em>paper</em> 误当 <em>people</em>！</li>
             <li><strong>Step 4 录音跟读比对原声</strong>：点击「🎙️ 录音跟读」复述原声，攻克后置具象词 <em>sweet cakes</em> 干扰，建立客观主干抓取反射。</li>
+            <li><strong>Step 5 选择题「原词反选」</strong>：Part 2 里 Q11 的 <em>city council</em>、Q13 的 <em>troop exercises / public meetings</em> 全是被否掉或被降级的原词，四道正确答案分别是 <em>shared area / resident / growing vegetables / got going</em>。<strong>听到原词先打问号，答案一定换了说法。</strong></li>
+            <li><strong>Step 6 地图题先立坐标系</strong>：Part 2 六道地图题开听前 10 秒，在图上写好 <em>河 = N、西门 = W、东门 = E、南门 = S</em>，并给睡莲池画十字；听到 <em>go north</em> 就把手指放到参照点上方，听到 <em>turn left</em> 横着划过去 —— 手指比耳朵可靠。</li>
         </ol>
     </div>
 
@@ -688,10 +713,11 @@
 
     <!-- Filter Tabs -->
     <div class="filter-tabs">
-        <button class="tab-btn active" onclick="filterCategory('all', this)">全部切片 (22)</button>
-        <button class="tab-btn" onclick="filterCategory('wrong', this)">错题与陷阱剖析 (9)</button>
-        <button class="tab-btn" onclick="filterCategory('correct', this)">答对稳固题 (11)</button>
-        <button class="tab-btn" onclick="filterCategory('full', this)">完整音频 (2)</button>
+        <button class="tab-btn active" onclick="filterCategory('all', this)">全部切片 (36)</button>
+        <button class="tab-btn" onclick="filterCategory('part2', this)">Part 2 Minster Park (14)</button>
+        <button class="tab-btn" onclick="filterCategory('wrong', this)">错题与陷阱剖析 (15)</button>
+        <button class="tab-btn" onclick="filterCategory('correct', this)">答对稳固题 (15)</button>
+        <button class="tab-btn" onclick="filterCategory('full', this)">完整音频 (3)</button>
     </div>
 
     <!-- Slice List -->
@@ -740,7 +766,7 @@
                     </summary>
                     <div class="bilingual-body">
                         <div class="dialog-turn">
-                            <div class="en-line"><span class="speaker-tag spk-man">TIM</span> The next day, the 18th, there's a performance by a ballet company called Eustatis.</div>
+                            <div class="en-line"><span class="speaker-tag spk-man">TIM</span> The next day, the 18th, there's a performance by a ballet company called <span class="ans-highlight">Eustatis</span>.</div>
                             <div class="cn-line">第二天，也就是18号，有一场名为 Eustatis 的芭蕾舞团的演出。</div>
                         </div>
                         <div class="dialog-turn">
@@ -748,7 +774,7 @@
                             <div class="cn-line">不好意思，您能再说一遍吗？</div>
                         </div>
                         <div class="dialog-turn">
-                            <div class="en-line"><span class="speaker-tag spk-man">TIM</span> The name is spelt E-U-S-T-A-T-I-S. They appeared in last year's festival, and went down very well. Again, their programme is designed for all ages.</div>
+                            <div class="en-line"><span class="speaker-tag spk-man">TIM</span> The name is spelt <span class="signal-highlight">E-U-S-T-A-T-I-S</span>. They appeared in last year's festival, and went down very well. Again, their programme is designed for all ages.</div>
                             <div class="cn-line">名字拼作 E-U-S-T-A-T-I-S。他们参加过去年的艺术节，反响非常好。同样，他们的节目老少皆宜。</div>
                         </div>
                     </div>
@@ -802,11 +828,11 @@
                     </summary>
                     <div class="bilingual-body">
                         <div class="dialog-turn">
-                            <div class="en-line"><span class="speaker-tag spk-man">TIM</span> You're in luck! On the 19th and 20th a local amateur group are performing one written by a member of the group. It's called Jemima. That'll be on in the town hall.</div>
+                            <div class="en-line"><span class="speaker-tag spk-man">TIM</span> You're in luck! On the 19th and 20th a local amateur group are performing one written by a member of the group. It's called <span class="signal-highlight">Jemima</span>. That'll be on in the town hall.</div>
                             <div class="cn-line">你运气真好！在19号和20号，当地的一个业余剧团将上演由他们的一位成员创作的剧目。名字叫《杰米玛》（Jemima）。将在市政厅演出。</div>
                         </div>
                         <div class="dialog-turn">
-                            <div class="en-line"><span class="speaker-tag spk-man">TIM</span> They've already performed it two or three times. I haven't seen it myself, but the review in the local paper was very good.</div>
+                            <div class="en-line"><span class="speaker-tag spk-man">TIM</span> They've already performed it two or three times. <span class="trap-highlight">I haven't seen it myself</span>, <span class="signal-highlight">but</span> the <span class="ans-highlight">review</span> in the local paper was very good.</div>
                             <div class="cn-line">他们已经演过两三次了。我自己没看过，但当地报纸上的评价非常好。</div>
                         </div>
                         <div class="dialog-turn">
@@ -865,7 +891,7 @@
                     </summary>
                     <div class="bilingual-body">
                         <div class="dialog-turn">
-                            <div class="en-line"><span class="speaker-tag spk-woman">JEAN</span> And what about dance? Will there be any performances?</div>
+                            <div class="en-line"><span class="speaker-tag spk-woman">JEAN</span> And what about <span class="ans-highlight">dance</span>? Will there be any performances?</div>
                             <div class="cn-line">那舞蹈呢？会有什么演出吗？</div>
                         </div>
                         <div class="dialog-turn">
@@ -922,7 +948,7 @@
                     </summary>
                     <div class="bilingual-body">
                         <div class="dialog-turn">
-                            <div class="en-line"><span class="speaker-tag spk-man">TIM</span> The show is about how people communicate, or fail to communicate, with each other, so it's got the rather strange name, Chat.</div>
+                            <div class="en-line"><span class="speaker-tag spk-man">TIM</span> The show is about how people communicate, or fail to communicate, with each other, so it's got the <span class="signal-highlight">rather strange name</span>, <span class="ans-highlight">Chat</span>.</div>
                             <div class="cn-line">这台演出的主题是人与人之间如何沟通，或者如何未能沟通，所以它起了一个相当奇怪的名字——《聊天》（Chat）。</div>
                         </div>
                         <div class="dialog-turn">
@@ -987,7 +1013,7 @@
                             <div class="cn-line">太好了。我们对烹饪特别感兴趣——你们不会碰巧有烹饪工作坊吧？</div>
                         </div>
                         <div class="dialog-turn">
-                            <div class="en-line"><span class="speaker-tag spk-man">TIM</span> We certainly do. It's going to focus on how to make food part of a healthy lifestyle, and it'll show that even sweet things like cakes can contain much less sugar than they usually do.</div>
+                            <div class="en-line"><span class="speaker-tag spk-man">TIM</span> We certainly do. It's going to focus on <span class="signal-highlight">how to make food part of a</span> <span class="ans-highlight">healthy</span> <span class="signal-highlight">lifestyle</span>, and it'll show that <span class="trap-highlight">even sweet things like cakes</span> can contain much less sugar than they usually do.</div>
                             <div class="cn-line">当然有！它将重点关注如何让食物成为健康生活方式的一部分，并展示即使像蛋糕这样的甜食，也可以比通常情况下含少得多的糖分。</div>
                         </div>
                         <div class="dialog-turn">
@@ -1045,7 +1071,7 @@
                     </summary>
                     <div class="bilingual-body">
                         <div class="dialog-turn">
-                            <div class="en-line"><span class="speaker-tag spk-man">TIM</span> Another workshop is just for children, and that's on creating posters to reflect the history of the town.</div>
+                            <div class="en-line"><span class="speaker-tag spk-man">TIM</span> Another workshop is just for children, and that's on <span class="signal-highlight">creating</span> <span class="ans-highlight">posters</span> <span class="signal-highlight">to reflect the history of the town</span>.</div>
                             <div class="cn-line">另一个工作坊专门面向儿童，主题是制作反映小镇历史的海报。</div>
                         </div>
                         <div class="dialog-turn">
@@ -1106,7 +1132,7 @@
                             <div class="cn-line">哦，为什么呢？</div>
                         </div>
                         <div class="dialog-turn">
-                            <div class="en-line"><span class="speaker-tag spk-man">TIM</span> Because it involves carpentry – participants will be making toys out of wood, so there'll be a lot of sharp chisels and other tools around.</div>
+                            <div class="en-line"><span class="speaker-tag spk-man">TIM</span> <span class="trap-highlight">Because it involves carpentry</span> – participants will be <span class="signal-highlight">making toys</span> <span class="signal-highlight">out of</span> <span class="ans-highlight">wood</span>, so there'll be a lot of sharp chisels and other tools around.</div>
                             <div class="cn-line">因为它涉及木工手艺——参与者将用木头制作玩具，所以现场会有很多锋利的凿子和其他工具。</div>
                         </div>
                         <div class="dialog-turn">
@@ -1173,15 +1199,17 @@
                             <div class="cn-line">野生游泳？那是什么？</div>
                         </div>
                         <div class="dialog-turn">
-                            <div class="en-line"><span class="speaker-tag spk-man">TIM</span> It just means swimming in natural waters, rather than a swimming pool.</div>
+                            <div class="en-line"><span class="speaker-tag spk-man">TIM</span> It just means swimming in natural waters, <span class="trap-highlight">rather than a swimming pool</span>.</div>
                             <div class="cn-line">意思就是在天然水域里游泳，而不是在游泳池里。</div>
                         </div>
                         <div class="dialog-turn">
-                            <div class="en-line"><span class="speaker-tag spk-woman">JEAN</span> Oh OK. In a lake, for instance.</div>
+                            <div class="en-line"><span class="speaker-tag spk-woman">JEAN</span> Oh OK. <span class="signal-highlight">In a</span> <span class="ans-highlight">lake</span>, for instance.</div>
                             <div class="cn-line">哦好的。比如在湖里。</div>
                         </div>
                         <div class="dialog-turn">
-                            <div class="en-line"><span class="speaker-tag spk-man">TIM</span> Yes, there's a beautiful one just outside the town, and that'll be the venue for the swimming. There'll be lifeguards on duty, so it's suitable for all ages.</div>
+                            <div class="en-line"><span class="speaker-tag spk-man">TIM</span> Yes, there's a beautiful one just outside the town, and that'll be the venue for the swimming."
+                   
+                    "TIM: And finally, there'll be a walk in some nearby woods ev</div>
                             <div class="cn-line">是的，小镇外就有一个美丽的湖，那将是游泳的场地。现场会有救生员值班，所以老少皆宜。</div>
                         </div>
                     </div>
@@ -1232,7 +1260,9 @@
                     </summary>
                     <div class="bilingual-body">
                         <div class="dialog-turn">
-                            <div class="en-line"><span class="speaker-tag spk-man">TIM</span> And finally, there'll be a walk in some nearby woods every day. The leader is an expert on insects. He'll show some that live in the woods, and how important they are for the environment. So there are going to be all sorts of different things to do during the festival.</div>
+                            <div class="en-line"><span class="speaker-tag spk-man">TIM</span> And finally, there'll be a walk in some nearby woods every day. <span class="signal-highlight">The leader is an expert on</span> <span class="ans-highlight">insects</span>. He'll show some that live in the woods, and how important they are for the environment."
+                   
+                    "TIM: If you'd like to read about how the preparations for the festival are goin</div>
                             <div class="cn-line">最后，每天都会有一场在附近树林里的徒步活动。领队是一位昆虫专家。他会展示一些生活在树林里的昆虫，以及它们对环境有多重要。所以艺术节期间将有各种各样不同的活动。</div>
                         </div>
                     </div>
@@ -1283,7 +1313,7 @@
                     </summary>
                     <div class="bilingual-body">
                         <div class="dialog-turn">
-                            <div class="en-line"><span class="speaker-tag spk-man">TIM</span> If you'd like to read about how the preparations for the festival are going, the festival organizer is keeping a blog. Just search online for the festival…</div>
+                            <div class="en-line"><span class="speaker-tag spk-man">TIM</span> If you'd like to read about how the preparations for the festival are going, the festival <span class="signal-highlight">organizer is keeping a</span> <span class="ans-highlight">blog</span>. Just search online for the festival…</div>
                             <div class="cn-line">如果你想了解艺术节的筹备进展，艺术节的主办人正在更新一个博客。直接在网上搜索这个艺术节即可……</div>
                         </div>
                     </div>
@@ -1309,6 +1339,952 @@
                 </div>
                 <div class="analysis-box">
                     <strong>训练建议：</strong>盲听时特别关注 Q2 (<em>but review</em>)、Q5 (<em>healthy lifestyle vs sweet cakes</em>)、Q6 (<em>posters</em>)、Q7 (<em>carpentry vs out of wood</em>) 四大关键节点的反应速度。
+                </div>
+            </div>
+        </div>
+
+<!-- ======== PART 2 SECTION DIVIDER ======== -->
+        <div class="slice-card divider-card" data-category="part2" id="card-p2-divider">
+            <div class="card-header">
+                <div>
+                    <span class="card-tag tag-p1" style="background: rgba(192, 132, 252, 0.2); color: var(--accent-purple); border-color: rgba(192, 132, 252, 0.4);">篇章二 · Part 2</span>
+                    <h2 style="margin:8px 0 0 0; font-size:1.15rem; color:var(--accent-purple);">🏞️ Minster Park 公园改造演讲（Q11 - Q20）· 战报 10 题对 4 错 6</h2>
+                </div>
+                <div class="card-actions">
+                    <button class="play-card-btn" onclick="playAudio('Part2_Full_Minster_Park.mp3', 'Part 2 完整录音: Minster Park')">▶ 播放 Part 2 全篇 (6:36)</button>
+                </div>
+            </div>
+            <div class="card-body">
+                <div class="transcript-box">"场景：园艺俱乐部的晚间讲座，主持人介绍主讲人 Mark Logan 讲 Minster Park 的改造史。<strong>Q11-Q14 四道三选一</strong>（建园缘由 / 立像原因 / 一战用途 / 改造起始年），<strong>Q15-Q20 六道地图题</strong>（雕像 / 木雕 / 游乐场 / 迷宫 / 网球场 / 健身区）。"</div>
+                <div class="analysis-box">
+                    <strong>两段结构：</strong>① <strong>历史线</strong>（1892 荒地种花 → 20 年后议会接手 → 想卖地建住房 → Diane 组织请愿 → 1914 种菜 → 战后复原 → 2013 规划 / 2015 修订 / 2016 动工）—— 四道选择题全在这条线上，且正确答案<strong>全部是改写</strong>，原词选项一律是坑；<br>
+                    ② <strong>地图线</strong>（先给坐标系：河 = 北边界，另外三面各一门 → 再逐点报位置）—— 六道地图题的关键不是词汇量，是<strong>方位词与动线</strong>。<br>
+                    <strong>你的失分结构：</strong>选择题 4 道全错（A / B / A / A），地图题 6 道错 2（18、19 因“南北”一秒钟走神连坐），整体 4/10。
+                </div>
+            </div>
+        </div>
+
+        <!-- ======== PART 2 LEGEND ======== -->
+        <div class="slice-card legend-card" data-category="part2" id="card-p2-legend">
+            <div class="card-header">
+                <div>
+                    <span class="card-tag tag-p1">五色标注图例 · Part 2</span>
+                    <h3 class="card-title">原文切片里的五种颜色各代表什么</h3>
+                </div>
+            </div>
+            <div class="card-body">
+                <div class="legend-row">
+                    <span class="hl-loc">■ 定位词（题干在原文的落点）</span>
+                    <span class="hl-swap">■ 改写处（题干 ⇄ 原文的不同说法）</span>
+                    <span class="hl-conn">■ 逻辑词（but / and / though / then / once / where …）</span>
+                    <span class="hl-ans">■ 答案词</span>
+                    <span class="hl-trap">■ 干扰陷阱（原词坑 / 否定句 / 旧信息 / 数字）</span>
+                </div>
+                <div class="analysis-box" style="margin-top:12px;">
+                    <strong>读法：</strong>蓝色告诉你“题干这句话在原文哪一句”，琥珀色告诉你“考官把哪个词换了说法”，粉色告诉你“答案从哪个词后面开始”，绿色是唯一该抄进答题卡的东西，红色是“听着很像但一定错”。
+                </div>
+            </div>
+        </div>
+
+        <!-- ===== Q11 ===== -->
+        <div class="slice-card" data-category="part2 wrong" id="card_q11">
+            <div class="card-header">
+                <div>
+                    <span class="card-tag tag-wrong">错题剖析 · Q11</span>
+                    <span class="card-tag tag-p1">③ 原词反义 + ④ 定位漂移</span>
+                    <h3 class="card-title">origin ⇄ established · city council 只说明「现在谁在管」</h3>
+                </div>
+                <div class="card-actions">
+                    <button class="play-card-btn" onclick="playAudio('11_Q11_建园缘由wasteland与市议会责任陷阱.mp3', 'Q11: 建园缘由 wasteland / 市议会责任陷阱')">▶ 播放切片</button>
+                    <button class="record-card-btn" id="rec-btn-card_q11" onclick="handleRecBtnClick('card_q11')">🎙️ 录音跟读</button>
+                </div>
+            </div>
+
+            <div class="user-rec-panel" id="user-rec-panel-card_q11" style="display: none;">
+                <div class="rec-panel-info">
+                    <span class="rec-status-dot" id="rec-dot-card_q11"></span>
+                    <span class="rec-status-text" id="rec-status-card_q11">🎧 我的跟读录音</span>
+                    <span class="rec-timer-badge" id="rec-time-card_q11">00:00</span>
+                </div>
+                <div class="rec-panel-btns" style="display: none;">
+                    <button class="rec-btn-pill btn-play-user" id="play-user-btn-card_q11" onclick="playUserRecording('card_q11')">▶ 试听跟读</button>
+                    <button class="rec-btn-pill btn-compare" onclick="compareOfficial('card_q11')">👂 对比原声</button>
+                    <button class="rec-btn-pill btn-rerecord" onclick="toggleRecording('card_q11')">🔄 重新跟读</button>
+                    <button class="rec-btn-pill btn-del" onclick="deleteRecording('card_q11')">🗑️ 清除</button>
+                </div>
+            </div>
+
+            <div class="card-body">
+                <div class="prompt-box">
+                    <div class="prompt-label">卷面题干 / 选项</div>
+                    <div class="prompt-text"><span class="hl-loc">The park was originally established</span><br>
+                    A as an <span class="hl-trap">amenity provided by the city council</span><br>
+                    B as land <span class="hl-trap">belonging to a private house</span><br>
+                    C as a <span class="hl-ans">shared area set up by the local community</span></div>
+                    <div class="prompt-cn">这座公园最初是以什么身份建立的？A 由市议会提供的公共设施；B 属于私人住宅的土地；C 当地人自己开辟的共用区域。</div>
+                </div>
+
+                <div class="transcript-box">"MARK: I'm sure you're all familiar with Minster Park. It's been a feature of the city for well over a century and has been <span class="hl-trap">the responsibility of the city council</span> for most of that time. What perhaps isn't so well known is <span class="hl-loc">the origin of the park</span>. <span class="hl-conn">Unlike</span> many public parks that <span class="hl-trap">started in private ownership, as the garden of a large house</span>, for instance, Minster was <span class="hl-swap">some wasteland</span>, which <span class="hl-conn">people living nearby</span> <span class="hl-swap">started planting with flowers</span> in 1892."</div>
+
+                <div class="analysis-box">
+                    <strong>考点拆解与定位路径</strong>
+                    <ol class="path-list">
+                    <li><strong>定位路径：</strong>题干 originally established 只有一个对应点 —— <span class="hl-loc">origin</span>。全文唯一讲“建园”的就是 “What isn't so well known is the origin of the park”，一次到位，不需要听第二遍。</li>
+                    <li><strong>改写对照（中文意思）：</strong><br>① originally established ⇄ <span class="hl-swap">origin</span> —— “最初建立” ⇄ “起源”<br>② a shared area set up by the local community ⇄ <span class="hl-swap">some wasteland which people living nearby started planting with flowers</span> —— “当地人自己开辟的共用区域” ⇄ “一片荒地，附近居民开始在上面种花”<br>③ has been the responsibility of the city council ⇄ A 的 <span class="hl-trap">amenity provided by the city council</span> —— 这是“现在由谁管理”，不是“当年为什么建”<br>④ started in private ownership, as the garden of a large house ⇄ B 的 <span class="hl-trap">land belonging to a private house</span> —— 这是“别的公园”的情况，被 Unlike 排除掉了</li>
+                    <li><strong>逻辑信号：</strong><span class="hl-conn">Unlike</span> 是对比词，它后面紧跟的 “Minster was …” 才是本文主角；<span class="hl-conn">which</span> 引导的定语从句才是答案区；for most of that time 只是时间状语，不构成建园原因。</li>
+                    <li><strong>避坑：</strong>A 和 B 都由原文原词拼成，但 A 用的是“现在完成时 + 现状责任”，B 用的是“Unlike 之后被否定的别人家情况”。题干问的是 established（建园），只有 1892 那句在讲建园。</li>
+                    </ol>
+                    <div class="diagnosis-box" style="margin-top:12px;"><strong>你的错因（选了 A）：</strong>听到 <span class="hl-trap">responsibility of the city council</span> 就把 A 锁定，但那句的主语是 It（公园），谓语是 has been（一直如此），主语不是“建立”，说的是“归谁管”。原文先用一句把“市议会管了一百多年”交代掉，紧接着用 “What isn't so well known is the origin” 把话头转正 —— <strong>转折之后才是答案</strong>。你提到的 “started in private ownership” 也确实听到了，但它是 Unlike 的宾语，说的是“很多别的公园”，不是 Minster。</div>
+                </div>
+
+                <details class="bilingual-details">
+                    <summary class="bilingual-summary">
+                        <span class="summary-tag">📜 查看本切片完整听力原文与逐句翻译 <span class="toggle-badge">默认隐藏 · 盲听时收起</span></span>
+                        <span class="toggle-icon">▼</span>
+                    </summary>
+                    <div class="bilingual-body">
+                        <div class="dialog-turn">
+                            <div class="en-line"><span class="speaker-tag spk-man">MARK</span> Thank you. I'm sure you're all familiar with <span class="hl-loc">Minster Park</span>.</div>
+                            <div class="cn-line">谢谢。相信大家对 Minster Park 都很熟悉。</div>
+                        </div>
+                        <div class="dialog-turn">
+                            <div class="en-line"><span class="speaker-tag spk-man">MARK</span> It's been a feature of the city for well over a century and has been <span class="hl-trap">the responsibility of the city council</span> for most of that time.</div>
+                            <div class="cn-line">它作为这座城市的一处景观已有一百多年，其中大部分时间都由市议会负责管理。</div>
+                        </div>
+                        <div class="dialog-turn">
+                            <div class="en-line"><span class="speaker-tag spk-man">MARK</span> What perhaps isn't so well known is <span class="hl-loc">the origin of the park</span>.</div>
+                            <div class="cn-line">也许不太为人所知的是这座公园的起源。</div>
+                        </div>
+                        <div class="dialog-turn">
+                            <div class="en-line"><span class="speaker-tag spk-man">MARK</span> <span class="hl-conn">Unlike</span> many public parks that <span class="hl-trap">started in private ownership, as the garden of a large house</span>, for instance, Minster was <span class="hl-swap">some wasteland</span>, which <span class="hl-conn">people living nearby</span> <span class="hl-swap">started planting with flowers</span> in 1892.</div>
+                            <div class="cn-line">与许多最初属于私人的公园不同 —— 比如某个大宅的花园 —— Minster 原本是一片荒地，附近的居民在 1892 年开始在上面种花。</div>
+                        </div>
+                    </div>
+                </details>
+            </div>
+        </div>
+
+        <!-- ===== Q12 ===== -->
+        <div class="slice-card" data-category="part2 wrong" id="card_q12">
+            <div class="card-header">
+                <div>
+                    <span class="card-tag tag-wrong">错题剖析 · Q12</span>
+                    <span class="card-tag tag-p1">④ 角色反转 + ⑤ 改写落空</span>
+                    <h3 class="card-title">petitions and demonstrations ⇄ lead a campaign · 她是居民不是议员</h3>
+                </div>
+                <div class="card-actions">
+                    <button class="play-card-btn" onclick="playAudio('12_Q12_戴安像请愿campaign与议员身份陷阱.mp3', 'Q12: Diane Gosforth 立像原因 / campaign')">▶ 播放切片</button>
+                    <button class="record-card-btn" id="rec-btn-card_q12" onclick="handleRecBtnClick('card_q12')">🎙️ 录音跟读</button>
+                </div>
+            </div>
+
+            <div class="user-rec-panel" id="user-rec-panel-card_q12" style="display: none;">
+                <div class="rec-panel-info">
+                    <span class="rec-status-dot" id="rec-dot-card_q12"></span>
+                    <span class="rec-status-text" id="rec-status-card_q12">🎧 我的跟读录音</span>
+                    <span class="rec-timer-badge" id="rec-time-card_q12">00:00</span>
+                </div>
+                <div class="rec-panel-btns" style="display: none;">
+                    <button class="rec-btn-pill btn-play-user" id="play-user-btn-card_q12" onclick="playUserRecording('card_q12')">▶ 试听跟读</button>
+                    <button class="rec-btn-pill btn-compare" onclick="compareOfficial('card_q12')">👂 对比原声</button>
+                    <button class="rec-btn-pill btn-rerecord" onclick="toggleRecording('card_q12')">🔄 重新跟读</button>
+                    <button class="rec-btn-pill btn-del" onclick="deleteRecording('card_q12')">🗑️ 清除</button>
+                </div>
+            </div>
+
+            <div class="card-body">
+                <div class="prompt-box">
+                    <div class="prompt-label">卷面题干 / 选项</div>
+                    <div class="prompt-text"><span class="hl-loc">Why is there a statue of Diane Gosforth in the park?</span><br>
+                    A She was a <span class="hl-ans">resident who helped to lead a campaign</span>.<br>
+                    B She was a <span class="hl-trap">council member responsible for giving the public access</span>.<br>
+                    C She was a <span class="hl-trap">senior worker at the park for many years</span></div>
+                    <div class="prompt-cn">公园里为什么立了 Diane Gosforth 的雕像？A 她是一位协助领导过一场运动的居民；B 她是一位负责让公众得以进入的议员；C 她在公园做了多年高级职员。</div>
+                </div>
+
+                <div class="transcript-box">"MARK: You may have noticed <span class="hl-loc">the statue near one of the entrances</span>. It's of <span class="hl-loc">Diane Gosforth</span>, who played a key role in the history of the park. <span class="hl-conn">Once</span> the council had become the legal owner, it <span class="hl-trap">planned to sell the land for housing</span>. Many <span class="hl-swap">local people</span> wanted it to remain a place that everyone could go to, to enjoy the fresh air and natural environment. <span class="hl-conn">Remember</span>, the park is in a <span class="hl-swap">densely populated residential area</span>. <span class="hl-swap">Diane Gosforth was one of those people</span>, <span class="hl-conn">and</span> she <span class="hl-swap">organised petitions and demonstrations</span>, which <span class="hl-conn">eventually</span> <span class="hl-swap">made the council change its mind</span> about the future of the land."</div>
+
+                <div class="analysis-box">
+                    <strong>考点拆解与定位路径</strong>
+                    <ol class="path-list">
+                    <li><strong>定位路径：</strong>statue of Diane Gosforth 出现两次（“the statue near one of the entrances” / “It's of Diane Gosforth”），但这两句只说明“她很关键”，没回答“为什么立像”。真正的因果链在 <span class="hl-conn">Once</span> 之后：议会要卖地 → 居民要保留 → 她带头请愿 → 议会改主意。</li>
+                    <li><strong>改写对照（中文意思）：</strong><br>① a resident ⇄ <span class="hl-swap">one of those (local) people</span> —— “一位居民” ⇄ “那些本地人之一”（前句已限定 densely populated residential area）<br>② helped to lead a campaign ⇄ <span class="hl-swap">organised petitions and demonstrations</span> —— “协助领导了一场运动” ⇄ “组织了请愿和示威游行”<br>③ why there is a statue ⇄ <span class="hl-swap">made the council change its mind about the future of the land</span> —— “为什么立像” ⇄ “让议会改变了对这块地未来的打算”（这是她的功绩）</li>
+                    <li><strong>逻辑信号：</strong><span class="hl-conn">Once</span>（时间起点，进入正题）→ planned to sell（议会动作）→ Many local people wanted（民意）→ <span class="hl-conn">and</span> she organised（她的动作）→ <span class="hl-conn">eventually</span> made the council change its mind（结果）。链条的最后一环才是“为什么立像”。</li>
+                    <li><strong>避坑：</strong>B 把原文的 council 硬绑到 Diane 身上，但原文里她是站在议会<strong>对面</strong>的居民；“responsible for giving the public access” 是把 legal owner（议会）的身份安到她头上。C 的 worker / staff 全文一次没出现，纯属凭“雕像 = 老员工”的常识脑补。</li>
+                    </ol>
+                    <div class="diagnosis-box" style="margin-top:12px;"><strong>你的错因（选了 B）：</strong>你听到“council 想卖地、居民反对”这一大段，脑子里留下的是“议会 + 给公众开放”这两个词，于是组成了 B。问题在于<strong>人物和角色被张冠李戴</strong>：想卖地的是议会，逼议会改主意的是 Diane。原文里 Diane 的身份只有一句 —— <span class="hl-swap">was one of those people</span>，those people 指的就是前一句的 local people / residents。听到 <em>one of those people</em> 这种回指，必须立刻往前找 those 是谁。</div>
+                </div>
+
+                <details class="bilingual-details">
+                    <summary class="bilingual-summary">
+                        <span class="summary-tag">📜 查看本切片完整听力原文与逐句翻译 <span class="toggle-badge">默认隐藏 · 盲听时收起</span></span>
+                        <span class="toggle-icon">▼</span>
+                    </summary>
+                    <div class="bilingual-body">
+                        <div class="dialog-turn">
+                            <div class="en-line"><span class="speaker-tag spk-man">MARK</span> You may have noticed <span class="hl-loc">the statue near one of the entrances</span>.</div>
+                            <div class="cn-line">你可能注意到其中一个入口附近的雕像。</div>
+                        </div>
+                        <div class="dialog-turn">
+                            <div class="en-line"><span class="speaker-tag spk-man">MARK</span> It's of <span class="hl-loc">Diane Gosforth</span>, who played a key role in the history of the park.</div>
+                            <div class="cn-line">那是 Diane Gosforth 的雕像，她在公园的历史上起过关键作用。</div>
+                        </div>
+                        <div class="dialog-turn">
+                            <div class="en-line"><span class="speaker-tag spk-man">MARK</span> <span class="hl-conn">Once</span> the council had become the legal owner, it <span class="hl-trap">planned to sell the land for housing</span>.</div>
+                            <div class="cn-line">议会一旦成为合法所有者，就打算把这块地卖掉建住房。</div>
+                        </div>
+                        <div class="dialog-turn">
+                            <div class="en-line"><span class="speaker-tag spk-man">MARK</span> Many <span class="hl-swap">local people</span> wanted it to remain a place that everyone could go to, to enjoy the fresh air and natural environment.</div>
+                            <div class="cn-line">许多当地居民希望它保留成一个人人都能去、能享受新鲜空气和自然环境的地方。</div>
+                        </div>
+                        <div class="dialog-turn">
+                            <div class="en-line"><span class="speaker-tag spk-man">MARK</span> <span class="hl-conn">Remember</span>, the park is in a <span class="hl-swap">densely populated residential area</span>.</div>
+                            <div class="cn-line">要记得，这座公园位于人口密集的住宅区。</div>
+                        </div>
+                        <div class="dialog-turn">
+                            <div class="en-line"><span class="speaker-tag spk-man">MARK</span> <span class="hl-swap">Diane Gosforth was one of those people</span>, <span class="hl-conn">and</span> she <span class="hl-swap">organised petitions and demonstrations</span>, which <span class="hl-conn">eventually</span> <span class="hl-swap">made the council change its mind</span> about the future of the land.</div>
+                            <div class="cn-line">Diane Gosforth 就是那些人之一，她组织了请愿和游行，最终让议会改变了对这块地未来的打算。</div>
+                        </div>
+                    </div>
+                </details>
+            </div>
+        </div>
+
+        <!-- ===== Q13 ===== -->
+        <div class="slice-card" data-category="part2 wrong" id="card_q13">
+            <div class="card-header">
+                <div>
+                    <span class="card-tag tag-wrong">错题剖析 · Q13</span>
+                    <span class="card-tag tag-p1">② 忽略否定 + ③ 频率词降级</span>
+                    <h3 class="card-title">considered…then decided too small · troop exercises 只是「考虑过」</h3>
+                </div>
+                <div class="card-actions">
+                    <button class="play-card-btn" onclick="playAudio('13_Q13_一战种菜vegetables与军队演习陷阱.mp3', 'Q13: 一战期间用途 / growing vegetables')">▶ 播放切片</button>
+                    <button class="record-card-btn" id="rec-btn-card_q13" onclick="handleRecBtnClick('card_q13')">🎙️ 录音跟读</button>
+                </div>
+            </div>
+
+            <div class="user-rec-panel" id="user-rec-panel-card_q13" style="display: none;">
+                <div class="rec-panel-info">
+                    <span class="rec-status-dot" id="rec-dot-card_q13"></span>
+                    <span class="rec-status-text" id="rec-status-card_q13">🎧 我的跟读录音</span>
+                    <span class="rec-timer-badge" id="rec-time-card_q13">00:00</span>
+                </div>
+                <div class="rec-panel-btns" style="display: none;">
+                    <button class="rec-btn-pill btn-play-user" id="play-user-btn-card_q13" onclick="playUserRecording('card_q13')">▶ 试听跟读</button>
+                    <button class="rec-btn-pill btn-compare" onclick="compareOfficial('card_q13')">👂 对比原声</button>
+                    <button class="rec-btn-pill btn-rerecord" onclick="toggleRecording('card_q13')">🔄 重新跟读</button>
+                    <button class="rec-btn-pill btn-del" onclick="deleteRecording('card_q13')">🗑️ 清除</button>
+                </div>
+            </div>
+
+            <div class="card-body">
+                <div class="prompt-box">
+                    <div class="prompt-label">卷面题干 / 选项</div>
+                    <div class="prompt-text"><span class="hl-loc">During the First World War, the park was mainly used for</span><br>
+                    A <span class="hl-trap">exercises by troops</span>.<br>
+                    B <span class="hl-ans">growing vegetables</span>.<br>
+                    C <span class="hl-trap">public meetings</span></div>
+                    <div class="prompt-cn">一战期间，这座公园主要用于什么？A 部队操练；B 种菜；C 公开集会。</div>
+                </div>
+
+                <div class="transcript-box">"MARK: <span class="hl-conn">Soon after this</span> the First World War broke out, in 1914, <span class="hl-conn">and</span> <span class="hl-swap">most of the park was dug up and planted with vegetables</span>, which were sold locally. <span class="hl-conn">At one stage</span> the army <span class="hl-trap">considered taking it over for troop exercises</span>, and got as far as contacting the city council, <span class="hl-conn">then</span> <span class="hl-trap">decided the park was too small to be of use</span>. There were <span class="hl-trap">occasional public meetings</span> during the war, in an area that had been retained as grass."</div>
+
+                <div class="analysis-box">
+                    <strong>考点拆解与定位路径</strong>
+                    <ol class="path-list">
+                    <li><strong>定位路径：</strong>题干 During the First World War ⇄ “the First World War broke out, in 1914”，时间锚点唯一；mainly used for 的对应物是 <span class="hl-swap">most of the park</span>（公园的大部分），这是“主要”的量化证据。</li>
+                    <li><strong>改写对照（中文意思）：</strong><br>① growing vegetables ⇄ <span class="hl-swap">was dug up and planted with vegetables</span> —— “种菜” ⇄ “地被翻起来、种上蔬菜”<br>② mainly ⇄ <span class="hl-swap">most of the park</span> —— “主要” ⇄ “公园的大部分”<br>③ exercises by troops ⇄ <span class="hl-trap">the army considered taking it over for troop exercises</span> —— “部队操练” ⇄ “军队<em>考虑过</em>接管来做操练”<br>④ public meetings ⇄ <span class="hl-trap">occasional public meetings</span> —— “公开集会” ⇄ “<em>偶尔</em>的公开集会”</li>
+                    <li><strong>逻辑信号：</strong><span class="hl-conn">and</span>（并列推进，主体动作）；<span class="hl-conn">At one stage</span>（某个阶段，临时性，不是全程）；<span class="hl-conn">then</span> 后面是三级否定 —— 考虑过 → 已经联系了市议会 → 最后认定太小、用不上；<span class="hl-trap">occasional</span> 是频率词，直接把 C 从“主要用途”降级成“边角事件”。</li>
+                    <li><strong>避坑：</strong>A、C 都含原词，这正是选择题最爱设的两种坑：<strong>被否掉的原词</strong>（considered … then decided too small）和<strong>被频率词削弱的名词</strong>（occasional meetings）。只有 B 用 most of the park 这个“大部分”的量化词站住了 mainly。</li>
+                    </ol>
+                    <div class="diagnosis-box" style="margin-top:12px;"><strong>你的错因（选了 A）：</strong>你听到 troop exercises 就落笔，但这句话的重心在后面 —— <span class="hl-trap">then decided the park was too small to be of use</span>。原文从没说过军队真的在这里操练，只说“考虑过、联系过、然后否决了”。<strong>规则：只要句子里出现 considered / thought about / would have / planned to，它就不是事实，不能当答案。</strong></div>
+                </div>
+
+                <details class="bilingual-details">
+                    <summary class="bilingual-summary">
+                        <span class="summary-tag">📜 查看本切片完整听力原文与逐句翻译 <span class="toggle-badge">默认隐藏 · 盲听时收起</span></span>
+                        <span class="toggle-icon">▼</span>
+                    </summary>
+                    <div class="bilingual-body">
+                        <div class="dialog-turn">
+                            <div class="en-line"><span class="speaker-tag spk-man">MARK</span> <span class="hl-conn">Soon after this</span> the First World War broke out, in 1914, <span class="hl-conn">and</span> <span class="hl-swap">most of the park was dug up and planted with vegetables</span>, which were sold locally.</div>
+                            <div class="cn-line">此后不久，1914 年一战爆发，公园的大部分被翻起来种上蔬菜，就地出售。</div>
+                        </div>
+                        <div class="dialog-turn">
+                            <div class="en-line"><span class="speaker-tag spk-man">MARK</span> <span class="hl-conn">At one stage</span> the army <span class="hl-trap">considered taking it over for troop exercises</span>, and got as far as contacting the city council, <span class="hl-conn">then</span> <span class="hl-trap">decided the park was too small to be of use</span>.</div>
+                            <div class="cn-line">有个阶段军队考虑接管这里做部队操练，甚至已经联系了市议会，后来认定公园太小、派不上用场。</div>
+                        </div>
+                        <div class="dialog-turn">
+                            <div class="en-line"><span class="speaker-tag spk-man">MARK</span> There were <span class="hl-trap">occasional public meetings</span> during the war, in an area that had been retained as grass.</div>
+                            <div class="cn-line">战争期间偶尔有公开集会，在一块保留为草地的区域。</div>
+                        </div>
+                    </div>
+                </details>
+            </div>
+        </div>
+
+        <!-- ===== Q14 ===== -->
+        <div class="slice-card" data-category="part2 wrong" id="card_q14">
+            <div class="card-header">
+                <div>
+                    <span class="card-tag tag-wrong">错题剖析 · Q14</span>
+                    <span class="card-tag tag-p1">② 动词辨析 + ④ 时间状语否定</span>
+                    <h3 class="card-title">drawn up 2013 / revised 2015 / got going 2016 · 三个年份只认「动工」</h3>
+                </div>
+                <div class="card-actions">
+                    <button class="play-card-btn" onclick="playAudio('14_Q14_2016动工与2013起草2015修订陷阱.mp3', 'Q14: physical transformation 何时开始 / 2016')">▶ 播放切片</button>
+                    <button class="record-card-btn" id="rec-btn-card_q14" onclick="handleRecBtnClick('card_q14')">🎙️ 录音跟读</button>
+                </div>
+            </div>
+
+            <div class="user-rec-panel" id="user-rec-panel-card_q14" style="display: none;">
+                <div class="rec-panel-info">
+                    <span class="rec-status-dot" id="rec-dot-card_q14"></span>
+                    <span class="rec-status-text" id="rec-status-card_q14">🎧 我的跟读录音</span>
+                    <span class="rec-timer-badge" id="rec-time-card_q14">00:00</span>
+                </div>
+                <div class="rec-panel-btns" style="display: none;">
+                    <button class="rec-btn-pill btn-play-user" id="play-user-btn-card_q14" onclick="playUserRecording('card_q14')">▶ 试听跟读</button>
+                    <button class="rec-btn-pill btn-compare" onclick="compareOfficial('card_q14')">👂 对比原声</button>
+                    <button class="rec-btn-pill btn-rerecord" onclick="toggleRecording('card_q14')">🔄 重新跟读</button>
+                    <button class="rec-btn-pill btn-del" onclick="deleteRecording('card_q14')">🗑️ 清除</button>
+                </div>
+            </div>
+
+            <div class="card-body">
+                <div class="prompt-box">
+                    <div class="prompt-label">卷面题干 / 选项</div>
+                    <div class="prompt-text"><span class="hl-loc">When did the physical transformation of the park begin?</span><br>
+                    A <span class="hl-trap">2013</span>　　B <span class="hl-trap">2015</span>　　C <span class="hl-ans">2016</span></div>
+                    <div class="prompt-cn">公园的实体改造是从哪一年开始的？A 2013；B 2015；C 2016。</div>
+                </div>
+
+                <div class="transcript-box">"MARK: <span class="hl-conn">After the war</span>, the park was turned back more or less to how it had been before 1914, <span class="hl-conn">and continued almost unchanged until</span> recently. <span class="hl-swap">Plans for transforming it were drawn up</span> at various times, most recently in <span class="hl-trap">2013</span>, <span class="hl-conn">though</span> they were <span class="hl-swap">revised in 2015 before any work had started</span>. <span class="hl-conn">The changes finally got going</span> in <span class="hl-ans">2016</span>, and were finished on schedule last year."</div>
+
+                <div class="analysis-box">
+                    <strong>考点拆解与定位路径</strong>
+                    <ol class="path-list">
+                    <li><strong>定位路径：</strong>physical transformation ⇄ transforming it / the changes；begin ⇄ <span class="hl-conn">got going</span>（动工）。三个年份全都在文中，所以这题不是“听数字”，是“听动词”。</li>
+                    <li><strong>改写对照（中文意思）：</strong><br>① physical transformation began ⇄ <span class="hl-swap">the changes finally got going</span> —— “实体改造开始” ⇄ “改造终于启动”<br>② ⇄ <span class="hl-trap">plans were drawn up … in 2013</span> —— “图纸被画出来”（规划，不是动工）<br>③ ⇄ <span class="hl-trap">revised in 2015 before any work had started</span> —— “2015 年做了修订，当时任何工程都还没开始”</li>
+                    <li><strong>逻辑信号：</strong><span class="hl-conn">though</span>（让步，把 2013 降级成“只是画了图”）；<span class="hl-conn">before any work had started</span>（时间明示：2015 年之前没动工，直接排除 B）；<span class="hl-conn">finally</span>（终于，暗示前面几次都没成）。</li>
+                    <li><strong>避坑：</strong>A、B 是“规划节点”，C 才是“动工节点”。原文用三个不同动词划清界限：drawn up（起草）/ revised（修订）/ got going（启动）。<strong>听到年份先别落笔，先问这句的动词是什么。</strong></li>
+                    </ol>
+                    <div class="diagnosis-box" style="margin-top:12px;"><strong>你的错因（选了 A）：</strong>2013 是这句话里第一个出现的年份，而且紧挨着 transforming（和题干 physical transformation 同根），所以耳朵先抓住了它。但它的谓语是 were drawn up（画图纸）。<strong>“规划年份”和“开始年份”在听力里永远分开考，分界线就是 before any work had started 这类时间状语 —— 一听到它，前面所有年份作废。</strong></div>
+                </div>
+
+                <details class="bilingual-details">
+                    <summary class="bilingual-summary">
+                        <span class="summary-tag">📜 查看本切片完整听力原文与逐句翻译 <span class="toggle-badge">默认隐藏 · 盲听时收起</span></span>
+                        <span class="toggle-icon">▼</span>
+                    </summary>
+                    <div class="bilingual-body">
+                        <div class="dialog-turn">
+                            <div class="en-line"><span class="speaker-tag spk-man">MARK</span> <span class="hl-conn">After the war</span>, the park was turned back more or less to how it had been before 1914, <span class="hl-conn">and continued almost unchanged until</span> recently.</div>
+                            <div class="cn-line">战后公园大体恢复成 1914 年前的样子，直到不久前几乎没变。</div>
+                        </div>
+                        <div class="dialog-turn">
+                            <div class="en-line"><span class="speaker-tag spk-man">MARK</span> <span class="hl-swap">Plans for transforming it were drawn up</span> at various times, most recently in <span class="hl-trap">2013</span>, <span class="hl-conn">though</span> they were <span class="hl-swap">revised in 2015 before any work had started</span>. </div>
+                            <div class="cn-line">改造方案在不同时期都画过，最近一次是 2013 年，不过在还没开工时于 2015 年做了修订。</div>
+                        </div>
+                        <div class="dialog-turn">
+                            <div class="en-line"><span class="speaker-tag spk-man">MARK</span> <span class="hl-conn">The changes finally got going</span> in <span class="hl-ans">2016</span>, and were finished on schedule last year.</div>
+                            <div class="cn-line">改造终于在 2016 年启动，并于去年按期完工。</div>
+                        </div>
+                    </div>
+                </details>
+            </div>
+        </div>
+
+        <!-- ===== Q15 ===== -->
+        <div class="slice-card" data-category="part2 correct" id="card_q15">
+            <div class="card-header">
+                <div>
+                    <span class="card-tag tag-correct">答对巩固 · Q15</span>
+                    <span class="card-tag tag-p1">⑤ 方向改写 + 旧位置干扰</span>
+                    <h3 class="card-title">immediately to the north of the lily pond ⇄ E · 先钉死「河 = 北」</h3>
+                </div>
+                <div class="card-actions">
+                    <button class="play-card-btn" onclick="playAudio('15_Q15_雕像迁至LilyPond北侧中心.mp3', 'Q15: 雕像位置 / E（睡莲池正北）')">▶ 播放切片</button>
+                    <button class="record-card-btn" id="rec-btn-card_q15" onclick="handleRecBtnClick('card_q15')">🎙️ 录音跟读</button>
+                </div>
+            </div>
+
+            <div class="user-rec-panel" id="user-rec-panel-card_q15" style="display: none;">
+                <div class="rec-panel-info">
+                    <span class="rec-status-dot" id="rec-dot-card_q15"></span>
+                    <span class="rec-status-text" id="rec-status-card_q15">🎧 我的跟读录音</span>
+                    <span class="rec-timer-badge" id="rec-time-card_q15">00:00</span>
+                </div>
+                <div class="rec-panel-btns" style="display: none;">
+                    <button class="rec-btn-pill btn-play-user" id="play-user-btn-card_q15" onclick="playUserRecording('card_q15')">▶ 试听跟读</button>
+                    <button class="rec-btn-pill btn-compare" onclick="compareOfficial('card_q15')">👂 对比原声</button>
+                    <button class="rec-btn-pill btn-rerecord" onclick="toggleRecording('card_q15')">🔄 重新跟读</button>
+                    <button class="rec-btn-pill btn-del" onclick="deleteRecording('card_q15')">🗑️ 清除</button>
+                </div>
+            </div>
+
+            <div class="card-body">
+                <div class="prompt-box">
+                    <div class="prompt-label">卷面题干 / 选项</div>
+                    <div class="prompt-text"><span class="hl-loc">15　statue of Diane Gosforth</span> → 答案 <span class="hl-ans">E</span>（Lily pond 正上方、园区偏中央）</div>
+                    <div class="prompt-cn">在地图上标出“Diane Gosforth 雕像”的位置。答案是 E —— 睡莲池的正北面、几乎是公园的中心。</div>
+                </div>
+
+                <div class="transcript-box">"MARK: If you look at this map, you'll see the familiar outline of the park, with <span class="hl-loc">the river forming the northern boundary</span>, and a gate in each of the other three walls. <span class="hl-loc">The statue of Diane Gosforth</span> has been moved. It <span class="hl-trap">used to be close to the south gate</span>, <span class="hl-conn">but</span> it's now <span class="hl-swap">immediately to the north of the lily pond</span>, <span class="hl-swap">almost in the centre of the park</span>, which makes it much more visible."</div>
+
+                <div class="analysis-box">
+                    <strong>考点拆解与定位路径</strong>
+                    <ol class="path-list">
+                    <li><strong>定位路径：</strong>先靠第一句建立坐标系 —— 北边界是河，另外三面各有一道门；地图右上角的 N 箭头朝上，所以“north = 图的上方”。雕像句给出两个条件：<span class="hl-swap">immediately to the north of the lily pond</span> + <span class="hl-swap">almost in the centre</span>，同时满足的只有 E。</li>
+                    <li><strong>改写对照（中文意思）：</strong><br>① immediately to the north of the lily pond ⇄ E（紧贴睡莲池上沿）—— “就在睡莲池正北方” ⇄ 图上 E 点<br>② almost in the centre of the park ⇄ E 靠近图心<br>③ <span class="hl-trap">used to be close to the south gate</span> ⇄ H 附近（过去的位置，纯干扰）</li>
+                    <li><strong>逻辑信号：</strong><span class="hl-conn">but</span>（位置反转：过去在南门，现在在池子北边）；<span class="hl-conn">now</span>（只取 now 之后的信息，now 之前一概作废）。</li>
+                    <li><strong>避坑：</strong>听见 south gate 就低头去找图下方，是这道题最大的诱导。地图题永远只认<strong>转折之后 + 方位介词短语</strong>（to the north of / next to / between A and B），转折之前的位置词一律划掉。</li>
+                    </ol>
+                </div>
+
+                <details class="bilingual-details">
+                    <summary class="bilingual-summary">
+                        <span class="summary-tag">📜 查看本切片完整听力原文与逐句翻译 <span class="toggle-badge">默认隐藏 · 盲听时收起</span></span>
+                        <span class="toggle-icon">▼</span>
+                    </summary>
+                    <div class="bilingual-body">
+                        <div class="dialog-turn">
+                            <div class="en-line"><span class="speaker-tag spk-man">MARK</span> If you look at this map, you'll see the familiar outline of the park, with <span class="hl-loc">the river forming the northern boundary</span>, and a gate in each of the other three walls.</div>
+                            <div class="cn-line">看这张地图，你会看到公园熟悉的轮廓，北边界是那条河，另外三面墙上各有一道门。</div>
+                        </div>
+                        <div class="dialog-turn">
+                            <div class="en-line"><span class="speaker-tag spk-man">MARK</span> <span class="hl-loc">The statue of Diane Gosforth</span> has been moved.</div>
+                            <div class="cn-line">Diane Gosforth 的雕像挪了位置。</div>
+                        </div>
+                        <div class="dialog-turn">
+                            <div class="en-line"><span class="speaker-tag spk-man">MARK</span> It <span class="hl-trap">used to be close to the south gate</span>, <span class="hl-conn">but</span> it's now <span class="hl-swap">immediately to the north of the lily pond</span>, <span class="hl-swap">almost in the centre of the park</span>, which makes it much more visible.</div>
+                            <div class="cn-line">它过去靠近南门，现在就在睡莲池的正北方、几乎是公园中央，这样显眼多了。</div>
+                        </div>
+                    </div>
+                </details>
+            </div>
+        </div>
+
+        <!-- ===== Q16 ===== -->
+        <div class="slice-card" data-category="part2 correct" id="card_q16">
+            <div class="card-header">
+                <div>
+                    <span class="card-tag tag-correct">答对巩固 · Q16</span>
+                    <span class="card-tag tag-p1">⑤ 双条件叠加定位</span>
+                    <h3 class="card-title">riverbank + east gate 的 sharp bend ⇄ C</h3>
+                </div>
+                <div class="card-actions">
+                    <button class="play-card-btn" onclick="playAudio('16_Q16_木雕riverbank与东门急弯.mp3', 'Q16: 木雕区位置 / C（东侧河岸急弯）')">▶ 播放切片</button>
+                    <button class="record-card-btn" id="rec-btn-card_q16" onclick="handleRecBtnClick('card_q16')">🎙️ 录音跟读</button>
+                </div>
+            </div>
+
+            <div class="user-rec-panel" id="user-rec-panel-card_q16" style="display: none;">
+                <div class="rec-panel-info">
+                    <span class="rec-status-dot" id="rec-dot-card_q16"></span>
+                    <span class="rec-status-text" id="rec-status-card_q16">🎧 我的跟读录音</span>
+                    <span class="rec-timer-badge" id="rec-time-card_q16">00:00</span>
+                </div>
+                <div class="rec-panel-btns" style="display: none;">
+                    <button class="rec-btn-pill btn-play-user" id="play-user-btn-card_q16" onclick="playUserRecording('card_q16')">▶ 试听跟读</button>
+                    <button class="rec-btn-pill btn-compare" onclick="compareOfficial('card_q16')">👂 对比原声</button>
+                    <button class="rec-btn-pill btn-rerecord" onclick="toggleRecording('card_q16')">🔄 重新跟读</button>
+                    <button class="rec-btn-pill btn-del" onclick="deleteRecording('card_q16')">🗑️ 清除</button>
+                </div>
+            </div>
+
+            <div class="card-body">
+                <div class="prompt-box">
+                    <div class="prompt-label">卷面题干 / 选项</div>
+                    <div class="prompt-text"><span class="hl-loc">16　wooden sculptures</span> → 答案 <span class="hl-ans">C</span>（东侧靠河、路急转弯处）</div>
+                    <div class="prompt-cn">在地图上标出“木雕区”的位置。答案是 C —— 东侧靠河、从东门过来的那条路急转弯的地方。</div>
+                </div>
+
+                <div class="transcript-box">"MARK: <span class="hl-loc">There's a new area of wooden sculptures</span>, which are <span class="hl-swap">on the riverbank</span>, where <span class="hl-swap">the path from the east gate makes a sharp bend</span>."</div>
+
+                <div class="analysis-box">
+                    <strong>考点拆解与定位路径</strong>
+                    <ol class="path-list">
+                    <li><strong>定位路径：</strong>两个条件必须同时成立：① <span class="hl-swap">on the riverbank</span>（贴着河的那条线）；② <span class="hl-swap">the path from the east gate makes a sharp bend</span>（从东门过来的路在这里急拐）。图上满足这两条的是 C。</li>
+                    <li><strong>改写对照（中文意思）：</strong><br>① on the riverbank ⇄ 紧贴河道的上边缘 —— “在河岸上”<br>② where the path from the east gate makes a sharp bend ⇄ C 处道路的急拐 —— “从东门来的路在这里急转弯” ⇄ 图上 C 的拐角<br>③ new area of wooden sculptures ⇄ 卷面同名 “wooden sculptures”（本题不考同义替换，考方位）</li>
+                    <li><strong>逻辑信号：</strong><span class="hl-conn">which</span>（定语从句补充属性）+ <span class="hl-conn">where</span>（再补位置，两个从句各给一个条件）。</li>
+                    <li><strong>避坑：</strong>B 也在河边，但它在园区中部 —— 那是 Q17 游乐场的位置；把 B 和 C 分开的唯一钥匙就是 “east gate” 这三个字。地图题里凡出现“from the X gate”，一定要先在图上找到那道门，再顺着它内部的路走一遍。</li>
+                    </ol>
+                </div>
+
+                <details class="bilingual-details">
+                    <summary class="bilingual-summary">
+                        <span class="summary-tag">📜 查看本切片完整听力原文与逐句翻译 <span class="toggle-badge">默认隐藏 · 盲听时收起</span></span>
+                        <span class="toggle-icon">▼</span>
+                    </summary>
+                    <div class="bilingual-body">
+                        <div class="dialog-turn">
+                            <div class="en-line"><span class="speaker-tag spk-man">MARK</span> <span class="hl-loc">There's a new area of wooden sculptures</span>, which are <span class="hl-swap">on the riverbank</span>, where <span class="hl-swap">the path from the east gate makes a sharp bend</span>.</div>
+                            <div class="cn-line">新增了一片木雕区，在河岸上，就在从东门过来的那条路急转弯的地方。</div>
+                        </div>
+                    </div>
+                </details>
+            </div>
+        </div>
+
+        <!-- ===== Q17 ===== -->
+        <div class="slice-card" data-category="part2 correct" id="card_q17">
+            <div class="card-header">
+                <div>
+                    <span class="card-tag tag-correct">答对巩固 · Q17</span>
+                    <span class="card-tag tag-p1">⑤ between A and B 结构</span>
+                    <h3 class="card-title">between the river and the pond→river path ⇄ B</h3>
+                </div>
+                <div class="card-actions">
+                    <button class="play-card-btn" onclick="playAudio('17_Q17_游乐场river与pond通道之间.mp3', 'Q17: 游乐场位置 / B（河与池边小路之间）')">▶ 播放切片</button>
+                    <button class="record-card-btn" id="rec-btn-card_q17" onclick="handleRecBtnClick('card_q17')">🎙️ 录音跟读</button>
+                </div>
+            </div>
+
+            <div class="user-rec-panel" id="user-rec-panel-card_q17" style="display: none;">
+                <div class="rec-panel-info">
+                    <span class="rec-status-dot" id="rec-dot-card_q17"></span>
+                    <span class="rec-status-text" id="rec-status-card_q17">🎧 我的跟读录音</span>
+                    <span class="rec-timer-badge" id="rec-time-card_q17">00:00</span>
+                </div>
+                <div class="rec-panel-btns" style="display: none;">
+                    <button class="rec-btn-pill btn-play-user" id="play-user-btn-card_q17" onclick="playUserRecording('card_q17')">▶ 试听跟读</button>
+                    <button class="rec-btn-pill btn-compare" onclick="compareOfficial('card_q17')">👂 对比原声</button>
+                    <button class="rec-btn-pill btn-rerecord" onclick="toggleRecording('card_q17')">🔄 重新跟读</button>
+                    <button class="rec-btn-pill btn-del" onclick="deleteRecording('card_q17')">🗑️ 清除</button>
+                </div>
+            </div>
+
+            <div class="card-body">
+                <div class="prompt-box">
+                    <div class="prompt-label">卷面题干 / 选项</div>
+                    <div class="prompt-text"><span class="hl-loc">17　playground</span> → 答案 <span class="hl-ans">B</span>（河与「池子通河」那条路之间）</div>
+                    <div class="prompt-cn">在地图上标出“游乐场”的位置。答案是 B —— 位于那条河与「从睡莲池通往河的小路」之间。</div>
+                </div>
+
+                <div class="transcript-box">"MARK: There are <span class="hl-conn">two areas</span> that are particularly intended for children. <span class="hl-loc">The playground</span> has been <span class="hl-swap">enlarged and improved</span>, <span class="hl-conn">and</span> that's <span class="hl-swap">between the river and the path that leads from the pond to the river</span>."</div>
+
+                <div class="analysis-box">
+                    <strong>考点拆解与定位路径</strong>
+                    <ol class="path-list">
+                    <li><strong>定位路径：</strong>标准 between A and B 结构：A = the river（河），B = the path that leads from the pond to the river（从睡莲池通向河的那条路）。图上夹在这两者之间的只有 B 点。</li>
+                    <li><strong>改写对照（中文意思）：</strong><br>① enlarged and improved ⇄ 图上 B 一片开阔 —— “扩建并改善”<br>② between the river and the path that leads from the pond to the river ⇄ B 的上方是河、下方是那条南北小路 —— “在河与「池子通往河的小路」之间”</li>
+                    <li><strong>逻辑信号：</strong><span class="hl-conn">two areas … for children</span> 是总说，后面按顺序分说 playground 与 maze（下一题）；<span class="hl-conn">and</span> 之后接位置句。</li>
+                    <li><strong>避坑：</strong>上一句刚说过“有两块区域是给孩子的”，如果听见 children 就条件反射去图上找，很容易落到 A（迷宫）。<strong>只认 between 后面那两个参照物，绝不用“儿童”这类主题词定位。</strong></li>
+                    </ol>
+                </div>
+
+                <details class="bilingual-details">
+                    <summary class="bilingual-summary">
+                        <span class="summary-tag">📜 查看本切片完整听力原文与逐句翻译 <span class="toggle-badge">默认隐藏 · 盲听时收起</span></span>
+                        <span class="toggle-icon">▼</span>
+                    </summary>
+                    <div class="bilingual-body">
+                        <div class="dialog-turn">
+                            <div class="en-line"><span class="speaker-tag spk-man">MARK</span> There are <span class="hl-conn">two areas</span> that are particularly intended for children.</div>
+                            <div class="cn-line">有两块区域是专门给孩子的。</div>
+                        </div>
+                        <div class="dialog-turn">
+                            <div class="en-line"><span class="speaker-tag spk-man">MARK</span> <span class="hl-loc">The playground</span> has been <span class="hl-swap">enlarged and improved</span>, <span class="hl-conn">and</span> that's <span class="hl-swap">between the river and the path that leads from the pond to the river</span>.</div>
+                            <div class="cn-line">游乐场扩建并改善了，位于河与那条从睡莲池通向河的小路之间。</div>
+                        </div>
+                    </div>
+                </details>
+            </div>
+        </div>
+
+        <!-- ===== Q18 ===== -->
+        <div class="slice-card" data-category="part2 wrong" id="card_q18">
+            <div class="card-header">
+                <div>
+                    <span class="card-tag tag-wrong">错题剖析 · Q18</span>
+                    <span class="card-tag tag-p1">① 方位词失守 + ⑤ 动线三步</span>
+                    <h3 class="card-title">near west gate → go north → turn left ⇄ A · 南北一错全盘皆错</h3>
+                </div>
+                <div class="card-actions">
+                    <button class="play-card-btn" onclick="playAudio('18_Q18_迷宫西门北行左转.mp3', 'Q18: 迷宫位置 / A（西门北上后左转）')">▶ 播放切片</button>
+                    <button class="record-card-btn" id="rec-btn-card_q18" onclick="handleRecBtnClick('card_q18')">🎙️ 录音跟读</button>
+                </div>
+            </div>
+
+            <div class="user-rec-panel" id="user-rec-panel-card_q18" style="display: none;">
+                <div class="rec-panel-info">
+                    <span class="rec-status-dot" id="rec-dot-card_q18"></span>
+                    <span class="rec-status-text" id="rec-status-card_q18">🎧 我的跟读录音</span>
+                    <span class="rec-timer-badge" id="rec-time-card_q18">00:00</span>
+                </div>
+                <div class="rec-panel-btns" style="display: none;">
+                    <button class="rec-btn-pill btn-play-user" id="play-user-btn-card_q18" onclick="playUserRecording('card_q18')">▶ 试听跟读</button>
+                    <button class="rec-btn-pill btn-compare" onclick="compareOfficial('card_q18')">👂 对比原声</button>
+                    <button class="rec-btn-pill btn-rerecord" onclick="toggleRecording('card_q18')">🔄 重新跟读</button>
+                    <button class="rec-btn-pill btn-del" onclick="deleteRecording('card_q18')">🗑️ 清除</button>
+                </div>
+            </div>
+
+            <div class="card-body">
+                <div class="prompt-box">
+                    <div class="prompt-label">卷面题干 / 选项</div>
+                    <div class="prompt-text"><span class="hl-loc">18　maze</span> → 答案 <span class="hl-ans">A</span>（西门向北到河边、再左转）</div>
+                    <div class="prompt-cn">在地图上标出“迷宫”的位置。答案是 A —— 从西门向北走到河边，再左转就到。</div>
+                </div>
+
+                <div class="transcript-box">"MARK: <span class="hl-conn">Then</span> there's <span class="hl-loc">a new maze</span>, a circular series of paths separated by low hedges. That's <span class="hl-swap">near the west gate</span>. <span class="hl-swap">You go north from there towards the river, and then turn left</span> to reach it."</div>
+
+                <div class="analysis-box">
+                    <strong>考点拆解与定位路径</strong>
+                    <ol class="path-list">
+                    <li><strong>定位路径：</strong>三步动线，一步都不能漏：① <span class="hl-swap">near the west gate</span>（起点在西门口）→ ② <span class="hl-swap">go north … towards the river</span>（向北，朝河走，也就是往图的上方）→ ③ <span class="hl-conn">then turn left</span>（到河边后左转，即往西）→ 落在左上角 A。</li>
+                    <li><strong>改写对照（中文意思）：</strong><br>① near the west gate ⇄ A 所在路径的起点 —— “靠近西门”<br>② go north from there towards the river ⇄ 沿西侧那条路向上 —— “从那里向北朝河走”<br>③ then turn left ⇄ 到河边左拐进 A —— “然后左转就到”<br>④ a circular series of paths separated by low hedges ⇄ 图上左上一小片环路 —— “用矮篱笆隔开的一圈环形小路”</li>
+                    <li><strong>逻辑信号：</strong><span class="hl-conn">Then</span>（换对象，新题开始）；<span class="hl-conn">from there</span>（从西门算起）；<span class="hl-conn">then</span>（第二步动作）。方位题里 north / south / left / right 就是答案本身，其余全是修饰。</li>
+                    <li><strong>避坑：</strong>只抓 “near the west gate” 会在西门口附近乱选（典型误选 D）；把 north 听成 south 会一路往下，落到 H（南门内侧）或 G（网球场）。<strong>动线必须三个词齐全：起点 + 方向 + 左右。</strong></li>
+                    </ol>
+                    <div class="diagnosis-box" style="margin-top:12px;"><strong>你的错因（走神 1 秒，南北没听清）：</strong>这一句只有 10 秒左右，但它是三步动线，中间任何一步丢了，答案就飘。你抓到了 “west gate”，却丢了 “north / towards the river / turn left”。<strong>补救动作：</strong>① 开听前先在图上把四个方位词写一遍（河=N、西门=W、东门=E、南门=S）；② 听到 go north 立刻把手指放在西门上方，听到 turn left 就横着划过去。手指比耳朵可靠。</div>
+                </div>
+
+                <details class="bilingual-details">
+                    <summary class="bilingual-summary">
+                        <span class="summary-tag">📜 查看本切片完整听力原文与逐句翻译 <span class="toggle-badge">默认隐藏 · 盲听时收起</span></span>
+                        <span class="toggle-icon">▼</span>
+                    </summary>
+                    <div class="bilingual-body">
+                        <div class="dialog-turn">
+                            <div class="en-line"><span class="speaker-tag spk-man">MARK</span> <span class="hl-conn">Then</span> there's <span class="hl-loc">a new maze</span>, a circular series of paths separated by low hedges. </div>
+                            <div class="cn-line">还有一个新迷宫，是一圈环形小路，用矮篱笆隔开。</div>
+                        </div>
+                        <div class="dialog-turn">
+                            <div class="en-line"><span class="speaker-tag spk-man">MARK</span> That's <span class="hl-swap">near the west gate</span>. <span class="hl-swap">You go north from there towards the river, and then turn left</span> to reach it</div>
+                            <div class="cn-line">它靠近西门。从那里向北朝河走，然后左转就到。</div>
+                        </div>
+                    </div>
+                </details>
+            </div>
+        </div>
+
+        <!-- ===== Q19 ===== -->
+        <div class="slice-card" data-category="part2 wrong" id="card_q19">
+            <div class="card-header">
+                <div>
+                    <span class="card-tag tag-wrong">错题剖析 · Q19</span>
+                    <span class="card-tag tag-p1">③ 数字干扰 + ① 方位连坐</span>
+                    <h3 class="card-title">doubled from four to eight 是数量 · south-west corner ⇄ G</h3>
+                </div>
+                <div class="card-actions">
+                    <button class="play-card-btn" onclick="playAudio('19_Q19_网球场西南角直角弯.mp3', 'Q19: 网球场位置 / G（西南角直角弯）')">▶ 播放切片</button>
+                    <button class="record-card-btn" id="rec-btn-card_q19" onclick="handleRecBtnClick('card_q19')">🎙️ 录音跟读</button>
+                </div>
+            </div>
+
+            <div class="user-rec-panel" id="user-rec-panel-card_q19" style="display: none;">
+                <div class="rec-panel-info">
+                    <span class="rec-status-dot" id="rec-dot-card_q19"></span>
+                    <span class="rec-status-text" id="rec-status-card_q19">🎧 我的跟读录音</span>
+                    <span class="rec-timer-badge" id="rec-time-card_q19">00:00</span>
+                </div>
+                <div class="rec-panel-btns" style="display: none;">
+                    <button class="rec-btn-pill btn-play-user" id="play-user-btn-card_q19" onclick="playUserRecording('card_q19')">▶ 试听跟读</button>
+                    <button class="rec-btn-pill btn-compare" onclick="compareOfficial('card_q19')">👂 对比原声</button>
+                    <button class="rec-btn-pill btn-rerecord" onclick="toggleRecording('card_q19')">🔄 重新跟读</button>
+                    <button class="rec-btn-pill btn-del" onclick="deleteRecording('card_q19')">🗑️ 清除</button>
+                </div>
+            </div>
+
+            <div class="card-body">
+                <div class="prompt-box">
+                    <div class="prompt-label">卷面题干 / 选项</div>
+                    <div class="prompt-text"><span class="hl-loc">19　tennis courts</span> → 答案 <span class="hl-ans">G</span>（公园西南角、路的直角弯处）</div>
+                    <div class="prompt-cn">在地图上标出“网球场”的位置。答案是 G —— 公园的西南角，也就是路形成直角弯的地方。</div>
+                </div>
+
+                <div class="transcript-box">"MARK: There have been <span class="hl-loc">tennis courts</span> in the park for many years, <span class="hl-conn">and</span> they've been <span class="hl-trap">doubled, from four to eight</span>. <span class="hl-conn">They're still</span> in the <span class="hl-swap">south-west corner of the park</span>, where there's a <span class="hl-swap">right-angled bend in the path</span>."</div>
+
+                <div class="analysis-box">
+                    <strong>考点拆解与定位路径</strong>
+                    <ol class="path-list">
+                    <li><strong>定位路径：</strong>两个条件：① <span class="hl-swap">south-west corner of the park</span>（左下角）；② <span class="hl-swap">right-angled bend in the path</span>（路在那里形成直角弯）。左下角且路是直角的只有 G。</li>
+                    <li><strong>改写对照（中文意思）：</strong><br>① south-west corner ⇄ 图的左下角 —— “西南角”<br>② right-angled bend in the path ⇄ G 处道路的直角拐 —— “路上有一个直角弯”<br>③ <span class="hl-conn">They're still</span> ⇄ 位置没变 —— “它们仍然在……”（still 是“旧信息也可用”的信号）</li>
+                    <li><strong>逻辑信号：</strong><span class="hl-conn">still</span>（一直如此，改造后也没挪，别以为换了地方）；<span class="hl-conn">where</span>（同位补充位置，第二个定位条件）。</li>
+                    <li><strong>避坑：</strong><span class="hl-trap">doubled, from four to eight</span> 是纯数字干扰（球场的<em>数量</em>翻倍 ≠ <em>位置</em>变化），这题不考数字。真正的第二击是方位连坐：Q18 的 north 一错，这题 south-west 跟着反。</li>
+                    </ol>
+                    <div class="diagnosis-box" style="margin-top:12px;"><strong>你的错因（被 Q18 连坐）：</strong>Q18 你丢了 “north / turn left”，脑子里方位轴已经歪了，于是这题的 south-west 也放到了错的位置。<strong>地图题是连环题，前题的方位错会在后题复利。</strong>下笔前先在心里复述一遍：“河在上、门在左右下”，再听 south-west，就不会反。另外注意：<em>doubled from four to eight</em> 只改数量，任何“数字变化”都不要动位置判断。</div>
+                </div>
+
+                <details class="bilingual-details">
+                    <summary class="bilingual-summary">
+                        <span class="summary-tag">📜 查看本切片完整听力原文与逐句翻译 <span class="toggle-badge">默认隐藏 · 盲听时收起</span></span>
+                        <span class="toggle-icon">▼</span>
+                    </summary>
+                    <div class="bilingual-body">
+                        <div class="dialog-turn">
+                            <div class="en-line"><span class="speaker-tag spk-man">MARK</span> There have been <span class="hl-loc">tennis courts</span> in the park for many years, <span class="hl-conn">and</span> they've been <span class="hl-trap">doubled, from four to eight</span>.</div>
+                            <div class="cn-line">公园里很多年前就有网球场，现在数量翻了一倍，从四片到八片。</div>
+                        </div>
+                        <div class="dialog-turn">
+                            <div class="en-line"><span class="speaker-tag spk-man">MARK</span> <span class="hl-conn">They're still</span> in the <span class="hl-swap">south-west corner of the park</span>, where there's a <span class="hl-swap">right-angled bend in the path</span>.</div>
+                            <div class="cn-line">它们仍在公园的西南角，就在路形成直角弯的地方。</div>
+                        </div>
+                    </div>
+                </details>
+            </div>
+        </div>
+
+        <!-- ===== Q20 ===== -->
+        <div class="slice-card" data-category="part2 correct" id="card_q20">
+            <div class="card-header">
+                <div>
+                    <span class="card-tag tag-correct">答对巩固 · Q20</span>
+                    <span class="card-tag tag-p1">⑤ 方位换算（same side as）</span>
+                    <h3 class="card-title">next to the lily pond + same side as the west gate ⇄ D</h3>
+                </div>
+                <div class="card-actions">
+                    <button class="play-card-btn" onclick="playAudio('20_Q20_健身区LilyPond西侧.mp3', 'Q20: 健身区位置 / D（睡莲池西侧）')">▶ 播放切片</button>
+                    <button class="record-card-btn" id="rec-btn-card_q20" onclick="handleRecBtnClick('card_q20')">🎙️ 录音跟读</button>
+                </div>
+            </div>
+
+            <div class="user-rec-panel" id="user-rec-panel-card_q20" style="display: none;">
+                <div class="rec-panel-info">
+                    <span class="rec-status-dot" id="rec-dot-card_q20"></span>
+                    <span class="rec-status-text" id="rec-status-card_q20">🎧 我的跟读录音</span>
+                    <span class="rec-timer-badge" id="rec-time-card_q20">00:00</span>
+                </div>
+                <div class="rec-panel-btns" style="display: none;">
+                    <button class="rec-btn-pill btn-play-user" id="play-user-btn-card_q20" onclick="playUserRecording('card_q20')">▶ 试听跟读</button>
+                    <button class="rec-btn-pill btn-compare" onclick="compareOfficial('card_q20')">👂 对比原声</button>
+                    <button class="rec-btn-pill btn-rerecord" onclick="toggleRecording('card_q20')">🔄 重新跟读</button>
+                    <button class="rec-btn-pill btn-del" onclick="deleteRecording('card_q20')">🗑️ 清除</button>
+                </div>
+            </div>
+
+            <div class="card-body">
+                <div class="prompt-box">
+                    <div class="prompt-label">卷面题干 / 选项</div>
+                    <div class="prompt-text"><span class="hl-loc">20　fitness area</span> → 答案 <span class="hl-ans">D</span>（睡莲池西侧、与西门同一侧）</div>
+                    <div class="prompt-cn">在地图上标出“健身区”的位置。答案是 D —— 紧挨着睡莲池，且与西门在同一侧（即池子的西侧）。</div>
+                </div>
+
+                <div class="transcript-box">"MARK: <span class="hl-loc">Something else I'd like to mention is the new fitness area</span>. This is <span class="hl-swap">right next to the lily pond</span> <span class="hl-swap">on the same side as the west gate</span>."</div>
+
+                <div class="analysis-box">
+                    <strong>考点拆解与定位路径</strong>
+                    <ol class="path-list">
+                    <li><strong>定位路径：</strong>两个条件：① <span class="hl-swap">right next to the lily pond</span>（贴着睡莲池）；② <span class="hl-swap">on the same side as the west gate</span>（与西门同侧 = 池子的西侧）。围着池子的点有三个 —— E（北）、D（西）、F（东），只有 D 与西门同侧。</li>
+                    <li><strong>改写对照（中文意思）：</strong><br>① right next to the lily pond ⇄ 紧贴池子外沿 —— “就挨着睡莲池”<br>② on the same side as the west gate ⇄ 池子的西侧 —— “和西门在同一侧”（西门在图的左边，所以是西侧）<br>③ new fitness area ⇄ 卷面同词 “fitness area”</li>
+                    <li><strong>逻辑信号：</strong><span class="hl-conn">This is</span>（指代前句主语，答案紧跟其后，不用等）；<span class="hl-conn">same side as</span>（方位换算信号，必须先在图上找到参照物 west gate）。</li>
+                    <li><strong>避坑：</strong>同池三人组 E / D / F 就是这道题的全部难点：听到 pond 只能把范围缩到三个点，还得靠 “same side as the west gate” 做最后切分。凡是 same side as / opposite / across from 这类词，都要立刻回图上找参照物的左右。</li>
+                    </ol>
+                </div>
+
+                <details class="bilingual-details">
+                    <summary class="bilingual-summary">
+                        <span class="summary-tag">📜 查看本切片完整听力原文与逐句翻译 <span class="toggle-badge">默认隐藏 · 盲听时收起</span></span>
+                        <span class="toggle-icon">▼</span>
+                    </summary>
+                    <div class="bilingual-body">
+                        <div class="dialog-turn">
+                            <div class="en-line"><span class="speaker-tag spk-man">MARK</span> <span class="hl-loc">Something else I'd like to mention is the new fitness area</span>.</div>
+                            <div class="cn-line">还有一处我想提一下，就是新的健身区。</div>
+                        </div>
+                        <div class="dialog-turn">
+                            <div class="en-line"><span class="speaker-tag spk-man">MARK</span> This is <span class="hl-swap">right next to the lily pond</span> <span class="hl-swap">on the same side as the west gate</span>.</div>
+                            <div class="cn-line">它紧挨着睡莲池，和西门在同一侧。</div>
+                        </div>
+                    </div>
+                </details>
+            </div>
+        </div>
+
+        <!-- ======== PART 2 REVIEW ======== -->
+        <div class="slice-card" data-category="part2" id="card-p2-review">
+            <div class="card-header">
+                <div>
+                    <span class="card-tag tag-wrong">篇章复盘 · Part 2</span>
+                    <h3 class="card-title">4/10 → 三条病根：原词反射 / 半句落笔 / 方位失守</h3>
+                </div>
+            </div>
+            <div class="card-body">
+                <div class="transcript-box">"本篇章 10 题：<strong>对 Q15(E) / Q16(C) / Q17(B) / Q20(D)</strong>；<strong>错 Q11(选A) / Q12(选B) / Q13(选A) / Q14(选A) / Q18 / Q19</strong>。四道选择题全部答错，六道地图题错两道。"</div>
+
+                <div class="analysis-box">
+                    <strong>病根一：选择题的“原词反射”</strong><br>
+                    Q11 的 " + trap("city council") + "、Q13 的 " + trap("troop exercises / public meetings") + " 都是卷面上能直接听到的原词，你三次都在原词处落笔；而三道真正的答案全是改写 —— " + swap("shared area set up by the local community") + "、" + swap("growing vegetables") + "、" + swap("petitions and demonstrations") + "。<strong>规律：三选一里，含原词最多的选项通常最错；答案一定在“换了说法”的那一句。</strong><br><br>
+
+                    <strong>病根二：听见半句就落笔，否定与让步没听完</strong><br>
+                    Q13 的 " + trap("considered … then decided the park was too small to be of use") + "、Q14 的 " + trap("revised in 2015 before any work had started") + "、Q12 的 " + trap("planned to sell … made the council change its mind") + " —— 三处都是“先说一个假动作，再在后面推翻”。你三次都在前半句下了结论。<strong>规则：只要句子里出现 considered / planned / before / though，先按下笔，等后半句。</strong><br><br>
+
+                    <strong>病根三：地图题方位一旦歪，后面跟着倒</strong><br>
+                    Q18 丢了 “north / turn left”，Q19 的 “south-west” 就跟着反。地图题不是词汇题，是<strong>坐标系题</strong>：开听前 10 秒必须在图上把 河=N、西门=W、东门=E、南门=S 写好，听到 go north 就把手指放到参照点上方。<br><br>
+
+                    <strong>四步精练（每步 10 分钟，当天做完）</strong><br>
+                    ① <strong>原词反选训练</strong>：把 Q11-Q14 的 12 个选项抄一遍，只做一件事 —— 标出哪几个是“原文原词”。你会发现 9 个是原词，而正确答案 4 个全是改写。<br>
+                    ② <strong>否定句尾听训练</strong>：0.8x 只放 Q13、Q14 两句，专门等 then decided / before any work 这两个尾巴，写下来再回放核对。<br>
+                    ③ <strong>地图坐标系默写</strong>：遮住图，凭记忆画 Minster Park 的四边 + 三个门 + 睡莲池，再标 A-I 九个点。<strong>画得出，才听得懂。</strong><br>
+                    ④ <strong>动线三词法</strong>：每道地图题听见方向词就记 “起点 + 方向 + 左右”，如 “west gate → north → left”，三词齐全才落笔。<br><br>
+
+                    <strong>必背 12 词（本篇高频）</strong><br>
+                    amenity 便利设施 · wasteland 荒地 · private ownership 私人所有 · <strong>petition 请愿书</strong> · <strong>demonstration 示威游行</strong> · troop exercises 部队操练 · transformation 改造 · <strong>boundary 边界</strong> · <strong>riverbank 河岸</strong> · hedge 篱笆 · <strong>right-angled bend 直角弯</strong> · fitness area 健身区
+                </div>
+            </div>
+        </div>
+
+        <!-- ======== PART 2 FULL TRANSCRIPT ======== -->
+        <div class="slice-card" data-category="part2 full" id="full-p2">
+            <div class="card-header">
+                <div>
+                    <span class="card-tag tag-p1">完整精听 · Part 2 全篇</span>
+                    <h3 class="card-title">Minster Park 完整原文与逐句翻译（Q11 - Q20）· 6 分 36 秒</h3>
+                </div>
+                <div class="card-actions">
+                    <button class="play-card-btn" onclick="playAudio('Part2_Full_Minster_Park.mp3', 'Part 2 完整录音: Minster Park')">▶ 播放 Part 2 全篇</button>
+                    <button class="record-card-btn" id="rec-btn-card_fullp2" onclick="handleRecBtnClick('card_fullp2')">🎙️ 录音跟读</button>
+                </div>
+            </div>
+
+            <div class="user-rec-panel" id="user-rec-panel-card_fullp2" style="display: none;">
+                <div class="rec-panel-info">
+                    <span class="rec-status-dot" id="rec-dot-card_fullp2"></span>
+                    <span class="rec-status-text" id="rec-status-card_fullp2">🎧 我的跟读录音</span>
+                    <span class="rec-timer-badge" id="rec-time-card_fullp2">00:00</span>
+                </div>
+                <div class="rec-panel-btns" style="display: none;">
+                    <button class="rec-btn-pill btn-play-user" id="play-user-btn-card_fullp2" onclick="playUserRecording('card_fullp2')">▶ 试听跟读</button>
+                    <button class="rec-btn-pill btn-compare" onclick="compareOfficial('card_fullp2')">👂 对比原声</button>
+                    <button class="rec-btn-pill btn-rerecord" onclick="toggleRecording('card_fullp2')">🔄 重新跟读</button>
+                    <button class="rec-btn-pill btn-del" onclick="deleteRecording('card_fullp2')">🗑️ 清除</button>
+                </div>
+            </div>
+
+            <div class="card-body">
+                <div class="transcript-box">"本篇为 Part 2 完整录音（6 分 36 秒），含开头 30 秒读题时间后的全部正文。建议：① 先 0.8x 盲听一遍，只抓“哪一段在讲历史、哪一段在讲地图”；② 再 1.0x 逐句跟读，重点跟 Q11-Q14 的四个转折句和 Q15-Q20 的六个方位句。"</div>
+                <div class="bilingual-body" style="margin-top:14px;">
+                        <div class="dialog-turn">
+                            <div class="en-line"><span class="speaker-tag spk-woman">HOST</span> I'm very pleased to welcome this evening's guest speaker, Mark Logan, who's going to tell us about <span class="hl-loc">the recent transformation of Minster Park</span>. Over to you, Mark.</div>
+                            <div class="cn-line">今晚我很高兴请到我们的主讲嘉宾 Mark Logan，他要给我们讲讲 Minster Park 近期的改造。Mark，交给你。</div>
+                        </div>
+                        <div class="dialog-turn">
+                            <div class="en-line"><span class="speaker-tag spk-man">MARK</span> Thank you. I'm sure you're all familiar with <span class="hl-loc">Minster Park</span>.</div>
+                            <div class="cn-line">谢谢。相信大家对 Minster Park 都很熟悉。</div>
+                        </div>
+                        <div class="dialog-turn">
+                            <div class="en-line"><span class="speaker-tag spk-man">MARK</span> It's been a feature of the city for well over a century and has been <span class="hl-trap">the responsibility of the city council</span> for most of that time.</div>
+                            <div class="cn-line">它作为这座城市的一处景观已有一百多年，其中大部分时间都由市议会负责管理。</div>
+                        </div>
+                        <div class="dialog-turn">
+                            <div class="en-line"><span class="speaker-tag spk-man">MARK</span> What perhaps isn't so well known is <span class="hl-loc">the origin of the park</span>.</div>
+                            <div class="cn-line">也许不太为人所知的是这座公园的起源。</div>
+                        </div>
+                        <div class="dialog-turn">
+                            <div class="en-line"><span class="speaker-tag spk-man">MARK</span> <span class="hl-conn">Unlike</span> many public parks that <span class="hl-trap">started in private ownership, as the garden of a large house</span>, for instance, Minster was <span class="hl-swap">some wasteland</span>, which <span class="hl-conn">people living nearby</span> <span class="hl-swap">started planting with flowers</span> in 1892.</div>
+                            <div class="cn-line">与许多最初属于私人的公园不同 —— 比如某个大宅的花园 —— Minster 原本是一片荒地，附近的居民在 1892 年开始在上面种花。</div>
+                        </div>
+                        <div class="dialog-turn">
+                            <div class="en-line"><span class="speaker-tag spk-man">MARK</span> It was unclear who actually <span class="hl-swap">owned the land</span>, <span class="hl-conn">and this wasn't settled until</span> 20 years later, when the council <span class="hl-swap">took possession of it</span>.</div>
+                            <div class="cn-line">当时不清楚这块地到底归谁，直到 20 年后议会接手，这件事才落定。</div>
+                        </div>
+                        <div class="dialog-turn">
+                            <div class="en-line"><span class="speaker-tag spk-man">MARK</span> You may have noticed <span class="hl-loc">the statue near one of the entrances</span>.</div>
+                            <div class="cn-line">你可能注意到其中一个入口附近的雕像。</div>
+                        </div>
+                        <div class="dialog-turn">
+                            <div class="en-line"><span class="speaker-tag spk-man">MARK</span> It's of <span class="hl-loc">Diane Gosforth</span>, who played a key role in the history of the park.</div>
+                            <div class="cn-line">那是 Diane Gosforth 的雕像，她在公园的历史上起过关键作用。</div>
+                        </div>
+                        <div class="dialog-turn">
+                            <div class="en-line"><span class="speaker-tag spk-man">MARK</span> <span class="hl-conn">Once</span> the council had become the legal owner, it <span class="hl-trap">planned to sell the land for housing</span>.</div>
+                            <div class="cn-line">议会一旦成为合法所有者，就打算把这块地卖掉建住房。</div>
+                        </div>
+                        <div class="dialog-turn">
+                            <div class="en-line"><span class="speaker-tag spk-man">MARK</span> Many <span class="hl-swap">local people</span> wanted it to remain a place that everyone could go to, to enjoy the fresh air and natural environment.</div>
+                            <div class="cn-line">许多当地居民希望它保留成一个人人都能去、能享受新鲜空气和自然环境的地方。</div>
+                        </div>
+                        <div class="dialog-turn">
+                            <div class="en-line"><span class="speaker-tag spk-man">MARK</span> <span class="hl-conn">Remember</span>, the park is in a <span class="hl-swap">densely populated residential area</span>.</div>
+                            <div class="cn-line">要记得，这座公园位于人口密集的住宅区。</div>
+                        </div>
+                        <div class="dialog-turn">
+                            <div class="en-line"><span class="speaker-tag spk-man">MARK</span> <span class="hl-swap">Diane Gosforth was one of those people</span>, <span class="hl-conn">and</span> she <span class="hl-swap">organised petitions and demonstrations</span>, which <span class="hl-conn">eventually</span> <span class="hl-swap">made the council change its mind</span> about the future of the land.</div>
+                            <div class="cn-line">Diane Gosforth 就是那些人之一，她组织了请愿和游行，最终让议会改变了对这块地未来的打算。</div>
+                        </div>
+                        <div class="dialog-turn">
+                            <div class="en-line"><span class="speaker-tag spk-man">MARK</span> <span class="hl-conn">Soon after this</span> the First World War broke out, in 1914, <span class="hl-conn">and</span> <span class="hl-swap">most of the park was dug up and planted with vegetables</span>, which were sold locally.</div>
+                            <div class="cn-line">此后不久，1914 年一战爆发，公园的大部分被翻起来种上蔬菜，就地出售。</div>
+                        </div>
+                        <div class="dialog-turn">
+                            <div class="en-line"><span class="speaker-tag spk-man">MARK</span> <span class="hl-conn">At one stage</span> the army <span class="hl-trap">considered taking it over for troop exercises</span>, and got as far as contacting the city council, <span class="hl-conn">then</span> <span class="hl-trap">decided the park was too small to be of use</span>.</div>
+                            <div class="cn-line">有个阶段军队考虑接管这里做部队操练，甚至已经联系了市议会，后来认定公园太小、派不上用场。</div>
+                        </div>
+                        <div class="dialog-turn">
+                            <div class="en-line"><span class="speaker-tag spk-man">MARK</span> There were <span class="hl-trap">occasional public meetings</span> during the war, in an area that had been retained as grass.</div>
+                            <div class="cn-line">战争期间偶尔有公开集会，在一块保留为草地的区域。</div>
+                        </div>
+                        <div class="dialog-turn">
+                            <div class="en-line"><span class="speaker-tag spk-man">MARK</span> <span class="hl-conn">After the war</span>, the park was turned back more or less to how it had been before 1914, <span class="hl-conn">and continued almost unchanged until</span> recently.</div>
+                            <div class="cn-line">战后公园大体恢复成 1914 年前的样子，直到不久前几乎没变。</div>
+                        </div>
+                        <div class="dialog-turn">
+                            <div class="en-line"><span class="speaker-tag spk-man">MARK</span> <span class="hl-swap">Plans for transforming it were drawn up</span> at various times, most recently in <span class="hl-trap">2013</span>, <span class="hl-conn">though</span> they were <span class="hl-swap">revised in 2015 before any work had started</span>. </div>
+                            <div class="cn-line">改造方案在不同时期都画过，最近一次是 2013 年，不过在还没开工时于 2015 年做了修订。</div>
+                        </div>
+                        <div class="dialog-turn">
+                            <div class="en-line"><span class="speaker-tag spk-man">MARK</span> <span class="hl-conn">The changes finally got going</span> in <span class="hl-ans">2016</span>, and were finished on schedule last year.</div>
+                            <div class="cn-line">改造终于在 2016 年启动，并于去年按期完工。</div>
+                        </div>
+                        <div class="dialog-turn">
+                            <div class="en-line"><span class="speaker-tag spk-man">MARK</span> OK, let me tell you about some of <span class="hl-loc">the changes that have been made</span> - <span class="hl-conn">and some things that have been retained</span>.</div>
+                            <div class="cn-line">好，我来讲讲已经做了哪些改变，以及哪些东西保留了下来。</div>
+                        </div>
+                        <div class="dialog-turn">
+                            <div class="en-line"><span class="speaker-tag spk-man">MARK</span> If you look at this map, you'll see the familiar outline of the park, with <span class="hl-loc">the river forming the northern boundary</span>, and a gate in each of the other three walls.</div>
+                            <div class="cn-line">看这张地图，你会看到公园熟悉的轮廓，北边界是那条河，另外三面墙上各有一道门。</div>
+                        </div>
+                        <div class="dialog-turn">
+                            <div class="en-line"><span class="speaker-tag spk-man">MARK</span> <span class="hl-loc">The statue of Diane Gosforth</span> has been moved.</div>
+                            <div class="cn-line">Diane Gosforth 的雕像挪了位置。</div>
+                        </div>
+                        <div class="dialog-turn">
+                            <div class="en-line"><span class="speaker-tag spk-man">MARK</span> It <span class="hl-trap">used to be close to the south gate</span>, <span class="hl-conn">but</span> it's now <span class="hl-swap">immediately to the north of the lily pond</span>, <span class="hl-swap">almost in the centre of the park</span>, which makes it much more visible.</div>
+                            <div class="cn-line">它过去靠近南门，现在就在睡莲池的正北方、几乎是公园中央，这样显眼多了。</div>
+                        </div>
+                        <div class="dialog-turn">
+                            <div class="en-line"><span class="speaker-tag spk-man">MARK</span> <span class="hl-loc">There's a new area of wooden sculptures</span>, which are <span class="hl-swap">on the riverbank</span>, where <span class="hl-swap">the path from the east gate makes a sharp bend</span>.</div>
+                            <div class="cn-line">新增了一片木雕区，在河岸上，就在从东门过来的那条路急转弯的地方。</div>
+                        </div>
+                        <div class="dialog-turn">
+                            <div class="en-line"><span class="speaker-tag spk-man">MARK</span> There are <span class="hl-conn">two areas</span> that are particularly intended for children.</div>
+                            <div class="cn-line">有两块区域是专门给孩子的。</div>
+                        </div>
+                        <div class="dialog-turn">
+                            <div class="en-line"><span class="speaker-tag spk-man">MARK</span> <span class="hl-loc">The playground</span> has been <span class="hl-swap">enlarged and improved</span>, <span class="hl-conn">and</span> that's <span class="hl-swap">between the river and the path that leads from the pond to the river</span>.</div>
+                            <div class="cn-line">游乐场扩建并改善了，位于河与那条从睡莲池通向河的小路之间。</div>
+                        </div>
+                        <div class="dialog-turn">
+                            <div class="en-line"><span class="speaker-tag spk-man">MARK</span> <span class="hl-conn">Then</span> there's <span class="hl-loc">a new maze</span>, a circular series of paths separated by low hedges. </div>
+                            <div class="cn-line">还有一个新迷宫，是一圈环形小路，用矮篱笆隔开。</div>
+                        </div>
+                        <div class="dialog-turn">
+                            <div class="en-line"><span class="speaker-tag spk-man">MARK</span> That's <span class="hl-swap">near the west gate</span>. <span class="hl-swap">You go north from there towards the river, and then turn left</span> to reach it</div>
+                            <div class="cn-line">它靠近西门。从那里向北朝河走，然后左转就到。</div>
+                        </div>
+                        <div class="dialog-turn">
+                            <div class="en-line"><span class="speaker-tag spk-man">MARK</span> There have been <span class="hl-loc">tennis courts</span> in the park for many years, <span class="hl-conn">and</span> they've been <span class="hl-trap">doubled, from four to eight</span>.</div>
+                            <div class="cn-line">公园里很多年前就有网球场，现在数量翻了一倍，从四片到八片。</div>
+                        </div>
+                        <div class="dialog-turn">
+                            <div class="en-line"><span class="speaker-tag spk-man">MARK</span> <span class="hl-conn">They're still</span> in the <span class="hl-swap">south-west corner of the park</span>, where there's a <span class="hl-swap">right-angled bend in the path</span>.</div>
+                            <div class="cn-line">它们仍在公园的西南角，就在路形成直角弯的地方。</div>
+                        </div>
+                        <div class="dialog-turn">
+                            <div class="en-line"><span class="speaker-tag spk-man">MARK</span> <span class="hl-loc">Something else I'd like to mention is the new fitness area</span>.</div>
+                            <div class="cn-line">还有一处我想提一下，就是新的健身区。</div>
+                        </div>
+                        <div class="dialog-turn">
+                            <div class="en-line"><span class="speaker-tag spk-man">MARK</span> This is <span class="hl-swap">right next to the lily pond</span> <span class="hl-swap">on the same side as the west gate</span>.</div>
+                            <div class="cn-line">它紧挨着睡莲池，和西门在同一侧。</div>
+                        </div>
+                        <div class="dialog-turn">
+                            <div class="en-line"><span class="speaker-tag spk-man">MARK</span> <span class="hl-conn">Now</span>, as you're all gardeners, I'm sure you'll like to hear about <span class="hl-loc">the plants that have been chosen for the park</span>.</div>
+                            <div class="cn-line">既然各位都是园艺爱好者，相信你们会想听听公园都选了什么植物。</div>
+                        </div>
                 </div>
             </div>
         </div>
@@ -1417,7 +2393,9 @@
                     </summary>
                     <div class="bilingual-body">
                         <div class="dialog-turn">
-                            <div class="en-line"><span class="speaker-tag spk-man">LECTURER</span> The programme worked closely with the district <span class="trap-highlight">government</span> in order to find the best way of implementing this. The region already had one farmers' association, and it was decided to set up two more of these.</div>
+                            <div class="en-line"><span class="speaker-tag spk-man">LECTURER</span> The programme worked closely with the district <span class="trap-highlight">government</span> in order to find the best way of implementing this... it was notable that in general, <span class="ans-highlight">women</span> formed the majority of the workforce."
+                   
+                    "It was decided t</div>
                             <div class="cn-line">项目与地区<strong>政府</strong>（干扰词：只是合作方，不是 32 题答案）密切合作，寻找落实的最佳方式。该地区原本有一个农民协会，又决定再成立两个。</div>
                         </div>
                         <div class="dialog-turn">
@@ -1472,7 +2450,7 @@
                     </summary>
                     <div class="bilingual-body">
                         <div class="dialog-turn">
-                            <div class="en-line"><span class="speaker-tag spk-man">LECTURER</span> It was decided that in order to keep the crops safe from animals, both wild and domestic, special areas should be fenced off where the crops could be grown. The community was responsible for creating these fences, <span class="signal-highlight">but</span> the programme provided the necessary <span class="ans-highlight">wire</span> for making them.</div>
+                            <div class="en-line"><span class="speaker-tag spk-man">LECTURER</span> It was decided that in order to keep the crops safe from animals, both wild and domestic, special areas should be fenced off <span class="trap-highlight">where</span> the crops could be grown. The community was responsible for creating these fences, <span class="signal-highlight">but</span> the programme provided the necessary <span class="ans-highlight">wire</span> for making them.</div>
                             <div class="cn-line">决定圈出特殊区域来保护作物免受野生动物和家畜的侵害。社区负责修建这些围栏，<strong>但</strong>项目提供了制作围栏所需的<strong>铁丝</strong>。【Q33 答案句 → wire；where 只是定语从句词】</div>
                         </div>
                     </div>
@@ -1676,7 +2654,7 @@
                     </summary>
                     <div class="bilingual-body">
                         <div class="dialog-turn">
-                            <div class="en-line"><span class="speaker-tag spk-man">LECTURER</span> This problem was discussed with the farmers' associations and it was decided that in order to prevent food from being spoiled, the farmers needed to learn techniques for its <span class="ans-highlight">preservation</span>.</div>
+                            <div class="en-line"><span class="speaker-tag spk-man">LECTURER</span> This problem was discussed with the farmers' associations and it was decided that in order to <span class="signal-highlight">prevent food from being spoiled</span>, the farmers needed to learn techniques for its <span class="ans-highlight">preservation</span>.</div>
                             <div class="cn-line">这个问题与农民协会进行了讨论，并决定：为了防止食物腐坏，农民需要学习食物<strong>保鲜</strong>技术。【Q37 答案句 → preservation】</div>
                         </div>
                     </div>
@@ -1778,7 +2756,9 @@
                     </summary>
                     <div class="bilingual-body">
                         <div class="dialog-turn">
-                            <div class="en-line"><span class="speaker-tag spk-man">LECTURER</span> After a time, another suggestion was made by local people which hadn't been part of the programme's original proposal, but which was also adopted <span class="signal-highlight">later on</span>. They decided to try setting up colonies of <span class="ans-highlight">bees</span>, which would provide honey both for their own consumption and to sell.</div>
+                            <div class="en-line"><span class="speaker-tag spk-man">LECTURER</span> After a time, another suggestion was made by local people... <span class="signal-highlight">later on</span>. They decided to try setting up <span class="signal-highlight">colonies of</span> <span class="ans-highlight">bees</span>, which would provide <span class="trap-highlight">honey</span> both for their own consumption and to sell."
+                   
+                    "However, it's important to set <span class="signal-highlight">realistic timelines</span> for each phase of the programme</div>
                             <div class="cn-line">过了一段时间，当地人又提出一个原方案里没有、但后来也被采纳的建议：他们决定尝试建立<strong>蜜蜂</strong>群落，产出的蜂蜜既可供自己食用，也可以出售。【Q39 答案句 → bees；honey 是产出提示，不是答案】</div>
                         </div>
                     </div>
@@ -1833,7 +2813,7 @@
                             <div class="cn-line">那么从这个项目能学到什么教训？首先，它告诉我们：在干旱地区，只要能获得可靠的水源，农业发展就有巨大潜力。在奇库拉库拉，农业产量显著提升，改善了粮食安全，也让当地人同时获得了食物和收入。【成绩总结段：没有 40 题答案，However 之前别动笔】</div>
                         </div>
                         <div class="dialog-turn">
-                            <div class="en-line"><span class="speaker-tag spk-man">LECTURER</span> However, it's important to set realistic timelines for each phase of the programme, <span class="ans-highlight">especially for its design</span>, as mistakes made at this stage may be hard to correct later on.</div>
+                            <div class="en-line"><span class="speaker-tag spk-man">LECTURER</span> However, it's important to set <span class="signal-highlight">realistic timelines</span> for each phase of the programme, <span class="signal-highlight">especially for its</span> <span class="ans-highlight">design</span>, as mistakes made at this stage may be hard to correct later on.</div>
                             <div class="cn-line"><strong>然而</strong>，为项目的每个阶段设定符合实际的时间线很重要，<strong>尤其是设计阶段</strong>，因为这个阶段犯的错误以后可能很难纠正。【Q40 答案句 → design】</div>
                         </div>
                     </div>
@@ -1895,11 +2875,13 @@
                             <div class="cn-line">为支持这一干旱地区的农业，项目主要聚焦利用林波波河的现有水资源，<strong>建立灌溉系统</strong>，为作物和牲畜提供可靠水源。【Q31 答案句 → irrigation】</div>
                         </div>
                         <div class="dialog-turn">
-                            <div class="en-line"><span class="speaker-tag spk-man">LECTURER</span> The programme worked closely with the district government in order to find the best way of implementing this. The region already had one farmers' association, and it was decided to set up two more of these. These associations planned and carried out activities including water management, livestock breeding and agriculture, and it was notable that in general, <span class="ans-highlight">women</span> formed the majority of the workforce.</div>
+                            <div class="en-line"><span class="speaker-tag spk-man">LECTURER</span> The programme worked closely with the district <span class="trap-highlight">government</span> in order to find the best way of implementing this... it was notable that in general, <span class="ans-highlight">women</span> formed the majority of the workforce."
+                   
+                    "It was decided that in order to keep the crops safe from animals, both wild and domestic, special areas should be fenced off <span class="trap-highlight">where</span> the crops could be grown. The community was responsible for creating these fences, </div>
                             <div class="cn-line">项目与地区<strong>政府</strong>（干扰词）密切合作寻找落实方式。该地区原本有一个农民协会，又决定再建两个。这些协会规划实施了水资源管理、畜牧养殖和农业等活动，<strong>值得注意的是，总体上妇女构成了劳动力的大多数</strong>。【Q32 答案句 → women】</div>
                         </div>
                         <div class="dialog-turn">
-                            <div class="en-line"><span class="speaker-tag spk-man">LECTURER</span> It was decided that in order to keep the crops safe from animals, both wild and domestic, special areas should be fenced off where the crops could be grown. The community was responsible for creating these fences, but the programme provided the necessary <span class="ans-highlight">wire</span> for making them.</div>
+                            <div class="en-line"><span class="speaker-tag spk-man">LECTURER</span> It was decided that in order to keep the crops safe from animals, both wild and domestic, special areas should be fenced off <span class="trap-highlight">where</span> the crops could be grown. The community was responsible for creating these fences, <span class="signal-highlight">but</span> the programme provided the necessary <span class="ans-highlight">wire</span> for making them.</div>
                             <div class="cn-line">为保护作物免受野生动物和家畜侵害，决定圈出特殊围栏区。社区负责修建围栏，但项目提供了制作围栏所需的<strong>铁丝</strong>。【Q33 答案句 → wire】</div>
                         </div>
                         <div class="dialog-turn">
@@ -1915,11 +2897,11 @@
                             <div class="cn-line">项目建立后，其发展受到密切监测。农民种出的农产品不仅够自给，还能出售。</div>
                         </div>
                         <div class="dialog-turn">
-                            <div class="en-line"><span class="speaker-tag spk-man">LECTURER</span> However, getting the produce to places where it could be marketed was sometimes a problem, as the farmers did not have access to <span class="ans-highlight">transport</span>, and this resulted in large amounts of produce, especially vegetables, being spoiled.</div>
+                            <div class="en-line"><span class="speaker-tag spk-man">LECTURER</span> However, getting the produce to places where it could be marketed was sometimes a problem, as the farmers <span class="signal-highlight">did not have access to</span> <span class="ans-highlight">transport</span>, and this resulted in large amounts of produce, especially vegetables, being spoiled.</div>
                             <div class="cn-line">然而，把农产品运到销售地有时是难题，因为农民没有<strong>运输</strong>渠道，大量农产品尤其是蔬菜因此腐坏。【Q36 答案句 → transport】</div>
                         </div>
                         <div class="dialog-turn">
-                            <div class="en-line"><span class="speaker-tag spk-man">LECTURER</span> This problem was discussed with the farmers' associations and it was decided that in order to prevent food from being spoiled, the farmers needed to learn techniques for its <span class="ans-highlight">preservation</span>.</div>
+                            <div class="en-line"><span class="speaker-tag spk-man">LECTURER</span> This problem was discussed with the farmers' associations and it was decided that in order to <span class="signal-highlight">prevent food from being spoiled</span>, the farmers needed to learn techniques for its <span class="ans-highlight">preservation</span>.</div>
                             <div class="cn-line">这个问题与农民协会讨论后决定：为防止食物腐坏，农民需要学习食物<strong>保鲜</strong>技术。【Q37 答案句 → preservation】</div>
                         </div>
                         <div class="dialog-turn">
@@ -1927,7 +2909,9 @@
                             <div class="cn-line">还有一项计划外的额外举措后来成了项目核心特色：农民在围栏区挖坑做水箱，灌水用来<strong>养鱼</strong>——鱼是重要的蛋白质来源（同位语评价，不是答案）。【Q38 答案句 → fish】</div>
                         </div>
                         <div class="dialog-turn">
-                            <div class="en-line"><span class="speaker-tag spk-man">LECTURER</span> After a time, another suggestion was made by local people which hadn't been part of the programme's original proposal, but which was also adopted later on. They decided to try setting up colonies of <span class="ans-highlight">bees</span>, which would provide honey both for their own consumption and to sell.</div>
+                            <div class="en-line"><span class="speaker-tag spk-man">LECTURER</span> After a time, another suggestion was made by local people... <span class="signal-highlight">later on</span>. They decided to try setting up <span class="signal-highlight">colonies of</span> <span class="ans-highlight">bees</span>, which would provide <span class="trap-highlight">honey</span> both for their own consumption and to sell."
+                   
+                    "However, it's important to set <span class="signal-highlight">realistic timelines</span> for each phase of the programme</div>
                             <div class="cn-line">过了一段时间，当地人又提出一个原方案外的建议，后来也被采纳：尝试建立<strong>蜜蜂</strong>群落，蜂蜜既供自用也可出售。【Q39 答案句 → bees】</div>
                         </div>
                         <div class="dialog-turn">
@@ -1935,7 +2919,7 @@
                             <div class="cn-line">这个项目给我们什么教训？首先：干旱地区只要有可靠水源，农业就有巨大发展潜力。奇库拉库拉的农业产量显著提升，改善了粮食安全，当地人也同时获得食物和收入。【成绩总结段，无 40 题答案】</div>
                         </div>
                         <div class="dialog-turn">
-                            <div class="en-line"><span class="speaker-tag spk-man">LECTURER</span> However, it's important to set realistic timelines for each phase of the programme, especially for its <span class="ans-highlight">design</span>, as mistakes made at this stage may be hard to correct later on.</div>
+                            <div class="en-line"><span class="speaker-tag spk-man">LECTURER</span> However, it's important to set <span class="signal-highlight">realistic timelines</span> for each phase of the programme, <span class="signal-highlight">especially for its</span> <span class="ans-highlight">design</span>, as mistakes made at this stage may be hard to correct later on.</div>
                             <div class="cn-line"><strong>然而</strong>，为项目每个阶段设定符合实际的时间线很重要，<strong>尤其是设计阶段</strong>，因为这个阶段犯的错以后可能很难纠正。【Q40 答案句 → design】</div>
                         </div>
                     </div>
@@ -2010,10 +2994,8 @@
 
         const cards = document.querySelectorAll('.slice-card');
         cards.forEach(card => {
-            const cardCat = card.getAttribute('data-category');
-            if (category === 'all') {
-                card.style.display = 'block';
-            } else if (cardCat === category) {
+            const cardCat = (card.getAttribute('data-category') || '').split(/\s+/);
+            if (category === 'all' || cardCat.indexOf(category) !== -1) {
                 card.style.display = 'block';
             } else {
                 card.style.display = 'none';

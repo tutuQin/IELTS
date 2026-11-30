@@ -1,4 +1,4 @@
-# 📊 剑桥雅思 17 Test 4 听力 Part 1 复盘表（基于七坑表 + 3+2/9大陷阱体系）
+# 📊 剑桥雅思 17 Test 4 听力 Part 1 + Part 2 + Part 4 复盘表（基于七坑表 + 3+2/9大陷阱体系）
 
 > 🎧 **音频切片点播台直达**：[C17T4_错题切片点播台.html](file:///Users/gtkj/jona/jona-brain/English/雅思/雅思听力/练习/C17T4_错题音频切片/C17T4_错题切片点播台.html) ｜ 📂 [切片总目录](file:///Users/gtkj/jona/jona-brain/English/雅思/雅思听力/练习/切片/index.html) ｜ 📊 [剑17 Test 3 复盘表](file:///Users/gtkj/jona/jona-brain/English/雅思/雅思听力/练习/剑桥17_Test3_听力Part1_七坑与3+2复盘汇总表.md) ｜ [剑17 Test 1 复盘表](file:///Users/gtkj/jona/jona-brain/English/雅思/雅思听力/练习/剑桥17_Test1_听力Part1_七坑与3+2复盘汇总表.md)
 >
@@ -11,7 +11,7 @@
 
 ---
 
-## 篇章：Part 1（Q1 - Q10）Easy Life Cleaning Services 清洁服务咨询
+## 篇章一：Part 1（Q1 - Q10）Easy Life Cleaning Services 清洁服务咨询
 
 *卷面要求：Write **ONE WORD AND/OR A NUMBER** for each answer.*
 *本次战绩：**4 / 10**（答对：Q1, Q5, Q8, Q9；失分：Q2, Q3, Q4, Q6, Q7, Q10）*
@@ -143,7 +143,7 @@ Q1（否定后 but）、Q5（No → But 真需求）、Q8（生词跳过盯句�
 
 ---
 
-## 📌 一句话行动清单
+## 📌 Part 1 一句话行动清单
 
 - 本套 **4/10**，但其中 **3 分是"非听力失分"**（Q2 拼写、Q4 手脑脱节、Q10 走神），修执行纪律即可回血。
 - 真正需要练的只有 **Q7（答案前置）** 和 **Q6（省略倒装）** 两个结构。
@@ -151,7 +151,145 @@ Q1（否定后 but）、Q5（No → But 真需求）、Q8（生词跳过盯句�
 
 ---
 
-## 篇章二：Part 4（Q31 - Q40）Maple Syrup 枫糖浆是怎么做出来的
+## 篇章二：Part 2（Q11 - Q20）High Staff Turnover in Hotels 酒店员工流失率
+
+*卷面要求：Q11–14 单选（Choose the correct letter, **A, B or C**）；Q15–20 匹配（酒店 ↔ A/B/C 三个做法，**同一字母可重复使用**）。*
+*本次战绩：**3 / 10**（答对：Q12, Q13, Q20；错题：**Q11, Q14, Q15, Q16, Q17, Q18, Q19** —— Q15 起**五连错**）*
+*🎧 配套切片：[C17T4 点播台 · Part 2 区](file:///Users/gtkj/jona/jona-brain/English/雅思/雅思听力/练习/C17T4_错题音频切片/C17T4_错题切片点播台.html)*
+*📄 点播台「完整 Part 2 全文精听」卡已附 **7:52 全文原文 + 逐句翻译 + 六色标注**（蓝定位／琥珀改写／粉逻辑／绿答案／红诱饵／灰虚线背景句）。*
+*录音来源：本地已有整套 `17-4.mp3`（1715.6s），Part 2 整段导出为 `c17t4p2_raw.wav`（471.9s）。十段切片全部按答案句前后留 3–8 秒余量重切，切完逐段回放转写，确认每个答案词都落在切线内。*
+
+| 题号 | 我的答案 | 正确答案 | 结果 | 7坑分类 / 3+2定位 | 答案路径 / 关键录音原文 | 错因分析、认知心理与盲点深度诊断 | 音频切片直达 |
+| :--- | :--- | :--- | :---: | :--- | :--- | :--- | :---: |
+| **Q11** | B / C（记不清） | **A** | ✗ | **④逻辑（否定句立场读反）**<br>【**don't realise 后面说的是真的**】<br>(`P2逻辑词`/`A2改写`) | 原文: *"A lot of managers think **it's this and the long hours** that are the **main causes** of high staff turnover. **But what they don't realise is that** it's the **lack of training** in many hotel jobs **which is a huge factor**."*<br>(卷面: *Many hotel managers are **unaware** that their staff often leave because of …*) | **错因（把「没意识到」读成了「不成立」）**：`what they don't realise is that…` 是一个固定句型，that 从句说的是**真实情况**——"他们没意识到的是：真正的原因是缺培训"。你在心里把它翻成了"很多人认为这不是原因"，于是把唯一正确的 A 划掉。**前半句已经把 B、C 一起作废**：`it's this and the long hours`（this 指上一句的 not well paid）是"经理们以为"的那一栏，题干问 unaware 的原因，恰好与它互斥。**另一处空耳**：`which is a **huge factor**` 里的 factor 被听成了"只是因素之一"，`huge` 被吃掉——`it's … which is` 是强调句型，被强调的成分就是答案。**铁律：听到 don't realise / fail to see / few people know，立刻把笔从上一句移开，that 后面才是答案。** | [▶ Q11 音频](file:///Users/gtkj/jona/jona-brain/English/雅思/雅思听力/练习/C17T4_错题音频切片/11_Q11_经理以为低薪和长工时真因是缺培训.mp3) |
+| **Q12** | A | **A** | ✓ | **⑤改写（具体动作 ⇄ 抽象名词）**<br>(`A2改写`) | 原文: *"…having to recruit new staff all the time can be very **time consuming** and **managers may have to cover some duties** while waiting for new staff to arrive. This means they **don't have time to think about** less immediate problems…"*<br>(卷面: *What is the impact of high staff turnover on **managers**?  A an increased workload*) | **答对**：变更核心 `cover some duties` ⇄ `an increased workload`（**具体动作 ⇄ 抽象名词**，本篇最标准的匹配方式）；`very time consuming` 也算工作量。两个错项都被主语否掉：B 项 low morale 的材料（*remaining staff … may start to feel that they too should be thinking about leaving*）主语是**留下的同事**不是经理；C 项 meet targets 对应的是 *don't have time to think about how to improve their service*（"没空想改进"≠"完不成指标"）。**这道题你赢在一个动作：先把题干里的 managers 圈出来，再逐句问"这句主语是谁"。** | [▶ Q12 音频](file:///Users/gtkj/jona/jona-brain/English/雅思/雅思听力/练习/C17T4_错题音频切片/12_Q12_留不住人要顶班没有时间想改进服务.mp3) |
+| **Q13** | A | **A** | ✓ | **⑤改写（stop ⇄ avoid / 正说 ⇄ 反说）**<br>(`A2改写`) | 原文: *"**Firstly**, managers should **stop making basic errors**… When organising shifts, for example, make sure you **never give certain staff preferential treatment**. All staff should be given some choice… If you **treat staff fairly**, they'll be more likely to step in and help…"*<br>(卷面: *What mistake should managers **always avoid**?  A failing to treat staff **equally***) | **答对**：变更核心 `never give certain staff preferential treatment` ⇄ `failing to treat staff equally`（**优待 = 不平等**，需要翻一层，这次你翻对了）；`treat staff fairly` ⇄ `treat staff equally` 是命题人给的第二次机会（**同义重复 = 送分**）。B 项 `reorganising shifts without warning` 是典型"原文骨架 + 凭空加词"：原文只说 organising shifts，没有 re-、没有 without warning。C 项把"公平待人的好处"（员工愿意补位）倒装成了"错误"。**铁律：题干出现 mistake / avoid / should not，答案句必带 never / stop / don't。** | [▶ Q13 音频](file:///Users/gtkj/jona/jona-brain/English/雅思/雅思听力/练习/C17T4_错题音频切片/13_Q13_排班别给某些人优待要公平.mp3) |
+| **Q14** | A | **C** | ✗ | **④逻辑（not only…but also 重心 + 主语偷换）**<br>【**but also 后面才是重点**】<br>(`P2逻辑词`/`A2改写`) | 原文: *"**Not only** did the level of **staff complaints** fall, **but they also** noticed a **significant increase in the amount each customer spent** during their stay."*<br>(卷面: *What **unexpected** benefit did Dunwich Hotel notice …?  A a fall in **customer** complaints / C a rise in spending per customer*) | **错因（两处硬伤）**：① **not only A but also B 的重点在 B**——A 是铺垫（本来就要降投诉），B 才是"意外收获"，而题干问的正是 **unexpected**；② **A 项主语被偷换**：原文是 **staff** complaints（员工投诉），选项写成 **customer** complaints（顾客投诉），一个词之差，指向完全不同的对象。你当时的原话是「not only A but also C，C 可以 A 也可以吧」——**问句里每一个形容词（unexpected / first / main / only）都是筛子**，本题的筛子就是 unexpected。 | [▶ Q14 音频](file:///Users/gtkj/jona/jona-brain/English/雅思/雅思听力/练习/C17T4_错题音频切片/14_Q14_不只投诉下降而且人均消费显著上升.mp3) |
+| **Q15** | （未记录） | **A** | ✗ | **⑤改写（合伙人意象 ⇄ 关系与团队）**<br>【**六题里最干净的一段，却是崩盘起点**】<br>(`A2改写`) | 原文: *"The Sun Club received feedback which showed that staff thought **managers didn't value their opinions**. They weren't made to feel they were **partners** who were **contributing to the success of the business as a whole**. **This situation has changed.** Junior staff, at all levels, are **regularly invited to meetings where their ideas are welcomed**."*<br>(卷面: *15 The Sun Club → A improving relationships and teamwork*) | **错因（整段落空）**：这段是"病 → 转 → 药"三段式。病（经理不重视意见）→ 转（This situation has changed）→ 药（初级员工被邀参会、意见被欢迎）。**药那一句里一个钱字、一个职位字都没有，只讲"被邀请、被听见"，所以只能是 A。** 你没敢选，是因为在等 relationship / teamwork 这样的原词——**匹配题永远不给原词，给的是同一维度的另一套说法**（`partners` / `contributing` / `ideas are welcomed`）。**代价最大的一题：它不落笔，后面五段就全在猜。** | [▶ Q15 音频](file:///Users/gtkj/jona/jona-brain/English/雅思/雅思听力/练习/C17T4_错题音频切片/15_Q15_太阳俱乐部_初级员工被邀参会意见被采纳.mp3) |
+| **Q16** | B | **C** | ✗ | **④逻辑（动词像 B，名词是 C）**<br>【**判据在宾语，不在动词**】<br>(`P2逻辑词`/`A2改写`) | 原文: *"Their first step was to introduce a **scheme for recognizing talent**… The hope is that **organizing training for individuals with management potential** will **encourage them to stay with the business**."*<br>(卷面: *16 The Portland → C providing career opportunities*) | **错因（encourage 被读成 incentives）**：`encourage` 是中性动词——促使、让某人愿意，可以是给钱，也可以是给前途；`incentive` 才是名词性的"金钱/实物激励"。**这一段出现的三个锚全是 C**：talent、management potential、training，**一个 B 锚（reward / paid / voucher / cost / bonus）都没有**。另一个诱饵是 `invest in staff retention`：invest 让人想到钱，但"在留人上投资"投的是培训资源。**铁律：听到"动词像 B 但名词是 C"，永远以名词为准。** | [▶ Q16 音频](file:///Users/gtkj/jona/jona-brain/English/雅思/雅思听力/练习/C17T4_错题音频切片/16_Q16_波特兰_有管理潜质者培训.mp3) |
+| **Q17** | C | **B** | ✗ | **④逻辑（判据在前、诱饵在后）**<br>【**笔记停在最后一句＝停在诱饵上**】<br>(`P2逻辑词`/`A2改写`) | 原文: *"**As a reward**, they're sent on an **all expenses paid trip abroad** every year. Fun is an important element in the trips **but there's also the opportunity to learn something useful**. … staff **learned about the new beer** that would be served in the hotel."*<br>(卷面: *17 Bluewater Hotels → B offering incentives and financial benefits*) | **错因（听到 learn 就想到"进修"→ C）**：`opportunity to learn something useful` 的宾语是 **the new beer that would be served in the hotel**——学的是产品知识，不是职业发展。C 维度要 talent / potential / programme / promotion / prospect，这一段一个都没有；而 B 维度 `reward` + `all expenses paid` 两个锚齐全。**真正的坑是顺序**：判据（B）在前，诱饵（C）在后，**你的笔记永远停在最后一句，所以永远写在诱饵上**。当场就能避开的办法：听到判据词（reward / voucher / training / promote）立刻落笔，不要"再听一句确认"——再听一句就是给诱饵留时间。 | [▶ Q17 音频](file:///Users/gtkj/jona/jona-brain/English/雅思/雅思听力/练习/C17T4_错题音频切片/17_Q17_蓝水_五十位高绩效全费出国游奖励.mp3) |
+| **Q18** | B | **C** | ✗ | **④逻辑（-ing 形容词 ≠ 名词）**<br>【**rewarding ≠ reward**】<br>(`P2逻辑词`/`A2改写`) | 原文: *"…in order to encourage them to see that working in a hotel could be **worthwhile and rewarding with good prospects**, they **introduced a management programme**. These staff were **given additional responsibilities** and **the chance to work in various roles**."*<br>(卷面: *18 Pentlow Hotels → C providing career opportunities*) | **错因（rewarding 听成 reward → B）**：`rewarding` 是形容词，"让人有收获、有成就感的"；`reward` 才是"奖励、报酬"。一个 -ing 之差，维度从"钱"跳到"感受"，而 B 项要的是 incentives + **financial** benefits，两样都得是实物或钱，"工作有成就感"既不是措施也不是钱。**Q17 与 Q18 是镜像题**：Q17 真答案 B、诱饵 learn→C；Q18 真答案 C、诱饵 rewarding→B。命题人就是把这两个形近词互换着埋，你连着两题都栽在同一手法上。 | [▶ Q18 音频](file:///Users/gtkj/jona/jona-brain/English/雅思/雅思听力/练习/C17T4_错题音频切片/18_Q18_彭特洛_管理项目额外职责多岗位.mp3) |
+| **Q19** | A | **B** | ✗ | **⑥生词（voucher）+ 两个 care 诱饵**<br>【**生词不用懂，看它后面跟什么**】<br>(`A3生词`/`A2改写`) | 原文: *"Green Planet wanted to be seen as a **caring employer**. To make life easier for staff, many of whom had **childcare** responsibilities, the hotel began **issuing vouchers to help cover the cost of childcare**."*<br>(卷面: *19 Green Planet → B offering incentives and financial benefits*) | **错因（voucher 没听懂 → 被两个 care 拉去 A）**：原文里 `caring employer`（关怀型雇主）和 `childcare`（育儿）都含 care，你听到"照顾"就往 A（关系与团队合作）走。**但 `wanted to be seen as` 只是愿望、不是做法**，A 维度要的是 meeting / partner / team / family / support，这段一个都没有。判据是 `issuing vouchers to **help cover the cost**`——**cover the cost ＝ 公司掏钱 ＝ financial benefit**，这是全篇最直白的一处"钱"。**生词处理法：voucher 不认识没关系，`to help cover the cost` 就是它的解释；听到生词立刻看它后面的 to do / which / that 从句。** | [▶ Q19 音频](file:///Users/gtkj/jona/jona-brain/English/雅思/雅思听力/练习/C17T4_错题音频切片/19_Q19_绿星球_发代金券补贴育儿费用.mp3) |
+| **Q20** | A | **A** | ✓ | **⑤改写（环境 ⇄ 关系）**<br>(`A2改写`) | 原文: *"Since she joined the company, she's made a huge effort to achieve this by **creating a cooperative and supportive environment**. For her, **the staff are part of a large family where everyone is valued**."*<br>(卷面: *20 The Amesbury → A improving relationships and teamwork*) | **答对**：变更核心 `creating a cooperative and supportive environment` ⇄ `improving relationships and teamwork`（**cooperative ＝ 合作 ＝ teamwork**，supportive ＝ 关系好，这一对几乎不用转换）；`part of a large family where everyone is valued` ⇄ `relationships and teamwork`（**family 是 A 维度最典型的意象**）；`everyone is valued` ⇄ `relationships`。**信号词三连**：`by`（手段）、`For her`（主观补充，往往是同义重复）、`where`（定语从句继续解释 family）。**一个容易上当的开头**：`has one of the best staff retention rates` 是**结果**不是做法，停在这句会觉得"这段什么都没说"——**匹配题第一句十有八九是结果或问题，做法永远在后面。** 本题答对说明"人"这个维度你是听得出的，Q15 错只是因为那一段用了 partners / contributing 这类更抽象的"人"词，加上开头 didn't value their opinions 是否定句，把注意力耗掉了。 | [▶ Q20 音频](file:///Users/gtkj/jona/jona-brain/English/雅思/雅思听力/练习/C17T4_错题音频切片/20_Q20_埃姆斯伯里_合作关系家庭式被重视.mp3) |
+
+### Part 2 的崩盘链：Q15 → Q19 五连错
+
+```text
+Q15 The Sun Club   partners / contributing / ideas are welcomed
+                   ↑ 全段没有钱、没有职位，只有"关系类名词" → 不敢落笔 A
+                   ↓ 空着 → 从这一题起，节奏断了
+Q16 The Portland   encourage them to stay（动词像激励）／ invest in retention（invest 像钱）
+                   ↑ 用"词形像不像"代替"这段讲人/钱/前途" → B（真答案 C：talent + potential + training）
+Q17 Bluewater      As a reward … all expenses paid（B，判据在前）／ but … learn something useful（C，诱饵在后）
+                   ↑ 笔记停在最后一句 → C（真答案 B）
+Q18 Pentlow        rewarding with good prospects（形容词）／ management programme（名词）
+                   ↑ -ing 当成了 reward → B（真答案 C）
+Q19 Green Planet   caring employer + childcare（两个 care）／ issuing vouchers to cover the cost
+                   ↑ voucher 生词断档，抓了两个 care → A（真答案 B：cover the cost = 公司掏钱）
+```
+
+**五题的共同点：判据全都在录音里，而且全是名词短语；你一次都没"没听见"，五次都是"听错了维度"。**
+Q15 空着不动，是整条链的起点——**空一题不是丢一分，是把接下来四段的判断依据从"维度"换成了"词形"。**
+
+### Part 2 三条病根
+
+**① 否定句与转折句的立场读反（Q11、Q14）。** `what they don't realise is that…` 后面是事实，`Not only A but also B` 的重点在 B，这两处你都把句子的"站队"读反了。**否定句不是"内容被取消"，而是"内容被强调"**——英语里最常见的强调手法就是"大家以为 X，其实 Y"。
+
+**② 三个选项是三个维度，诱饵是"另一个维度的形近词"（Q15–Q19）。** 六个酒店的判据全是名词：meetings（15）、management potential（16）、reward / expenses paid（17）、management programme（18）、vouchers（19）、cooperative environment（20）；而五道错题的诱饵全是"听起来像另一个维度"的词：encourage、learn、rewarding、caring。**命题人知道你会用"词像不像"来判断，所以每段专门造一个"像但不对"的词。**
+
+**③ 判据在前、诱饵在后，落笔太晚（Q17 最典型）。** 原文顺序是【判据 B】→【诱饵 C】，你的笔记永远停在最后一句。**匹配题的落笔纪律是"听到判据词就写"，写完再听下一句做校验**——先写后验，不是先听后写。
+
+### Part 2 改写对沉淀（本次新增 24 对）
+
+```text
+【Q11 立场类】
+1.  what they don't realise is that it's the lack of training which is a huge factor
+        <===>  Many hotel managers are unaware that their staff leave because of a lack of training（"没意识到的是…" ＝ 事实）
+2.  it's this and the long hours that are the main causes
+        <===>  （B、C 两项的材料，属于"经理以为"那一栏，与 unaware 互斥）
+3.  a huge factor
+        <===>  主因级（不是"因素之一"，huge 被吃掉就翻盘）
+
+【Q12 动作 ⇄ 名词】
+4.  managers may have to cover some duties
+        <===>  an increased workload（具体动作 ⇄ 抽象名词）
+5.  very time consuming
+        <===>  increased workload（时间成本也算工作量）
+
+【Q13 正说 ⇄ 反说】
+6.  never give certain staff preferential treatment
+        <===>  failing to treat staff equally（优待 = 不平等）
+7.  stop making basic errors
+        <===>  always avoid（stop doing ⇄ avoid doing）
+8.  treat staff fairly
+        <===>  treat staff equally（同义重复 = 送分）
+
+【Q14 重心与主语】
+9.  Not only did the level of staff complaints fall, but they also noticed a significant increase…
+        <===>  a rise in spending per customer（重点在 but also 之后）
+10. staff complaints
+        <===>  customer complaints（✗ 主语被偷换）
+
+【Q15 人】
+11. they were partners who were contributing to the success of the business as a whole
+        <===>  teamwork（合伙人 ⇄ 团队）
+12. their ideas are welcomed
+        <===>  improving relationships（意见被听见 ⇄ 关系变好）
+13. This situation has changed
+        <===>  （转折宣告句：后半段才是做法）
+
+【Q16 前途】
+14. organizing training for individuals with management potential
+        <===>  providing career opportunities（具体做法 ⇄ 抽象类别）
+15. a scheme for recognizing talent
+        <===>  career opportunities（talent 是 C 维度的旗子）
+16. encourage them to stay with the business
+        <===>  ✗ offering incentives（encourage 是中性动词，不等于激励）
+
+【Q17 钱 vs 前途】
+17. As a reward, they're sent on an all expenses paid trip abroad
+        <===>  offering incentives and financial benefits（reward ＝ incentive，expenses paid ＝ financial）
+18. the opportunity to learn something useful
+        <===>  ✗ providing career opportunities（学的是产品知识，不是职业发展）
+19. staff learned about the new beer that would be served in the hotel
+        <===>  ✗ career opportunities（宾语是产品，不是职位）
+
+【Q18 形容词 vs 名词】
+20. worthwhile and rewarding with good prospects
+        <===>  ✗ offering incentives（rewarding ＝ 有成就感 ≠ reward）
+21. introduced a management programme / additional responsibilities / various roles
+        <===>  providing career opportunities（轮岗 + 加责 ＝ 晋升路径）
+
+【Q19 钱】
+22. issuing vouchers to help cover the cost of childcare
+        <===>  offering incentives and financial benefits（cover the cost ＝ 公司掏钱）
+23. wanted to be seen as a caring employer
+        <===>  ✗ improving relationships（只是愿望，不是做法）
+
+【Q20 人】
+24. creating a cooperative and supportive environment / part of a large family where everyone is valued
+        <===>  improving relationships and teamwork（cooperative ＝ teamwork，family ＝ 关系意象）
+```
+
+### Part 2 四步精练（本套专属 · 20 分钟）
+
+**Step 1（5 分钟）：只练"维度三问"。** 把 Q15–Q20 六段连放，每段只回答一个问题：**这段讲人、钱、还是前途？** 不写答案、不看选项，只在纸上写 人 / 钱 / 前。六段写完对照：人（15、20）、钱（17、19）、前途（16、18）。**六个酒店刚好 2 : 2 : 2，命题人是平均分配的——这个结构本身就是提示。**
+
+**Step 2（4 分钟）：把 Q11 与 Q14 连放三遍。** 只听两句话：`what they don't realise is that…` 与 `Not only did … but they also…`。**每听到一次，在纸上写一个"后"字**（后面才是真的 / 后面才是重点），不写答案。目标是把"立场反射"练成条件反射。
+
+**Step 3（6 分钟）：Q17 与 Q18 对放。** 两段连着听三遍，听一遍写一遍"判据是哪个名词"，写完立刻对答案。**这两题是镜像题，成对练比单题练有效一倍**——你会亲耳听见 reward 与 rewarding、learn 与 programme 的区别。
+
+**Step 4（5 分钟）：`card-full2` 全真模拟。** 一遍过，边听边在草稿上给六个酒店各写一个"人 / 钱 / 前"的字，**先写维度，再填字母**。六个字全对＝维度过滤成型；有字错＝回到 Step 1。
+
+## 📌 Part 2 一句话行动清单
+
+- 本套 **3/10**，但真正"没听见"的题是 **0 道**：Q11、Q14 是**立场读反**，Q15–Q19 是**维度判错**，Q15 是**抽象名词没接住**。
+- 修一个动作就能回血 5 分：**听到酒店名，先判"人 / 钱 / 前途"，再看选项。**
+- 三条铁律：**① don't realise 后面是真的；② not only A but also B 的重点在 B；③ 匹配题只认名词，动词和形容词只能做辅助。**
+- 明天动作：**六段酒店盲听各两遍，只写维度不写字母；Q17/Q18 对放三遍；`card-full2` 一遍过。**
+
+---
+## 篇章三：Part 4（Q31 - Q40）Maple Syrup 枫糖浆是怎么做出来的
 
 *卷面要求：Write **ONE WORD ONLY** for each answer（Notes 填空，10 空）。*
 *本次战绩：**4 / 10**（答对：Q31, Q32, Q33, Q36；错题：Q34, Q35, Q37, Q38, Q39, Q40）*
