@@ -524,6 +524,7 @@
         .hl-swap { background: rgba(251, 191, 36, 0.16); color: var(--accent-amber); padding: 1px 5px; border-radius: 4px; border-bottom: 2px dashed var(--accent-amber); font-weight: 600; }
         .hl-conn { color: #f472b6; font-weight: 700; background: rgba(244, 114, 182, 0.14); padding: 1px 5px; border-radius: 4px; border-bottom: 2px solid #f472b6; }
         .hl-ans { color: #34d399; font-weight: 700; background: rgba(52, 211, 153, 0.15); padding: 1px 5px; border-radius: 4px; }
+        .blank-line { color: var(--accent-amber); font-weight: 700; letter-spacing: 2px; border-bottom: 2px dashed rgba(251, 191, 36, 0.75); padding: 0 2px 1px; }
         .hl-trap { color: #f87171; font-weight: 700; text-decoration: line-through; background: rgba(248, 113, 113, 0.15); padding: 1px 5px; border-radius: 4px; }
         .divider-card { border-left: 5px solid var(--accent-purple); background: rgba(192, 132, 252, 0.08); }
         .legend-card { border-left: 5px solid var(--accent-blue); background: rgba(56, 189, 248, 0.07); }
@@ -583,8 +584,8 @@
     </div>
 
     <header>
-        <h1>剑桥雅思 15 Test 3 · Part 1 + Part 2 + Part 4 错题切片点播台</h1>
-        <p>Part 1 Employment Agency 职业介绍所职位推荐 (Q1-Q10) ｜ Part 2 Street Play Scheme 封街让孩子玩 (Q11-Q20) ｜ Part 4 Early history of keeping clean 清洁的早期历史讲座 (Q31-Q40) · 答案句精准切片 · 影子跟读录音 · 深度神经归因</p>
+        <h1>剑桥雅思 15 Test 3 · Part 1 + Part 2 + Part 3 + Part 4 错题切片点播台</h1>
+        <p>Part 1 Employment Agency 职业介绍所职位推荐 (Q1-Q10) ｜ Part 2 Street Play Scheme 封街让孩子玩 (Q11-Q20) ｜ Part 3 Media Studies assignment 报纸报道怎么比 (Q21-Q30) ｜ Part 4 Early history of keeping clean 清洁的早期历史讲座 (Q31-Q40) · 答案句精准切片 · 影子跟读录音 · 深度神经归因</p>
     </header>
 
     <!-- Sticky Main Audio Player -->
@@ -605,12 +606,13 @@
 
     <!-- Filter Tabs -->
     <div class="filter-tabs">
-        <button class="tab-btn active" onclick="filterCards('all')">全部切片 (36)</button>
-        <button class="tab-btn" onclick="filterCards('wrong')" style="color: #fca5a5;">⚠️ 错题与陷阱 (15：P1 三题 · P2 五题 · P4 七题)</button>
-        <button class="tab-btn" onclick="filterCards('job1')">🏢 岗位一：行政助理 (Q1-Q5)</button>
-        <button class="tab-btn" onclick="filterCards('job2')">📦 岗位二：仓库助理 (Q6-Q10)</button>
-        <button class="tab-btn" onclick="filterCards('part2')" style="color: #c084fc;">🎪 篇章二：Part 2 封街计划 (12)</button>
-        <button class="tab-btn" onclick="filterCards('part4')" style="color: #c084fc;">🧼 Part 4：清洁史讲座 (Q31-Q40)</button>
+        <button class="tab-btn active" onclick="filterCards('all')">全部切片 (51)</button>
+        <button class="tab-btn" onclick="filterCards('wrong')" style="color: #fca5a5;" title="P1 三题 · P2 五题 · P3 五题 · P4 七题">⚠️ 错题与陷阱 (20)</button>
+        <button class="tab-btn" onclick="filterCards('job1')">🏢 行政助理 (Q1-5)</button>
+        <button class="tab-btn" onclick="filterCards('job2')">📦 仓库助理 (Q6-10)</button>
+        <button class="tab-btn" onclick="filterCards('part2')" style="color: #c084fc;">🎪 Part 2 封街计划 (12)</button>
+        <button class="tab-btn" onclick="filterCards('part3')" style="color: #c084fc;">📰 Part 3 媒体作业 (15)</button>
+        <button class="tab-btn" onclick="filterCards('part4')" style="color: #c084fc;">🧼 Part 4 清洁史 (13)</button>
     </div>
 
     <!-- Slices List -->
@@ -2052,6 +2054,1281 @@
             </div>
         </div>
 
+        <!-- ======== PART 3 SECTION DIVIDER ======== -->
+        <div class="slice-card divider-card" data-type="part3" data-wrong="false" id="card-p3-divider">
+            <div class="card-header">
+                <div>
+                    <span class="card-tag" style="background: rgba(192,132,252,0.2); color: #c084fc; border: 1px solid rgba(192,132,252,0.4);">篇章三 · Part 3</span>
+                    <span class="card-tag tag-p1">Q21-Q30 · 10 个切片</span>
+                    <h3 class="card-title">📰 Media Studies assignment · 报纸报道怎么比（Hazel 问 · Tom 答）</h3>
+                </div>
+                <div class="card-actions">
+                    <button class="play-card-btn" onclick="playAudio('Part3_Full_Media_Studies_assignment.mp3', 'Part 3 完整录音 · Media Studies assignment')">▶ 播放 Part 3 全文（6分30秒）</button>
+                </div>
+            </div>
+            <div class="card-body">
+                <p style="color:#cbd5e1; line-height:1.9; font-size:0.95rem;">
+                    本篇是 <strong>同学之间的求助对话</strong>：Hazel 第一次写媒体研究作业（比较同一件事在几家报纸上的报道），Tom 去年写过，逐项告诉她该比什么。
+                    结构分两段：<strong>Q21-Q26 笔记填空</strong>（六个分析维度，ONE WORD ONLY）＋ <strong>Q27-Q30 匹配 A/B/C</strong>（Hazel 对四类文章的决定：一定找 / 可能找 / 一定不找）。
+                    说话人只有两个，语速不快、发音清楚，<strong>难点全在「哪一句在回答哪一格」</strong>，不在听不清。
+                </p>
+                <div class="prompt-box" style="margin-top:14px;">
+                    <div class="prompt-label">本次战报</div>
+                    <div class="prompt-text">
+                        21 <span class="hl-ans">page</span>　22 <span class="hl-ans">size</span>　23 <span class="hl-ans">graphics</span>　24 <span class="hl-ans">structure</span>　25 <span class="hl-ans">purpose</span>　26 <span class="hl-ans">assumptions</span><br>
+                        27 <span class="hl-ans">A</span>　28 <span class="hl-ans">C</span>　29 <span class="hl-ans">C</span>　30 <span class="hl-ans">B</span>
+                    </div>
+                    <div class="prompt-cn">
+                        你写的是 21 question · 22 editor · 23 structure · 24 conflict · 25 purpose · 26 assumption · 27 A · 28 B · 29 C · 30 B
+                        → <strong style="color:#fbbf24;">5 / 10</strong>。对 Q25 / Q26 / Q27 / Q29 / Q30，错 Q21 / Q22 / Q23 / Q24（四连）与 Q28。
+                    </div>
+                </div>
+                <div class="diagnosis-box" style="margin-top:12px;">
+                    <strong>一句话诊断：</strong>你不是听不懂，是<strong>把「听到的名词」直接当成「那一格的答案」</strong>。
+                    Q21 抄了框架词 <em>question</em>，Q22 抄了上一句的尾巴 <em>editor</em>，Q23 抄了下一格才该用的 <em>structure</em>，Q24 抄了例子里的 <em>conflicting</em>。
+                    四道题连错，本质是同一件事：<strong>没有先读空格前后的语法</strong>——每个空格前面都有 the / any / main，后面都有 of / the，这些词决定了该填什么词性、什么范畴。
+                </div>
+            </div>
+        </div>
+
+        <!-- ======== LEGEND ======== -->
+        <div class="slice-card legend-card" data-type="part3" data-wrong="false">
+            <div class="card-header">
+                <div>
+                    <span class="card-tag tag-p1">五色标注图例</span>
+                    <h3 class="card-title">🔍 六种标记怎么看</h3>
+                </div>
+            </div>
+            <div class="card-body">
+                <div class="legend-row">
+                    <span><span class="hl-loc">定位词</span> 蓝色 + 下划线 —— 题干里唯一能对上原文的那个词（如 page / size / graphics）</span>
+                    <span><span class="hl-swap">改写替换</span> 琥珀虚线框 —— 题干与原文换了说法的地方</span>
+                    <span><span class="hl-conn">逻辑词</span> 粉色 —— For example / Then / What about / but / In that case / so 这类决定答案走向的连接词</span>
+                    <span><span class="hl-ans">答案</span> 绿色 —— 落在切线内、卷面要填/要选的那个信息</span>
+                    <span><span class="hl-trap">陷阱干扰</span> 红色删除线 —— 原文出现但被否定、降级、或属于别的事物的信息</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- ======== STRUCTURE MAP ======== -->
+        <div class="slice-card" data-type="part3" data-wrong="false" id="card-p3-map">
+            <div class="card-header">
+                <div>
+                    <span class="card-tag" style="background: rgba(192,132,252,0.2); color: #c084fc; border: 1px solid rgba(192,132,252,0.4);">结构地图</span>
+                    <span class="card-tag tag-p1">十题一张表</span>
+                    <h3 class="card-title">🗺️ 六格填空 + 四个决定，谁在哪一句</h3>
+                </div>
+            </div>
+            <div class="card-body">
+                <p style="color:#cbd5e1; line-height:1.85; font-size:0.92rem;">
+                    这张表先看<strong>「原文落点」</strong>一列：Q21-Q26 的答案在原文里是<strong>一条递增的清单</strong>（page → size → graphics → structure → purpose → assumptions），
+                    由 Tom 一个人一口气报下来，中间只被 Hazel 的 <span class="hl-conn">What about…?</span> 打断一次。清单题最怕的不是听不清，是<strong>漏掉一轮之后整体前移一格</strong>。
+                </p>
+                <table style="width:100%; border-collapse:collapse; font-size:0.84rem; margin-top:12px; table-layout:fixed;">
+                    <colgroup>
+                        <col style="width:5%"><col style="width:23%"><col style="width:11%"><col style="width:11%"><col style="width:32%"><col style="width:18%">
+                    </colgroup>
+                    <tr style="background:rgba(192,132,252,0.14);">
+                        <th style="padding:8px; text-align:left; color:#e9d5ff;">题</th>
+                        <th style="padding:8px; text-align:left; color:#e9d5ff;">卷面在问什么</th>
+                        <th style="padding:8px; text-align:left; color:#e9d5ff;">官方</th>
+                        <th style="padding:8px; text-align:left; color:#e9d5ff;">你写</th>
+                        <th style="padding:8px; text-align:left; color:#e9d5ff;">原文落点</th>
+                        <th style="padding:8px; text-align:left; color:#e9d5ff;">拦住你的词</th>
+                    </tr>
+                    <tr>
+                        <td style="padding:8px; border-top:1px solid rgba(255,255,255,.07); color:#e2e8f0;">21</td>
+                        <td style="padding:8px; border-top:1px solid rgba(255,255,255,.07); color:#cbd5e1;">what ___ the item is <b>on</b></td>
+                        <td style="padding:8px; border-top:1px solid rgba(255,255,255,.07); color:#34d399;">page</td>
+                        <td style="padding:8px; border-top:1px solid rgba(255,255,255,.07); color:#f87171;">question</td>
+                        <td style="padding:8px; border-top:1px solid rgba(255,255,255,.07); color:#cbd5e1;">the question of which <b>page</b> … the item appears on</td>
+                        <td style="padding:8px; border-top:1px solid rgba(255,255,255,.07); color:#fca5a5;">抄了框架词 question</td>
+                    </tr>
+                    <tr>
+                        <td style="padding:8px; border-top:1px solid rgba(255,255,255,.07); color:#e2e8f0;">22</td>
+                        <td style="padding:8px; border-top:1px solid rgba(255,255,255,.07); color:#cbd5e1;">the ___ of the item, including the headline</td>
+                        <td style="padding:8px; border-top:1px solid rgba(255,255,255,.07); color:#34d399;">size</td>
+                        <td style="padding:8px; border-top:1px solid rgba(255,255,255,.07); color:#f87171;">editor</td>
+                        <td style="padding:8px; border-top:1px solid rgba(255,255,255,.07); color:#cbd5e1;">Then there's the <b>size</b> – how many column inches…</td>
+                        <td style="padding:8px; border-top:1px solid rgba(255,255,255,.07); color:#fca5a5;">抄了上一句尾巴 editor</td>
+                    </tr>
+                    <tr>
+                        <td style="padding:8px; border-top:1px solid rgba(255,255,255,.07); color:#e2e8f0;">23</td>
+                        <td style="padding:8px; border-top:1px solid rgba(255,255,255,.07); color:#cbd5e1;">any ___ accompanying the item</td>
+                        <td style="padding:8px; border-top:1px solid rgba(255,255,255,.07); color:#34d399;">graphics</td>
+                        <td style="padding:8px; border-top:1px solid rgba(255,255,255,.07); color:#f87171;">structure</td>
+                        <td style="padding:8px; border-top:1px solid rgba(255,255,255,.07); color:#cbd5e1;">What about <b>graphics</b> – anything visual…</td>
+                        <td style="padding:8px; border-top:1px solid rgba(255,255,255,.07); color:#fca5a5;">整段错位一格</td>
+                    </tr>
+                    <tr>
+                        <td style="padding:8px; border-top:1px solid rgba(255,255,255,.07); color:#e2e8f0;">24</td>
+                        <td style="padding:8px; border-top:1px solid rgba(255,255,255,.07); color:#cbd5e1;">the ___ of the item, e.g. what's made prominent</td>
+                        <td style="padding:8px; border-top:1px solid rgba(255,255,255,.07); color:#34d399;">structure</td>
+                        <td style="padding:8px; border-top:1px solid rgba(255,255,255,.07); color:#f87171;">conflict</td>
+                        <td style="padding:8px; border-top:1px solid rgba(255,255,255,.07); color:#cbd5e1;">what <b>structure</b> is it given?</td>
+                        <td style="padding:8px; border-top:1px solid rgba(255,255,255,.07); color:#fca5a5;">抄了例子 conflicting opinions</td>
+                    </tr>
+                    <tr>
+                        <td style="padding:8px; border-top:1px solid rgba(255,255,255,.07); color:#e2e8f0;">25</td>
+                        <td style="padding:8px; border-top:1px solid rgba(255,255,255,.07); color:#cbd5e1;">the writer's main ___</td>
+                        <td style="padding:8px; border-top:1px solid rgba(255,255,255,.07); color:#34d399;">purpose</td>
+                        <td style="padding:8px; border-top:1px solid rgba(255,255,255,.07); color:#34d399;">purpose ✓</td>
+                        <td style="padding:8px; border-top:1px solid rgba(255,255,255,.07); color:#cbd5e1;">what's the writer's <b>purpose</b></td>
+                        <td style="padding:8px; border-top:1px solid rgba(255,255,255,.07); color:#86efac;">—</td>
+                    </tr>
+                    <tr>
+                        <td style="padding:8px; border-top:1px solid rgba(255,255,255,.07); color:#e2e8f0;">26</td>
+                        <td style="padding:8px; border-top:1px solid rgba(255,255,255,.07); color:#cbd5e1;">the ___ the writer may make about the reader</td>
+                        <td style="padding:8px; border-top:1px solid rgba(255,255,255,.07); color:#34d399;">assumptions</td>
+                        <td style="padding:8px; border-top:1px solid rgba(255,255,255,.07); color:#34d399;">assumption ✓</td>
+                        <td style="padding:8px; border-top:1px solid rgba(255,255,255,.07); color:#cbd5e1;">the writer may make <b>assumptions</b> about the reader</td>
+                        <td style="padding:8px; border-top:1px solid rgba(255,255,255,.07); color:#86efac;">—</td>
+                    </tr>
+                    <tr>
+                        <td style="padding:8px; border-top:1px solid rgba(255,255,255,.07); color:#e2e8f0;">27</td>
+                        <td style="padding:8px; border-top:1px solid rgba(255,255,255,.07); color:#cbd5e1;">national news item</td>
+                        <td style="padding:8px; border-top:1px solid rgba(255,255,255,.07); color:#34d399;">A</td>
+                        <td style="padding:8px; border-top:1px solid rgba(255,255,255,.07); color:#34d399;">A ✓</td>
+                        <td style="padding:8px; border-top:1px solid rgba(255,255,255,.07); color:#cbd5e1;">would be worth analysing … so I'll try and find a suitable topic</td>
+                        <td style="padding:8px; border-top:1px solid rgba(255,255,255,.07); color:#86efac;">—</td>
+                    </tr>
+                    <tr>
+                        <td style="padding:8px; border-top:1px solid rgba(255,255,255,.07); color:#e2e8f0;">28</td>
+                        <td style="padding:8px; border-top:1px solid rgba(255,255,255,.07); color:#cbd5e1;">editorial</td>
+                        <td style="padding:8px; border-top:1px solid rgba(255,255,255,.07); color:#34d399;">C</td>
+                        <td style="padding:8px; border-top:1px solid rgba(255,255,255,.07); color:#f87171;">B</td>
+                        <td style="padding:8px; border-top:1px solid rgba(255,255,255,.07); color:#cbd5e1;">couldn't find two on the same topic → In that case, I won't even bother</td>
+                        <td style="padding:8px; border-top:1px solid rgba(255,255,255,.07); color:#fca5a5;">停在 but 之前</td>
+                    </tr>
+                    <tr>
+                        <td style="padding:8px; border-top:1px solid rgba(255,255,255,.07); color:#e2e8f0;">29</td>
+                        <td style="padding:8px; border-top:1px solid rgba(255,255,255,.07); color:#cbd5e1;">human interest</td>
+                        <td style="padding:8px; border-top:1px solid rgba(255,255,255,.07); color:#34d399;">C</td>
+                        <td style="padding:8px; border-top:1px solid rgba(255,255,255,.07); color:#34d399;">C ✓</td>
+                        <td style="padding:8px; border-top:1px solid rgba(255,255,255,.07); color:#cbd5e1;">raise quite strong feelings in me → I'll avoid that</td>
+                        <td style="padding:8px; border-top:1px solid rgba(255,255,255,.07); color:#86efac;">—</td>
+                    </tr>
+                    <tr>
+                        <td style="padding:8px; border-top:1px solid rgba(255,255,255,.07); color:#e2e8f0;">30</td>
+                        <td style="padding:8px; border-top:1px solid rgba(255,255,255,.07); color:#cbd5e1;">arts</td>
+                        <td style="padding:8px; border-top:1px solid rgba(255,255,255,.07); color:#34d399;">B</td>
+                        <td style="padding:8px; border-top:1px solid rgba(255,255,255,.07); color:#34d399;">B ✓</td>
+                        <td style="padding:8px; border-top:1px solid rgba(255,255,255,.07); color:#cbd5e1;">Perhaps I'll choose an arts topic … I'll think about that</td>
+                        <td style="padding:8px; border-top:1px solid rgba(255,255,255,.07); color:#86efac;">—</td>
+                    </tr>
+                </table>
+                <div class="diagnosis-box" style="margin-top:14px;">
+                    <strong>四连错的真实形状：</strong>Q21 是「框架词当答案」，Q22 是「上一句尾巴当答案」，Q23→Q24 是「整体错位一格」。
+                    注意 Q23 你写的 <em>structure</em> 恰好是 Q24 的正确答案，Q24 写的 <em>conflict</em> 是 structure 那句里的例子——<strong>你不是没听到，是把听到的东西填早了一格</strong>。
+                </div>
+            </div>
+        </div>
+
+        <!-- ===== Q21 ===== -->
+        <div class="slice-card" data-type="part3" data-wrong="true" id="card_q21">
+            <div class="card-header">
+                <div>
+                    <span class="card-tag tag-wrong">错题剖析 · Q21</span>
+                    <span class="card-tag" style="background: rgba(192,132,252,0.2); color: #c084fc; border: 1px solid rgba(192,132,252,0.4);">① 框架词当答案</span>
+                    <h3 class="card-title">which page ⇄ what ___ the item is on</h3>
+                </div>
+                <div class="card-actions">
+                    <button class="play-card-btn" onclick="playAudio('21_Q21_文章在第几页page与question_editor干扰.mp3', 'Q21 · 文章在第几页：page 与 question/editor 干扰')">▶ 播放切片</button>
+                    <button class="record-card-btn" id="rec-btn-card_q21" onclick="handleRecBtnClick('card_q21')">🎙️ 录音跟读</button>
+                </div>
+            </div>
+
+            <div class="user-rec-panel" id="user-rec-panel-card_q21" style="display: none;">
+                <div class="rec-panel-info">
+                    <span class="rec-status-dot" id="rec-dot-card_q21"></span>
+                    <span id="rec-status-card_q21">🎧 我的跟读录音</span>
+                    <span class="rec-timer-badge" id="rec-time-card_q21">00:00</span>
+                </div>
+                <div class="rec-panel-btns" style="display: none;">
+                    <button class="rec-sub-btn" id="play-user-btn-card_q21" onclick="playUserRecording('card_q21')">▶ 试听跟读</button>
+                    <button class="rec-sub-btn" onclick="compareOfficial('card_q21')">🎧 对比原声</button>
+                    <button class="rec-sub-btn" onclick="toggleRecording('card_q21')">🔄 重新跟读</button>
+                    <button class="rec-sub-btn" onclick="deleteRecording('card_q21')">🗑️ 清除</button>
+                </div>
+            </div>
+
+            <div class="card-body">
+                <div class="prompt-box">
+                    <div class="prompt-label">卷面题干（笔记填空 · ONE WORD ONLY）</div>
+                    <div class="prompt-text">What Hazel should analyse about items in newspapers:<br>
+                    · what <span class="hl-loc">21</span> <span class="blank-line">______</span> the item is <b>on</b></div>
+                    <div class="prompt-cn">Hazel 应该分析报纸上每一条报道的什么？——这条报道登在<strong>什么 ___</strong> 上。空格后面是介词 <em>on</em>，所以这里必须填一个「位置类」的名词。</div>
+                </div>
+
+                <div class="transcript-box">"TOM: Well, there are several things. <span class="hl-conn">For example</span>, there's the <span class="hl-trap">question</span> of which <span class="hl-ans">page</span> of the newspaper the <span class="hl-swap">item appears on</span>. HAZEL: You mean, because there's a big difference between having it on the <span class="hl-swap">front page</span> and the <span class="hl-swap">bottom of page ten</span>, for instance? TOM: <span class="hl-conn">Exactly</span>. <span class="hl-conn">And</span> that shows how important the <span class="hl-trap">editor</span> thinks the story is."</div>
+
+                <div class="analysis-box">
+                    <strong>考点拆解与定位路径</strong>
+                    <ol class="path-list">
+                    <li><strong>定位词：</strong>题干 <span class="hl-loc">the item is on</span> —— 录音里只有一处出现「报道 + 出现在……上」：<span class="hl-swap">which page of the newspaper the item appears on</span>。介词 on 是同一个 on，items ⇄ item 是同一个词。</li>
+                    <li><strong>改写对照（中文意思）：</strong><br>① what ___ the item is on ⇄ <span class="hl-swap">which page of the newspaper the item appears on</span> —— 「报道登在什么 ___ 上」⇄「这条报道出现在报纸的哪一页上」<br>② appears on ⇄ is on —— 「出现在……上面」⇄「在……上面」（把动词换成系动词，句子更短，但介词没变）</li>
+                    <li><strong>逻辑信号：</strong><span class="hl-conn">For example</span> 是清单的起跑线 —— 它一出现，后面第一个被点名的名词就是第 21 格；<span class="hl-conn">Exactly</span> 是「对方复述正确」的确认词，听到它说明答案已经被确认过一次；<span class="hl-conn">And that shows</span> 是<em>解释为什么重要</em>，不是新的一项。</li>
+                    <li><strong>避坑：</strong><span class="hl-trap">question</span> 是「关于……的问题」这个<strong>框架词</strong>（the question of = 关于…的议题），它在句子里只起连接作用，本身不是分析对象；<span class="hl-trap">editor</span> 是下一句解释里的人（编辑认为这事多重要），跟「登在第几页」不是一回事。</li>
+                    </ol>
+                    <div class="diagnosis-box"><strong>你的错因（框架词当答案）：</strong>你写 <em>question</em>。它在录音里确实<strong>重读、是名词、紧跟 several things</strong>，听起来最像「第一个要点」。但题干给的是 <em>what ___ the item is on</em>：空格前是 what（疑问限定词），空格后是 the item is on（定语从句），<strong>能填进去的只能是「page / website / platform」这类表示「载体上的位置」的名词</strong>，question 填进去变成「报道在什么问题上面」，语法和意思都不通。<br><br><strong>下次的动作：</strong>填空前先读<strong>空格前一个词 + 空格后一个词</strong>。这里前是 what、后是 the item is on —— 这一眼就能把 question / editor 全部排除。</div>
+                </div>
+
+                <details class="bilingual-details">
+                    <summary class="bilingual-summary">
+                        <span class="summary-tag">📜 查看本切片完整听力原文与逐句翻译 <span class="toggle-badge">默认隐藏 · 盲听时收起</span></span>
+                        <span class="toggle-icon">▼</span>
+                    </summary>
+                    <div class="bilingual-body">
+                        <div class="dialog-turn">
+                            <div class="en-line"><span class="speaker-tag spk-woman">HAZEL</span> Tom, could I ask you for some advice, please?</div>
+                            <div class="cn-line">Tom，能问你点建议吗？</div>
+                        </div>
+                        <div class="dialog-turn">
+                            <div class="en-line"><span class="speaker-tag spk-man">TOM</span> Yes, of course. If you think I can help. What's it about?</div>
+                            <div class="cn-line">当然可以，只要你觉得我帮得上。是关于什么的？</div>
+                        </div>
+                        <div class="dialog-turn">
+                            <div class="en-line"><span class="speaker-tag spk-woman">HAZEL</span> It's my first Media Studies assignment, and I'm not sure how to go about it. You must have done it last year.</div>
+                            <div class="cn-line">这是我第一次写媒体研究的作业，我不知道该怎么下手。你去年肯定做过。</div>
+                        </div>
+                        <div class="dialog-turn">
+                            <div class="en-line"><span class="speaker-tag spk-man">TOM</span> Is that the one comparing the <span class="hl-loc">coverage of a particular story</span> in a range of newspapers?</div>
+                            <div class="cn-line">是比较同一件事在<strong>好几家报纸上</strong>的报道那一份吗？<span class="hl-loc">（coverage = 报道，全篇的总纲）</span></div>
+                        </div>
+                        <div class="dialog-turn">
+                            <div class="en-line"><span class="speaker-tag spk-woman">HAZEL</span> That's right.</div>
+                            <div class="cn-line">对，就是那个。</div>
+                        </div>
+                        <div class="dialog-turn">
+                            <div class="en-line"><span class="speaker-tag spk-man">TOM</span> Oh yes, I really enjoyed writing it.</div>
+                            <div class="cn-line">哦对，我写的时候还挺享受的。</div>
+                        </div>
+                        <div class="dialog-turn">
+                            <div class="en-line"><span class="speaker-tag spk-woman">HAZEL</span> So what sort of things do I need to <span class="hl-loc">compare</span>?</div>
+                            <div class="cn-line">那我需要比较哪些方面？<span class="hl-loc">（这一问＝Q21-Q26 的总题干，后面六项都是回答它）</span></div>
+                        </div>
+                        <div class="dialog-turn">
+                            <div class="en-line"><span class="speaker-tag spk-man">TOM</span> Well, there are several things. <span class="hl-conn">For example</span>, there's the <span class="hl-trap">question</span> of which <span class="hl-ans">page</span> of the newspaper the <span class="hl-swap">item appears on</span>.</div>
+                            <div class="cn-line">有好几个方面。<strong>比如说</strong>，有个问题是这条报道登在报纸的<strong>哪一页</strong>上。<span class="hl-ans">（Q21 = page）</span></div>
+                        </div>
+                        <div class="dialog-turn">
+                            <div class="en-line"><span class="speaker-tag spk-woman">HAZEL</span> You mean, because there's a big difference between having it on the <span class="hl-swap">front page</span> and the <span class="hl-swap">bottom of page ten</span>, for instance?</div>
+                            <div class="cn-line">你的意思是，登在<strong>头版</strong>和登在<strong>第十页的底下</strong>，差别很大？</div>
+                        </div>
+                        <div class="dialog-turn">
+                            <div class="en-line"><span class="speaker-tag spk-man">TOM</span> <span class="hl-conn">Exactly</span>. <span class="hl-conn">And</span> that shows how important the <span class="hl-trap">editor</span> thinks the story is.</div>
+                            <div class="cn-line">正是。这也说明<strong>编辑</strong>认为这条新闻有多重要。<span class="hl-trap">（editor 是「为什么重要」的解释，不是 Q21 的答案）</span></div>
+                        </div>
+                        <div class="dialog-turn">
+                            <div class="en-line"><span class="speaker-tag spk-man">TOM</span> <span class="hl-conn">Then</span> there's the <span class="hl-ans">size</span> – how many column inches the story is given, how many columns it spreads over.</div>
+                            <div class="cn-line"><strong>然后是篇幅</strong> —— 给了这条新闻多少栏英寸（版面高度），占了几栏。<span class="hl-ans">（Q22 = size）</span></div>
+                        </div>
+                    </div>
+                </details>
+            </div>
+        </div>
+
+        <!-- ===== Q22 ===== -->
+        <div class="slice-card" data-type="part3" data-wrong="true" id="card_q22">
+            <div class="card-header">
+                <div>
+                    <span class="card-tag tag-wrong">错题剖析 · Q22</span>
+                    <span class="card-tag" style="background: rgba(192,132,252,0.2); color: #c084fc; border: 1px solid rgba(192,132,252,0.4);">② 上一句尾巴当答案</span>
+                    <h3 class="card-title">the size ⇄ the ___ of the item, including the headline</h3>
+                </div>
+                <div class="card-actions">
+                    <button class="play-card-btn" onclick="playAudio('22_Q22_篇幅size与栏数column_inches.mp3', 'Q22 · 篇幅 size 与栏数 column inches')">▶ 播放切片</button>
+                    <button class="record-card-btn" id="rec-btn-card_q22" onclick="handleRecBtnClick('card_q22')">🎙️ 录音跟读</button>
+                </div>
+            </div>
+
+            <div class="user-rec-panel" id="user-rec-panel-card_q22" style="display: none;">
+                <div class="rec-panel-info">
+                    <span class="rec-status-dot" id="rec-dot-card_q22"></span>
+                    <span id="rec-status-card_q22">🎧 我的跟读录音</span>
+                    <span class="rec-timer-badge" id="rec-time-card_q22">00:00</span>
+                </div>
+                <div class="rec-panel-btns" style="display: none;">
+                    <button class="rec-sub-btn" id="play-user-btn-card_q22" onclick="playUserRecording('card_q22')">▶ 试听跟读</button>
+                    <button class="rec-sub-btn" onclick="compareOfficial('card_q22')">🎧 对比原声</button>
+                    <button class="rec-sub-btn" onclick="toggleRecording('card_q22')">🔄 重新跟读</button>
+                    <button class="rec-sub-btn" onclick="deleteRecording('card_q22')">🗑️ 清除</button>
+                </div>
+            </div>
+
+            <div class="card-body">
+                <div class="prompt-box">
+                    <div class="prompt-label">卷面题干（笔记填空 · ONE WORD ONLY）</div>
+                    <div class="prompt-text">· the <span class="hl-loc">22</span> <span class="blank-line">______</span> of the item, <span class="hl-swap">including the headline</span></div>
+                    <div class="prompt-cn">这条报道的<strong>什么 ___</strong>，其中还包括标题。空格前是 the、后是 of the item，要填一个「报道自身的属性名词」；including the headline 是提示：标题也算在这个属性里面。</div>
+                </div>
+
+                <div class="transcript-box">"TOM: <span class="hl-conn">Then</span> there's the <span class="hl-ans">size</span> – how many <span class="hl-swap">column inches</span> the story is given, how many <span class="hl-swap">columns</span> it spreads over. HAZEL: <span class="hl-conn">And</span> I suppose that <span class="hl-swap">includes the headline</span>. TOM: <span class="hl-conn">It certainly does</span>. It's all part of <span class="hl-swap">attracting the reader's attention</span>."</div>
+
+                <div class="analysis-box">
+                    <strong>考点拆解与定位路径</strong>
+                    <ol class="path-list">
+                    <li><strong>定位词：</strong>题干 <span class="hl-swap">including the headline</span> 直接对上录音的 <span class="hl-swap">that includes the headline</span> —— 这是全篇最「不换词」的一处提示，它锁死了这一格的位置。</li>
+                    <li><strong>改写对照（中文意思）：</strong><br>① including the headline ⇄ <span class="hl-swap">that includes the headline</span> —— 「包括标题」⇄「那也包括标题」（换个说法，指向同一件事）<br>② the ___ of the item ⇄ <span class="hl-swap">the size – how many column inches the story is given</span> —— 「报道的 ___」⇄「篇幅 —— 给了多少栏英寸」（用破折号把抽象名词翻译成具体度量）</li>
+                    <li><strong>逻辑信号：</strong><span class="hl-conn">Then</span> 是清单的第二个推进词（第一项是 page，第二项就是它）；<span class="hl-conn">It certainly does</span> 是确认；<span class="hl-conn">It's all part of</span> 是把这条归入「吸引读者注意」的大类，<strong>不是新的一项</strong>。</li>
+                    <li><strong>避坑：</strong><span class="hl-trap">editor</span> 出现在上一句的末尾（how important the editor thinks the story is），是 Q21 的解释尾巴；<span class="hl-trap">headline</span> 是被「包括」进去的东西，不是被定义的那个名词。</li>
+                    </ol>
+                    <div class="diagnosis-box"><strong>你的错因（上一句尾巴当答案）：</strong>你写 <em>editor</em>。它其实在 Q21 那一句的结尾，你听到的时候 Q21 已经过去了，于是顺手记在了 22 上。这类错误在笔记填空里非常典型：<strong>句子换了，你的笔没换行</strong>。<br><br>更关键的是语法：题干是 <em>the ___ of the item</em>。editor 是「人」，不能说「报道的编辑，其中包括标题」；size 是「属性」，才能被 headline 「包括」。<strong>下次的动作：每听到一个 <span class="hl-conn">Then / Next / Also / What about</span>，先把笔尖挪到下一格，再听内容。</strong></div>
+                </div>
+
+                <details class="bilingual-details">
+                    <summary class="bilingual-summary">
+                        <span class="summary-tag">📜 查看本切片完整听力原文与逐句翻译 <span class="toggle-badge">默认隐藏 · 盲听时收起</span></span>
+                        <span class="toggle-icon">▼</span>
+                    </summary>
+                    <div class="bilingual-body">
+                        <div class="dialog-turn">
+                            <div class="en-line"><span class="speaker-tag spk-man">TOM</span> <span class="hl-conn">Exactly</span>. <span class="hl-conn">And</span> that shows how important the <span class="hl-trap">editor</span> thinks the story is.</div>
+                            <div class="cn-line">正是。这也说明<strong>编辑</strong>认为这条新闻有多重要。<span class="hl-trap">（上一题的收尾，不是 Q22）</span></div>
+                        </div>
+                        <div class="dialog-turn">
+                            <div class="en-line"><span class="speaker-tag spk-man">TOM</span> <span class="hl-conn">Then</span> there's the <span class="hl-ans">size</span> – how many <span class="hl-swap">column inches</span> the story is given, how many <span class="hl-swap">columns</span> it spreads over.</div>
+                            <div class="cn-line"><strong>然后是篇幅</strong> —— 这条新闻分到多少<strong>栏英寸</strong>，横跨几<strong>栏</strong>。<span class="hl-ans">（Q22 = size）</span></div>
+                        </div>
+                        <div class="dialog-turn">
+                            <div class="en-line"><span class="speaker-tag spk-woman">HAZEL</span> <span class="hl-conn">And</span> I suppose that <span class="hl-swap">includes the headline</span>.</div>
+                            <div class="cn-line">我猜这<strong>也包括标题</strong>吧。（＝卷面的 including the headline）</div>
+                        </div>
+                        <div class="dialog-turn">
+                            <div class="en-line"><span class="speaker-tag spk-man">TOM</span> <span class="hl-conn">It certainly does</span>. It's all part of <span class="hl-swap">attracting the reader's attention</span>.</div>
+                            <div class="cn-line"><strong>当然包括</strong>。这些都是为了<strong>吸引读者注意</strong>的一部分。</div>
+                        </div>
+                        <div class="dialog-turn">
+                            <div class="en-line"><span class="speaker-tag spk-woman">HAZEL</span> <span class="hl-conn">What about</span> <span class="hl-loc">graphics</span> – whether there's anything <span class="hl-swap">visual in addition to the text</span>?</div>
+                            <div class="cn-line"><strong>那配图呢</strong> —— 除了文字之外还有没有<strong>视觉元素</strong>？<span class="hl-conn">（What about = 换项信号，下一格来了）</span></div>
+                        </div>
+                    </div>
+                </details>
+            </div>
+        </div>
+
+        <!-- ===== Q23 ===== -->
+        <div class="slice-card" data-type="part3" data-wrong="true" id="card_q23">
+            <div class="card-header">
+                <div>
+                    <span class="card-tag tag-wrong">错题剖析 · Q23</span>
+                    <span class="card-tag" style="background: rgba(192,132,252,0.2); color: #c084fc; border: 1px solid rgba(192,132,252,0.4);">③ 整段错位一格</span>
+                    <h3 class="card-title">graphics ⇄ any ___ accompanying the item</h3>
+                </div>
+                <div class="card-actions">
+                    <button class="play-card-btn" onclick="playAudio('23_Q23_配图graphics与视觉影响.mp3', 'Q23 · 配图 graphics 与视觉影响')">▶ 播放切片</button>
+                    <button class="record-card-btn" id="rec-btn-card_q23" onclick="handleRecBtnClick('card_q23')">🎙️ 录音跟读</button>
+                </div>
+            </div>
+
+            <div class="user-rec-panel" id="user-rec-panel-card_q23" style="display: none;">
+                <div class="rec-panel-info">
+                    <span class="rec-status-dot" id="rec-dot-card_q23"></span>
+                    <span id="rec-status-card_q23">🎧 我的跟读录音</span>
+                    <span class="rec-timer-badge" id="rec-time-card_q23">00:00</span>
+                </div>
+                <div class="rec-panel-btns" style="display: none;">
+                    <button class="rec-sub-btn" id="play-user-btn-card_q23" onclick="playUserRecording('card_q23')">▶ 试听跟读</button>
+                    <button class="rec-sub-btn" onclick="compareOfficial('card_q23')">🎧 对比原声</button>
+                    <button class="rec-sub-btn" onclick="toggleRecording('card_q23')">🔄 重新跟读</button>
+                    <button class="rec-sub-btn" onclick="deleteRecording('card_q23')">🗑️ 清除</button>
+                </div>
+            </div>
+
+            <div class="card-body">
+                <div class="prompt-box">
+                    <div class="prompt-label">卷面题干（笔记填空 · ONE WORD ONLY）</div>
+                    <div class="prompt-text">· <span class="hl-loc">any</span> <span class="blank-line">______</span> <span class="hl-swap">accompanying</span> the item</div>
+                    <div class="prompt-cn">随这条报道一起出现的<strong>任何 ___</strong>。空格前是 any（任何），any 后面接复数名词或不可数名词——这是本格最硬的语法提示。</div>
+                </div>
+
+                <div class="transcript-box">"HAZEL: <span class="hl-conn">What about</span> <span class="hl-ans">graphics</span> – whether there's <span class="hl-swap">anything visual</span> <span class="hl-swap">in addition to the text</span>? TOM: Yes, you need to consider those, <span class="hl-conn">too</span>, <span class="hl-conn">because</span> they can have a <span class="hl-swap">big effect on the reader's understanding</span> of the story – sometimes a <span class="hl-swap">bigger effect than the text itself</span>."</div>
+
+                <div class="analysis-box">
+                    <strong>考点拆解与定位路径</strong>
+                    <ol class="path-list">
+                    <li><strong>定位词：</strong>题干 <span class="hl-loc">any ___ accompanying the item</span> —— 对应录音 <span class="hl-swap">anything visual in addition to the text</span>。「伴随报道出现的东西」＝「文字之外的东西」。</li>
+                    <li><strong>改写对照（中文意思）：</strong><br>① accompanying the item ⇄ <span class="hl-swap">in addition to the text</span> —— 「随报道一起的」⇄「除文字之外还有的」<br>② any ___ ⇄ <span class="hl-swap">anything visual</span> —— 「任何 ___」⇄「任何视觉性的东西」（把要填的名词换成它的形容词形式先说出来）<br>③ graphics ⇄ <span class="hl-swap">visual</span> —— 「配图／图表」⇄「视觉的」（同根词互指，听到 visual 就要想到 graphics）</li>
+                    <li><strong>逻辑信号：</strong><span class="hl-conn">What about…?</span> 是<strong>换项信号</strong>——这次是 Hazel 主动提问，说明 Tom 的清单被打断、进入新的一项，<strong>听到 What about 立刻把笔挪到下一格</strong>；<span class="hl-conn">too</span> = 「也要（考虑）」；<span class="hl-conn">because</span> 后面是原因，不是答案。</li>
+                    <li><strong>避坑：</strong>这一整段没有明显的干扰词，真正的风险是<strong>漏听</strong>：What about 那一问语速快、又夹在两句之间，一旦漏掉，后面的 structure 就会被填到 23 上。</li>
+                    </ol>
+                    <div class="diagnosis-box"><strong>你的错因（整段错位一格）：</strong>你写 <em>structure</em>，而 structure 是<strong>下一格 Q24 的正确答案</strong>。这说明 graphics 这一轮你<strong>完全没有接住</strong>（Hazel 的 <span class="hl-conn">What about graphics</span> 那一问被漏掉了），于是从 23 开始每一格都往前挪了一位。<br><br>而 Q24 你写的 <em>conflict</em> 又正好是 structure 那句里的例子——<strong>两个错是同一个动作造成的：听到什么就填到「当前手上那一格」，没有回头确认这一格问的是什么</strong>。<br><br><strong>下次的动作：</strong>笔记填空的节奏是「一格一句」。每填完一格，<strong>用手指压住这一行</strong>，等下一个 <span class="hl-conn">Then / What about / And</span> 出现再挪到下一行。漏掉一轮时，宁可空着，也不要让后面的答案整体前移。</div>
+                </div>
+
+                <details class="bilingual-details">
+                    <summary class="bilingual-summary">
+                        <span class="summary-tag">📜 查看本切片完整听力原文与逐句翻译 <span class="toggle-badge">默认隐藏 · 盲听时收起</span></span>
+                        <span class="toggle-icon">▼</span>
+                    </summary>
+                    <div class="bilingual-body">
+                        <div class="dialog-turn">
+                            <div class="en-line"><span class="speaker-tag spk-woman">HAZEL</span> <span class="hl-conn">What about</span> <span class="hl-ans">graphics</span> – whether there's <span class="hl-swap">anything visual</span> <span class="hl-swap">in addition to the text</span>?</div>
+                            <div class="cn-line"><strong>那配图呢</strong> —— 除了文字之外，还有没有<strong>视觉性的东西</strong>？<span class="hl-ans">（Q23 = graphics）</span></div>
+                        </div>
+                        <div class="dialog-turn">
+                            <div class="en-line"><span class="speaker-tag spk-man">TOM</span> Yes, you need to consider those, <span class="hl-conn">too</span>, <span class="hl-conn">because</span> they can have a <span class="hl-swap">big effect on the reader's understanding</span> of the story – sometimes a <span class="hl-swap">bigger effect than the text itself</span>.</div>
+                            <div class="cn-line">对，这些你也<strong>要</strong>考虑，<strong>因为</strong>它们会<strong>大大影响读者对这条新闻的理解</strong> —— 有时比文字本身的影响还大。</div>
+                        </div>
+                        <div class="dialog-turn">
+                            <div class="en-line"><span class="speaker-tag spk-man">TOM</span> <span class="hl-conn">Then</span> you'll need to look at <span class="hl-swap">how the item is put together</span>: what <span class="hl-ans">structure</span> is it given?</div>
+                            <div class="cn-line"><strong>然后</strong>你要看这条报道是<strong>怎么拼起来的</strong>：给了它什么<strong>结构</strong>？<span class="hl-ans">（Q24 = structure；注意这里才是 24 的答案）</span></div>
+                        </div>
+                    </div>
+                </details>
+            </div>
+        </div>
+
+        <!-- ===== Q24 ===== -->
+        <div class="slice-card" data-type="part3" data-wrong="true" id="card_q24">
+            <div class="card-header">
+                <div>
+                    <span class="card-tag tag-wrong">错题剖析 · Q24</span>
+                    <span class="card-tag" style="background: rgba(192,132,252,0.2); color: #c084fc; border: 1px solid rgba(192,132,252,0.4);">④ 例子当答案</span>
+                    <h3 class="card-title">structure ⇄ the ___ of the item, e.g. what's made prominent</h3>
+                </div>
+                <div class="card-actions">
+                    <button class="play-card-btn" onclick="playAudio('24_Q24_结构structure与conflicting干扰.mp3', 'Q24 · 结构 structure 与 conflicting 干扰')">▶ 播放切片</button>
+                    <button class="record-card-btn" id="rec-btn-card_q24" onclick="handleRecBtnClick('card_q24')">🎙️ 录音跟读</button>
+                </div>
+            </div>
+
+            <div class="user-rec-panel" id="user-rec-panel-card_q24" style="display: none;">
+                <div class="rec-panel-info">
+                    <span class="rec-status-dot" id="rec-dot-card_q24"></span>
+                    <span id="rec-status-card_q24">🎧 我的跟读录音</span>
+                    <span class="rec-timer-badge" id="rec-time-card_q24">00:00</span>
+                </div>
+                <div class="rec-panel-btns" style="display: none;">
+                    <button class="rec-sub-btn" id="play-user-btn-card_q24" onclick="playUserRecording('card_q24')">▶ 试听跟读</button>
+                    <button class="rec-sub-btn" onclick="compareOfficial('card_q24')">🎧 对比原声</button>
+                    <button class="rec-sub-btn" onclick="toggleRecording('card_q24')">🔄 重新跟读</button>
+                    <button class="rec-sub-btn" onclick="deleteRecording('card_q24')">🗑️ 清除</button>
+                </div>
+            </div>
+
+            <div class="card-body">
+                <div class="prompt-box">
+                    <div class="prompt-label">卷面题干（笔记填空 · ONE WORD ONLY）</div>
+                    <div class="prompt-text">· the <span class="hl-loc">24</span> <span class="blank-line">______</span> of the item, <span class="hl-swap">e.g. what's made prominent</span></div>
+                    <div class="prompt-cn">报道的<strong>什么 ___</strong>，比如「什么内容被放在了突出位置」。e.g. 后面是举例，<strong>例子本身不是答案</strong>。</div>
+                </div>
+
+                <div class="transcript-box">"TOM: <span class="hl-conn">Then</span> you'll need to look at <span class="hl-swap">how the item is put together</span>: what <span class="hl-ans">structure</span> is it given? <span class="hl-conn">Bear in mind</span> that not many people read beyond the <span class="hl-swap">first paragraph</span>, <span class="hl-conn">so</span> what has the journalist <span class="hl-swap">put at the beginning</span>? <span class="hl-conn">And if</span>, say, there are <span class="hl-trap">conflicting opinions</span> about something, does one appear near the <span class="hl-swap">end</span> where people probably <span class="hl-swap">won't read it</span>?"</div>
+
+                <div class="analysis-box">
+                    <strong>考点拆解与定位路径</strong>
+                    <ol class="path-list">
+                    <li><strong>定位词：</strong>题干 <span class="hl-swap">what's made prominent</span> —— 对应录音 <span class="hl-swap">what has the journalist put at the beginning</span>。「被放在突出位置」＝「被放在开头」。这是本格唯一需要转弯的替换。</li>
+                    <li><strong>改写对照（中文意思）：</strong><br>① how the item is put together ⇄ <span class="hl-swap">structure</span> —— 「报道是怎么拼起来的」⇄「结构」（把动作换成名词，冒号前后是同义）<br>② what's made prominent ⇄ <span class="hl-swap">what has the journalist put at the beginning</span> —— 「什么被放到显眼处」⇄「记者把什么放在开头」<br>③ e.g. ⇄ <span class="hl-conn">And if, say,</span> —— 「比如」⇄「再比如」（卷面用 e.g. 引入的例子，原文用 And if, say 引入）</li>
+                    <li><strong>逻辑信号：</strong><span class="hl-conn">Then</span> 推进到第四项；冒号后面是<strong>定义</strong>（structure = 怎么拼起来的）；<span class="hl-conn">Bear in mind</span> 是提醒、把话拉回重点；<span class="hl-conn">so</span> 引出「既然如此，那要看开头放什么」；<span class="hl-conn">And if, say</span> 明确进入<strong>举例</strong>。</li>
+                    <li><strong>避坑：</strong><span class="hl-trap">conflicting opinions</span> 是「对立观点」——它是 structure 这一项<strong>内部的一个例子</strong>（对立观点被放到结尾让人读不到），不是被问的那个名词；<span class="hl-trap">first paragraph / end</span> 也只是位置描述。</li>
+                    </ol>
+                    <div class="diagnosis-box"><strong>你的错因（例子当答案）：</strong>你写 <em>conflict</em>。它来自 <span class="hl-trap">conflicting opinions</span>，出现在这一段的<strong>最后</strong>，而且是个不常见的词，听觉上最「醒目」。但题干是 <em>the ___ of the item, e.g. what's made prominent</em>：<strong>e.g. 已经明确告诉你后面是例子</strong>，例子不能填进空格。<br><br>另外 conflict 与 conflicting 词性不同：空格要名词（structure），conflict 虽是名词，但意思是「冲突」，不是「结构」。<br><br><strong>下次的动作：看到 e.g. / such as / like / for example，先把这一格锁在「e.g. 前面那个名词」上</strong>，例子出现时只当验证，不当答案。这一招在 Q24、Q25（inform the public）两处都用得上。</div>
+                </div>
+
+                <details class="bilingual-details">
+                    <summary class="bilingual-summary">
+                        <span class="summary-tag">📜 查看本切片完整听力原文与逐句翻译 <span class="toggle-badge">默认隐藏 · 盲听时收起</span></span>
+                        <span class="toggle-icon">▼</span>
+                    </summary>
+                    <div class="bilingual-body">
+                        <div class="dialog-turn">
+                            <div class="en-line"><span class="speaker-tag spk-man">TOM</span> <span class="hl-conn">Then</span> you'll need to look at <span class="hl-swap">how the item is put together</span>: what <span class="hl-ans">structure</span> is it given?</div>
+                            <div class="cn-line"><strong>然后</strong>你要看这条报道是<strong>怎么组织起来的</strong>：给了它什么<strong>结构</strong>？<span class="hl-ans">（Q24 = structure）</span></div>
+                        </div>
+                        <div class="dialog-turn">
+                            <div class="en-line"><span class="speaker-tag spk-man">TOM</span> <span class="hl-conn">Bear in mind</span> that not many people read beyond the <span class="hl-swap">first paragraph</span>, <span class="hl-conn">so</span> what has the journalist <span class="hl-swap">put at the beginning</span>?</div>
+                            <div class="cn-line"><strong>要记住</strong>，没多少人会读第一段之后的内容，<strong>所以</strong>记者把什么<strong>放在开头</strong>？<span class="hl-swap">（＝卷面的 what's made prominent）</span></div>
+                        </div>
+                        <div class="dialog-turn">
+                            <div class="en-line"><span class="speaker-tag spk-man">TOM</span> <span class="hl-conn">And if</span>, say, there are <span class="hl-trap">conflicting opinions</span> about something, does one appear near the <span class="hl-swap">end</span> where people probably <span class="hl-swap">won't read it</span>?</div>
+                            <div class="cn-line"><strong>再比如</strong>，如果对某件事有<strong>对立观点</strong>，是不是把其中一个放在<strong>结尾</strong>、放在人们大概<strong>读不到</strong>的地方？<span class="hl-trap">（conflicting opinions 是例子，不是答案）</span></div>
+                        </div>
+                        <div class="dialog-turn">
+                            <div class="en-line"><span class="speaker-tag spk-woman">HAZEL</span> <span class="hl-conn">And</span> newspapers sometimes give <span class="hl-swap">wrong or misleading information</span>, don't they? Either <span class="hl-swap">deliberately</span> or <span class="hl-swap">by accident</span>. Should I be looking at that, <span class="hl-conn">too</span>?</div>
+                            <div class="cn-line">而且报纸有时会给<strong>错误或误导性的信息</strong>，对吧？不管是<strong>故意</strong>还是<strong>无意</strong>。这个我也要看吗？</div>
+                        </div>
+                    </div>
+                </details>
+            </div>
+        </div>
+
+        <!-- ===== Q25 ===== -->
+        <div class="slice-card" data-type="part3" data-wrong="false" id="card_q25">
+            <div class="card-header">
+                <div>
+                    <span class="card-tag tag-correct">✓ 答对 · Q25</span>
+                    <span class="card-tag" style="background: rgba(192,132,252,0.2); color: #c084fc; border: 1px solid rgba(192,132,252,0.4);">⑤ but 之前全是表象</span>
+                    <h3 class="card-title">the writer's main purpose ⇄ what's the writer's purpose, or at least the most important one</h3>
+                </div>
+                <div class="card-actions">
+                    <button class="play-card-btn" onclick="playAudio('25_Q25_作者目的purpose与inform_public陷阱.mp3', 'Q25 · 作者目的 purpose 与 inform the public 陷阱')">▶ 播放切片</button>
+                    <button class="record-card-btn" id="rec-btn-card_q25" onclick="handleRecBtnClick('card_q25')">🎙️ 录音跟读</button>
+                </div>
+            </div>
+
+            <div class="user-rec-panel" id="user-rec-panel-card_q25" style="display: none;">
+                <div class="rec-panel-info">
+                    <span class="rec-status-dot" id="rec-dot-card_q25"></span>
+                    <span id="rec-status-card_q25">🎧 我的跟读录音</span>
+                    <span class="rec-timer-badge" id="rec-time-card_q25">00:00</span>
+                </div>
+                <div class="rec-panel-btns" style="display: none;">
+                    <button class="rec-sub-btn" id="play-user-btn-card_q25" onclick="playUserRecording('card_q25')">▶ 试听跟读</button>
+                    <button class="rec-sub-btn" onclick="compareOfficial('card_q25')">🎧 对比原声</button>
+                    <button class="rec-sub-btn" onclick="toggleRecording('card_q25')">🔄 重新跟读</button>
+                    <button class="rec-sub-btn" onclick="deleteRecording('card_q25')">🗑️ 清除</button>
+                </div>
+            </div>
+
+            <div class="card-body">
+                <div class="prompt-box">
+                    <div class="prompt-label">卷面题干（笔记填空 · ONE WORD ONLY）</div>
+                    <div class="prompt-text">· the writer's <span class="hl-loc">main</span> <span class="blank-line">______</span></div>
+                    <div class="prompt-cn">作者<strong>主要的 ___</strong>。空格前是 the writer's main，后面没有任何介词——这一格要填一个能被「作者的」修饰、又能被「主要的」限定的抽象名词。</div>
+                </div>
+
+                <div class="transcript-box">"TOM: Yes, if you can. <span class="hl-swap">Compare what's in different versions</span>, and <span class="hl-swap">as far as possible</span>, try and <span class="hl-swap">work out what's true and what isn't</span>. <span class="hl-conn">And that relates to a very important point</span>: what's the writer's <span class="hl-ans">purpose</span>, or at least <span class="hl-swap">the most important one</span>, if they have several. It may <span class="hl-conn">seem</span> to be to <span class="hl-trap">inform the public</span>, <span class="hl-conn">but</span> often it's that they want to create <span class="hl-swap">fear</span>, or <span class="hl-swap">controversy</span>, or to make somebody look <span class="hl-swap">ridiculous</span>."</div>
+
+                <div class="analysis-box">
+                    <strong>考点拆解与定位路径</strong>
+                    <ol class="path-list">
+                    <li><strong>定位词：</strong>题干 <span class="hl-loc">the writer's main ___</span> 直接对上 <span class="hl-ans">what's the writer's purpose, or at least the most important one</span> —— <strong>main ⇄ the most important one</strong> 是这一格唯一的改写。</li>
+                    <li><strong>改写对照（中文意思）：</strong><br>① main ⇄ <span class="hl-swap">the most important one</span> —— 「主要的」⇄「最重要的那一个」（原文先说 purpose，再补一句「如果他有好几个，就说最重要的那个」，正好把 main 说全）<br>② work out what's true and what isn't ⇄ <span class="hl-swap">compare what's in different versions</span> —— 「判断哪个真哪个假」⇄「比较不同版本的内容」</li>
+                    <li><strong>逻辑信号：</strong><span class="hl-conn">And that relates to a very important point</span> 是<strong>提示词里的顶配</strong>——听到它就该准备落笔；<span class="hl-conn">It may seem to be</span> 是「看起来是」，<span class="hl-conn">but</span> 一出现，前面的 <span class="hl-trap">inform the public</span> 立刻作废；<strong>这一题如果你停在 but 之前，会填 inform，而 inform 是两个词、还带 to，直接违反 ONE WORD ONLY</strong>。</li>
+                    <li><strong>避坑：</strong><span class="hl-trap">inform the public</span> 是「表面目的」，被 but 反打；后面 fear / controversy / ridiculous 是真实动机，是解释 purpose 的内容，不是 purpose 本身。</li>
+                    </ol>
+                    <div class="keep-box"><strong>这题你稳住了：</strong>你填 purpose，正好卡在 <span class="hl-conn">a very important point</span> 这个提示后面，没被后面的 but 带走。<br><br>顺便记住这个结构：<strong>「It may seem to be X, but often it's Y」是雅思听力最标准的「表象 vs 真相」句型</strong>。它同时出现在 P1 的 Q8（提前抢答 workhouse）、P2 的 Q19（as we'd predicted），这一篇是第三次。下次听到 <em>may seem / at first / of course</em>，立刻把耳朵调到 but 上。</div>
+                </div>
+
+                <details class="bilingual-details">
+                    <summary class="bilingual-summary">
+                        <span class="summary-tag">📜 查看本切片完整听力原文与逐句翻译 <span class="toggle-badge">默认隐藏 · 盲听时收起</span></span>
+                        <span class="toggle-icon">▼</span>
+                    </summary>
+                    <div class="bilingual-body">
+                        <div class="dialog-turn">
+                            <div class="en-line"><span class="speaker-tag spk-man">TOM</span> Yes, if you can. <span class="hl-swap">Compare what's in different versions</span>, and <span class="hl-swap">as far as possible</span>, try and <span class="hl-swap">work out what's true and what isn't</span>.</div>
+                            <div class="cn-line">可以，如果你做得到的话。<strong>比较不同版本的内容</strong>，并且<strong>尽可能</strong>去<strong>判断哪些是真的、哪些不是</strong>。</div>
+                        </div>
+                        <div class="dialog-turn">
+                            <div class="en-line"><span class="speaker-tag spk-man">TOM</span> <span class="hl-conn">And that relates to a very important point</span>: what's the writer's <span class="hl-ans">purpose</span>, or at least <span class="hl-swap">the most important one</span>, if they have several.</div>
+                            <div class="cn-line"><strong>这就涉及一个非常重要的问题</strong>：作者的<strong>目的</strong>是什么 —— 或者说，如果他有好几个目的，<strong>最重要的那个</strong>是什么。<span class="hl-ans">（Q25 = purpose；main = the most important one）</span></div>
+                        </div>
+                        <div class="dialog-turn">
+                            <div class="en-line"><span class="speaker-tag spk-man">TOM</span> It may <span class="hl-conn">seem</span> to be to <span class="hl-trap">inform the public</span>, <span class="hl-conn">but</span> often it's that they want to create <span class="hl-swap">fear</span>, or <span class="hl-swap">controversy</span>, or to make somebody look <span class="hl-swap">ridiculous</span>.</div>
+                            <div class="cn-line">表面<strong>看起来</strong>是为了<strong>告知公众</strong>，<strong>但</strong>往往是他们想制造<strong>恐惧</strong>、<strong>争议</strong>，或者让某人显得<strong>可笑</strong>。<span class="hl-trap">（inform the public 被 but 作废，而且超字数）</span></div>
+                        </div>
+                        <div class="dialog-turn">
+                            <div class="en-line"><span class="speaker-tag spk-woman">HAZEL</span> Gosh, I see what you mean. <span class="hl-conn">And</span> I suppose the writer may make <span class="hl-ans">assumptions</span> about the reader.</div>
+                            <div class="cn-line">天哪，我懂你的意思了。而且我猜作者会对读者<strong>做一些假设</strong>。<span class="hl-ans">（Q26 = assumptions；这一句是 Hazel 自己说出来的）</span></div>
+                        </div>
+                    </div>
+                </details>
+            </div>
+        </div>
+
+        <!-- ===== Q26 ===== -->
+        <div class="slice-card" data-type="part3" data-wrong="false" id="card_q26">
+            <div class="card-header">
+                <div>
+                    <span class="card-tag tag-correct">✓ 答对 · Q26</span>
+                    <span class="card-tag" style="background: rgba(192,132,252,0.2); color: #c084fc; border: 1px solid rgba(192,132,252,0.4);">⑥ 学生自己说出答案</span>
+                    <h3 class="card-title">assumptions ⇄ the ___ the writer may make about the reader</h3>
+                </div>
+                <div class="card-actions">
+                    <button class="play-card-btn" onclick="playAudio('26_Q26_对读者的假设assumptions.mp3', 'Q26 · 对读者的假设 assumptions')">▶ 播放切片</button>
+                    <button class="record-card-btn" id="rec-btn-card_q26" onclick="handleRecBtnClick('card_q26')">🎙️ 录音跟读</button>
+                </div>
+            </div>
+
+            <div class="user-rec-panel" id="user-rec-panel-card_q26" style="display: none;">
+                <div class="rec-panel-info">
+                    <span class="rec-status-dot" id="rec-dot-card_q26"></span>
+                    <span id="rec-status-card_q26">🎧 我的跟读录音</span>
+                    <span class="rec-timer-badge" id="rec-time-card_q26">00:00</span>
+                </div>
+                <div class="rec-panel-btns" style="display: none;">
+                    <button class="rec-sub-btn" id="play-user-btn-card_q26" onclick="playUserRecording('card_q26')">▶ 试听跟读</button>
+                    <button class="rec-sub-btn" onclick="compareOfficial('card_q26')">🎧 对比原声</button>
+                    <button class="rec-sub-btn" onclick="toggleRecording('card_q26')">🔄 重新跟读</button>
+                    <button class="rec-sub-btn" onclick="deleteRecording('card_q26')">🗑️ 清除</button>
+                </div>
+            </div>
+
+            <div class="card-body">
+                <div class="prompt-box">
+                    <div class="prompt-label">卷面题干（笔记填空 · ONE WORD ONLY）</div>
+                    <div class="prompt-text">· the <span class="hl-loc">26</span> <span class="blank-line">______</span> the writer may make <span class="hl-swap">about the reader</span></div>
+                    <div class="prompt-cn">作者可能对读者做出的<strong>什么 ___</strong>。空格后的 the writer may make about the reader 是一个定语从句，<strong>几乎与原文逐字相同</strong>——这是本卷最「不换词」的一格。</div>
+                </div>
+
+                <div class="transcript-box">"HAZEL: <span class="hl-conn">And</span> I suppose the writer may make <span class="hl-ans">assumptions</span> <span class="hl-swap">about the reader</span>. TOM: <span class="hl-conn">That's right</span> – about their <span class="hl-swap">knowledge of the subject</span>, their <span class="hl-swap">attitudes</span>, and their <span class="hl-swap">level of education</span>, <span class="hl-conn">which means</span> writing so that the readers understand <span class="hl-swap">without feeling patronised</span>."</div>
+
+                <div class="analysis-box">
+                    <strong>考点拆解与定位路径</strong>
+                    <ol class="path-list">
+                    <li><strong>定位词：</strong>题干 <span class="hl-loc">the writer may make ___ about the reader</span> 与录音 <span class="hl-ans">the writer may make assumptions about the reader</span> <strong>逐词对应</strong>，只有 assumptions 被挖空。</li>
+                    <li><strong>改写对照（中文意思）：</strong><br>① 这一格<strong>没有同义替换</strong>，考的是「听到原句敢不敢写」——但要注意<strong>单复数</strong>：原文是 assumptions，卷面 the ___ 单数形式也能接复数名词，官方答案 assumption / assumptions 都算对。<br>② about the reader ⇄ about their <span class="hl-swap">knowledge / attitudes / level of education</span> —— 「对读者的假设」⇄「假设他们具备什么知识、什么态度、什么教育程度」（后一句是对 assumptions 的展开）</li>
+                    <li><strong>逻辑信号：</strong><span class="hl-conn">And</span> 是清单的最后一项（第六项）；<span class="hl-conn">That's right</span> 是 Tom 确认「你说对了」——<strong>听到 That's right / Exactly / Yes 后面跟的名词，通常就是答案</strong>；<span class="hl-conn">which means</span> 是解释，不是新信息。</li>
+                    <li><strong>避坑：</strong>这一格唯一的坑是<strong>拼写</strong>（assumptions 有两个 s、两个 p 之间的 tion）和<strong>字数</strong>——别顺手写成 "assumptions about readers"，ONE WORD ONLY 会判错。</li>
+                    </ol>
+                    <div class="keep-box"><strong>这题你稳住了：</strong>你填 assumption，单数也对。这题的价值在<strong>位置感</strong>：它是清单的最后一项，<strong>说完就进入 Q27 的换题广播</strong>。你能在这里停住，说明你没有把 25、26 混在一起。<br><br>顺带记一个听力事实：<strong>Part 3 里学生的提问常常直接就是答案</strong>（Hazel 说 graphics、assumptions，都是答案）。因为提问句语法完整、语速慢，比 Tom 的长句更好抓——<strong>听到学生发问，先把耳朵竖起来</strong>。</div>
+                </div>
+
+                <details class="bilingual-details">
+                    <summary class="bilingual-summary">
+                        <span class="summary-tag">📜 查看本切片完整听力原文与逐句翻译 <span class="toggle-badge">默认隐藏 · 盲听时收起</span></span>
+                        <span class="toggle-icon">▼</span>
+                    </summary>
+                    <div class="bilingual-body">
+                        <div class="dialog-turn">
+                            <div class="en-line"><span class="speaker-tag spk-man">TOM</span> It may seem to be to inform the public, but often it's that they want to create fear, or controversy, or to make somebody look ridiculous.</div>
+                            <div class="cn-line">表面看起来是为了告知公众，但往往是他们想制造恐惧、争议，或让某人显得可笑。</div>
+                        </div>
+                        <div class="dialog-turn">
+                            <div class="en-line"><span class="speaker-tag spk-woman">HAZEL</span> Gosh, I see what you mean. <span class="hl-conn">And</span> I suppose the writer may make <span class="hl-ans">assumptions</span> <span class="hl-swap">about the reader</span>.</div>
+                            <div class="cn-line">天哪，我明白了。<strong>而且</strong>我猜作者会对读者做一些<strong>假设</strong>。<span class="hl-ans">（Q26 = assumptions）</span></div>
+                        </div>
+                        <div class="dialog-turn">
+                            <div class="en-line"><span class="speaker-tag spk-man">TOM</span> <span class="hl-conn">That's right</span> – about their <span class="hl-swap">knowledge of the subject</span>, their <span class="hl-swap">attitudes</span>, and their <span class="hl-swap">level of education</span>, <span class="hl-conn">which means</span> writing so that the readers understand <span class="hl-swap">without feeling patronised</span>.</div>
+                            <div class="cn-line"><strong>没错</strong> —— 假设他们对这个话题有多少了解、持什么态度、受过多少教育，<strong>也就是说</strong>，要写得让读者看得懂、又<strong>不会觉得自己被居高临下地对待</strong>。</div>
+                        </div>
+                        <div class="dialog-turn">
+                            <div class="en-line"><span class="speaker-tag spk-man">TOM</span> All of that will <span class="hl-swap">make a difference to</span> how the story is presented.</div>
+                            <div class="cn-line">所有这些都会<strong>影响</strong>这条新闻最终怎么呈现。</div>
+                        </div>
+                        <div class="dialog-turn">
+                            <div class="en-line"><span class="speaker-tag spk-ann">ANNOUNCER</span> Before you hear the rest of the discussion, you have some time to look at questions 27 to 30. Now listen and answer questions 27 to 30.</div>
+                            <div class="cn-line">在听后面的讨论之前，你有一些时间看第 27 到 30 题。现在听并回答第 27 到 30 题。<span class="hl-conn">（换题广播＝Q21-26 正式结束，笔要挪到 27）</span></div>
+                        </div>
+                    </div>
+                </details>
+            </div>
+        </div>
+
+        <!-- ===== Q27 ===== -->
+        <div class="slice-card" data-type="part3" data-wrong="false" id="card_q27">
+            <div class="card-header">
+                <div>
+                    <span class="card-tag tag-correct">✓ 答对 · Q27</span>
+                    <span class="card-tag" style="background: rgba(192,132,252,0.2); color: #c084fc; border: 1px solid rgba(192,132,252,0.4);">⑦ Though 只是让步，so 才是决定</span>
+                    <h3 class="card-title">national news item → A（一定去找）</h3>
+                </div>
+                <div class="card-actions">
+                    <button class="play-card-btn" onclick="playAudio('27_Q27_国内新闻national_news_item题A.mp3', 'Q27 · national news item → A')">▶ 播放切片</button>
+                    <button class="record-card-btn" id="rec-btn-card_q27" onclick="handleRecBtnClick('card_q27')">🎙️ 录音跟读</button>
+                </div>
+            </div>
+
+            <div class="user-rec-panel" id="user-rec-panel-card_q27" style="display: none;">
+                <div class="rec-panel-info">
+                    <span class="rec-status-dot" id="rec-dot-card_q27"></span>
+                    <span id="rec-status-card_q27">🎧 我的跟读录音</span>
+                    <span class="rec-timer-badge" id="rec-time-card_q27">00:00</span>
+                </div>
+                <div class="rec-panel-btns" style="display: none;">
+                    <button class="rec-sub-btn" id="play-user-btn-card_q27" onclick="playUserRecording('card_q27')">▶ 试听跟读</button>
+                    <button class="rec-sub-btn" onclick="compareOfficial('card_q27')">🎧 对比原声</button>
+                    <button class="rec-sub-btn" onclick="toggleRecording('card_q27')">🔄 重新跟读</button>
+                    <button class="rec-sub-btn" onclick="deleteRecording('card_q27')">🗑️ 清除</button>
+                </div>
+            </div>
+
+            <div class="card-body">
+                <div class="prompt-box">
+                    <div class="prompt-label">卷面题干 / 选项（匹配 A/B/C）</div>
+                    <div class="prompt-text">What does Hazel decide to do about each of the following types of articles?<br>
+                    A She <span class="hl-ans">will definitely look for</span> a suitable article.<br>
+                    B She <span class="hl-trap">may look for</span> a suitable article.<br>
+                    C She <span class="hl-trap">definitely won't look for</span> an article.<br><br>
+                    <span class="hl-loc">27</span> national news item　<span class="hl-ans">→ A</span></div>
+                    <div class="prompt-cn">Hazel 对下面每一类文章决定怎么做？A 她一定会去找一篇合适的；B 她可能会去找；C 她一定不会去找。第 27 题：国内新闻。</div>
+                </div>
+
+                <div class="transcript-box">"TOM: <span class="hl-conn">No</span> – national or international politics, the arts … <span class="hl-swap">Anything, as long as</span> it's covered in <span class="hl-swap">two or three newspapers</span>. <span class="hl-conn">Though of course</span> it'll be <span class="hl-trap">easier and more fun</span> if it's something you're interested in and know something about. HAZEL: <span class="hl-conn">And on that basis</span> a <span class="hl-loc">national news item</span> <span class="hl-swap">would be worth analysing</span> – I'm <span class="hl-swap">quite keen on politics</span>, <span class="hl-conn">so</span> <span class="hl-ans">I'll try and find a suitable topic</span>."</div>
+
+                <div class="analysis-box">
+                    <strong>考点拆解与定位路径</strong>
+                    <ol class="path-list">
+                    <li><strong>定位词：</strong>题干 <span class="hl-loc">national news item</span> 在录音里出现两次近原词：一次是 Tom 的 <span class="hl-swap">national or international politics</span>，一次是 Hazel 的 <span class="hl-loc">a national news item</span>。<strong>谁说的很重要</strong>——决定是 Hazel 做的，所以必须听她那一句。</li>
+                    <li><strong>改写对照（中文意思）：</strong><br>① will definitely look for ⇄ <span class="hl-ans">I'll try and find a suitable topic</span> —— 「一定会去找」⇄「我会试着找一个合适的题目」（try and find 在这里不是「试试看可能不找」，而是「去落实」）<br>② would be worth analysing ⇄ <span class="hl-swap">worth looking for</span> —— 「值得分析」⇄「值得去找」（值得做＝会去做）</li>
+                    <li><strong>逻辑信号：</strong><span class="hl-conn">Though of course</span> 是<strong>让步</strong> —— 「当然，如果是你感兴趣、又懂一点的东西，会更容易也更有趣」，它<strong>不改变</strong>「什么都能写」这个结论；<span class="hl-conn">And on that basis</span> 是「基于这一点」的<strong>结论落地词</strong>；<span class="hl-conn">so</span> 后面才是真正的行动。</li>
+                    <li><strong>避坑：</strong><span class="hl-trap">easier and more fun</span> 是最常见的误选项来源：听起来像「有条件」，容易被判成 B（可能找）。但它是 Though 从句里的<strong>附加好处</strong>，不是条件限制。</li>
+                    </ol>
+                    <div class="keep-box"><strong>这题你稳住了：</strong>你选 A。关键是没被 <span class="hl-conn">Though</span> 带走——很多人在听到 "easier and more fun <em>if</em>" 时会把 if 当成条件，改选 B。<br><br>记一个判断法：<strong>让步句（Though / Although / Even if）里的内容，永远是「退一步说」，不构成对主句的否定</strong>。真正的决定看 <span class="hl-conn">so / on that basis / that's why</span> 后面。</div>
+                </div>
+
+                <details class="bilingual-details">
+                    <summary class="bilingual-summary">
+                        <span class="summary-tag">📜 查看本切片完整听力原文与逐句翻译 <span class="toggle-badge">默认隐藏 · 盲听时收起</span></span>
+                        <span class="toggle-icon">▼</span>
+                    </summary>
+                    <div class="bilingual-body">
+                        <div class="dialog-turn">
+                            <div class="en-line"><span class="speaker-tag spk-woman">HAZEL</span> Does it <span class="hl-loc">matter what type of story</span> I write about?</div>
+                            <div class="cn-line">我写<strong>哪一类</strong>新闻，有关系吗？<span class="hl-loc">（Q27-Q30 的总问句）</span></div>
+                        </div>
+                        <div class="dialog-turn">
+                            <div class="en-line"><span class="speaker-tag spk-man">TOM</span> <span class="hl-conn">No</span> – national or international politics, the arts … <span class="hl-swap">Anything, as long as</span> it's covered in <span class="hl-swap">two or three newspapers</span>.</div>
+                            <div class="cn-line"><strong>没关系</strong> —— 国内或国际政治、艺术……<strong>什么都行，只要</strong>有两三家报纸报道过。</div>
+                        </div>
+                        <div class="dialog-turn">
+                            <div class="en-line"><span class="speaker-tag spk-man">TOM</span> <span class="hl-conn">Though of course</span> it'll be <span class="hl-trap">easier and more fun</span> if it's something you're interested in and know something about.</div>
+                            <div class="cn-line"><strong>不过当然</strong>，如果是你感兴趣、又懂一点的东西，会<strong>更容易、也更有趣</strong>。<span class="hl-trap">（让步句，不构成条件限制）</span></div>
+                        </div>
+                        <div class="dialog-turn">
+                            <div class="en-line"><span class="speaker-tag spk-woman">HAZEL</span> <span class="hl-conn">And on that basis</span> a <span class="hl-loc">national news item</span> <span class="hl-swap">would be worth analysing</span> – I'm <span class="hl-swap">quite keen on politics</span>, <span class="hl-conn">so</span> <span class="hl-ans">I'll try and find a suitable topic</span>.</div>
+                            <div class="cn-line"><strong>既然如此</strong>，一条<strong>国内新闻</strong>就<strong>值得分析</strong> —— 我挺喜欢政治的，<strong>所以</strong>我会<strong>试着找一个合适的题目</strong>。<span class="hl-ans">（Q27 = A）</span></div>
+                        </div>
+                        <div class="dialog-turn">
+                            <div class="en-line"><span class="speaker-tag spk-woman">HAZEL</span> What did you choose for your analysis, Tom?</div>
+                            <div class="cn-line">Tom，你分析选的是什么？<span class="hl-conn">（话题切到 Tom 的经历 → Q28 的起点）</span></div>
+                        </div>
+                    </div>
+                </details>
+            </div>
+        </div>
+
+        <!-- ===== Q28 ===== -->
+        <div class="slice-card" data-type="part3" data-wrong="true" id="card_q28">
+            <div class="card-header">
+                <div>
+                    <span class="card-tag tag-wrong">错题剖析 · Q28</span>
+                    <span class="card-tag" style="background: rgba(192,132,252,0.2); color: #c084fc; border: 1px solid rgba(192,132,252,0.4);">⑧ In that case 借别人的失败下决心</span>
+                    <h3 class="card-title">editorial → C（一定不找）· 你写 B</h3>
+                </div>
+                <div class="card-actions">
+                    <button class="play-card-btn" onclick="playAudio('28_Q28_社论editorial找不到同题题C.mp3', 'Q28 · editorial 找不到同题 → C')">▶ 播放切片</button>
+                    <button class="record-card-btn" id="rec-btn-card_q28" onclick="handleRecBtnClick('card_q28')">🎙️ 录音跟读</button>
+                </div>
+            </div>
+
+            <div class="user-rec-panel" id="user-rec-panel-card_q28" style="display: none;">
+                <div class="rec-panel-info">
+                    <span class="rec-status-dot" id="rec-dot-card_q28"></span>
+                    <span id="rec-status-card_q28">🎧 我的跟读录音</span>
+                    <span class="rec-timer-badge" id="rec-time-card_q28">00:00</span>
+                </div>
+                <div class="rec-panel-btns" style="display: none;">
+                    <button class="rec-sub-btn" id="play-user-btn-card_q28" onclick="playUserRecording('card_q28')">▶ 试听跟读</button>
+                    <button class="rec-sub-btn" onclick="compareOfficial('card_q28')">🎧 对比原声</button>
+                    <button class="rec-sub-btn" onclick="toggleRecording('card_q28')">🔄 重新跟读</button>
+                    <button class="rec-sub-btn" id="del-btn-card_q28" onclick="deleteRecording('card_q28')">🗑️ 清除</button>
+                </div>
+            </div>
+
+            <div class="card-body">
+                <div class="prompt-box">
+                    <div class="prompt-label">卷面题干 / 选项（匹配 A/B/C）</div>
+                    <div class="prompt-text">A She will <span class="hl-trap">definitely</span> look for a suitable article.<br>
+                    B She <span class="hl-trap">may</span> look for a suitable article.<br>
+                    C She <span class="hl-ans">definitely won't look for</span> an article.<br><br>
+                    <span class="hl-loc">28</span> editorial　<span class="hl-ans">→ C</span>　（你写 <span class="hl-trap">B</span>）</div>
+                    <div class="prompt-cn">第 28 题：社论（editorial）。A 一定会找；B 可能会找；C 一定不会找。</div>
+                </div>
+
+                <div class="transcript-box">"TOM: I was interested in <span class="hl-swap">how newspapers express their opinions explicitly</span>, <span class="hl-conn">so</span> I wanted to compare <span class="hl-loc">editorials</span> in different papers, <span class="hl-conn">but when I started looking</span>, <span class="hl-swap">I couldn't find two on the same topic</span> that I felt like analysing. HAZEL: <span class="hl-conn">In that case</span>, <span class="hl-ans">I won't even bother to look</span>."</div>
+
+                <div class="analysis-box">
+                    <strong>考点拆解与定位路径</strong>
+                    <ol class="path-list">
+                    <li><strong>定位词：</strong>题干 <span class="hl-loc">editorial</span> ⇄ 录音 <span class="hl-loc">editorials</span>（只差一个复数 s）。<strong>但注意：这个词是 Tom 说的，不是 Hazel 说的</strong>——题问的是 Hazel 的决定。</li>
+                    <li><strong>改写对照（中文意思）：</strong><br>① definitely won't look for ⇄ <span class="hl-ans">I won't even bother to look</span> —— 「一定不会去找」⇄「我连找都懒得找」（even bother 是「连费这个劲都不值」，语气比 won't 更硬）<br>② 条件来源：<span class="hl-swap">couldn't find two on the same topic</span> ⇄ 「找不到两篇同题的社论」—— Tom 的失败就是 Hazel 放弃的理由</li>
+                    <li><strong>逻辑信号：</strong>第一层 <span class="hl-conn">but when I started looking</span> 是<strong>转折 + 时间</strong>双标记（想找 → 一找才发现不行）；第二层 <span class="hl-conn">In that case</span> 是<strong>本卷最关键的短语</strong>——「既然这样」，它专门用来<strong>借用别人刚说的情况，立刻做出自己的决定</strong>。听到 In that case，答案就在同一句里。</li>
+                    <li><strong>避坑：</strong>两个陷阱叠在一起：① <span class="hl-trap">so I wanted to compare editorials</span> 里的 so 是<strong>Tom 的意愿</strong>，不是 Hazel 的决定；② <span class="hl-trap">couldn't find two on the same topic</span> 只是「难找」，如果停在这里，很容易判成 B（可能找）——<strong>真正定性的是 Hazel 那句「连找都不找」</strong>。</li>
+                    </ol>
+                    <div class="diagnosis-box"><strong>你的错因（停在 but 之前，把别人的意愿当成她的决定）：</strong>你写 B。最可能是听到 <em>I wanted to compare editorials</em> 就落笔——那是 <strong>Tom 去年想做的事</strong>，而且他最后也没做成（改写了人情味故事）。<br><br>这道题有<strong>三层主体</strong>，必须一层层剥：<br>① Tom 想比社论（<span class="hl-trap">so I wanted to…</span>）→ 不是答案；<br>② Tom 找不到两篇同题（<span class="hl-conn">but when I started looking…</span>）→ 说明「难」，还不是答案；<br>③ Hazel 听完说「那我连找都不找」（<span class="hl-conn">In that case, I won't even bother</span>）→ <strong>这才是答案 C</strong>。<br><br><strong>下次的动作：匹配题先问一句「这个决定是谁做的」。</strong>题干主语是 She，就只认 Hazel 说的句子；Tom 的所有经历都只是「背景信息」，除非 Hazel 用 <span class="hl-conn">In that case / So / Then I'll…</span> 接住它。</div>
+                </div>
+
+                <details class="bilingual-details">
+                    <summary class="bilingual-summary">
+                        <span class="summary-tag">📜 查看本切片完整听力原文与逐句翻译 <span class="toggle-badge">默认隐藏 · 盲听时收起</span></span>
+                        <span class="toggle-icon">▼</span>
+                    </summary>
+                    <div class="bilingual-body">
+                        <div class="dialog-turn">
+                            <div class="en-line"><span class="speaker-tag spk-woman">HAZEL</span> What did you choose for your analysis, Tom?</div>
+                            <div class="cn-line">Tom，你分析的时候选了什么？</div>
+                        </div>
+                        <div class="dialog-turn">
+                            <div class="en-line"><span class="speaker-tag spk-man">TOM</span> I was interested in <span class="hl-swap">how newspapers express their opinions explicitly</span>, <span class="hl-conn">so</span> I wanted to compare <span class="hl-loc">editorials</span> in different papers,</div>
+                            <div class="cn-line">我感兴趣的是报纸<strong>怎么明确表达自己的观点</strong>，<strong>所以</strong>我想比较不同报纸的<strong>社论</strong>，<span class="hl-trap">（Tom 的意愿，不是 Hazel 的决定）</span></div>
+                        </div>
+                        <div class="dialog-turn">
+                            <div class="en-line"><span class="speaker-tag spk-man">TOM</span> <span class="hl-conn">but when I started looking</span>, <span class="hl-swap">I couldn't find two on the same topic</span> that I felt like analysing.</div>
+                            <div class="cn-line"><strong>但一开始找就发现</strong>，我<strong>找不到两篇同题</strong>、又让我想分析的社论。<span class="hl-swap">（＝「难找」，是 C 的理由，不是 B 的理由）</span></div>
+                        </div>
+                        <div class="dialog-turn">
+                            <div class="en-line"><span class="speaker-tag spk-woman">HAZEL</span> <span class="hl-conn">In that case</span>, <span class="hl-ans">I won't even bother to look</span>.</div>
+                            <div class="cn-line"><strong>既然这样</strong>，我<strong>连找都不必找了</strong>。<span class="hl-ans">（Q28 = C）</span></div>
+                        </div>
+                        <div class="dialog-turn">
+                            <div class="en-line"><span class="speaker-tag spk-man">TOM</span> <span class="hl-conn">So in the end</span> I chose a <span class="hl-loc">human interest story</span> – a terribly <span class="hl-swap">emotional</span> story about a young girl who was very ill, and lots of other people – <span class="hl-swap">mostly strangers</span> – raised money so she could go abroad for treatment.</div>
+                            <div class="cn-line"><strong>所以最后</strong>我选了一篇<strong>人情味故事</strong> —— 一个非常<strong>煽情</strong>的故事：一个小女孩病得很重，很多其他人（<strong>多数是陌生人</strong>）给她凑钱出国治疗。<span class="hl-loc">（Q29 的定位句）</span></div>
+                        </div>
+                    </div>
+                </details>
+            </div>
+        </div>
+
+        <!-- ===== Q29 ===== -->
+        <div class="slice-card" data-type="part3" data-wrong="false" id="card_q29">
+            <div class="card-header">
+                <div>
+                    <span class="card-tag tag-correct">✓ 答对 · Q29</span>
+                    <span class="card-tag" style="background: rgba(192,132,252,0.2); color: #c084fc; border: 1px solid rgba(192,132,252,0.4);">⑨ stories like that 回指谁</span>
+                    <h3 class="card-title">human interest → C（一定不找）</h3>
+                </div>
+                <div class="card-actions">
+                    <button class="play-card-btn" onclick="playAudio('29_Q29_人情味故事human_interest题C.mp3', 'Q29 · human interest → C')">▶ 播放切片</button>
+                    <button class="record-card-btn" id="rec-btn-card_q29" onclick="handleRecBtnClick('card_q29')">🎙️ 录音跟读</button>
+                </div>
+            </div>
+
+            <div class="user-rec-panel" id="user-rec-panel-card_q29" style="display: none;">
+                <div class="rec-panel-info">
+                    <span class="rec-status-dot" id="rec-dot-card_q29"></span>
+                    <span id="rec-status-card_q29">🎧 我的跟读录音</span>
+                    <span class="rec-timer-badge" id="rec-time-card_q29">00:00</span>
+                </div>
+                <div class="rec-panel-btns" style="display: none;">
+                    <button class="rec-sub-btn" id="play-user-btn-card_q29" onclick="playUserRecording('card_q29')">▶ 试听跟读</button>
+                    <button class="rec-sub-btn" onclick="compareOfficial('card_q29')">🎧 对比原声</button>
+                    <button class="rec-sub-btn" onclick="toggleRecording('card_q29')">🔄 重新跟读</button>
+                    <button class="rec-sub-btn" onclick="deleteRecording('card_q29')">🗑️ 清除</button>
+                </div>
+            </div>
+
+            <div class="card-body">
+                <div class="prompt-box">
+                    <div class="prompt-label">卷面题干 / 选项（匹配 A/B/C）</div>
+                    <div class="prompt-text">A She will definitely look for a suitable article.<br>
+                    B She may look for a suitable article.<br>
+                    C She <span class="hl-ans">definitely won't look for</span> an article.<br><br>
+                    <span class="hl-loc">29</span> human interest　<span class="hl-ans">→ C</span></div>
+                    <div class="prompt-cn">第 29 题：人情味故事。A 一定会找；B 可能会找；C 一定不会找。</div>
+                </div>
+
+                <div class="transcript-box">"TOM: … I chose a <span class="hl-loc">human interest story</span> – a terribly <span class="hl-swap">emotional</span> story about a young girl who was very ill… <span class="hl-conn">Actually I was surprised</span> – some papers just wrote about <span class="hl-swap">how wonderful everyone was</span>, <span class="hl-conn">but</span> others considered the <span class="hl-swap">broader picture</span>, like <span class="hl-swap">why treatment wasn't available here</span>. HAZEL: Hmm, I usually find <span class="hl-swap">stories like that</span> <span class="hl-swap">raise quite strong feelings in me</span>. <span class="hl-ans">I'll avoid that</span>."</div>
+
+                <div class="analysis-box">
+                    <strong>考点拆解与定位路径</strong>
+                    <ol class="path-list">
+                    <li><strong>定位词：</strong>题干 <span class="hl-loc">human interest</span> ⇄ 录音 <span class="hl-loc">human interest story</span>（原词 + story）。定位毫无难度，难点在<strong>判断 Hazel 的态度</strong>。</li>
+                    <li><strong>改写对照（中文意思）：</strong><br>① definitely won't look for ⇄ <span class="hl-ans">I'll avoid that</span> —— 「一定不会去找」⇄「我会避开这个」（avoid 比 won't look 更直白）<br>② stories like that ⇄ human interest story —— 「那样的故事」⇄「人情味故事」（<strong>指示代词回指</strong>，听到 like that 必须往上一句找指代对象）<br>③ raise quite strong feelings in me ⇄ 「让我情绪波动很大」—— 这是<strong>理由</strong>，不是决定</li>
+                    <li><strong>逻辑信号：</strong><span class="hl-conn">Actually I was surprised</span> 是 <strong>Tom 的评价</strong>（他惊讶于不同报纸的处理），<strong>不是 Hazel 的决定</strong>——这是本题最大的主体陷阱；<span class="hl-conn">but</span> 在 Tom 句中是「有的报纸只写感人，有的看更广的背景」，也只是描述；<strong>真正属于 Hazel 的只有最后两句</strong>：情绪太强 → 我避开。</li>
+                    <li><strong>避坑：</strong>Tom 讲了很长一段（女孩生病、陌生人凑钱、报纸写法不同），信息量最大、最容易让人以为「这里面藏着答案」。但这段的作用只有两个：<strong>确认 human interest 是什么</strong>、<strong>给 Hazel 一个拒绝的理由</strong>。</li>
+                    </ol>
+                    <div class="keep-box"><strong>这题你稳住了：</strong>你选 C，说明你抓住了 <span class="hl-ans">I'll avoid that</span>，也没被 Tom 的长段带走。<br><br>这题与 Q28 是<strong>同一结构的两面</strong>：<br>· Q28：Tom 说「我找不到」→ Hazel 说「那我不找」（<span class="hl-conn">In that case</span>）<br>· Q29：Tom 说「这故事很感人」→ Hazel 说「我情绪容易上头，我避开」（<span class="hl-ans">I'll avoid that</span>）<br><strong>规律：四道匹配题里，答案永远在 Hazel 的最后一两句，Tom 的话只是「铺垫」。</strong></div>
+                </div>
+
+                <details class="bilingual-details">
+                    <summary class="bilingual-summary">
+                        <span class="summary-tag">📜 查看本切片完整听力原文与逐句翻译 <span class="toggle-badge">默认隐藏 · 盲听时收起</span></span>
+                        <span class="toggle-icon">▼</span>
+                    </summary>
+                    <div class="bilingual-body">
+                        <div class="dialog-turn">
+                            <div class="en-line"><span class="speaker-tag spk-man">TOM</span> <span class="hl-conn">So in the end</span> I chose a <span class="hl-loc">human interest story</span> – a terribly <span class="hl-swap">emotional</span> story about a young girl who was very ill, and lots of other people – <span class="hl-swap">mostly strangers</span> – raised money so she could <span class="hl-swap">go abroad for treatment</span>.</div>
+                            <div class="cn-line"><strong>所以最后</strong>我选了一篇<strong>人情味故事</strong> —— 一个非常<strong>煽情</strong>的故事：一个小女孩病得很重，很多其他人（多数是<strong>陌生人</strong>）凑钱让她<strong>出国治疗</strong>。</div>
+                        </div>
+                        <div class="dialog-turn">
+                            <div class="en-line"><span class="speaker-tag spk-man">TOM</span> <span class="hl-conn">Actually I was surprised</span> – some papers just wrote about <span class="hl-swap">how wonderful everyone was</span>, <span class="hl-conn">but</span> others considered the <span class="hl-swap">broader picture</span>, like <span class="hl-swap">why treatment wasn't available here</span>.</div>
+                            <div class="cn-line"><strong>其实我挺意外的</strong> —— 有些报纸只写<strong>大家多么了不起</strong>，但另一些会考虑<strong>更大的图景</strong>，比如<strong>为什么本地治不了这个病</strong>。<span class="hl-swap">（Tom 的评价，不是 Hazel 的决定）</span></div>
+                        </div>
+                        <div class="dialog-turn">
+                            <div class="en-line"><span class="speaker-tag spk-woman">HAZEL</span> Hmm, I usually find <span class="hl-swap">stories like that</span> <span class="hl-swap">raise quite strong feelings in me</span>. <span class="hl-ans">I'll avoid that</span>.</div>
+                            <div class="cn-line">嗯，我通常觉得<strong>那类故事</strong>会让我<strong>情绪起伏很大</strong>。<strong>我还是避开吧</strong>。<span class="hl-ans">（Q29 = C）</span></div>
+                        </div>
+                        <div class="dialog-turn">
+                            <div class="en-line"><span class="speaker-tag spk-woman">HAZEL</span> <span class="hl-conn">Perhaps</span> I'll choose an <span class="hl-loc">arts topic</span> like <span class="hl-swap">different reviews of a film</span> or something about <span class="hl-swap">funding for the arts</span>. <span class="hl-conn">I'll think about that</span>.</div>
+                            <div class="cn-line"><strong>也许</strong>我会选一个<strong>艺术类题目</strong>，比如<strong>同一部电影的不同影评</strong>，或者<strong>艺术经费</strong>之类的事。<strong>我再想想。</strong><span class="hl-ans">（Q30 = B：perhaps + think about 双标记）</span></div>
+                        </div>
+                    </div>
+                </details>
+            </div>
+        </div>
+
+        <!-- ===== Q30 ===== -->
+        <div class="slice-card" data-type="part3" data-wrong="false" id="card_q30">
+            <div class="card-header">
+                <div>
+                    <span class="card-tag tag-correct">✓ 答对 · Q30</span>
+                    <span class="card-tag" style="background: rgba(192,132,252,0.2); color: #c084fc; border: 1px solid rgba(192,132,252,0.4);">⑩ perhaps + think about = B</span>
+                    <h3 class="card-title">arts → B（可能会找）</h3>
+                </div>
+                <div class="card-actions">
+                    <button class="play-card-btn" onclick="playAudio('30_Q30_艺术类arts题B.mp3', 'Q30 · arts → B')">▶ 播放切片</button>
+                    <button class="record-card-btn" id="rec-btn-card_q30" onclick="handleRecBtnClick('card_q30')">🎙️ 录音跟读</button>
+                </div>
+            </div>
+
+            <div class="user-rec-panel" id="user-rec-panel-card_q30" style="display: none;">
+                <div class="rec-panel-info">
+                    <span class="rec-status-dot" id="rec-dot-card_q30"></span>
+                    <span id="rec-status-card_q30">🎧 我的跟读录音</span>
+                    <span class="rec-timer-badge" id="rec-time-card_q30">00:00</span>
+                </div>
+                <div class="rec-panel-btns" style="display: none;">
+                    <button class="rec-sub-btn" id="play-user-btn-card_q30" onclick="playUserRecording('card_q30')">▶ 试听跟读</button>
+                    <button class="rec-sub-btn" onclick="compareOfficial('card_q30')">🎧 对比原声</button>
+                    <button class="rec-sub-btn" onclick="toggleRecording('card_q30')">🔄 重新跟读</button>
+                    <button class="rec-sub-btn" onclick="deleteRecording('card_q30')">🗑️ 清除</button>
+                </div>
+            </div>
+
+            <div class="card-body">
+                <div class="prompt-box">
+                    <div class="prompt-label">卷面题干 / 选项（匹配 A/B/C）</div>
+                    <div class="prompt-text">A She will definitely look for a suitable article.<br>
+                    B She <span class="hl-ans">may look for</span> a suitable article.<br>
+                    C She definitely won't look for an article.<br><br>
+                    <span class="hl-loc">30</span> arts　<span class="hl-ans">→ B</span></div>
+                    <div class="prompt-cn">第 30 题：艺术类。A 一定会找；B 可能会找；C 一定不会找。</div>
+                </div>
+
+                <div class="transcript-box">"HAZEL: <span class="hl-conn">Perhaps</span> I'll choose an <span class="hl-loc">arts topic</span> like <span class="hl-swap">different reviews of a film</span> or something about <span class="hl-swap">funding for the arts</span>. <span class="hl-ans">I'll think about that</span>. … <span class="hl-conn">Yes</span>, <span class="hl-swap">that might be interesting</span>. <span class="hl-conn">Okay</span>, well, thanks a lot for your help, Tom."</div>
+
+                <div class="analysis-box">
+                    <strong>考点拆解与定位路径</strong>
+                    <ol class="path-list">
+                    <li><strong>定位词：</strong>题干 <span class="hl-loc">arts</span> ⇄ 录音 <span class="hl-loc">arts topic / funding for the arts</span>（原词两次复现，定位零难度）。</li>
+                    <li><strong>改写对照（中文意思）：</strong><br>① may look for ⇄ <span class="hl-conn">Perhaps</span> I'll choose —— 「可能会找」⇄「也许我会选」<br>② may look for ⇄ <span class="hl-ans">I'll think about that</span> —— 「可能会找」⇄「我再想想」（<strong>未决定</strong>的典型说法）<br>③ that might be interesting ⇄ 「那可能挺有意思」—— might 也是「可能」，第三个 B 标记</li>
+                    <li><strong>逻辑信号：</strong>这一格<strong>没有转折、没有强调</strong>，全靠三个「弱语气词」：<span class="hl-conn">Perhaps</span> → <span class="hl-ans">I'll think about that</span> → <span class="hl-swap">might be interesting</span>。<strong>三者叠加，就是 B。</strong></li>
+                    <li><strong>避坑：</strong>别把 <span class="hl-trap">I'll choose</span> 当成「已经定了」——它前面有 Perhaps，后面有 I'll think about that，两句话把它拉回「未定」。<strong>比较 Q27：Q27 是 I'll try and find（去落实）＋ so（结论），Q30 是 Perhaps ＋ think about（还在考虑）。</strong></li>
+                    </ol>
+                    <div class="keep-box"><strong>这题你稳住了：</strong>你选 B，是把 <em>Perhaps / think about</em> 的弱语气听出来了。<br><br>这一题的判断法可以直接背下来——<strong>A/B/C 三档的分水岭是「语气强度」，不是「有没有提到」</strong>：<br>· <strong>A</strong>：will / definitely / try and find / I'm going to（<strong>动词是行动</strong>）<br>· <strong>B</strong>：perhaps / maybe / might / I'll think about / possibly（<strong>动词是思考</strong>）<br>· <strong>C</strong>：won't / avoid / not bother / in that case（<strong>动词是否定</strong>）<br>把这三组词贴在卷面上，Q27-Q30 四题可以纯靠语气词做完。</div>
+                </div>
+
+                <details class="bilingual-details">
+                    <summary class="bilingual-summary">
+                        <span class="summary-tag">📜 查看本切片完整听力原文与逐句翻译 <span class="toggle-badge">默认隐藏 · 盲听时收起</span></span>
+                        <span class="toggle-icon">▼</span>
+                    </summary>
+                    <div class="bilingual-body">
+                        <div class="dialog-turn">
+                            <div class="en-line"><span class="speaker-tag spk-woman">HAZEL</span> Hmm, I usually find stories like that raise quite strong feelings in me. I'll avoid that.</div>
+                            <div class="cn-line">嗯，我通常觉得那类故事会让我情绪起伏很大。我还是避开吧。</div>
+                        </div>
+                        <div class="dialog-turn">
+                            <div class="en-line"><span class="speaker-tag spk-woman">HAZEL</span> <span class="hl-conn">Perhaps</span> I'll choose an <span class="hl-loc">arts topic</span> like <span class="hl-swap">different reviews of a film</span> or something about <span class="hl-swap">funding for the arts</span>. <span class="hl-ans">I'll think about that</span>.</div>
+                            <div class="cn-line"><strong>也许</strong>我会选个<strong>艺术类题目</strong>，比如<strong>同一部电影的不同影评</strong>，或者<strong>艺术资助</strong>方面的事。<strong>我再想想。</strong><span class="hl-ans">（Q30 = B）</span></div>
+                        </div>
+                        <div class="dialog-turn">
+                            <div class="en-line"><span class="speaker-tag spk-woman">HAZEL</span> <span class="hl-conn">Yes</span>, <span class="hl-swap">that might be interesting</span>.</div>
+                            <div class="cn-line">嗯，<strong>那可能挺有意思</strong>。<span class="hl-swap">（might ＝ 还是「可能」）</span></div>
+                        </div>
+                        <div class="dialog-turn">
+                            <div class="en-line"><span class="speaker-tag spk-woman">HAZEL</span> <span class="hl-conn">Okay</span>, well, <span class="hl-swap">thanks a lot for your help</span>, Tom. <span class="hl-swap">It's been really useful</span>.</div>
+                            <div class="cn-line">好，那真是<strong>太谢谢你的帮忙</strong>了，Tom。<strong>很有用</strong>。</div>
+                        </div>
+                        <div class="dialog-turn">
+                            <div class="en-line"><span class="speaker-tag spk-man">TOM</span> <span class="hl-swap">You're welcome</span>. <span class="hl-swap">Good luck with the assignment</span>.</div>
+                            <div class="cn-line">不客气。<strong>作业顺利</strong>。</div>
+                        </div>
+                        <div class="dialog-turn">
+                            <div class="en-line"><span class="speaker-tag spk-ann">ANNOUNCER</span> That is the end of Part 3. You now have 30 seconds to check your answers to Part 3.</div>
+                            <div class="cn-line">第三部分到此结束。你现在有 30 秒检查第三部分的答案。</div>
+                        </div>
+                    </div>
+                </details>
+            </div>
+        </div>
+
+        <!-- ===== PART 3 FULL ===== -->
+        <div class="slice-card" data-type="part3" data-wrong="false" id="full-p3">
+            <div class="card-header">
+                <div>
+                    <span class="card-tag" style="background: rgba(192,132,252,0.2); color: #c084fc; border: 1px solid rgba(192,132,252,0.4);">完整音频</span>
+                    <span class="card-tag tag-p1">52 句逐句双语</span>
+                    <h3 class="card-title">🎧 Part 3 全文（885–1275 秒）· 五色逐句标注</h3>
+                </div>
+                <div class="card-actions">
+                    <button class="play-card-btn" onclick="playAudio('Part3_Full_Media_Studies_assignment.mp3', 'Part 3 完整录音 · Media Studies assignment')">▶ 播放 Part 3 全文</button>
+                </div>
+            </div>
+            <div class="card-body">
+                <details class="bilingual-details">
+                    <summary class="bilingual-summary">
+                        <span class="summary-tag">📜 展开 Part 3 全文 52 句（英文五色 + 中文逐句）</span>
+                        <span class="toggle-icon">▼</span>
+                    </summary>
+                    <div class="bilingual-body">
+                        <div class="dialog-turn">
+                            <div class="en-line"><span class="speaker-tag spk-ann">ANNOUNCER</span> Part 3. You will hear two students, called <span class="hl-loc">Hazel and Tom</span>, talking about <span class="hl-swap">Hazel's Media Studies assignment</span>.</div>
+                            <div class="cn-line">第三部分。你将听到两个学生 Hazel 和 Tom 谈论<strong>Hazel 的媒体研究作业</strong>。</div>
+                        </div>
+                        <div class="dialog-turn">
+                            <div class="en-line"><span class="speaker-tag spk-ann">ANNOUNCER</span> First you have some time to look at questions 21 to 26. Now listen carefully and answer questions 21 to 26.</div>
+                            <div class="cn-line">首先你有一些时间看第 21 到 26 题。现在仔细听，回答第 21 到 26 题。</div>
+                        </div>
+                        <div class="dialog-turn">
+                            <div class="en-line"><span class="speaker-tag spk-woman">HAZEL</span> Tom, could I ask you for some advice, please?</div>
+                            <div class="cn-line">Tom，能问你点建议吗？</div>
+                        </div>
+                        <div class="dialog-turn">
+                            <div class="en-line"><span class="speaker-tag spk-man">TOM</span> Yes, of course. If you think I can help. What's it about?</div>
+                            <div class="cn-line">当然可以，只要你觉得我帮得上。是关于什么的？</div>
+                        </div>
+                        <div class="dialog-turn">
+                            <div class="en-line"><span class="speaker-tag spk-woman">HAZEL</span> It's my first Media Studies assignment, and <span class="hl-swap">I'm not sure how to go about it</span>. You must have done it last year.</div>
+                            <div class="cn-line">这是我第一次写媒体研究作业，我<strong>不知道怎么下手</strong>。你去年肯定做过。</div>
+                        </div>
+                        <div class="dialog-turn">
+                            <div class="en-line"><span class="speaker-tag spk-man">TOM</span> Is that the one comparing the <span class="hl-loc">coverage of a particular story</span> in a range of newspapers?</div>
+                            <div class="cn-line">是比较同一件事在<strong>好几家报纸上</strong>的<strong>报道</strong>那一份吗？<span class="hl-loc">（coverage＝报道，全篇总纲）</span></div>
+                        </div>
+                        <div class="dialog-turn">
+                            <div class="en-line"><span class="speaker-tag spk-woman">HAZEL</span> That's right.</div>
+                            <div class="cn-line">对，就是那个。</div>
+                        </div>
+                        <div class="dialog-turn">
+                            <div class="en-line"><span class="speaker-tag spk-man">TOM</span> Oh yes, I really enjoyed writing it.</div>
+                            <div class="cn-line">哦对，我写的时候还挺享受的。</div>
+                        </div>
+                        <div class="dialog-turn">
+                            <div class="en-line"><span class="speaker-tag spk-woman">HAZEL</span> <span class="hl-conn">So</span> what sort of things do I need to <span class="hl-loc">compare</span>?</div>
+                            <div class="cn-line">那我需要比较哪些方面？<span class="hl-loc">（＝Q21-Q26 的总题干）</span></div>
+                        </div>
+                        <div class="dialog-turn">
+                            <div class="en-line"><span class="speaker-tag spk-man">TOM</span> Well, <span class="hl-swap">there are several things</span>. <span class="hl-conn">For example</span>, there's the <span class="hl-trap">question</span> of which <span class="hl-ans">page</span> of the newspaper the <span class="hl-swap">item appears on</span>.</div>
+                            <div class="cn-line">有好几个方面。<strong>比如说</strong>，有个问题是这条报道登在报纸的<strong>哪一页</strong>。<span class="hl-ans">（Q21 = page）</span></div>
+                        </div>
+                        <div class="dialog-turn">
+                            <div class="en-line"><span class="speaker-tag spk-woman">HAZEL</span> You mean, because there's a big difference between having it on the <span class="hl-swap">front page</span> and the <span class="hl-swap">bottom of page ten</span>, for instance?</div>
+                            <div class="cn-line">你的意思是，登在<strong>头版</strong>和登在<strong>第十页底部</strong>，差别很大？</div>
+                        </div>
+                        <div class="dialog-turn">
+                            <div class="en-line"><span class="speaker-tag spk-man">TOM</span> <span class="hl-conn">Exactly</span>. <span class="hl-conn">And</span> that shows how important the <span class="hl-trap">editor</span> thinks the story is.</div>
+                            <div class="cn-line">正是。这也说明<strong>编辑</strong>觉得这条新闻有多重要。<span class="hl-trap">（editor 是解释，不是答案）</span></div>
+                        </div>
+                        <div class="dialog-turn">
+                            <div class="en-line"><span class="speaker-tag spk-man">TOM</span> <span class="hl-conn">Then</span> there's the <span class="hl-ans">size</span> – <span class="hl-swap">how many column inches</span> the story is given, <span class="hl-swap">how many columns</span> it spreads over.</div>
+                            <div class="cn-line"><strong>然后是篇幅</strong> —— 这条新闻分到多少<strong>栏英寸</strong>，横跨几<strong>栏</strong>。<span class="hl-ans">（Q22 = size）</span></div>
+                        </div>
+                        <div class="dialog-turn">
+                            <div class="en-line"><span class="speaker-tag spk-woman">HAZEL</span> <span class="hl-conn">And</span> I suppose that <span class="hl-swap">includes the headline</span>.</div>
+                            <div class="cn-line">我猜这<strong>也包括标题</strong>吧。<span class="hl-swap">（＝卷面 including the headline）</span></div>
+                        </div>
+                        <div class="dialog-turn">
+                            <div class="en-line"><span class="speaker-tag spk-man">TOM</span> <span class="hl-conn">It certainly does</span>. It's all part of <span class="hl-swap">attracting the reader's attention</span>.</div>
+                            <div class="cn-line"><strong>当然包括</strong>。这些都是为了<strong>吸引读者注意</strong>的一部分。</div>
+                        </div>
+                        <div class="dialog-turn">
+                            <div class="en-line"><span class="speaker-tag spk-woman">HAZEL</span> <span class="hl-conn">What about</span> <span class="hl-ans">graphics</span> – whether there's <span class="hl-swap">anything visual in addition to the text</span>?</div>
+                            <div class="cn-line"><strong>那配图呢</strong> —— 除了文字之外还有没有<strong>视觉性的东西</strong>？<span class="hl-ans">（Q23 = graphics）</span></div>
+                        </div>
+                        <div class="dialog-turn">
+                            <div class="en-line"><span class="speaker-tag spk-man">TOM</span> Yes, you need to consider those, <span class="hl-conn">too</span>, <span class="hl-conn">because</span> they can have a <span class="hl-swap">big effect on the reader's understanding</span> of the story – sometimes a <span class="hl-swap">bigger effect than the text itself</span>.</div>
+                            <div class="cn-line">对，这些你也<strong>要</strong>考虑，<strong>因为</strong>它们会<strong>大大影响读者对新闻的理解</strong> —— 有时比文字本身影响还大。</div>
+                        </div>
+                        <div class="dialog-turn">
+                            <div class="en-line"><span class="speaker-tag spk-man">TOM</span> <span class="hl-conn">Then</span> you'll need to look at <span class="hl-swap">how the item is put together</span>: what <span class="hl-ans">structure</span> is it given?</div>
+                            <div class="cn-line"><strong>然后</strong>你要看这条报道是<strong>怎么组织起来的</strong>：给了它什么<strong>结构</strong>？<span class="hl-ans">（Q24 = structure）</span></div>
+                        </div>
+                        <div class="dialog-turn">
+                            <div class="en-line"><span class="speaker-tag spk-man">TOM</span> <span class="hl-conn">Bear in mind</span> that not many people read beyond the <span class="hl-swap">first paragraph</span>, <span class="hl-conn">so</span> what has the journalist <span class="hl-swap">put at the beginning</span>?</div>
+                            <div class="cn-line"><strong>要记住</strong>，没多少人会读第一段之后的内容，<strong>所以</strong>记者把什么<strong>放在开头</strong>？<span class="hl-swap">（＝what's made prominent）</span></div>
+                        </div>
+                        <div class="dialog-turn">
+                            <div class="en-line"><span class="speaker-tag spk-man">TOM</span> <span class="hl-conn">And if</span>, say, there are <span class="hl-trap">conflicting opinions</span> about something, does one appear near the <span class="hl-swap">end</span> where people probably <span class="hl-swap">won't read it</span>?</div>
+                            <div class="cn-line"><strong>再比如</strong>，如果对某件事有<strong>对立观点</strong>，是不是把其中一个放在<strong>结尾</strong>、人们大概<strong>读不到</strong>的地方？<span class="hl-trap">（例子，不是答案）</span></div>
+                        </div>
+                        <div class="dialog-turn">
+                            <div class="en-line"><span class="speaker-tag spk-woman">HAZEL</span> <span class="hl-conn">And</span> newspapers sometimes give <span class="hl-swap">wrong or misleading information</span>, don't they? Either <span class="hl-swap">deliberately</span> or <span class="hl-swap">by accident</span>. Should I be looking at that, <span class="hl-conn">too</span>?</div>
+                            <div class="cn-line">而且报纸有时会给<strong>错误或误导性的信息</strong>，对吧？不管是<strong>故意</strong>还是<strong>无意</strong>。这个我也要看吗？</div>
+                        </div>
+                        <div class="dialog-turn">
+                            <div class="en-line"><span class="speaker-tag spk-man">TOM</span> Yes, if you can. <span class="hl-swap">Compare what's in different versions</span>, and <span class="hl-swap">as far as possible</span>, try and <span class="hl-swap">work out what's true and what isn't</span>.</div>
+                            <div class="cn-line">可以，如果你做得到。<strong>比较不同版本的内容</strong>，并<strong>尽可能</strong>去<strong>判断哪些是真的、哪些不是</strong>。</div>
+                        </div>
+                        <div class="dialog-turn">
+                            <div class="en-line"><span class="speaker-tag spk-man">TOM</span> <span class="hl-conn">And that relates to a very important point</span>: what's the writer's <span class="hl-ans">purpose</span>, or at least <span class="hl-swap">the most important one</span>, if they have several.</div>
+                            <div class="cn-line"><strong>这就涉及一个非常重要的问题</strong>：作者的<strong>目的</strong>是什么 —— 或者说如果有好几个，<strong>最重要的那个</strong>。<span class="hl-ans">（Q25 = purpose；main ⇄ the most important one）</span></div>
+                        </div>
+                        <div class="dialog-turn">
+                            <div class="en-line"><span class="speaker-tag spk-man">TOM</span> It may <span class="hl-conn">seem</span> to be to <span class="hl-trap">inform the public</span>, <span class="hl-conn">but</span> often it's that they want to create <span class="hl-swap">fear</span>, or <span class="hl-swap">controversy</span>, or to make somebody look <span class="hl-swap">ridiculous</span>.</div>
+                            <div class="cn-line">表面<strong>看起来</strong>是为了<strong>告知公众</strong>，<strong>但</strong>往往是他们想制造<strong>恐惧</strong>、<strong>争议</strong>，或让某人显得<strong>可笑</strong>。<span class="hl-trap">（inform the public 被 but 作废）</span></div>
+                        </div>
+                        <div class="dialog-turn">
+                            <div class="en-line"><span class="speaker-tag spk-woman">HAZEL</span> Gosh, <span class="hl-swap">I see what you mean</span>. <span class="hl-conn">And</span> I suppose the writer may make <span class="hl-ans">assumptions</span> about the reader.</div>
+                            <div class="cn-line">天哪，我懂你的意思了。而且我猜作者会对读者做些<strong>假设</strong>。<span class="hl-ans">（Q26 = assumptions）</span></div>
+                        </div>
+                        <div class="dialog-turn">
+                            <div class="en-line"><span class="speaker-tag spk-man">TOM</span> <span class="hl-conn">That's right</span> – about their <span class="hl-swap">knowledge of the subject</span>, their <span class="hl-swap">attitudes</span>, and their <span class="hl-swap">level of education</span>, <span class="hl-conn">which means</span> writing so that the readers understand <span class="hl-swap">without feeling patronised</span>.</div>
+                            <div class="cn-line"><strong>没错</strong> —— 假设他们对这个话题有多少了解、持什么态度、受过多少教育，<strong>也就是说</strong>要写得让读者看得懂、又<strong>不会觉得被居高临下对待</strong>。</div>
+                        </div>
+                        <div class="dialog-turn">
+                            <div class="en-line"><span class="speaker-tag spk-man">TOM</span> All of that will <span class="hl-swap">make a difference to</span> how the story is presented.</div>
+                            <div class="cn-line">所有这些都会<strong>影响</strong>这条新闻最终怎么呈现。</div>
+                        </div>
+                        <div class="dialog-turn">
+                            <div class="en-line"><span class="speaker-tag spk-ann">ANNOUNCER</span> Before you hear the rest of the discussion, you have some time to look at questions 27 to 30. Now listen and answer questions 27 to 30.</div>
+                            <div class="cn-line">在听后面的讨论之前，你有一些时间看第 27 到 30 题。现在听并回答第 27 到 30 题。<span class="hl-conn">（换题广播）</span></div>
+                        </div>
+                        <div class="dialog-turn">
+                            <div class="en-line"><span class="speaker-tag spk-woman">HAZEL</span> Does it <span class="hl-loc">matter what type of story</span> I write about?</div>
+                            <div class="cn-line">我写<strong>哪一类</strong>新闻，有关系吗？</div>
+                        </div>
+                        <div class="dialog-turn">
+                            <div class="en-line"><span class="speaker-tag spk-man">TOM</span> <span class="hl-conn">No</span> – national or international politics, the arts … <span class="hl-swap">Anything, as long as</span> it's covered in <span class="hl-swap">two or three newspapers</span>.</div>
+                            <div class="cn-line"><strong>没关系</strong> —— 国内或国际政治、艺术……<strong>什么都行，只要</strong>有两三家报纸报道过。</div>
+                        </div>
+                        <div class="dialog-turn">
+                            <div class="en-line"><span class="speaker-tag spk-man">TOM</span> <span class="hl-conn">Though of course</span> it'll be <span class="hl-trap">easier and more fun</span> if it's something you're interested in and know something about.</div>
+                            <div class="cn-line"><strong>不过当然</strong>，如果是你感兴趣、又懂一点的东西，会<strong>更容易、也更有趣</strong>。<span class="hl-trap">（让步句，不是条件限制）</span></div>
+                        </div>
+                        <div class="dialog-turn">
+                            <div class="en-line"><span class="speaker-tag spk-woman">HAZEL</span> <span class="hl-conn">And on that basis</span> a <span class="hl-loc">national news item</span> <span class="hl-swap">would be worth analysing</span> – I'm <span class="hl-swap">quite keen on politics</span>, <span class="hl-conn">so</span> <span class="hl-ans">I'll try and find a suitable topic</span>.</div>
+                            <div class="cn-line"><strong>既然如此</strong>，一条<strong>国内新闻</strong>就<strong>值得分析</strong> —— 我挺喜欢政治的，<strong>所以</strong>我会<strong>试着找个合适的题目</strong>。<span class="hl-ans">（Q27 = A）</span></div>
+                        </div>
+                        <div class="dialog-turn">
+                            <div class="en-line"><span class="speaker-tag spk-woman">HAZEL</span> What did you choose for your analysis, Tom?</div>
+                            <div class="cn-line">Tom，你分析选的是什么？</div>
+                        </div>
+                        <div class="dialog-turn">
+                            <div class="en-line"><span class="speaker-tag spk-man">TOM</span> I was interested in <span class="hl-swap">how newspapers express their opinions explicitly</span>, <span class="hl-conn">so</span> I wanted to compare <span class="hl-loc">editorials</span> in different papers,</div>
+                            <div class="cn-line">我感兴趣的是报纸<strong>怎么明确表达观点</strong>，<strong>所以</strong>我想比较不同报纸的<strong>社论</strong>，<span class="hl-trap">（Tom 的意愿）</span></div>
+                        </div>
+                        <div class="dialog-turn">
+                            <div class="en-line"><span class="speaker-tag spk-man">TOM</span> <span class="hl-conn">but when I started looking</span>, <span class="hl-swap">I couldn't find two on the same topic</span> that I felt like analysing.</div>
+                            <div class="cn-line"><strong>但一开始找就发现</strong>，我<strong>找不到两篇同题</strong>、又让我想分析的社论。</div>
+                        </div>
+                        <div class="dialog-turn">
+                            <div class="en-line"><span class="speaker-tag spk-woman">HAZEL</span> <span class="hl-conn">In that case</span>, <span class="hl-ans">I won't even bother to look</span>.</div>
+                            <div class="cn-line"><strong>既然这样</strong>，我<strong>连找都不必找了</strong>。<span class="hl-ans">（Q28 = C）</span></div>
+                        </div>
+                        <div class="dialog-turn">
+                            <div class="en-line"><span class="speaker-tag spk-man">TOM</span> <span class="hl-conn">So in the end</span> I chose a <span class="hl-loc">human interest story</span> – a terribly <span class="hl-swap">emotional</span> story about a young girl who was very ill, and lots of other people – <span class="hl-swap">mostly strangers</span> – raised money so she could <span class="hl-swap">go abroad for treatment</span>.</div>
+                            <div class="cn-line"><strong>所以最后</strong>我选了一篇<strong>人情味故事</strong> —— 一个非常<strong>煽情</strong>的故事：一个小女孩病得很重，很多其他人（多数是<strong>陌生人</strong>）凑钱让她<strong>出国治疗</strong>。</div>
+                        </div>
+                        <div class="dialog-turn">
+                            <div class="en-line"><span class="speaker-tag spk-man">TOM</span> <span class="hl-conn">Actually I was surprised</span> – some papers just wrote about <span class="hl-swap">how wonderful everyone was</span>, <span class="hl-conn">but</span> others considered the <span class="hl-swap">broader picture</span>, like <span class="hl-swap">why treatment wasn't available here</span>.</div>
+                            <div class="cn-line"><strong>其实我挺意外</strong> —— 有些报纸只写<strong>大家多么了不起</strong>，但另一些会考虑<strong>更大的图景</strong>，比如<strong>为什么本地治不了</strong>。</div>
+                        </div>
+                        <div class="dialog-turn">
+                            <div class="en-line"><span class="speaker-tag spk-woman">HAZEL</span> Hmm, I usually find <span class="hl-swap">stories like that</span> <span class="hl-swap">raise quite strong feelings in me</span>. <span class="hl-ans">I'll avoid that</span>.</div>
+                            <div class="cn-line">嗯，我通常觉得<strong>那类故事</strong>会让我<strong>情绪起伏很大</strong>。<strong>我还是避开吧</strong>。<span class="hl-ans">（Q29 = C）</span></div>
+                        </div>
+                        <div class="dialog-turn">
+                            <div class="en-line"><span class="speaker-tag spk-woman">HAZEL</span> <span class="hl-conn">Perhaps</span> I'll choose an <span class="hl-loc">arts topic</span> like <span class="hl-swap">different reviews of a film</span> or something about <span class="hl-swap">funding for the arts</span>. <span class="hl-ans">I'll think about that</span>.</div>
+                            <div class="cn-line"><strong>也许</strong>我会选个<strong>艺术类题目</strong>，比如<strong>同一部电影的不同影评</strong>，或<strong>艺术资助</strong>方面的事。<strong>我再想想。</strong><span class="hl-ans">（Q30 = B）</span></div>
+                        </div>
+                        <div class="dialog-turn">
+                            <div class="en-line"><span class="speaker-tag spk-woman">HAZEL</span> <span class="hl-conn">Yes</span>, <span class="hl-swap">that might be interesting</span>.</div>
+                            <div class="cn-line">嗯，<strong>那可能挺有意思</strong>。</div>
+                        </div>
+                        <div class="dialog-turn">
+                            <div class="en-line"><span class="speaker-tag spk-woman">HAZEL</span> <span class="hl-conn">Okay</span>, well, <span class="hl-swap">thanks a lot for your help</span>, Tom. <span class="hl-swap">It's been really useful</span>.</div>
+                            <div class="cn-line">好，那真是<strong>太谢谢你的帮忙</strong>了，Tom。<strong>很有用</strong>。</div>
+                        </div>
+                        <div class="dialog-turn">
+                            <div class="en-line"><span class="speaker-tag spk-man">TOM</span> <span class="hl-swap">You're welcome</span>. <span class="hl-swap">Good luck with the assignment</span>.</div>
+                            <div class="cn-line">不客气。<strong>作业顺利</strong>。</div>
+                        </div>
+                        <div class="dialog-turn">
+                            <div class="en-line"><span class="speaker-tag spk-ann">ANNOUNCER</span> That is the end of Part 3. You now have 30 seconds to check your answers to Part 3.</div>
+                            <div class="cn-line">第三部分到此结束。你现在有 30 秒检查第三部分的答案。</div>
+                        </div>
+                    </div>
+                </details>
+            </div>
+        </div>
+
+        <!-- ===== PART 3 REVIEW ===== -->
+        <div class="slice-card" data-type="part3" data-wrong="false" id="card-p3-review">
+            <div class="card-header">
+                <div>
+                    <span class="card-tag" style="background: rgba(192,132,252,0.2); color: #c084fc; border: 1px solid rgba(192,132,252,0.4);">篇章三复盘</span>
+                    <span class="card-tag tag-wrong">本次 5 / 10</span>
+                    <h3 class="card-title">📊 Media Studies assignment 10 题战报与病根</h3>
+                </div>
+            </div>
+            <div class="card-body">
+                <div class="prompt-box">
+                    <div class="prompt-label">答案</div>
+                    <div class="prompt-text">
+                    21 <span class="hl-ans">page</span>　·　22 <span class="hl-ans">size</span>　·　23 <span class="hl-ans">graphics</span>　·　24 <span class="hl-ans">structure</span>　·　25 <span class="hl-ans">purpose</span>　·　26 <span class="hl-ans">assumptions</span><br>
+                    27 <span class="hl-ans">A</span>　·　28 <span class="hl-ans">C</span>　·　29 <span class="hl-ans">C</span>　·　30 <span class="hl-ans">B</span>
+                    </div>
+                    <div class="prompt-cn">对：Q25 / Q26 / Q27 / Q29 / Q30（5 题）　错：<strong style="color:#f87171;">Q21 / Q22 / Q23 / Q24 / Q28</strong>（5 题）</div>
+                </div>
+
+                <table style="width:100%; border-collapse:collapse; font-size:0.85rem; margin-top:14px; table-layout:fixed;">
+                    <colgroup><col style="width:8%"><col style="width:14%"><col style="width:12%"><col style="width:66%"></colgroup>
+                    <tr style="background:rgba(248,113,113,0.12);">
+                        <th style="padding:8px; text-align:left; color:#fecaca;">题</th>
+                        <th style="padding:8px; text-align:left; color:#fecaca;">你写的</th>
+                        <th style="padding:8px; text-align:left; color:#fecaca;">正确</th>
+                        <th style="padding:8px; text-align:left; color:#fecaca;">病因 · 该看的地方</th>
+                    </tr>
+                    <tr>
+                        <td style="padding:8px; border-top:1px solid rgba(255,255,255,.07); color:#e2e8f0;">21</td>
+                        <td style="padding:8px; border-top:1px solid rgba(255,255,255,.07); color:#f87171;">question</td>
+                        <td style="padding:8px; border-top:1px solid rgba(255,255,255,.07); color:#34d399;">page</td>
+                        <td style="padding:8px; border-top:1px solid rgba(255,255,255,.07); color:#cbd5e1;">框架词当答案。the <b>question of</b> which page 里 question 只是连接词，空格后是 <b>the item is on</b>，只能填位置名词</td>
+                    </tr>
+                    <tr>
+                        <td style="padding:8px; border-top:1px solid rgba(255,255,255,.07); color:#e2e8f0;">22</td>
+                        <td style="padding:8px; border-top:1px solid rgba(255,255,255,.07); color:#f87171;">editor</td>
+                        <td style="padding:8px; border-top:1px solid rgba(255,255,255,.07); color:#34d399;">size</td>
+                        <td style="padding:8px; border-top:1px solid rgba(255,255,255,.07); color:#cbd5e1;">上一句尾巴当答案。how important the <b>editor</b> thinks 是 Q21 的收尾；Q22 从 <b>Then</b> 开始</td>
+                    </tr>
+                    <tr>
+                        <td style="padding:8px; border-top:1px solid rgba(255,255,255,.07); color:#e2e8f0;">23</td>
+                        <td style="padding:8px; border-top:1px solid rgba(255,255,255,.07); color:#f87171;">structure</td>
+                        <td style="padding:8px; border-top:1px solid rgba(255,255,255,.07); color:#34d399;">graphics</td>
+                        <td style="padding:8px; border-top:1px solid rgba(255,255,255,.07); color:#cbd5e1;">整段错位一格。漏掉 Hazel 的 <b>What about graphics?</b> 那一问，后面的答案全部前移</td>
+                    </tr>
+                    <tr>
+                        <td style="padding:8px; border-top:1px solid rgba(255,255,255,.07); color:#e2e8f0;">24</td>
+                        <td style="padding:8px; border-top:1px solid rgba(255,255,255,.07); color:#f87171;">conflict</td>
+                        <td style="padding:8px; border-top:1px solid rgba(255,255,255,.07); color:#34d399;">structure</td>
+                        <td style="padding:8px; border-top:1px solid rgba(255,255,255,.07); color:#cbd5e1;">例子当答案。<b>conflicting opinions</b> 是 structure 这一项内部的 e.g.，卷面已写 e.g. 提醒你后面是举例</td>
+                    </tr>
+                    <tr>
+                        <td style="padding:8px; border-top:1px solid rgba(255,255,255,.07); color:#e2e8f0;">28</td>
+                        <td style="padding:8px; border-top:1px solid rgba(255,255,255,.07); color:#f87171;">B</td>
+                        <td style="padding:8px; border-top:1px solid rgba(255,255,255,.07); color:#34d399;">C</td>
+                        <td style="padding:8px; border-top:1px solid rgba(255,255,255,.07); color:#cbd5e1;">停在 but 之前。Tom 说「想比社论」→ but 找不到同题 → Hazel「In that case 我连找都不找」，主体被换了</td>
+                    </tr>
+                </table>
+
+                <div class="analysis-box" style="margin-top:16px;">
+                    <strong>三类病根（按失分动作归堆）</strong>
+                    <ol class="path-list">
+                    <li><strong>把「听到的名词」当成「这一格的答案」（Q21、Q22、Q24）</strong>。三题各错在不同位置：Q21 抄了句子里的框架词（question），Q22 抄了上一句的尾巴（editor），Q24 抄了例子里的词（conflicting）。<strong>共同点：都没有先读空格前后的语法。</strong> Q21 空格后是 <em>the item is on</em>（要位置名词），Q22 空格后是 <em>of the item</em>（要属性名词），Q24 空格后直接跟 <em>e.g.</em>（要总括名词）。<br><strong>训练动作：</strong>审题时在每个空格旁写一个「词性 + 范畴」的中文小字，例如「21 位置」「22 属性」「23 复数物」「24 总括」。听的时候只在这个范畴里找词。</li>
+                    <li><strong>漏掉一问，后面整体错位（Q23）</strong>。这篇的清单不是 Tom 一个人顺下来的，中间被 Hazel 的 <span class="hl-conn">What about…?</span> 打断过；她那一问语速快、音量低，最容易丢。<strong>一丢就是两题（Q23、Q24）</strong>。<br><strong>训练动作：</strong>笔记填空时<strong>手指压住当前行</strong>，只在听到 <span class="hl-conn">Then / Next / What about / And</span> 时才移动到下一行。宁可空一格，也不要让后面的答案前移。</li>
+                    <li><strong>匹配题里把「别人的经历」当成「她的决定」（Q28）</strong>。Q27-Q30 四题的题干主语都是 <strong>She（Hazel）</strong>，但录音里 Q28、Q29 都有大段 Tom 的自述。<strong>Q29 你判对了，Q28 判错了，区别就在有没有等到 Hazel 的最后一句</strong>：Q29 的 <span class="hl-ans">I'll avoid that</span> 紧跟 Tom 说完，容易抓住；Q28 的 <span class="hl-ans">I won't even bother</span> 前面多了一个 <span class="hl-conn">In that case</span>，句子更短、更轻。<br><strong>训练动作：</strong>匹配题先在题干旁标「谁说」，只听那个人的句子；<span class="hl-conn">In that case / So / Then I'll</span> 是她的决定专用入口。</li>
+                    </ol>
+                </div>
+
+                <div class="analysis-box" style="margin-top:14px;">
+                    <strong>七条可以带走的规律</strong>
+                    <ol class="path-list">
+                    <li><strong>笔记填空＝语法先行。</strong>空格前一个词、后一个词会直接排除掉 80% 的干扰。Q21 的 <em>what ___ the item is on</em> 一眼就能排除 question 和 editor。</li>
+                    <li><strong>框架词不是答案。</strong>the question of / the point is / the thing is / what matters is —— 这些是「引出话题的脚手架」，答案在它们后面那个实词上。</li>
+                    <li><strong>清单推进有三个信号：</strong><span class="hl-conn">For example</span>（起跑）、<span class="hl-conn">Then / Next / Also</span>（平移）、<span class="hl-conn">What about…?</span>（学生插问换项）。听到第三个，最容易漏。</li>
+                    <li><strong>e.g. / such as / like / say 之后是例子，例子里不出答案。</strong>Q24 的 conflicting opinions、Q25 的 inform the public 都属于这一类。</li>
+                    <li><strong>「It may seem to be X, but Y」是雅思听力的标准反转句。</strong>X 永远是错的，Y 才是作者真正想说的。这一篇 Q25，P2 的 Q19，P1 的 Q8，同一个模子。</li>
+                    <li><strong>匹配 A/B/C 靠语气强度分档：</strong>A = will / definitely / try and find；B = perhaps / maybe / might / think about；C = won't / avoid / not bother。Q27-Q30 四题可以纯靠这组词做完。</li>
+                    <li><strong>In that case 是「借别人的情况做自己的决定」。</strong>它一出现，前一句是条件、这一句是结论，答案就在这一句。同功能的还有 <span class="hl-conn">So / Then / That's why</span>。</li>
+                    </ol>
+                </div>
+
+                <div class="diagnosis-box" style="margin-top:14px;">
+                    <strong>和前三篇连起来看：</strong>C15T1 你丢在「but 之前落笔」，C15T2 你丢在「but 之前落笔」，这一篇 Q28 又是同一个动作。
+                    区别是：<strong>前两次是转折词后面还有信息你没等，这一次是转折词后面的人换了（Tom → Hazel）你没跟。</strong>
+                    同一个动作，两种表现，但训练方法只有一个——<strong>听到 but / In that case / So，先把手停下，等这句说完，再决定填什么。</strong>
+                </div>
+
+                <div class="keep-box" style="margin-top:12px;">
+                    <strong>这次真正的收获：</strong>Q25、Q26、Q27、Q29、Q30 五题全对，其中 Q26 是「学生自己说出的答案」、Q27 是「让步句不构成条件」、Q30 是「弱语气＝B」——<strong>这三题都不是靠词汇，是靠结构判断拿下的</strong>。说明你的句子结构感已经在工作，只是还没有把它用在「填空的每一格」上。下一步只练一件事：<strong>填空前先读空格前后两个词，说出要填什么词性。</strong>
+                </div>
+            </div>
+        </div>
+
         <!-- ======== PART 4 SECTION DIVIDER ======== -->
         <div class="slice-card" data-type="part4" data-wrong="false" style="border-color: rgba(192, 132, 252, 0.4); background: linear-gradient(135deg, rgba(192,132,252,0.08), rgba(56,189,248,0.05));">
             <div class="card-header">
@@ -2781,6 +4058,8 @@
                 card.style.display = card.getAttribute('data-type') === 'part4' ? 'block' : 'none';
             } else if (type === 'part2') {
                 card.style.display = (card.getAttribute('data-type') || '').split(/\s+/).indexOf('part2') !== -1 ? 'block' : 'none';
+            } else if (type === 'part3') {
+                card.style.display = (card.getAttribute('data-type') || '').split(/\s+/).indexOf('part3') !== -1 ? 'block' : 'none';
             }
         });
     }

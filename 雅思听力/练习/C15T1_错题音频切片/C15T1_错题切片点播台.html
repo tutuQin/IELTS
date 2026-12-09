@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>剑桥雅思 15 Test 1 Part 1 / Part 2 / Part 4 听力错题切片与考点点播台</title>
+    <title>剑桥雅思 15 Test 1 Part 1 / Part 2 / Part 3 / Part 4 听力错题切片与考点点播台</title>
     <style>
         :root {
             --bg-color: #0f172a;
@@ -167,6 +167,7 @@
         /* Filter Tabs */
         .filter-tabs {
             display: flex;
+            flex-wrap: wrap;
             gap: 10px;
             margin-bottom: 25px;
             overflow-x: auto;
@@ -651,7 +652,7 @@
 <div class="container">
     <div class="nav-back-bar">
         <a href="../切片/index.html" class="nav-link">📂 返回切片总目录 (Index)</a>
-        <span style="font-size: 0.85rem; color: var(--text-muted); font-weight: 600;">剑桥雅思 15 · Test 1 Part 1 + Part 2 + Part 4 精听点播台</span>
+        <span style="font-size: 0.85rem; color: var(--text-muted); font-weight: 600;">剑桥雅思 15 · Test 1 Part 1–4 精听点播台</span>
         <div style="display: flex; gap: 14px;">
             <a href="../剑桥15_Test1_听力Part1_七坑与3+2复盘汇总表.md" class="nav-link">📊 题型错因复盘表 ➔</a>
             <a href="../C7T1_错题音频切片/C7T1_错题切片点播台.html" class="nav-link">前往 剑7 T1 切片 ➔</a>
@@ -659,8 +660,9 @@
     </div>
 
     <header>
-        <h1>剑桥雅思 15 Test 1 · Part 1 / Part 2 / Part 4 答案句切片点播台</h1>
-        <p>🎯 Part 1 Bankside 求职中介咨询 (Q1-Q10) ｜ 🏝️ <strong>Part 2 Matthews Island Holidays 马恩岛假日 (Q11-Q20)</strong> ｜ 🌿 Part 4 澳大利亚桉树讲座 The Eucalyptus Tree (Q31-Q40) · 答案句词级时间戳精准切片 · 五色标注（定位 / 改写 / 逻辑 / 答案 / 陷阱）· 原生影子跟读录音<br>
+        <h1>剑桥雅思 15 Test 1 · Part 1 / Part 2 / Part 3 / Part 4 答案句切片点播台</h1>
+        <p>🎯 Part 1 Bankside 求职中介咨询 (Q1-Q10) ｜ 🏝️ <strong>Part 2 Matthews Island Holidays 马恩岛假日 (Q11-Q20)</strong> ｜ 🧬 <strong>Part 3 Personality traits 出生顺序与性格 (Q21-Q30)</strong> ｜ 🌿 Part 4 澳大利亚桉树讲座 The Eucalyptus Tree (Q31-Q40) · 答案句词级时间戳精准切片 · 五色标注（定位 / 改写 / 逻辑 / 答案 / 陷阱）· 原生影子跟读录音<br>
+        <strong>Part 3 战报：10 题对 5 错 5</strong>（对 Q23 / Q27 / Q28 / Q29 / Q30；错 Q21 写 C · Q22 写 E · Q24 写 H · Q25 写 D · Q26 写 B——<strong>前六题是八选六，后四题是句子型选项，同一个 Part 里两半的成绩完全不同</strong>）<br>
         <strong>Part 2 战报：10 题对 5 错 5</strong>（对 Q12 / Q13 / Q14 / Q15，Q19 steam 你没提、按对计；错 Q11 原词反义选 C · Q16 1422 写 422 · Q17 用 island 顶替 · Q18 抓 shopping · Q20 从 mediaeval 抠出 evil）</p>
     </header>
 
@@ -712,11 +714,12 @@
 
     <!-- Filter Tabs -->
     <div class="filter-tabs">
-        <button class="tab-btn active" onclick="filterCategory('all', this)">全部切片 (36)</button>
+        <button class="tab-btn active" onclick="filterCategory('all', this)">全部切片 (50)</button>
         <button class="tab-btn" onclick="filterCategory('part2', this)">Part 2 马恩岛假日 (14)</button>
-        <button class="tab-btn" onclick="filterCategory('wrong', this)">错题与陷阱剖析 (18)</button>
-        <button class="tab-btn" onclick="filterCategory('correct', this)">答对稳固题 (12)</button>
-        <button class="tab-btn" onclick="filterCategory('full', this)">完整音频 (3)</button>
+        <button class="tab-btn" onclick="filterCategory('part3', this)" style="color:#a78bfa;">Part 3 出生顺序与性格 (14)</button>
+        <button class="tab-btn" onclick="filterCategory('wrong', this)">错题与陷阱剖析 (23)</button>
+        <button class="tab-btn" onclick="filterCategory('correct', this)">答对稳固题 (16)</button>
+        <button class="tab-btn" onclick="filterCategory('full', this)">完整音频 (4)</button>
     </div>
 
     <!-- Slice List -->
@@ -1346,7 +1349,7 @@
         </div>
 
             <!-- ======== PART 4 SECTION DIVIDER ======== -->
-        <div class="tips-panel">
+        <div class="tips-panel" data-category="part4">
             <div class="tips-title">🌳 Part 4 · The Eucalyptus Tree in Australia（Q31 - Q40）学术讲座切片 · 战报 10 题对 4 错 6</div>
             <div style="font-size: 0.92rem; color: var(--text-muted); line-height: 1.9;">
                 讲座三段结构：<strong>① 重要性</strong>（Q31 shelter / Q32 oil）→ <strong>② 两种疾病</strong>（Mundulla Yellows → Q33 roads；Bell-miner Associated Die-back → Q34 insects）→ <strong>③ 林火频率理论</strong>（高频 → Q35 grass；中频 → Q36 water / Q37 soil；低频 → Q38 dry / Q39 simple / Q40 nests）。<br>
@@ -2542,6 +2545,582 @@
     </details>
   </div>
 </div>
+<!-- ==================== PART 3 SECTION ==================== -->
+<div class="slice-card divider-card" data-category="part3" id="card-p3-divider">
+  <h2>🔻 PART 3 · Personality traits 出生顺序与性格 · 双人讨论（Q21–Q30）</h2>
+  <p>战报：<strong>10 题对 5</strong>（对 <b>Q23 / Q27 / Q28 / Q29 / Q30</b>；错 <b>Q21 / Q22 / Q24 / Q25 / Q26</b>）。<strong>前半段六题只对一题，后半段四题全对——同一个人的耳朵，差的是题型，不是语速。</strong><br>
+  ① <strong>八选六：选项是形容词，原文给的是画面。</strong>选项箱里全是 caring / co-operative / outgoing / introverted / selfish / independent 这类"性格标签"，而原文一句形容词都不给，只给行为：<em>good at nurturing</em>、<em>eager to please and helpful</em>、<em>made friends easily</em>、<em>quite shy in social situations</em>、<em>loners who think the world revolves around them</em>、<em>do basic things for themselves</em>。<strong>你抓到了词（Q23 的 "friendly / easily" 就是 made friends easily），但没做"画面 → 形容词"这一步。</strong><br>
+  ② <strong>研究结论 ≠ 说话人自己。</strong>Q22 Ruth 说完 <em>eager to please and helpful</em>，立刻补 <em>my middle brother was a nightmare</em>；Q23 Ed 说完 <em>supposed to have been sociable</em>，立刻补 <em>but I was actually terribly shy</em>。<strong>题目问的是 studies 说了什么，不是他们本人是什么样</strong>——你被后半句带走，Q22 写 E（内向）、Q24 写 H（好胜）。<br>
+  ③ <strong>答案在 but / although 之后，且 attention 出现时先看有没有被否定。</strong>Q21 的 <em>less well-adjusted</em> 根本不在选项箱里，真正的答案句在 <em>but on a positive note</em> 后面；Q25 原文是 <em>never had to fight for their parents' <b>attention</b></em>（不必争关注），你听到 attention 就选了 D attention-seeking（求关注）——<strong>方向正好相反</strong>。</p>
+</div>
+
+<div class="slice-card legend-card" data-category="part3" id="card-p3-legend">
+  <strong>🎨 Part 3 五色标注图例</strong>
+  <div class="legend-row">
+    <span class="hl-loc">■ 定位词（the eldest child / a twin 这类"家庭位置"＋ 换场人名）</span>
+    <span class="hl-swap">■ 题干⇄原文替换改写处（中文意思在下方考点拆解里逐对给出）</span>
+    <span class="hl-conn">■ 转折 / 连词 / 换场信号词（but / although / because / So…）</span>
+    <span class="hl-ans">■ 官方答案词（含"行为→形容词"的落点）</span>
+    <span class="hl-trap">■ 干扰陷阱词（另一个位置的故事 / 被否定的词 / 不在选项箱里的词）</span>
+  </div>
+</div>
+
+<div class="slice-card" data-category="part3" id="card-p3-map">
+  <div class="card-header"><div>
+    <span class="card-tag tag-p1">Part 3 · 结构地图</span>
+    <h3 class="card-title">🗺️ 六题一张表：位置 → 行为画面 → 形容词；后四题是另一种考法</h3>
+  </div></div>
+  <div class="card-body">
+    <div class="prompt-box">
+      <div class="prompt-label">Q21–Q26 卷面指令（八选六）</div>
+      <div class="prompt-text">What did findings of previous research claim about the personality traits a child is likely to have because of their position in the family?<br>
+      <strong>Choose SIX answers from the box</strong> and write the correct letter, <strong>A–H</strong>, next to Questions 21–26.<br>
+      <span style="color:var(--text-muted);">A outgoing ｜ B selfish ｜ C independent ｜ D attention-seeking ｜ E introverted ｜ F co-operative ｜ G caring ｜ H competitive</span></div>
+    </div>
+    <table class="rw" style="width:100%; border-collapse:collapse; font-size:.86rem; table-layout:fixed;">
+      <colgroup><col style="width:6%"><col style="width:22%"><col style="width:17%"><col style="width:30%"><col style="width:25%"></colgroup>
+      <tr style="background:rgba(56,189,248,.12);"><th style="padding:8px; text-align:left;">题</th><th style="padding:8px; text-align:left;">家庭位置（定位词）</th><th style="padding:8px; text-align:left;">答案 ／ 你写</th><th style="padding:8px; text-align:left;">原文给的"行为画面"</th><th style="padding:8px; text-align:left;">画面 → 形容词</th></tr>
+      <tr><td style="padding:8px; border-top:1px solid rgba(255,255,255,.07);">21</td><td style="padding:8px; border-top:1px solid rgba(255,255,255,.07);"><span class="hl-loc">the eldest child</span></td><td style="padding:8px; border-top:1px solid rgba(255,255,255,.07);"><span class="hl-ans">G caring</span><br><span style="color:#f87171; font-size:.82rem;">✗ 你写 C</span></td><td style="padding:8px; border-top:1px solid rgba(255,255,255,.07);">good at nurturing / look after the younger ones</td><td style="padding:8px; border-top:1px solid rgba(255,255,255,.07);">善于养育、照顾弟妹 → <strong>caring 关心人的</strong></td></tr>
+      <tr><td style="padding:8px; border-top:1px solid rgba(255,255,255,.07);">22</td><td style="padding:8px; border-top:1px solid rgba(255,255,255,.07);"><span class="hl-loc">a middle child</span></td><td style="padding:8px; border-top:1px solid rgba(255,255,255,.07);"><span class="hl-ans">F co-operative</span><br><span style="color:#f87171; font-size:.82rem;">✗ 你写 E</span></td><td style="padding:8px; border-top:1px solid rgba(255,255,255,.07);">easier to get on with / eager to please and helpful</td><td style="padding:8px; border-top:1px solid rgba(255,255,255,.07);">好相处、急着让人满意、肯帮忙 → <strong>co-operative 愿配合</strong></td></tr>
+      <tr><td style="padding:8px; border-top:1px solid rgba(255,255,255,.07);">23</td><td style="padding:8px; border-top:1px solid rgba(255,255,255,.07);"><span class="hl-loc">the youngest child</span></td><td style="padding:8px; border-top:1px solid rgba(255,255,255,.07);"><span class="hl-ans">A outgoing</span><br><span style="color:#34d399;">✓ 同</span></td><td style="padding:8px; border-top:1px solid rgba(255,255,255,.07);">sociable and confident / made friends easily</td><td style="padding:8px; border-top:1px solid rgba(255,255,255,.07);">爱社交、自信、交友容易 → <strong>outgoing 外向</strong></td></tr>
+      <tr><td style="padding:8px; border-top:1px solid rgba(255,255,255,.07);">24</td><td style="padding:8px; border-top:1px solid rgba(255,255,255,.07);"><span class="hl-loc">a twin</span></td><td style="padding:8px; border-top:1px solid rgba(255,255,255,.07);"><span class="hl-ans">E introverted</span><br><span style="color:#f87171; font-size:.82rem;">✗ 你写 H</span></td><td style="padding:8px; border-top:1px solid rgba(255,255,255,.07);">quite shy in social situations / depend on the twin</td><td style="padding:8px; border-top:1px solid rgba(255,255,255,.07);">社交场合很害羞、凡事靠 twin → <strong>introverted 内向</strong></td></tr>
+      <tr><td style="padding:8px; border-top:1px solid rgba(255,255,255,.07);">25</td><td style="padding:8px; border-top:1px solid rgba(255,255,255,.07);"><span class="hl-loc">an only child</span></td><td style="padding:8px; border-top:1px solid rgba(255,255,255,.07);"><span class="hl-ans">B selfish</span><br><span style="color:#f87171; font-size:.82rem;">✗ 你写 D</span></td><td style="padding:8px; border-top:1px solid rgba(255,255,255,.07);">loners / think the world revolves around them</td><td style="padding:8px; border-top:1px solid rgba(255,255,255,.07);">认为世界围着自己转 → <strong>selfish 自私</strong></td></tr>
+      <tr><td style="padding:8px; border-top:1px solid rgba(255,255,255,.07);">26</td><td style="padding:8px; border-top:1px solid rgba(255,255,255,.07);"><span class="hl-loc">a child with much older siblings</span></td><td style="padding:8px; border-top:1px solid rgba(255,255,255,.07);"><span class="hl-ans">C independent</span><br><span style="color:#f87171; font-size:.82rem;">✗ 你写 B</span></td><td style="padding:8px; border-top:1px solid rgba(255,255,255,.07);">grow up more quickly / do basic things for themselves</td><td style="padding:8px; border-top:1px solid rgba(255,255,255,.07);">成熟快、自己的事自己做（穿衣服）→ <strong>independent 独立</strong></td></tr>
+      </table>
+    <div class="analysis-box" style="margin-top:12px;"><strong>这张表就是本篇的全部诊断：</strong><b>六个答案，六个"行为画面"，一个形容词都没在原文出现过。</b>你的耳朵其实抓到了画面里的词（Q23 的 <em>made friends easily</em> 你听成 "a friendly easily"），<b>但选项箱里的八个形容词没有先在脑子里落地，所以"听懂了"这一步换不来一个字母。</b></div>
+    <div class="analysis-box" style="margin-top:10px;"><strong>后四题换了考法，你就全对了：</strong><br>
+    · <strong>Q27（选 C）</strong>：选项是整句话（自带语境），答案是 <em>didn't take into consideration … family size</em> ⇄ <em>neglected to include … family size</em>，词面几乎相同 → 送分；<br>
+    · <strong>Q28（选 A）</strong>：<em>It's not only … It's that …</em> 强调结构，抓住 main reason 就赢；<br>
+    · <strong>Q29–30（选 B、D）</strong>：两个陷阱（say sorry / share）都在原文里被明确否掉，<em>would have died rather than apologise</em>、<em>never prepared to let my brothers use any of my stuff</em> → 你两个都躲过了。<br>
+    <b>所以不是"前半段语速快"，是前半段每一步都要你自己做一次"行为 → 形容词"的翻译，而后半段的选项替你把这个翻译写好了。</b></div>
+  </div>
+</div>
+<!-- ============ CARD q21 ============ -->
+<div class="slice-card" data-category="part3 wrong" id="card-q21">
+  <div class="card-header">
+    <div>
+      <span class="card-tag tag-p1">Part 3 · Q21</span>
+      <span class="card-tag tag-wrong">✗ 错选 C</span>
+      <h3 class="card-title">Q21: G caring —— 答案在 but 之后，"照顾弟妹"要翻成 caring</h3>
+    </div>
+    <div class="card-actions">
+      <button class="play-card-btn" onclick="playAudio('21_Q21_老大caring与but之后的答案句.mp3', 'Q21: 答案句切片')">▶ 播放切片 (25s)</button>
+      <button class="record-card-btn" id="rec-btn-q21" onclick="handleRecBtnClick('q21')">🎙️ 录音跟读</button>
+    </div>
+  </div>
+  <div class="user-rec-panel" id="user-rec-panel-q21" style="display:none;">
+    <div class="rec-panel-info"><span class="rec-status-dot" id="rec-dot-q21"></span><span class="rec-status-text" id="rec-status-q21">🎧 我的跟读录音</span><span class="rec-timer-badge" id="rec-time-q21">00:00</span></div>
+    <div class="rec-panel-btns" hidden><button class="rec-btn-pill btn-play-user" id="play-user-btn-q21" onclick="playUserRecording('q21')">▶ 试听跟读</button><button class="rec-btn-pill btn-compare" onclick="compareOfficial('q21')">👂 对比原声</button><button class="rec-btn-pill btn-rerecord" onclick="handleRecBtnClick('q21')">🔄 重新跟读</button><button class="rec-btn-pill btn-del" onclick="deleteRecording('q21')">🗑️ 清除</button></div>
+  </div>
+  <div class="card-body">
+    <div class="prompt-box">
+      <div class="prompt-label">卷面题干 · 八选六（选项箱 A–H）</div>
+      <div class="prompt-text"><strong>21 the eldest child</strong> __________<br>
+      <span style="font-size:.92rem;color:var(--text-muted);">A outgoing ｜ B selfish ｜ C independent ｜ <span class="hl-trap" style="text-decoration:none;">D attention-seeking</span> ｜ E introverted ｜ F co-operative ｜ <span class="hl-ans">G caring ✓</span> ｜ H competitive</span><br>
+      <span style="color:#f87171;">你写的是 C independent</span></div>
+    </div>
+    <div class="transcript-box"><span class="speaker-tag spk-man">ED</span> Yeah, <span class="hl-conn">so</span> we could just run through some of the typical traits, like the consensus seems to be that <span class="hl-loc">oldest children</span> are generally <span class="hl-trap">less well-adjusted</span> <span class="hl-conn">because</span> they never get over the arrival of a younger sibling.<br><br>
+    <span class="speaker-tag spk-woman">RUTH</span> Right, <span class="hl-conn">but on a positive note</span>, <span class="hl-swap">some studies claim</span> that they were thought to be <span class="hl-ans">good at nurturing</span> – certainly in the past <span class="hl-conn">when</span> people had large families they would have been expected to <span class="hl-ans">look after the younger ones</span>.</div>
+    <div class="analysis-box">1. <strong>定位路径</strong>：题干只有三个词 <span class="hl-loc">the eldest child</span>，原文换成 <span class="hl-loc">oldest children</span>（eldest ＝ oldest，最高级同义）。<strong>八选六没有第二个定位词，所以"位置短语"就是唯一锚点</strong>——听到它，立刻把手指放到这一行。<br>
+    　· 第一句 <em>less well-adjusted</em>（适应得较差）听着最像答案，<strong>但 A–H 里没有这个意思</strong>——这是"铺垫句"，不是答案；<br>
+    　· 信号 <span class="hl-conn">but on a positive note</span>（转折＋"说点好的"）＝ <strong>性质要换了，答案就在后面</strong>；<br>
+    　· <span class="hl-ans">good at nurturing</span>（善于养育）＋ <span class="hl-ans">look after the younger ones</span>（照顾弟妹）→ 两句合起来才是 <strong>G caring</strong>。<br>
+    2. <strong>改写对照（中文意思）</strong>：<span class="hl-loc">the eldest child</span> ⇄ <span class="hl-loc">oldest children</span> —— "最大的孩子" ⇄ "最年长的孩子们"（<strong>单数 ⇄ 复数，eldest ⇄ oldest</strong>）；<span class="hl-swap">findings of previous research claim</span> ⇄ <span class="hl-swap">some studies claim / were thought to be</span> —— "以往研究的结论声称" ⇄ "一些研究声称 / 被认为"（<strong>claim ⇄ be thought to be，同一层"据说"</strong>）；<span class="hl-swap">caring</span> ⇄ <span class="hl-ans">good at nurturing</span> —— "关心照顾人的" ⇄ "善于养育的"（<strong>形容词 ⇄ 行为</strong>）；<span class="hl-swap">caring</span> ⇄ <span class="hl-ans">look after the younger ones</span> —— "关心人的" ⇄ "照顾弟弟妹妹"（<strong>同一个词的第二个落点，双保险</strong>）。<br>
+    3. <strong>信号词</strong>：<span class="hl-conn">so</span>（承接，进入正题）；<span class="hl-conn">because</span>（解释"为什么适应差"，是铺垫句的内部逻辑，不是答案）；<span class="hl-conn">but on a positive note</span>（<strong>本篇最关键的换向词</strong>——它一出，前面那句就作废）；<span class="hl-conn">when</span>（时间条件，"在过去大家庭的时候"）；<em>would have been expected to</em>（"按当时的期待应该会"，研究/社会期待的典型说法）。<br>
+    4. <strong>避坑（你为什么写 C）</strong>：三条路都会通向 C——<br>
+    　① 你只抓住 <span class="hl-trap">less well-adjusted</span>，箱子里找不到对应，就按"老大＝独立能干"的常识挑了 <strong>independent</strong>；<br>
+    　② <strong>nurturing 是生词</strong>，句子后半截作废，等于没听到答案；<br>
+    　③ <em>look after the younger ones</em> 你其实听懂了，<strong>但没往 caring 上贴</strong>——因为"照顾弟妹"在你脑子里是"懂事/能干"，不是"caring"。<br>
+    　<strong>机械动作（八选六专用）：进考场先把八个选项写成中文标签</strong>——caring 关心人 ｜ co-operative 愿配合 ｜ outgoing 外向 ｜ introverted 内向 ｜ selfish 自私 ｜ independent 独立 ｜ attention-seeking 求关注 ｜ competitive 好胜。<strong>听到行为，先问"这属于哪一个中文标签"，不要问"这句话什么意思"。</strong></div>
+    <details class="bilingual-details">
+      <summary class="bilingual-summary"><span class="summary-tag">📜 本切片逐句原文与翻译 <span class="toggle-badge">默认隐藏 · 盲听时收起</span></span><span class="toggle-icon">▼</span></summary>
+      <div class="bilingual-body">
+        <div class="dialog-turn"><div class="en-line"><span class="speaker-tag spk-man">ED</span> Yeah, <span class="hl-conn">so</span> we could just run through some of the typical traits, like the consensus seems to be that <span class="hl-loc">oldest children</span> are generally <span class="hl-trap">less well-adjusted</span> <span class="hl-conn">because</span> they never get over the arrival of a younger sibling.</div><div class="cn-line">对，<span class="hl-conn">那</span>我们就过一遍几种典型性格，比如共识似乎是：<span class="hl-loc">最年长的孩子</span>通常<span class="hl-trap">适应得比较差</span>，<span class="hl-conn">因为</span>他们始终没能接受弟弟妹妹的到来。【铺垫句：less well-adjusted 不在选项箱里】</div></div>
+        <div class="dialog-turn"><div class="en-line"><span class="speaker-tag spk-woman">RUTH</span> Right, <span class="hl-conn">but on a positive note</span>, <span class="hl-swap">some studies claim</span> that they were thought to be <span class="hl-ans">good at nurturing</span> – certainly in the past <span class="hl-conn">when</span> people had large families they would have been expected to <span class="hl-ans">look after the younger ones</span>.</div><div class="cn-line">对，<span class="hl-conn">但往好处说</span>，<span class="hl-swap">有些研究声称</span>他们被认为<span class="hl-ans">很会养育</span>——尤其是在过去<span class="hl-conn">当</span>家庭人口多的时候，人们会期待他们<span class="hl-ans">照顾弟弟妹妹</span>。【Q21 答案句 → G caring】</div></div>
+      </div>
+    </details>
+  </div>
+</div>
+
+<!-- ============ CARD q22 ============ -->
+<div class="slice-card" data-category="part3 wrong" id="card-q22">
+  <div class="card-header">
+    <div>
+      <span class="card-tag tag-p1">Part 3 · Q22</span>
+      <span class="card-tag tag-wrong">✗ 错选 E</span>
+      <h3 class="card-title">Q22: F co-operative —— "好相处 + 急着让人满意" 才是 co-operative</h3>
+    </div>
+    <div class="card-actions">
+      <button class="play-card-btn" onclick="playAudio('22_Q22_老二cooperative与家庭反例诱饵.mp3', 'Q22: 答案句切片')">▶ 播放切片 (23s)</button>
+      <button class="record-card-btn" id="rec-btn-q22" onclick="handleRecBtnClick('q22')">🎙️ 录音跟读</button>
+    </div>
+  </div>
+  <div class="user-rec-panel" id="user-rec-panel-q22" style="display:none;">
+    <div class="rec-panel-info"><span class="rec-status-dot" id="rec-dot-q22"></span><span class="rec-status-text" id="rec-status-q22">🎧 我的跟读录音</span><span class="rec-timer-badge" id="rec-time-q22">00:00</span></div>
+    <div class="rec-panel-btns" hidden><button class="rec-btn-pill btn-play-user" id="play-user-btn-q22" onclick="playUserRecording('q22')">▶ 试听跟读</button><button class="rec-btn-pill btn-compare" onclick="compareOfficial('q22')">👂 对比原声</button><button class="rec-btn-pill btn-rerecord" onclick="handleRecBtnClick('q22')">🔄 重新跟读</button><button class="rec-btn-pill btn-del" onclick="deleteRecording('q22')">🗑️ 清除</button></div>
+  </div>
+  <div class="card-body">
+    <div class="prompt-box">
+      <div class="prompt-label">卷面题干 · 八选六（选项箱 A–H）</div>
+      <div class="prompt-text"><strong>22 a middle child</strong> __________<br>
+      <span style="font-size:.92rem;color:var(--text-muted);">A outgoing ｜ B selfish ｜ C independent ｜ D attention-seeking ｜ <span class="hl-trap" style="text-decoration:none;">E introverted</span> ｜ <span class="hl-ans">F co-operative ✓</span> ｜ G caring ｜ H competitive</span><br>
+      <span style="color:#f87171;">你写的是 E introverted</span></div>
+    </div>
+    <div class="transcript-box"><span class="speaker-tag spk-man">ED</span> There isn't such a clear picture for <span class="hl-loc">middle children</span> – <span class="hl-conn">but</span> one trait that a lot of the studies mention is that they are <span class="hl-ans">easier to get on with</span> than older or younger siblings.<br><br>
+    <span class="speaker-tag spk-woman">RUTH</span> Hmm, <span class="hl-ans">generally eager to please and helpful</span> – <span class="hl-conn">although</span> that's certainly not accurate as far as <span class="hl-trap">my family</span> goes. <span class="hl-trap">My middle brother was a nightmare</span>, always causing fights and envious of whatever I had.</div>
+    <div class="analysis-box">1. <strong>定位路径</strong>：<span class="hl-loc">a middle child</span> → 原文 <span class="hl-loc">middle children</span>（单数变复数）。答案分两层给，<strong>而且中间隔了一次说话人切换</strong>：<br>
+    　· Ed 给第一层 <span class="hl-ans">easier to get on with</span>（比哥哥姐姐弟弟妹妹都更好相处）——这一层已经够选 F；<br>
+    　· Ruth 接第二层 <span class="hl-ans">generally eager to please and helpful</span>（通常急着让人满意、肯帮忙）——<strong>同一个答案的加固，不是新题</strong>；<br>
+    　· 紧跟 <span class="hl-conn">although</span> 一句 <span class="hl-trap">my middle brother was a nightmare</span>——<strong>她家的老二，不是研究结论</strong>。<br>
+    2. <strong>改写对照（中文意思）</strong>：<span class="hl-swap">co-operative</span> ⇄ <span class="hl-ans">easier to get on with</span> —— "愿意配合的" ⇄ "更容易相处"（<strong>配合 ⇄ 好相处，同一件事的两种说法</strong>）；<span class="hl-swap">co-operative</span> ⇄ <span class="hl-ans">eager to please</span> —— "愿配合" ⇄ "急着让人满意"（<strong>配合 ⇄ 讨好，动作方向一致</strong>）；<span class="hl-swap">co-operative</span> ⇄ <span class="hl-ans">helpful</span> —— "愿配合" ⇄ "肯帮忙"；<span class="hl-swap">findings of previous research</span> ⇄ <span class="hl-swap">a lot of the studies mention</span> —— "以往研究的结论" ⇄ "很多研究提到"。<br>
+    3. <strong>信号词</strong>：<span class="hl-conn">but</span>（"但有一点是明确的"——<strong>转折后才是研究真给的</strong>）；<span class="hl-conn">although</span>（<strong>反例开关</strong>：后面全是 Ruth 家的事，与题目无关）；<em>as far as my family goes</em>（"就我家而言"——<strong>这五个词等于"以下内容不作数"</strong>）。<br>
+    4. <strong>避坑（你为什么写 E）</strong>：这一段里 <strong>一个 shy / quiet / 独处的词都没有</strong>，E introverted 无从谈起。两个可能的来路：<br>
+    　① <strong>串行</strong>：你把 Q24 的 <em>quite shy</em> 提前记到了 22 行（八选六最常见、最致命的错法）；<br>
+    　② <strong>被负面色调带走</strong>：nightmare / causing fights / envious 三个词连着来，脑子里"这人不合群"→ 顺手写 introverted。<br>
+    　<strong>机械动作：每做完一行，铅笔抬起来，手指点在下一个题号上再做。</strong>八选六的答案在原文里是<strong>顺序推进</strong>的，串行一次就是两题一起错。</div>
+    <details class="bilingual-details">
+      <summary class="bilingual-summary"><span class="summary-tag">📜 本切片逐句原文与翻译 <span class="toggle-badge">默认隐藏 · 盲听时收起</span></span><span class="toggle-icon">▼</span></summary>
+      <div class="bilingual-body">
+        <div class="dialog-turn"><div class="en-line"><span class="speaker-tag spk-man">ED</span> There isn't such a clear picture for <span class="hl-loc">middle children</span> – <span class="hl-conn">but</span> one trait that a lot of the studies mention is that they are <span class="hl-ans">easier to get on with</span> than older or younger siblings.</div><div class="cn-line"><span class="hl-loc">老二</span>的情况就没那么清楚了——<span class="hl-conn">但</span>很多研究都提到的一个特点是，他们比哥哥姐姐或弟弟妹妹都<span class="hl-ans">更好相处</span>。【Q22 第一层 → F】</div></div>
+        <div class="dialog-turn"><div class="en-line"><span class="speaker-tag spk-woman">RUTH</span> Hmm, <span class="hl-ans">generally eager to please and helpful</span> – <span class="hl-conn">although</span> that's certainly not accurate as far as <span class="hl-trap">my family</span> goes. <span class="hl-trap">My middle brother was a nightmare</span>, always causing fights and envious of whatever I had.</div><div class="cn-line">嗯，<span class="hl-ans">通常急着让人满意、也肯帮忙</span>——<span class="hl-conn">不过</span>就<span class="hl-trap">我家</span>来说肯定不准。<span class="hl-trap">我那个老二哥哥就是个噩梦</span>，老挑事，还嫉妒我有什么。【Q22 第二层 → F；后半句是她家的反例，不作数】</div></div>
+      </div>
+    </details>
+  </div>
+</div>
+
+<!-- ============ CARD q23 ============ -->
+<div class="slice-card" data-category="part3 correct" id="card-q23">
+  <div class="card-header">
+    <div>
+      <span class="card-tag tag-p1">Part 3 · Q23</span>
+      <span class="card-tag tag-correct">✓ 答对</span>
+      <h3 class="card-title">Q23: A outgoing —— 你听到的 "a friendly easily" 就是 made friends easily</h3>
+    </div>
+    <div class="card-actions">
+      <button class="play-card-btn" onclick="playAudio('23_Q23_老幺outgoing与本人害羞干扰.mp3', 'Q23: 答案句切片')">▶ 播放切片 (18s)</button>
+      <button class="record-card-btn" id="rec-btn-q23" onclick="handleRecBtnClick('q23')">🎙️ 录音跟读</button>
+    </div>
+  </div>
+  <div class="user-rec-panel" id="user-rec-panel-q23" style="display:none;">
+    <div class="rec-panel-info"><span class="rec-status-dot" id="rec-dot-q23"></span><span class="rec-status-text" id="rec-status-q23">🎧 我的跟读录音</span><span class="rec-timer-badge" id="rec-time-q23">00:00</span></div>
+    <div class="rec-panel-btns" hidden><button class="rec-btn-pill btn-play-user" id="play-user-btn-q23" onclick="playUserRecording('q23')">▶ 试听跟读</button><button class="rec-btn-pill btn-compare" onclick="compareOfficial('q23')">👂 对比原声</button><button class="rec-btn-pill btn-rerecord" onclick="handleRecBtnClick('q23')">🔄 重新跟读</button><button class="rec-btn-pill btn-del" onclick="deleteRecording('q23')">🗑️ 清除</button></div>
+  </div>
+  <div class="card-body">
+    <div class="prompt-box">
+      <div class="prompt-label">卷面题干 · 八选六（选项箱 A–H）</div>
+      <div class="prompt-text"><strong>23 the youngest child</strong> __________<br>
+      <span style="font-size:.92rem;color:var(--text-muted);"><span class="hl-ans">A outgoing ✓</span> ｜ B selfish ｜ C independent ｜ D attention-seeking ｜ <span class="hl-trap" style="text-decoration:none;">E introverted</span> ｜ F co-operative ｜ G caring ｜ H competitive</span><br>
+      <span style="color:#34d399;">你写的是 A —— 六题里唯一对的一道</span></div>
+    </div>
+    <div class="transcript-box"><span class="speaker-tag spk-man">ED</span> As I said, none of this seems to relate to my own experience. <span class="hl-loc">I'm the youngest in my family</span> and I don't recognise myself in any of the studies I've read about. <span class="hl-swap">I'm supposed to have been</span> a <span class="hl-ans">sociable and confident</span> child who <span class="hl-ans">made friends easily</span> – <span class="hl-conn">but</span> <span class="hl-trap">I was actually terribly shy</span>.</div>
+    <div class="analysis-box">1. <strong>定位路径</strong>：<span class="hl-loc">I'm the youngest in my family</span>——<strong>用第一人称自报位置，而不是 the youngest child</strong>（这是本题唯一的门槛：定位句里没有题干的词序）。接着 <span class="hl-swap">I'm supposed to have been</span> ＝ "按研究我该是……"，<strong>这五个词是"以下内容是研究结论"的标记</strong>，后面三个人格点全落在 A。<br>
+    2. <strong>改写对照（中文意思）</strong>：<span class="hl-swap">outgoing</span> ⇄ <span class="hl-ans">sociable</span> —— "外向" ⇄ "爱社交的"；<span class="hl-swap">outgoing</span> ⇄ <span class="hl-ans">confident</span> —— "外向" ⇄ "自信的"；<span class="hl-swap">outgoing</span> ⇄ <span class="hl-ans">made friends easily</span> —— "外向" ⇄ "很容易交到朋友"（<strong>这一层就是你说的 "a friendly easily"</strong>）；<span class="hl-swap">findings of previous research</span> ⇄ <span class="hl-swap">I'm supposed to have been</span> —— "以往研究的结论" ⇄ "按理我该是"。<br>
+    3. <strong>信号词</strong>：<span class="hl-swap">I'm supposed to have been</span>（<strong>不是转折词，但功能比转折词更强</strong>：它把后面那句划进"研究说"，把 but 后面划进"我本人"）；<span class="hl-conn">but</span>（分界线：前＝研究，后＝本人）。<br>
+    4. <strong>为什么这道你能对（值得记住）</strong>：因为 <strong>sociable ≈ outgoing 几乎同义，不需要跨层翻译</strong>。而 Q21 的 nurturing→caring、Q22 的 eager to please→co-operative、Q25 的 loners→selfish，都要跨一层"行为→标签"。<strong>你不是听不出词，是"标签"这一层没有预装。</strong><br>
+    　另外注意 <span class="hl-trap">I was actually terribly shy</span>：这是 E introverted 的唯一来源，但它<strong>明确属于"我本人"</strong>——题目问 studies 说了什么，所以 E 是给不读题干的人准备的。</div>
+    <details class="bilingual-details">
+      <summary class="bilingual-summary"><span class="summary-tag">📜 本切片逐句原文与翻译 <span class="toggle-badge">默认隐藏 · 盲听时收起</span></span><span class="toggle-icon">▼</span></summary>
+      <div class="bilingual-body">
+        <div class="dialog-turn"><div class="en-line"><span class="speaker-tag spk-man">ED</span> As I said, none of this seems to relate to my own experience. <span class="hl-loc">I'm the youngest in my family</span> and I don't recognise myself in any of the studies I've read about.</div><div class="cn-line">我说过，这些好像都跟我的经历对不上。<span class="hl-loc">我在家里是最小的</span>，我读过的那些研究里，没有一个像我的。</div></div>
+        <div class="dialog-turn"><div class="en-line"><span class="speaker-tag spk-man">ED</span> <span class="hl-swap">I'm supposed to have been</span> a <span class="hl-ans">sociable and confident</span> child who <span class="hl-ans">made friends easily</span> – <span class="hl-conn">but</span> <span class="hl-trap">I was actually terribly shy</span>.</div><div class="cn-line"><span class="hl-swap">按说</span>我该是个<span class="hl-ans">爱交际、很自信</span>、<span class="hl-ans">很容易交到朋友</span>的孩子——<span class="hl-conn">可</span><span class="hl-trap">我其实特别害羞</span>。【Q23 答案句 → A outgoing；but 后是他本人，不作数】</div></div>
+      </div>
+    </details>
+  </div>
+</div>
+
+<!-- ============ CARD q24 ============ -->
+<div class="slice-card" data-category="part3 wrong" id="card-q24">
+  <div class="card-header">
+    <div>
+      <span class="card-tag tag-p1">Part 3 · Q24</span>
+      <span class="card-tag tag-wrong">✗ 错选 H</span>
+      <h3 class="card-title">Q24: E introverted —— 唯一落点是 "quite shy in social situations"</h3>
+    </div>
+    <div class="card-actions">
+      <button class="play-card-btn" onclick="playAudio('24_Q24_双胞胎introverted与nurture_nature诱饵.mp3', 'Q24: 答案句切片')">▶ 播放切片 (19s)</button>
+      <button class="record-card-btn" id="rec-btn-q24" onclick="handleRecBtnClick('q24')">🎙️ 录音跟读</button>
+    </div>
+  </div>
+  <div class="user-rec-panel" id="user-rec-panel-q24" style="display:none;">
+    <div class="rec-panel-info"><span class="rec-status-dot" id="rec-dot-q24"></span><span class="rec-status-text" id="rec-status-q24">🎧 我的跟读录音</span><span class="rec-timer-badge" id="rec-time-q24">00:00</span></div>
+    <div class="rec-panel-btns" hidden><button class="rec-btn-pill btn-play-user" id="play-user-btn-q24" onclick="playUserRecording('q24')">▶ 试听跟读</button><button class="rec-btn-pill btn-compare" onclick="compareOfficial('q24')">👂 对比原声</button><button class="rec-btn-pill btn-rerecord" onclick="handleRecBtnClick('q24')">🔄 重新跟读</button><button class="rec-btn-pill btn-del" onclick="deleteRecording('q24')">🗑️ 清除</button></div>
+  </div>
+  <div class="card-body">
+    <div class="prompt-box">
+      <div class="prompt-label">卷面题干 · 八选六（选项箱 A–H）</div>
+      <div class="prompt-text"><strong>24 a twin</strong> __________<br>
+      <span style="font-size:.92rem;color:var(--text-muted);">A outgoing ｜ B selfish ｜ C independent ｜ D attention-seeking ｜ <span class="hl-ans">E introverted ✓</span> ｜ F co-operative ｜ G caring ｜ <span class="hl-trap" style="text-decoration:none;">H competitive</span></span><br>
+      <span style="color:#f87171;">你写的是 H competitive</span></div>
+    </div>
+    <div class="transcript-box"><span class="speaker-tag spk-woman">RUTH</span> Really? That's funny. There have been hundreds of studies on <span class="hl-loc">twins</span> <span class="hl-conn">but</span> mostly about <span class="hl-trap">nurture versus nature</span> …<br><br>
+    <span class="speaker-tag spk-man">ED</span> <span class="hl-conn">There was one on personality</span>, which said that <span class="hl-loc">a twin</span> is likely to be <span class="hl-ans">quite shy in social situations</span> <span class="hl-conn">because</span> they always have their twin around <span class="hl-swap">to depend on for support</span>.</div>
+    <div class="analysis-box">1. <strong>定位路径</strong>：<span class="hl-loc">twins</span> 先出现，<strong>但那一句讲的是"先天 vs 后天"（研究主题），不是性格</strong>——这是第一层诱饵。真正的答案区由 <span class="hl-conn">There was one on personality</span> 打开（"有一项研究是关于性格的"）——<strong>这句是本篇最典型的换场信号：把话题从"研究什么"切到"研究结论"</strong>。<br>
+    2. <strong>改写对照（中文意思）</strong>：<span class="hl-swap">introverted</span> ⇄ <span class="hl-ans">quite shy in social situations</span> —— "内向的" ⇄ "在社交场合相当害羞"（<strong>标签 ⇄ 场景化行为，这是全套的标准改写方式</strong>）；<span class="hl-swap">introverted</span> ⇄ <span class="hl-swap">depend on their twin for support</span> —— "内向" ⇄ "凡事靠双胞胎另一个撑着"（<strong>不主动对外，只依赖那一个人</strong>）；<span class="hl-swap">findings of previous research</span> ⇄ <span class="hl-swap">one study on personality said</span>。 <br>
+    3. <strong>信号词</strong>：<span class="hl-conn">but</span>（"有几百项研究，但大多是关于先天后天的"——<strong>这个 but 是排除法，把上一句排除掉</strong>）；<span class="hl-conn">There was one on personality</span>（换场＋聚焦）；<span class="hl-conn">because</span>（给原因，答案词 shy 已经在前半句）。<br>
+    4. <strong>避坑（你为什么写 H）</strong>：这一句里<strong>没有竞争、没有比较、没有争胜</strong>，competitive 一个字都没有落点。它大概来自你对"双胞胎"的联想（两个人从小争）。<br>
+    　<strong>八选六的铁律：选项必须能在原文找到"同义落点"，找不到就是没选它。</strong>凭联想选出来的选项，正确率不会高于 1/8。<br>
+    　<strong>语速提示（这题真正的难点）</strong>：答案词 <em>shy</em> 出现后，紧跟一个 9 个词的原因从句 <em>because they always have their twin around to depend on for support</em>。<strong>你在处理从句时，shy 已经从工作记忆里滑走了</strong>——所以要练"答案词一落地就用铅笔点一下纸"，让手替脑子记住。</div>
+    <details class="bilingual-details">
+      <summary class="bilingual-summary"><span class="summary-tag">📜 本切片逐句原文与翻译 <span class="toggle-badge">默认隐藏 · 盲听时收起</span></span><span class="toggle-icon">▼</span></summary>
+      <div class="bilingual-body">
+        <div class="dialog-turn"><div class="en-line"><span class="speaker-tag spk-woman">RUTH</span> Really? That's funny. There have been hundreds of studies on <span class="hl-loc">twins</span> <span class="hl-conn">but</span> mostly about <span class="hl-trap">nurture versus nature</span> …</div><div class="cn-line">真的？有意思。关于<span class="hl-loc">双胞胎</span>的研究有几百项，<span class="hl-conn">但</span>大多是讲<span class="hl-trap">先天与后天</span>的……【有 twins，但不是性格，不作数】</div></div>
+        <div class="dialog-turn"><div class="en-line"><span class="speaker-tag spk-man">ED</span> <span class="hl-conn">There was one on personality</span>, which said that <span class="hl-loc">a twin</span> is likely to be <span class="hl-ans">quite shy in social situations</span> <span class="hl-conn">because</span> they always have their twin around <span class="hl-swap">to depend on for support</span>.</div><div class="cn-line"><span class="hl-conn">有一项是关于性格的</span>，说<span class="hl-loc">双胞胎之一</span>在<span class="hl-ans">社交场合往往相当害羞</span>，<span class="hl-conn">因为</span>他们身边总有另一个可以<span class="hl-swap">依靠、求支持</span>。【Q24 答案句 → E introverted】</div></div>
+      </div>
+    </details>
+  </div>
+</div>
+
+<!-- ============ CARD q25 ============ -->
+<div class="slice-card" data-category="part3 wrong" id="card-q25">
+  <div class="card-header">
+    <div>
+      <span class="card-tag tag-p1">Part 3 · Q25</span>
+      <span class="card-tag tag-wrong">✗ 错选 D</span>
+      <h3 class="card-title">Q25: B selfish —— attention 出现了，但前面是 never had to fight for</h3>
+    </div>
+    <div class="card-actions">
+      <button class="play-card-btn" onclick="playAudio('25_Q25_独生子女selfish与被否定的attention.mp3', 'Q25: 答案句切片')">▶ 播放切片 (20s)</button>
+      <button class="record-card-btn" id="rec-btn-q25" onclick="handleRecBtnClick('q25')">🎙️ 录音跟读</button>
+    </div>
+  </div>
+  <div class="user-rec-panel" id="user-rec-panel-q25" style="display:none;">
+    <div class="rec-panel-info"><span class="rec-status-dot" id="rec-dot-q25"></span><span class="rec-status-text" id="rec-status-q25">🎧 我的跟读录音</span><span class="rec-timer-badge" id="rec-time-q25">00:00</span></div>
+    <div class="rec-panel-btns" hidden><button class="rec-btn-pill btn-play-user" id="play-user-btn-q25" onclick="playUserRecording('q25')">▶ 试听跟读</button><button class="rec-btn-pill btn-compare" onclick="compareOfficial('q25')">👂 对比原声</button><button class="rec-btn-pill btn-rerecord" onclick="handleRecBtnClick('q25')">🔄 重新跟读</button><button class="rec-btn-pill btn-del" onclick="deleteRecording('q25')">🗑️ 清除</button></div>
+  </div>
+  <div class="card-body">
+    <div class="prompt-box">
+      <div class="prompt-label">卷面题干 · 八选六（选项箱 A–H）</div>
+      <div class="prompt-text"><strong>25 an only child</strong> __________<br>
+      <span style="font-size:.92rem;color:var(--text-muted);">A outgoing ｜ <span class="hl-ans">B selfish ✓</span> ｜ C independent ｜ <span class="hl-trap" style="text-decoration:none;">D attention-seeking</span> ｜ E introverted ｜ F co-operative ｜ G caring ｜ H competitive</span><br>
+      <span style="color:#f87171;">你写的是 D attention-seeking</span></div>
+    </div>
+    <div class="transcript-box"><span class="speaker-tag spk-woman">RUTH</span> My cousins were like that when they were small – they were only interested in each other and found it hard to engage with other kids. They're fine now, though.<br><br>
+    <span class="speaker-tag spk-man">ED</span> <span class="hl-loc">Only children</span> have had a really bad press – <span class="hl-swap">a lot of studies have branded them as</span> <span class="hl-ans">loners who think the world revolves around them</span>, <span class="hl-conn">because</span> they've <span class="hl-trap">never had to fight for</span> their parents' <span class="hl-trap">attention</span>.</div>
+    <div class="analysis-box">1. <strong>定位路径</strong>：<span class="hl-loc">Only children</span>（独生子女，复数）——<strong>这一句是两个分句，前一分句给"标签"，后一分句给"原因"</strong>，答案在<strong>前一分句</strong>（loners who think the world revolves around them），<strong>原因句里那个 attention 是陷阱</strong>。<br>
+    2. <strong>改写对照（中文意思）</strong>：<span class="hl-swap">selfish</span> ⇄ <span class="hl-ans">think the world revolves around them</span> —— "自私" ⇄ "认为世界都围着自己转"（<strong>最标准的一次"标签 ⇄ 画面"</strong>）；<span class="hl-swap">selfish</span> ⇄ <span class="hl-ans">loners</span> —— "自私" ⇄ "独来独往、只活在自己世界里的人"（<strong>loner 在这里是"只顾自己"，不是"内向"</strong>）；<span class="hl-swap">findings of previous research</span> ⇄ <span class="hl-swap">a lot of studies have branded them as</span> —— "研究结论" ⇄ "很多研究把他们标签成"。<br>
+    3. <strong>信号词</strong>：<span class="hl-swap">have had a really bad press</span>（"名声一直很糟"——<strong>这是"以下都是负面标签"的预告</strong>，负面标签正好对应 selfish）；<span class="hl-conn">because</span>（原因，答案已在前）；<span class="hl-conn">never</span>（<strong>否定词，它让后面那个 attention 反过来</strong>）。<br>
+    4. <strong>避坑（本篇最值钱的一处）</strong>：你听到 <span class="hl-trap">attention</span> 就选了 <strong>D attention-seeking</strong>。但原文是 <em>they've <b>never had to fight for</b> their parents' attention</em>（他们<strong>从来不必去争</strong>父母的关注）——<strong>D 是"主动求关注"，原文是"根本不用争"，方向正好相反。</strong><br>
+    　这和 Part 2 Q11 的 <em>we <b>don't</b> aim to compete on the number of customers</em>、Q14 的 <em><b>no</b> supplement</em> 是同一招。<strong>P2/P3 选择题第一铁律：在原文听到选项里的词，先回看它前面 2–3 个词有没有 never / not / don't / no / little / only。</strong><br>
+    　还有一层：<span class="hl-ans">loners</span> 会让你想到 <strong>E introverted</strong>（上一题刚选过），但这里 loner 是用来解释"只顾自己"，<strong>不是"怕社交"</strong>——<strong>同一个中文词（不合群）在两个选项里各有归属，只能靠上下文判断。</strong></div>
+    <details class="bilingual-details">
+      <summary class="bilingual-summary"><span class="summary-tag">📜 本切片逐句原文与翻译 <span class="toggle-badge">默认隐藏 · 盲听时收起</span></span><span class="toggle-icon">▼</span></summary>
+      <div class="bilingual-body">
+        <div class="dialog-turn"><div class="en-line"><span class="speaker-tag spk-woman">RUTH</span> My cousins were like that when they were small – they were only interested in each other and found it hard to engage with other kids. They're fine now, though.</div><div class="cn-line">我表弟表妹小时候也那样——只对彼此感兴趣，很难跟别的孩子玩到一块。不过他们现在挺好的。【过渡句，无题】</div></div>
+        <div class="dialog-turn"><div class="en-line"><span class="speaker-tag spk-man">ED</span> <span class="hl-loc">Only children</span> have had a really bad press – <span class="hl-swap">a lot of studies have branded them as</span> <span class="hl-ans">loners who think the world revolves around them</span>, <span class="hl-conn">because</span> they've <span class="hl-trap">never had to fight for</span> their parents' <span class="hl-trap">attention</span>.</div><div class="cn-line"><span class="hl-loc">独生子女</span>名声一直很差——<span class="hl-swap">很多研究把他们标签成</span><span class="hl-ans">认为世界围着自己转的独行侠</span>，<span class="hl-conn">因为</span>他们<span class="hl-trap">从来不必去争</span>父母的<span class="hl-trap">关注</span>。【Q25 答案句 → B selfish；attention 被 never 否定，不能选 D】</div></div>
+      </div>
+    </details>
+  </div>
+</div>
+
+<!-- ============ CARD q26 ============ -->
+<div class="slice-card" data-category="part3 wrong" id="card-q26">
+  <div class="card-header">
+    <div>
+      <span class="card-tag tag-p1">Part 3 · Q26</span>
+      <span class="card-tag tag-wrong">✗ 错选 B</span>
+      <h3 class="card-title">Q26: C independent —— "自己的事自己做（穿衣服）"就是独立</h3>
+    </div>
+    <div class="card-actions">
+      <button class="play-card-btn" onclick="playAudio('26_Q26_大哥大姐independent与exact_opposite诱饵.mp3', 'Q26: 答案句切片')">▶ 播放切片 (26s)</button>
+      <button class="record-card-btn" id="rec-btn-q26" onclick="handleRecBtnClick('q26')">🎙️ 录音跟读</button>
+    </div>
+  </div>
+  <div class="user-rec-panel" id="user-rec-panel-q26" style="display:none;">
+    <div class="rec-panel-info"><span class="rec-status-dot" id="rec-dot-q26"></span><span class="rec-status-text" id="rec-status-q26">🎧 我的跟读录音</span><span class="rec-timer-badge" id="rec-time-q26">00:00</span></div>
+    <div class="rec-panel-btns" hidden><button class="rec-btn-pill btn-play-user" id="play-user-btn-q26" onclick="playUserRecording('q26')">▶ 试听跟读</button><button class="rec-btn-pill btn-compare" onclick="compareOfficial('q26')">👂 对比原声</button><button class="rec-btn-pill btn-rerecord" onclick="handleRecBtnClick('q26')">🔄 重新跟读</button><button class="rec-btn-pill btn-del" onclick="deleteRecording('q26')">🗑️ 清除</button></div>
+  </div>
+  <div class="card-body">
+    <div class="prompt-box">
+      <div class="prompt-label">卷面题干 · 八选六（选项箱 A–H）</div>
+      <div class="prompt-text"><strong>26 a child with much older siblings</strong> __________<br>
+      <span style="font-size:.92rem;color:var(--text-muted);">A outgoing ｜ <span class="hl-trap" style="text-decoration:none;">B selfish</span> ｜ <span class="hl-ans">C independent ✓</span> ｜ D attention-seeking ｜ E introverted ｜ F co-operative ｜ G caring ｜ H competitive</span><br>
+      <span style="color:#f87171;">你写的是 B selfish</span></div>
+    </div>
+    <div class="transcript-box"><span class="speaker-tag spk-woman">RUTH</span> That does seem a bit harsh. One category I hadn't considered before was <span class="hl-loc">children with much older siblings</span> – <span class="hl-swap">a couple of studies mentioned</span> that these children <span class="hl-ans">grow up more quickly</span> and are expected to <span class="hl-ans">do basic things for themselves</span> – like getting dressed.<br><br>
+    <span class="speaker-tag spk-man">ED</span> I can see how that might be true, <span class="hl-conn">although</span> I expect they're sometimes <span class="hl-trap">the exact opposite</span> – <span class="hl-trap">playing the baby role and clamouring for special treatment</span>.</div>
+    <div class="analysis-box">1. <strong>定位路径</strong>：题干 <em>a child with much older siblings</em> → 原文 <em>children with much older siblings</em>（<strong>名词短语换序＋单复数</strong>，这是本题唯一的门槛）。答案两层：<span class="hl-ans">grow up more quickly</span>（成熟得快）＋ <span class="hl-ans">do basic things for themselves – like getting dressed</span>（自己的基本事情自己做，比如穿衣服）。<br>
+    2. <strong>改写对照（中文意思）</strong>：<span class="hl-swap">independent</span> ⇄ <span class="hl-ans">do basic things for themselves</span> —— "独立的" ⇄ "自己的基本事情自己做"（<strong>标签 ⇄ 具体动作，还给了个例子 getting dressed</strong>）；<span class="hl-swap">independent</span> ⇄ <span class="hl-ans">grow up more quickly</span> —— "独立" ⇄ "成熟得更快"；<span class="hl-swap">findings of previous research</span> ⇄ <span class="hl-swap">a couple of studies mentioned</span> —— "研究结论" ⇄ "有几项研究提到"。<br>
+    3. <strong>信号词</strong>：<span class="hl-swap">One category I hadn't considered before</span>（"还有一类我之前没想到"——<strong>换场＋换题</strong>）；<span class="hl-conn">although</span>（<strong>反例开关：后面是 Ed 的个人怀疑，不是研究</strong>）；<span class="hl-trap">the exact opposite</span>（"正好相反"——<strong>这四个词最容易把人推向 D attention-seeking</strong>）。<br>
+    4. <strong>避坑（你为什么写 B）</strong>：<strong>B 是上一题（Q25）的答案</strong>——这不是"听错"，是"串行"：Q25 的 selfish 还留在笔尖上，Q26 就跟着写下去了。<strong>本篇两处串行，一处 Q22（用了 Q24 的 shy），一处 Q26（用了 Q25 的 selfish）。</strong><br>
+    　另外 Ed 那句 <span class="hl-trap">exact opposite / playing the baby role / clamouring for special treatment</span> 听起来很像 D attention-seeking（装宝宝、争特殊待遇），<strong>但那是他的猜测（I expect），不是 studies mentioned</strong>。<strong>题干问 research claim，凡是 "I expect / I think / in my family" 开头的，一律不进判据。</strong></div>
+    <details class="bilingual-details">
+      <summary class="bilingual-summary"><span class="summary-tag">📜 本切片逐句原文与翻译 <span class="toggle-badge">默认隐藏 · 盲听时收起</span></span><span class="toggle-icon">▼</span></summary>
+      <div class="bilingual-body">
+        <div class="dialog-turn"><div class="en-line"><span class="speaker-tag spk-woman">RUTH</span> That does seem a bit harsh. One category I hadn't considered before was <span class="hl-loc">children with much older siblings</span> – <span class="hl-swap">a couple of studies mentioned</span> that these children <span class="hl-ans">grow up more quickly</span> and are expected to <span class="hl-ans">do basic things for themselves</span> – like getting dressed.</div><div class="cn-line">那确实有点苛刻。<span class="hl-loc">哥哥姐姐大很多的孩子</span>这一类我以前没想过——<span class="hl-swap">有几项研究提到</span>，这些孩子<span class="hl-ans">成熟得更快</span>，而且被要求<span class="hl-ans">自己的基本事情自己做</span>——比如穿衣服。【Q26 答案句 → C independent】</div></div>
+        <div class="dialog-turn"><div class="en-line"><span class="speaker-tag spk-man">ED</span> I can see how that might be true, <span class="hl-conn">although</span> I expect they're sometimes <span class="hl-trap">the exact opposite</span> – <span class="hl-trap">playing the baby role and clamouring for special treatment</span>.</div><div class="cn-line">我能理解这可能是真的，<span class="hl-conn">不过</span>我觉得他们有时<span class="hl-trap">正好相反</span>——<span class="hl-trap">装小宝宝、吵着要特殊对待</span>。【他的个人怀疑，不是研究结论 → 不能据此选 D】</div></div>
+      </div>
+    </details>
+  </div>
+</div>
+<!-- ============ CARD q27 ============ -->
+<div class="slice-card" data-category="part3 correct" id="card-q27">
+  <div class="card-header">
+    <div>
+      <span class="card-tag tag-p1">Part 3 · Q27</span>
+      <span class="card-tag tag-correct">✓ 答对</span>
+      <h3 class="card-title">Q27: C —— did not take into consideration ⇄ neglected to include，两个词块几乎是原词</h3>
+    </div>
+    <div class="card-actions">
+      <button class="play-card-btn" onclick="playAudio('27_Q27_研究缺陷familysize与also非比较.mp3', 'Q27: 答案句切片')">▶ 播放切片 (51s)</button>
+      <button class="record-card-btn" id="rec-btn-q27" onclick="handleRecBtnClick('q27')">🎙️ 录音跟读</button>
+    </div>
+  </div>
+  <div class="user-rec-panel" id="user-rec-panel-q27" style="display:none;">
+    <div class="rec-panel-info"><span class="rec-status-dot" id="rec-dot-q27"></span><span class="rec-status-text" id="rec-status-q27">🎧 我的跟读录音</span><span class="rec-timer-badge" id="rec-time-q27">00:00</span></div>
+    <div class="rec-panel-btns" hidden><button class="rec-btn-pill btn-play-user" id="play-user-btn-q27" onclick="playUserRecording('q27')">▶ 试听跟读</button><button class="rec-btn-pill btn-compare" onclick="compareOfficial('q27')">👂 对比原声</button><button class="rec-btn-pill btn-rerecord" onclick="handleRecBtnClick('q27')">🔄 重新跟读</button><button class="rec-btn-pill btn-del" onclick="deleteRecording('q27')">🗑️ 清除</button></div>
+  </div>
+  <div class="card-body">
+    <div class="prompt-box">
+      <div class="prompt-label">卷面题干 · 单选 A / B / C</div>
+      <div class="prompt-text">What do the speakers say about the <span class="hl-loc">evidence</span> relating to <span class="hl-loc">birth order and academic success</span>?<br>
+      <strong>A</strong> There is <span class="hl-trap" style="text-decoration:none;">conflicting evidence</span> about whether oldest children perform best in intelligence tests.<br>
+      <strong>B</strong> There is little doubt that birth order has <span class="hl-trap" style="text-decoration:none;">less influence</span> on academic achievement than socio-economic status.<br>
+      <strong>C</strong> Some studies have <span class="hl-ans">neglected to include important factors such as family size</span>. <span class="hl-ans">✓ 答案 C</span></div>
+    </div>
+    <div class="transcript-box"><span class="speaker-tag spk-woman">RUTH</span> What was the problem with most of these studies, do you think?<br>
+    <span class="speaker-tag spk-man">ED</span> I think it was <span class="hl-conn">because</span> in a lot of cases data was collected from <span class="hl-trap">only one sibling per family</span>, who rated him or herself and his or her siblings at the same time.<br>
+    <span class="speaker-tag spk-woman">RUTH</span> Mmm. Some of the old research into the relationship between <span class="hl-loc">birth order and academic achievement</span> has been <span class="hl-trap">proved to be accurate</span> <span class="hl-conn">though</span>. Performances in intelligence tests <span class="hl-trap">decline slightly</span> from the eldest child to his or her younger siblings. <span class="hl-trap">This has been proved in lots of recent studies</span>.<br>
+    <span class="speaker-tag spk-man">ED</span> Yes. <span class="hl-conn">Although</span> what many of them <span class="hl-ans">didn't take into consideration</span> was <span class="hl-ans">family size</span>. <span class="hl-conn">The more</span> siblings there are, <span class="hl-conn">the likelier</span> the family is to have a low socio-economic status – which can <span class="hl-trap">also</span> account for differences between siblings in academic performance.</div>
+    <div class="analysis-box">1. <strong>定位路径</strong>：题干 <span class="hl-loc">evidence relating to birth order and academic success</span> → 原文 <span class="hl-loc">research into the relationship between birth order and academic achievement</span>（<strong>success ⇄ achievement，evidence ⇄ research，两组同义</strong>）。答案区在最后一句：<span class="hl-ans">didn't take into consideration</span> ＋ <span class="hl-ans">family size</span>——<strong>两个词块几乎原词照搬 C</strong>。<br>
+    2. <strong>改写对照（中文意思）</strong>：<span class="hl-swap">neglected to include</span> ⇄ <span class="hl-ans">didn't take into consideration</span> —— "未纳入考虑" ⇄ "没有考虑进去"（<strong>neglect ⇄ not take into consideration，同一件事的反面说法</strong>）；<span class="hl-swap">important factors such as family size</span> ⇄ <span class="hl-ans">family size / the more siblings there are</span> —— "像家庭规模这样的重要因素" ⇄ "家庭规模 / 兄弟姐妹越多"（<strong>原文还补了因果链：兄弟姐妹多 → 家庭社会经济地位低 → 也影响学业差异</strong>）；<span class="hl-swap">academic success</span> ⇄ <span class="hl-loc">academic achievement / academic performance</span>。<br>
+    3. <strong>信号词</strong>：<span class="hl-conn">because</span>（Ed 解释"研究的问题在哪"——<strong>但这一段是"方法论缺陷"，不是选项里的那个缺陷，是干扰区</strong>）；<span class="hl-conn">though</span>（<strong>转折，把前面"研究有缺陷"往回拉</strong>）；<span class="hl-conn">Although</span>（<strong>真正的答案开关</strong>：虽然旧研究被证明是准的，但有一件事它们没考虑）；<span class="hl-conn">The more … the likelier …</span>（越…越…，把 family size 和 socio-economic status 绑成因果）。<br>
+    4. <strong>为什么 A、B 错（这题的两个钩子都很贵）</strong>：<br>
+    　· <strong>A（conflicting evidence）</strong>：钩子是 <span class="hl-trap">decline slightly</span>（"轻微下降"听起来像"有争议"）。但原文紧接着说 <span class="hl-trap">proved to be accurate</span>、<span class="hl-trap">proved in lots of recent studies</span>——<strong>是"被反复证实"，恰恰与 conflicting 相反。</strong><br>
+    　· <strong>B（less influence than socio-economic status）</strong>：钩子是 <span class="hl-trap">also</span>。原文 <em>which can <b>also</b> account for differences</em> ＝ 社会经济地位是"另一个也能解释"的原因（<strong>并列</strong>）；B 把它写成"出生顺序的影响**小于**社会经济地位"（<strong>比较级</strong>）。<strong>also ≠ more than</strong>，这是 P2 Q11「more destinations / more customers」、P3 Q28「marginally」同一类偷换。<br>
+    5. <strong>你答对的原因</strong>：题干里 evidence / success 这两个词你先在卷面圈住了，原文一出现 research into … academic achievement 就锁定了这一句；<strong>而且你没有被 decline slightly 带走</strong>——<strong>这说明"轻微下降 ≠ 有争议"你已经能分。</strong></div>
+    <details class="bilingual-details">
+      <summary class="bilingual-summary"><span class="summary-tag">📜 本切片逐句原文与翻译 <span class="toggle-badge">默认隐藏 · 盲听时收起</span></span><span class="toggle-icon">▼</span></summary>
+      <div class="bilingual-body">
+        <div class="dialog-turn"><div class="en-line"><span class="speaker-tag spk-woman">RUTH</span> What was the problem with most of these studies, do you think?</div><div class="cn-line">你觉得这些研究大多有什么问题？</div></div>
+        <div class="dialog-turn"><div class="en-line"><span class="speaker-tag spk-man">ED</span> I think it was <span class="hl-conn">because</span> in a lot of cases data was collected from <span class="hl-trap">only one sibling per family</span>, who rated him or herself and his or her siblings at the same time.</div><div class="cn-line">我觉得<span class="hl-conn">是因为</span>很多情况下只从一个家庭里的<span class="hl-trap">一个孩子</span>那里收数据，而这个孩子同时给自己和兄弟姐妹打分。【方法论缺陷，不在选项里】</div></div>
+        <div class="dialog-turn"><div class="en-line"><span class="speaker-tag spk-woman">RUTH</span> Mmm. Some of the old research into the relationship between <span class="hl-loc">birth order and academic achievement</span> has been <span class="hl-trap">proved to be accurate</span> <span class="hl-conn">though</span>. Performances in intelligence tests <span class="hl-trap">decline slightly</span> from the eldest child to his or her younger siblings. <span class="hl-trap">This has been proved in lots of recent studies</span>.</div><div class="cn-line">嗯。不过一些关于<span class="hl-loc">出生顺序与学业成就</span>关系的旧研究<span class="hl-trap">已被证明是准确的</span>。智力测试成绩从老大到弟妹<span class="hl-trap">略有下降</span>。<span class="hl-trap">很多近期研究都证实了这一点</span>。【→ 排除 A：不是 conflicting，是反复被证实】</div></div>
+        <div class="dialog-turn"><div class="en-line"><span class="speaker-tag spk-man">ED</span> Yes. <span class="hl-conn">Although</span> what many of them <span class="hl-ans">didn't take into consideration</span> was <span class="hl-ans">family size</span>. <span class="hl-conn">The more</span> siblings there are, <span class="hl-conn">the likelier</span> the family is to have a low socio-economic status – which can <span class="hl-trap">also</span> account for differences between siblings in academic performance.</div><div class="cn-line">对。<span class="hl-conn">不过</span>其中很多研究<span class="hl-ans">没有考虑</span>到<span class="hl-ans">家庭规模</span>。<span class="hl-conn">兄弟姐妹越多</span>，家庭<span class="hl-conn">越可能</span>处于较低的社会经济地位——这<span class="hl-trap">也</span>能解释兄弟姐妹之间的学业差异。【Q27 答案句 → C；also 是并列，不是比较】</div></div>
+      </div>
+    </details>
+  </div>
+</div>
+
+<!-- ============ CARD q28 ============ -->
+<div class="slice-card" data-category="part3 correct" id="card-q28">
+  <div class="card-header">
+    <div>
+      <span class="card-tag tag-p1">Part 3 · Q28</span>
+      <span class="card-tag tag-correct">✓ 答对</span>
+      <h3 class="card-title">Q28: A —— "It's not only … It's that …" 后面才是主因</h3>
+    </div>
+    <div class="card-actions">
+      <button class="play-card-btn" onclick="playAudio('28_Q28_老大成绩好源于当弟妹的老师.mp3', 'Q28: 答案句切片')">▶ 播放切片 (26s)</button>
+      <button class="record-card-btn" id="rec-btn-q28" onclick="handleRecBtnClick('q28')">🎙️ 录音跟读</button>
+    </div>
+  </div>
+  <div class="user-rec-panel" id="user-rec-panel-q28" style="display:none;">
+    <div class="rec-panel-info"><span class="rec-status-dot" id="rec-dot-q28"></span><span class="rec-status-text" id="rec-status-q28">🎧 我的跟读录音</span><span class="rec-timer-badge" id="rec-time-q28">00:00</span></div>
+    <div class="rec-panel-btns" hidden><button class="rec-btn-pill btn-play-user" id="play-user-btn-q28" onclick="playUserRecording('q28')">▶ 试听跟读</button><button class="rec-btn-pill btn-compare" onclick="compareOfficial('q28')">👂 对比原声</button><button class="rec-btn-pill btn-rerecord" onclick="handleRecBtnClick('q28')">🔄 重新跟读</button><button class="rec-btn-pill btn-del" onclick="deleteRecording('q28')">🗑️ 清除</button></div>
+  </div>
+  <div class="card-body">
+    <div class="prompt-box">
+      <div class="prompt-label">卷面题干 · 单选 A / B / C</div>
+      <div class="prompt-text">What does Ruth think is <span class="hl-loc">surprising</span> about the difference in <span class="hl-loc">oldest children's academic performance</span>?<br>
+      <strong>A</strong> <span class="hl-ans">It is mainly thanks to their roles as teachers for their younger siblings.</span> <span class="hl-ans">✓ 答案 A</span><br>
+      <strong>B</strong> The advantages they have <span class="hl-trap" style="text-decoration:none;">only lead to a slightly higher level</span> of achievement.<br>
+      <strong>C</strong> The <span class="hl-trap" style="text-decoration:none;">extra parental attention</span> they receive at a young age <span class="hl-trap" style="text-decoration:none;">makes little difference</span>.</div>
+    </div>
+    <div class="transcript-box"><span class="speaker-tag spk-woman">RUTH</span> <span class="hl-conn">But</span> <span class="hl-loc">the main reason for the <span class="hl-trap">marginally higher</span> academic performance of oldest children</span> is <span class="hl-swap">quite surprising</span>, I think. <span class="hl-conn">It's not only that</span> they benefit intellectually from <span class="hl-trap">extra attention</span> at a young age – <span class="hl-trap">which is what I would have expected</span>. <span class="hl-conn">It's that</span> they <span class="hl-ans">benefit from being teachers for their younger siblings</span>, by <span class="hl-swap">verbalising processes</span>.</div>
+    <div class="analysis-box">1. <strong>定位路径</strong>：题干 <span class="hl-loc">surprising</span> ⇄ 原文 <span class="hl-swap">quite surprising</span>（原词），题干 <span class="hl-loc">difference in academic performance</span> ⇄ 原文 <span class="hl-loc">the marginally higher academic performance</span>。<strong>定位几乎零难度——难点全在"三个选项都在原文出现过"。</strong><br>
+    2. <strong>改写对照（中文意思）</strong>：<span class="hl-swap">mainly thanks to</span> ⇄ <span class="hl-loc">the main reason for</span> —— "主要归功于" ⇄ "……的主要原因"（<strong>thanks to 是原因，不是"好处"</strong>）；<span class="hl-swap">their roles as teachers for their younger siblings</span> ⇄ <span class="hl-ans">being teachers for their younger siblings</span> —— 几乎原词，只把 being 换成 roles as；<span class="hl-swap">verbalising processes</span> ⇄ 把心里的步骤<b>说出来</b>（讲给弟妹听，等于给自己复述一遍）。<br>
+    3. <strong>信号词</strong>：<span class="hl-conn">But</span>（换题＋强调，接上一个话题"机会不均"）；<span class="hl-conn">It's not only that …</span>（<strong>让步：先承认一个"我以为的"原因</strong>）；<span class="hl-conn">It's that …</span>（<strong>真正的答案在这里</strong>——not only … but/it's that 结构的后半句永远是重点）；<em>which is what I would have expected</em>（<strong>"我本来以为"＝不是答案</strong>）。<br>
+    4. <strong>为什么 B、C 错（两处都是"修饰语偷换"）</strong>：<br>
+    　· <strong>B</strong>：原文 <span class="hl-trap">marginally higher</span>（差距本来就很小）＋ <em>contributes in a small way</em>（作用很小）。B 把它改写成"他们的优势<strong>只带来</strong>略微更高的成就"——<strong>把"差距小"说成"优势没用"</strong>。区别在于：原文说的是<b>结果差多少</b>，B 说的是<b>优势值不值</b>。<br>
+    　· <strong>C</strong>：原文 <span class="hl-trap">It's not only that they benefit from extra attention</span>（<strong>不仅</strong>受益于额外关注）——<strong>是"还有另一个原因"，不是"这个原因没用"</strong>。C 写成 <span class="hl-trap">makes little difference</span>（几乎不起作用），<strong>把"不仅"翻成"没用"，程度反转。</strong>C 的危险在于它把原文原词 extra attention / at a young age 全搬了过来，<strong>只有谓语被换掉</strong>。<br>
+    5. <strong>你答对的原因</strong>：你抓住了 <em>the main reason … is quite surprising</em> 这句"预告"，知道 <strong>surprising 后面跟的才是答案</strong>，而 not only 那半句被 "which is what I would have expected" 明确标成"预期/非答案"。<strong>这一题的判断力和 Q21–Q26 完全同源：都是"哪一句才是结论"。区别是 Q21–Q26 的结论要用形容词概括，这一题的结论原文已经替你说好了。</strong></div>
+    <details class="bilingual-details">
+      <summary class="bilingual-summary"><span class="summary-tag">📜 本切片逐句原文与翻译 <span class="toggle-badge">默认隐藏 · 盲听时收起</span></span><span class="toggle-icon">▼</span></summary>
+      <div class="bilingual-body">
+        <div class="dialog-turn"><div class="en-line"><span class="speaker-tag spk-woman">RUTH</span> <span class="hl-conn">But</span> <span class="hl-loc">the main reason for the <span class="hl-trap">marginally higher</span> academic performance of oldest children</span> is <span class="hl-swap">quite surprising</span>, I think.</div><div class="cn-line"><span class="hl-conn">但</span>我认为<span class="hl-loc">老大成绩<span class="hl-trap">略高</span>的主要原因</span><span class="hl-swap">挺让人意外的</span>。【预告句：surprising 后面才是答案】</div></div>
+        <div class="dialog-turn"><div class="en-line"><span class="speaker-tag spk-woman">RUTH</span> <span class="hl-conn">It's not only that</span> they benefit intellectually from <span class="hl-trap">extra attention</span> at a young age – <span class="hl-trap">which is what I would have expected</span>. <span class="hl-conn">It's that</span> they <span class="hl-ans">benefit from being teachers for their younger siblings</span>, by <span class="hl-swap">verbalising processes</span>.</div><div class="cn-line"><span class="hl-conn">这不仅是因为</span>他们小时候因<span class="hl-trap">额外关注</span>而在智力上受益——<span class="hl-trap">这是我本来就会想到的</span>。<span class="hl-conn">而是因为</span>他们<span class="hl-ans">给弟弟妹妹当老师</span>而受益——通过<span class="hl-swap">把过程讲出来</span>。【Q28 答案句 → A】</div></div>
+        <div class="dialog-turn"><div class="en-line"><span class="speaker-tag spk-man">ED</span> Right, and this gives them status and confidence, which again contributes in a small way to better performance. So would you say sibling rivalry has been a useful thing for you?</div><div class="cn-line">对，而这给了他们地位和自信，又在小程度上促成了更好的表现。那你说，兄弟姐妹间的竞争对你来说是有用的吗？【过渡到 29–30】</div></div>
+      </div>
+    </details>
+  </div>
+</div>
+
+<!-- ============ CARD q29-30 ============ -->
+<div class="slice-card" data-category="part3 correct" id="card-q29-30">
+  <div class="card-header">
+    <div>
+      <span class="card-tag tag-p1">Part 3 · Q29–Q30</span>
+      <span class="card-tag tag-correct">✓ 答对 B、D</span>
+      <h3 class="card-title">Q29–30: B + D —— 两个"原文提到但被否掉"的选项，你都躲过了</h3>
+    </div>
+    <div class="card-actions">
+      <button class="play-card-btn" onclick="playAudio('29-30_Q29-30_竞争收获defend与tolerant及sorry干扰.mp3', 'Q29-30: 答案句切片')">▶ 播放切片 (46s)</button>
+      <button class="record-card-btn" id="rec-btn-q2930" onclick="handleRecBtnClick('q2930')">🎙️ 录音跟读</button>
+    </div>
+  </div>
+  <div class="user-rec-panel" id="user-rec-panel-q2930" style="display:none;">
+    <div class="rec-panel-info"><span class="rec-status-dot" id="rec-dot-q2930"></span><span class="rec-status-text" id="rec-status-q2930">🎧 我的跟读录音</span><span class="rec-timer-badge" id="rec-time-q2930">00:00</span></div>
+    <div class="rec-panel-btns" hidden><button class="rec-btn-pill btn-play-user" id="play-user-btn-q2930" onclick="playUserRecording('q2930')">▶ 试听跟读</button><button class="rec-btn-pill btn-compare" onclick="compareOfficial('q2930')">👂 对比原声</button><button class="rec-btn-pill btn-rerecord" onclick="handleRecBtnClick('q2930')">🔄 重新跟读</button><button class="rec-btn-pill btn-del" onclick="deleteRecording('q2930')">🗑️ 清除</button></div>
+  </div>
+  <div class="card-body">
+    <div class="prompt-box">
+      <div class="prompt-label">卷面题干 · 六选二 A / B / C / D / E</div>
+      <div class="prompt-text">Which <strong>TWO</strong> experiences of <span class="hl-loc">sibling rivalry</span> do the speakers <strong>agree</strong> has been <span class="hl-loc">valuable</span> for them?<br>
+      <strong>A</strong> learning to <span class="hl-trap" style="text-decoration:none;">share</span><br>
+      <strong>B</strong> learning to <span class="hl-ans">stand up for oneself</span> <span class="hl-ans">✓</span><br>
+      <strong>C</strong> learning to be a <span class="hl-trap" style="text-decoration:none;">good loser</span><br>
+      <strong>D</strong> learning to be <span class="hl-ans">tolerant</span> <span class="hl-ans">✓</span><br>
+      <strong>E</strong> learning to <span class="hl-trap" style="text-decoration:none;">say sorry</span></div>
+    </div>
+    <div class="transcript-box"><span class="speaker-tag spk-man">ED</span> So would you say <span class="hl-loc">sibling rivalry</span> has been a useful thing for you?<br>
+    <span class="speaker-tag spk-woman">RUTH</span> I think so – my younger brother was incredibly annoying and we fought a lot <span class="hl-conn">but</span> I think this has made me a stronger person. <span class="hl-ans">I know how to defend myself</span>. We had some terrible arguments and I <span class="hl-trap">would have died rather than apologise to him</span> – <span class="hl-conn">but</span> <span class="hl-ans">we had to put up with each other</span> and most of the time <span class="hl-swap">we co-existed amicably enough</span>.<br>
+    <span class="speaker-tag spk-man">ED</span> Yes, my situation was pretty similar. <span class="hl-conn">But</span> I don't think having two older brothers made me any less selfish – <span class="hl-trap">I was never prepared to let my brothers use any of my stuff</span> …<br>
+    <span class="speaker-tag spk-woman">RUTH</span> That's perfectly normal, whereas …</div>
+    <div class="analysis-box">1. <strong>定位路径</strong>：题干 <span class="hl-loc">sibling rivalry / valuable</span> → Ed 的提问 <em>so would you say sibling rivalry has been a useful thing for you?</em>（<strong>rivalry 原词，useful ⇄ valuable</strong>）——<strong>这一句就是"进入答案区"的门</strong>，接下来 Ruth 的整段都是答案池。<br>
+    2. <strong>改写对照（中文意思）</strong>：<span class="hl-swap">stand up for oneself</span> ⇄ <span class="hl-ans">know how to defend myself</span> —— "为自己挺身而出" ⇄ "知道怎么保护自己"（<strong>抽象 ⇄ 具体，同一动作</strong>）；<span class="hl-swap">tolerant</span> ⇄ <span class="hl-ans">had to put up with each other</span> —— "宽容的" ⇄ "不得不互相忍受"；<span class="hl-swap">tolerant</span> ⇄ <span class="hl-swap">co-existed amicably enough</span> —— "宽容" ⇄ "还算和睦地共处"（<strong>同一答案的第二个落点</strong>）。<br>
+    3. <strong>信号词</strong>：<span class="hl-conn">but</span>（三处，但功能不同：第一处"吵得多，**但**让我更强"= 引出正面收获；第二处"我宁死不道歉，**但**我们得互相忍"= 引出 tolerant；第三处 Ed "**但**我不觉得我变得不自私"= 否掉 A share）；<span class="hl-conn">rather than</span>（<strong>否定型比较，"宁……也不……"，E 的死因</strong>）；<span class="hl-conn">never</span>（<strong>A 的死因</strong>）。<br>
+    4. <strong>三个错项各自怎么死</strong>：<br>
+    　· <strong>E say sorry</strong>：<span class="hl-trap">I would have died rather than apologise to him</span>——<strong>"宁死也不道歉"，是把 E 明确否掉，不是没提</strong>；<br>
+    　· <strong>A share</strong>：<span class="hl-trap">I was never prepared to let my brothers use any of my stuff</span>——<strong>"从不肯让哥哥们用我的东西"，A 同样被明确否掉</strong>；<br>
+    　· <strong>C good loser</strong>：全篇没有输赢（lose / win / beat 一个都没有），<strong>纯造项</strong>。<br>
+    　<strong>你两个都躲过了</strong>——说明 <em>rather than / never</em> 这类否定你听得出来。<strong>这恰恰证明：你的问题不在"听不听得到否定"，而在 Q21–Q26 那一步"行为→形容词"的翻译。</strong></div>
+    <details class="bilingual-details">
+      <summary class="bilingual-summary"><span class="summary-tag">📜 本切片逐句原文与翻译 <span class="toggle-badge">默认隐藏 · 盲听时收起</span></span><span class="toggle-icon">▼</span></summary>
+      <div class="bilingual-body">
+        <div class="dialog-turn"><div class="en-line"><span class="speaker-tag spk-man">ED</span> So would you say <span class="hl-loc">sibling rivalry</span> has been a useful thing for you?</div><div class="cn-line">那你说，<span class="hl-loc">兄弟姐妹间的竞争</span>对你来说是有用的吗？</div></div>
+        <div class="dialog-turn"><div class="en-line"><span class="speaker-tag spk-woman">RUTH</span> I think so – my younger brother was incredibly annoying and we fought a lot <span class="hl-conn">but</span> I think this has made me a stronger person. <span class="hl-ans">I know how to defend myself</span>.</div><div class="cn-line">我觉得是——我弟弟特别烦人，我们老打架，<span class="hl-conn">但</span>我觉得这让我变成了更坚强的人。<span class="hl-ans">我知道怎么保护自己</span>。【Q29 → B】</div></div>
+        <div class="dialog-turn"><div class="en-line"><span class="speaker-tag spk-woman">RUTH</span> We had some terrible arguments and I <span class="hl-trap">would have died rather than apologise to him</span> – <span class="hl-conn">but</span> <span class="hl-ans">we had to put up with each other</span> and most of the time <span class="hl-swap">we co-existed amicably enough</span>.</div><div class="cn-line">我们吵得很凶，我<span class="hl-trap">宁死也不会跟他道歉</span>——<span class="hl-conn">但</span><span class="hl-ans">我们不得不互相忍受</span>，大多数时候<span class="hl-swap">还算和睦地共处</span>。【Q30 → D；E say sorry 被 rather than 否掉】</div></div>
+        <div class="dialog-turn"><div class="en-line"><span class="speaker-tag spk-man">ED</span> Yes, my situation was pretty similar. <span class="hl-conn">But</span> I don't think having two older brothers made me any less selfish – <span class="hl-trap">I was never prepared to let my brothers use any of my stuff</span> …</div><div class="cn-line">对，我的情况挺像的。<span class="hl-conn">但</span>我不觉得有两个哥哥让我变得不那么自私——<span class="hl-trap">我从来不肯让哥哥们用我的任何东西</span>……【A share 被 never 否掉】</div></div>
+        <div class="dialog-turn"><div class="en-line"><span class="speaker-tag spk-woman">RUTH</span> That's perfectly normal, whereas …</div><div class="cn-line">那太正常了，不过……【Section 3 结束】</div></div>
+      </div>
+    </details>
+  </div>
+</div>
+
+<!-- ============ PART 3 FULL AUDIO ============ -->
+<div class="slice-card" data-category="part3 full" id="full-p3">
+  <div class="card-header"><div>
+    <span class="card-tag tag-p1">Part 3 · 完整音频</span>
+    <h3 class="card-title">完整 Part 3 全文精听（6 分 43 秒 · Personality traits 出生顺序与性格）· 附全文原文</h3>
+  </div>
+  <div class="card-actions">
+    <button class="play-card-btn" onclick="playAudio('Part3_Full_性格与出生顺序.mp3', 'Part 3 完整音频：Personality traits 出生顺序与性格')">▶ 播放完整 Part 3</button>
+  </div></div>
+  <div class="card-body">
+    <div class="transcript-box">用法：10 个切片全部过关后，用本段做「全真模拟」——只听一遍，<strong>先在草稿纸左上角写下八个选项的中文标签</strong>（关心人 / 配合 / 外向 / 内向 / 自私 / 独立 / 求关注 / 好胜），然后用「笔尖跟号法」逐题作答。音频从 <em>Part 3. You will hear two psychology students…</em> 开始，含看题停顿，到 <em>That is the end of Part 3</em> 结束。<strong>注意 Q21–Q26 与 Q27–Q30 之间有 30 秒看题停顿，前后是同一段讨论。</strong></div>
+    <div class="analysis-box"><strong>结构提示：</strong>整段是"研究综述"的口语版，<strong>题号顺序＝话题顺序，绝不回头</strong>。<br>
+    ① 878–924s｜开场：出生顺序研究"多但不可靠"（为 Q21 铺垫）<br>
+    ② 971–997s｜<strong>Q21</strong> 老大：less well-adjusted → <em>but</em> → good at nurturing（caring）<br>
+    ③ 997–1020s｜<strong>Q22</strong> 老二：easier to get on with → eager to please and helpful（co-operative）＋ Ruth 家反例<br>
+    ④ 1020–1037s｜<strong>Q23</strong> 老幺：supposed to have been sociable（outgoing）＋ "I was actually shy"<br>
+    ⑤ 1037–1056s｜<strong>Q24</strong> 双胞胎：nurture vs nature（诱饵）→ one on personality → quite shy（introverted）<br>
+    ⑥ 1056–1076s｜<strong>Q25</strong> 独生子女：loners who think the world revolves around them（selfish）＋ 被否定的 attention<br>
+    ⑦ 1076–1102s｜<strong>Q26</strong> 大哥大姐大很多：grow up quickly / do things for themselves（independent）＋ exact opposite（诱饵）<br>
+    ⑧ 1104–1140s｜30 秒看题停顿<br>
+    ⑨ 1144–1195s｜<strong>Q27</strong> 研究缺陷：didn't take into consideration → family size（C）<br>
+    ⑩ 1195–1221s｜<strong>Q28</strong> 主因：being teachers for their younger siblings（A）<br>
+    ⑪ 1221–1267s｜<strong>Q29–30</strong> 竞争收获：defend myself（B）＋ put up with each other（D）<br>
+    ⑫ 1267–1281s｜结束语</div>
+    <details class="bilingual-details" open>
+      <summary class="bilingual-summary"><span class="summary-tag">📜 Part 3 全文原文 · 逐句翻译 · 五色标注（无删减 · 6 分 43 秒）<span class="toggle-badge">蓝＝定位 ｜ 黄＝改写 ｜ 粉＝逻辑 ｜ 绿＝答案 ｜ 红＝陷阱</span></span><span class="toggle-icon">▼</span></summary>
+      <div class="bilingual-body p4-full-scroll">
+        <div class="dialog-turn"><div class="en-line"><span class="speaker-tag spk-woman">NARRATOR</span> Part 3. You will hear two psychology students discussing <span class="hl-loc">the effects of the order in which the children in a family are born</span>. First you have some time to look at <span class="hl-loc">questions 21 to 26</span>.</div><div class="cn-line">第三部分。你将听到两名心理学学生讨论<span class="hl-loc">孩子出生顺序带来的影响</span>。首先你有一些时间看<span class="hl-loc">第 21 到 26 题</span>。</div></div>
+        <div class="dialog-turn"><div class="en-line"><span class="speaker-tag spk-woman">NARRATOR</span> <span class="hl-conn">Now listen carefully</span> and answer <span class="hl-loc">questions 21 to 26</span>.</div><div class="cn-line"><span class="hl-conn">现在仔细听</span>，回答<span class="hl-loc">第 21 到 26 题</span>。</div></div>
+        <div class="dialog-turn"><div class="en-line"><span class="speaker-tag spk-woman">RUTH</span> Ed, how are you getting on with the reading for our <span class="hl-loc">presentation</span> next week?</div><div class="cn-line">艾德，下周展示要用的材料你读得怎么样了？</div></div>
+        <div class="dialog-turn"><div class="en-line"><span class="speaker-tag spk-man">ED</span> Well, OK, Ruth – <span class="hl-conn">but</span> there's so much of it.</div><div class="cn-line">还行吧，露丝——<span class="hl-conn">但</span>实在太多了。</div></div>
+        <div class="dialog-turn"><div class="en-line"><span class="speaker-tag spk-woman">RUTH</span> I know, I hadn't realised <span class="hl-loc">birth order</span> was such a popular area of research.</div><div class="cn-line">我知道，我没想到<span class="hl-loc">出生顺序</span>是这么热门的研究领域。</div></div>
+        <div class="dialog-turn"><div class="en-line"><span class="speaker-tag spk-man">ED</span> <span class="hl-conn">But</span> the stuff on birth order and personality is mostly <span class="hl-trap">unreliable</span>. From what I've been reading, a lot of the claims about how your position in the family determines certain personality traits are just <span class="hl-trap">stereotypes</span>, with <span class="hl-trap">no robust evidence</span> to support them.</div><div class="cn-line"><span class="hl-conn">但</span>关于出生顺序与性格的那些东西大多<span class="hl-trap">不可靠</span>。据我读到的，很多"家庭位置决定某些性格特征"的说法只是<span class="hl-trap">刻板印象</span>，<span class="hl-trap">没有扎实证据</span>支持。【开场定调：以下都是"研究说过什么"，不是"事实"】</div></div>
+        <div class="dialog-turn"><div class="en-line"><span class="speaker-tag spk-woman">RUTH</span> OK, <span class="hl-conn">but</span> that's an interesting point – we could start by outlining <span class="hl-swap">what previous research has shown</span>. There are studies going back over a hundred years.</div><div class="cn-line">好，<span class="hl-conn">但</span>这点挺有意思——我们可以先概述<span class="hl-swap">以往研究显示了什么</span>。有些研究能追溯一百多年。</div></div>
+        <div class="dialog-turn"><div class="en-line"><span class="speaker-tag spk-man">ED</span> Yeah, <span class="hl-conn">so</span> we could just run through some of the typical traits, like the consensus seems to be that <span class="hl-loc">oldest children</span> are generally <span class="hl-trap">less well-adjusted</span> <span class="hl-conn">because</span> they never get over the arrival of a younger sibling.</div><div class="cn-line">对，<span class="hl-conn">那</span>我们就过一遍几种典型性格，比如共识似乎是：<span class="hl-loc">最年长的孩子</span>通常<span class="hl-trap">适应得比较差</span>，<span class="hl-conn">因为</span>他们始终没能接受弟弟妹妹的到来。【Q21 铺垫：less well-adjusted 不在选项箱】</div></div>
+        <div class="dialog-turn"><div class="en-line"><span class="speaker-tag spk-woman">RUTH</span> Right, <span class="hl-conn">but on a positive note</span>, <span class="hl-swap">some studies claim</span> that they were thought to be <span class="hl-ans">good at nurturing</span> – certainly in the past <span class="hl-conn">when</span> people had large families they would have been expected to <span class="hl-ans">look after the younger ones</span>.</div><div class="cn-line">对，<span class="hl-conn">但往好处说</span>，<span class="hl-swap">有些研究声称</span>他们被认为<span class="hl-ans">很会养育</span>——尤其是过去<span class="hl-conn">当</span>家庭人口多时，人们会期待他们<span class="hl-ans">照顾弟弟妹妹</span>。【Q21 → G caring】</div></div>
+        <div class="dialog-turn"><div class="en-line"><span class="speaker-tag spk-man">ED</span> There isn't such a clear picture for <span class="hl-loc">middle children</span> – <span class="hl-conn">but</span> one trait that a lot of the studies mention is that they are <span class="hl-ans">easier to get on with</span> than older or younger siblings.</div><div class="cn-line"><span class="hl-loc">老二</span>的情况就没那么清楚了——<span class="hl-conn">但</span>很多研究都提到的一个特点是，他们比哥哥姐姐或弟弟妹妹都<span class="hl-ans">更好相处</span>。【Q22 → F】</div></div>
+        <div class="dialog-turn"><div class="en-line"><span class="speaker-tag spk-woman">RUTH</span> Hmm, <span class="hl-ans">generally eager to please and helpful</span> – <span class="hl-conn">although</span> that's certainly not accurate as far as <span class="hl-trap">my family</span> goes. <span class="hl-trap">My middle brother was a nightmare</span>, always causing fights and envious of whatever I had.</div><div class="cn-line">嗯，<span class="hl-ans">通常急着让人满意、也肯帮忙</span>——<span class="hl-conn">不过</span>就<span class="hl-trap">我家</span>来说肯定不准。<span class="hl-trap">我那个老二哥哥就是个噩梦</span>，老挑事，还嫉妒我有什么。【Q22 第二层；although 后是他家里的反例】</div></div>
+        <div class="dialog-turn"><div class="en-line"><span class="speaker-tag spk-man">ED</span> As I said – none of this seems to relate to my own experience. <span class="hl-loc">I'm the youngest in my family</span> and I don't recognise myself in any of the studies I've read about.</div><div class="cn-line">我说过——这些好像都跟我的经历对不上。<span class="hl-loc">我在家里最小</span>，我读过的研究里没有一个像我。</div></div>
+        <div class="dialog-turn"><div class="en-line"><span class="speaker-tag spk-man">ED</span> <span class="hl-swap">I'm supposed to have been</span> a <span class="hl-ans">sociable and confident</span> child who <span class="hl-ans">made friends easily</span> – <span class="hl-conn">but</span> <span class="hl-trap">I was actually terribly shy</span>.</div><div class="cn-line"><span class="hl-swap">按说</span>我该是个<span class="hl-ans">爱交际、很自信</span>、<span class="hl-ans">很容易交朋友</span>的孩子——<span class="hl-conn">可我</span><span class="hl-trap">其实特别害羞</span>。【Q23 → A outgoing；but 后是本人】</div></div>
+        <div class="dialog-turn"><div class="en-line"><span class="speaker-tag spk-woman">RUTH</span> Really? That's funny. There have been hundreds of studies on <span class="hl-loc">twins</span> <span class="hl-conn">but</span> mostly about <span class="hl-trap">nurture versus nature</span> …</div><div class="cn-line">真的？有意思。关于<span class="hl-loc">双胞胎</span>的研究有几百项，<span class="hl-conn">但</span>大多是讲<span class="hl-trap">先天与后天</span>的……【有 twins 但不是性格】</div></div>
+        <div class="dialog-turn"><div class="en-line"><span class="speaker-tag spk-man">ED</span> <span class="hl-conn">There was one on personality</span>, which said that <span class="hl-loc">a twin</span> is likely to be <span class="hl-ans">quite shy in social situations</span> <span class="hl-conn">because</span> they always have their twin around <span class="hl-swap">to depend on for support</span>.</div><div class="cn-line"><span class="hl-conn">有一项是关于性格的</span>，说<span class="hl-loc">双胞胎之一</span>在<span class="hl-ans">社交场合往往相当害羞</span>，<span class="hl-conn">因为</span>身边总有另一个可以<span class="hl-swap">依靠、求支持</span>。【Q24 → E introverted】</div></div>
+        <div class="dialog-turn"><div class="en-line"><span class="speaker-tag spk-woman">RUTH</span> My cousins were like that when they were small – they were only interested in each other and found it hard to engage with other kids. They're fine now, though.</div><div class="cn-line">我表弟表妹小时候也那样——只对彼此感兴趣，很难跟别的孩子玩到一块。不过他们现在挺好。【过渡】</div></div>
+        <div class="dialog-turn"><div class="en-line"><span class="speaker-tag spk-man">ED</span> <span class="hl-loc">Only children</span> have had a really bad press – <span class="hl-swap">a lot of studies have branded them as</span> <span class="hl-ans">loners who think the world revolves around them</span>, <span class="hl-conn">because</span> they've <span class="hl-trap">never had to fight for</span> their parents' <span class="hl-trap">attention</span>.</div><div class="cn-line"><span class="hl-loc">独生子女</span>名声一直很差——<span class="hl-swap">很多研究把他们标签成</span><span class="hl-ans">认为世界围着自己转的独行侠</span>，<span class="hl-conn">因为</span>他们<span class="hl-trap">从来不必去争</span>父母的<span class="hl-trap">关注</span>。【Q25 → B selfish；attention 被 never 否定】</div></div>
+        <div class="dialog-turn"><div class="en-line"><span class="speaker-tag spk-woman">RUTH</span> That does seem a bit harsh. One category I hadn't considered before was <span class="hl-loc">children with much older siblings</span> – <span class="hl-swap">a couple of studies mentioned</span> that these children <span class="hl-ans">grow up more quickly</span> and are expected to <span class="hl-ans">do basic things for themselves</span> – like getting dressed.</div><div class="cn-line">那确实有点苛刻。<span class="hl-loc">哥哥姐姐大很多的孩子</span>这一类我以前没想到——<span class="hl-swap">有几项研究提到</span>，这些孩子<span class="hl-ans">成熟更快</span>，被要求<span class="hl-ans">自己的基本事情自己做</span>——比如穿衣服。【Q26 → C independent】</div></div>
+        <div class="dialog-turn"><div class="en-line"><span class="speaker-tag spk-man">ED</span> I can see how that might be true, <span class="hl-conn">although</span> I expect they're sometimes <span class="hl-trap">the exact opposite</span> – <span class="hl-trap">playing the baby role and clamouring for special treatment</span>.</div><div class="cn-line">我能理解这可能是真的，<span class="hl-conn">不过</span>我觉得他们有时<span class="hl-trap">正好相反</span>——<span class="hl-trap">装小宝宝、吵着要特殊对待</span>。【他的猜测，不是研究】</div></div>
+        <div class="dialog-turn"><div class="en-line"><span class="speaker-tag spk-woman">NARRATOR</span> <span class="hl-conn">Before you hear the rest of the discussion</span>, you have some time to look at <span class="hl-loc">questions 27 to 30</span>.</div><div class="cn-line"><span class="hl-conn">在听剩下的讨论之前</span>，你有一些时间看<span class="hl-loc">第 27 到 30 题</span>。</div></div>
+        <div class="dialog-turn"><div class="en-line"><span class="speaker-tag spk-woman">NARRATOR</span> <span class="hl-conn">Now listen and answer</span> <span class="hl-loc">questions 27 to 30</span>.</div><div class="cn-line"><span class="hl-conn">现在听并回答</span><span class="hl-loc">第 27 到 30 题</span>。</div></div>
+        <div class="dialog-turn"><div class="en-line"><span class="speaker-tag spk-woman">RUTH</span> What was the problem with most of these studies, do you think?</div><div class="cn-line">你觉得这些研究大多有什么问题？</div></div>
+        <div class="dialog-turn"><div class="en-line"><span class="speaker-tag spk-man">ED</span> I think it was <span class="hl-conn">because</span> in a lot of cases data was collected from <span class="hl-trap">only one sibling per family</span>, who rated him or herself and his or her siblings at the same time.</div><div class="cn-line">我觉得<span class="hl-conn">是因为</span>很多情况下只从一个家庭里的<span class="hl-trap">一个孩子</span>那里收数据，这个孩子同时给自己和兄弟姐妹打分。【方法论缺陷，不在选项里】</div></div>
+        <div class="dialog-turn"><div class="en-line"><span class="speaker-tag spk-woman">RUTH</span> Mmm. Some of the old research into the relationship between <span class="hl-loc">birth order and academic achievement</span> has been <span class="hl-trap">proved to be accurate</span> <span class="hl-conn">though</span>. Performances in intelligence tests <span class="hl-trap">decline slightly</span> from the eldest child to his or her younger siblings. <span class="hl-trap">This has been proved in lots of recent studies</span>.</div><div class="cn-line">嗯。不过一些关于<span class="hl-loc">出生顺序与学业成就</span>关系的旧研究<span class="hl-trap">已被证明准确</span>。智力测试成绩从老大到弟妹<span class="hl-trap">略有下降</span>。<span class="hl-trap">很多近期研究都证实了这一点</span>。【排除 A：不是 conflicting】</div></div>
+        <div class="dialog-turn"><div class="en-line"><span class="speaker-tag spk-man">ED</span> Yes. <span class="hl-conn">Although</span> what many of them <span class="hl-ans">didn't take into consideration</span> was <span class="hl-ans">family size</span>. <span class="hl-conn">The more</span> siblings there are, <span class="hl-conn">the likelier</span> the family is to have a low socio-economic status – which can <span class="hl-trap">also</span> account for differences between siblings in academic performance.</div><div class="cn-line">对。<span class="hl-conn">不过</span>其中很多研究<span class="hl-ans">没有考虑</span>到<span class="hl-ans">家庭规模</span>。<span class="hl-conn">兄弟姐妹越多</span>，家庭<span class="hl-conn">越可能</span>处于较低的社会经济地位——这<span class="hl-trap">也</span>能解释兄弟姐妹之间的学业差异。【Q27 → C】</div></div>
+        <div class="dialog-turn"><div class="en-line"><span class="speaker-tag spk-woman">RUTH</span> The oldest boy might be given more opportunities than his younger sisters, for example.</div><div class="cn-line">比如老大（男孩）可能比妹妹们得到更多机会。【举例，无题】</div></div>
+        <div class="dialog-turn"><div class="en-line"><span class="speaker-tag spk-man">ED</span> Exactly.</div><div class="cn-line">正是。</div></div>
+        <div class="dialog-turn"><div class="en-line"><span class="speaker-tag spk-woman">RUTH</span> <span class="hl-conn">But</span> <span class="hl-loc">the main reason for the <span class="hl-trap">marginally higher</span> academic performance of oldest children</span> is <span class="hl-swap">quite surprising</span>, I think.</div><div class="cn-line"><span class="hl-conn">但</span>我认为<span class="hl-loc">老大成绩<span class="hl-trap">略高</span>的主要原因</span><span class="hl-swap">挺出乎意料</span>。【Q28 预告】</div></div>
+        <div class="dialog-turn"><div class="en-line"><span class="speaker-tag spk-woman">RUTH</span> <span class="hl-conn">It's not only that</span> they benefit intellectually from <span class="hl-trap">extra attention</span> at a young age – <span class="hl-trap">which is what I would have expected</span>. <span class="hl-conn">It's that</span> they <span class="hl-ans">benefit from being teachers for their younger siblings</span>, by <span class="hl-swap">verbalising processes</span>.</div><div class="cn-line"><span class="hl-conn">这不仅是因为</span>他们小时候因<span class="hl-trap">额外关注</span>在智力上受益——<span class="hl-trap">这是我本来就会想到的</span>。<span class="hl-conn">而是因为</span>他们<span class="hl-ans">给弟妹当老师</span>而受益——通过<span class="hl-swap">把过程讲出来</span>。【Q28 → A】</div></div>
+        <div class="dialog-turn"><div class="en-line"><span class="speaker-tag spk-man">ED</span> Right, and this gives them status and confidence, which again contributes in a small way to better performance. <span class="hl-conn">So</span> would you say <span class="hl-loc">sibling rivalry</span> has been a <span class="hl-swap">useful</span> thing for you?</div><div class="cn-line">对，这给了他们地位和自信，又在小程度上促成更好的表现。<span class="hl-conn">那</span>你说，<span class="hl-loc">兄弟姐妹竞争</span>对你算<span class="hl-swap">有用</span>吗？【进入 Q29–30】</div></div>
+        <div class="dialog-turn"><div class="en-line"><span class="speaker-tag spk-woman">RUTH</span> I think so – my younger brother was incredibly annoying and we fought a lot <span class="hl-conn">but</span> I think this has made me a stronger person. <span class="hl-ans">I know how to defend myself</span>.</div><div class="cn-line">我觉得是——我弟弟特别烦人，我们老打架，<span class="hl-conn">但</span>这让我变成了更坚强的人。<span class="hl-ans">我知道怎么保护自己</span>。【Q29 → B】</div></div>
+        <div class="dialog-turn"><div class="en-line"><span class="speaker-tag spk-woman">RUTH</span> We had some terrible arguments and I <span class="hl-trap">would have died rather than apologise to him</span> – <span class="hl-conn">but</span> <span class="hl-ans">we had to put up with each other</span> and most of the time <span class="hl-swap">we co-existed amicably enough</span>.</div><div class="cn-line">我们吵得很凶，我<span class="hl-trap">宁死也不会跟他道歉</span>——<span class="hl-conn">但</span><span class="hl-ans">我们不得不互相忍受</span>，大多数时候<span class="hl-swap">还算和睦地共处</span>。【Q30 → D；E 被否】</div></div>
+        <div class="dialog-turn"><div class="en-line"><span class="speaker-tag spk-man">ED</span> Yes, my situation was pretty similar. <span class="hl-conn">But</span> I don't think having two older brothers made me any less selfish – <span class="hl-trap">I was never prepared to let my brothers use any of my stuff</span> …</div><div class="cn-line">对，我的情况挺像的。<span class="hl-conn">但</span>我不觉得有两个哥哥让我不那么自私了——<span class="hl-trap">我从来不肯让哥哥们用我的任何东西</span>……【A share 被否】</div></div>
+        <div class="dialog-turn"><div class="en-line"><span class="speaker-tag spk-woman">RUTH</span> That's perfectly normal, whereas …</div><div class="cn-line">那太正常了，不过……</div></div>
+        <div class="dialog-turn"><div class="en-line"><span class="speaker-tag spk-woman">NARRATOR</span> <span class="hl-conn">That is the end of Part 3</span>. You now have <span class="hl-loc">30 seconds</span> to check your answers to Part 3.</div><div class="cn-line"><span class="hl-conn">第三部分到此结束</span>。你现在有 <span class="hl-loc">30 秒</span>检查第三部分的答案。</div></div>
+      </div>
+    </details>
+  </div>
+</div>
+<!-- ============ CARD p3-review ============ -->
+<div class="slice-card" data-category="part3" id="card-p3-review">
+  <div class="card-header"><div>
+    <span class="card-tag tag-p1">Part 3 · 复盘</span>
+    <h3 class="card-title">🩺 前半段 6 题错 5、后半段 4 题全对：不是语速，是"选项形态"变了</h3>
+  </div></div>
+  <div class="card-body">
+    <div class="diagnosis-box analysis-box"><strong>战报｜10 题对 5</strong>：答案 <b>21 G · 22 F · 23 A · 24 E · 25 B · 26 C · 27 C · 28 A · 29&amp;30 B、D</b>。你写的是 <b>21 C · 22 E · 24 H · 25 D · 26 B</b>，对 <b>Q23 / Q27 / Q28 / Q29 / Q30</b>。<br>
+    <strong>先说结论：你两个"半场"用的是同一双耳朵，唯一的变量是卷面。</strong>Q21–Q26 的选项是<b>八个孤零零的形容词</b>（没有语境、没有句子、没有名词）；Q27–Q30 的选项是<b>整句话</b>（自带语境）。<strong>后四题你全对，说明"听懂 + 判断"这一层是通的；前六题错五道，说明断在了"听到画面之后，往哪个形容词上归"。</strong></div>
+
+    <div class="analysis-box" style="margin-top:12px;"><strong>🔗 崩盘链（一题一条，逐条对上你的字母）</strong><br>
+    <b>Q21（写 C independent，应 G caring）</b>：只抓到 <em>less well-adjusted</em>，它不在 A–H 里 → 按"老大＝独立"的常识挑 C；答案其实在 <em>but on a positive note</em> 之后：<em>good at nurturing / look after the younger ones</em>。<br>
+    <b>Q22（写 E introverted，应 F co-operative）</b>：<em>easier to get on with / eager to please and helpful</em> 没往 co-operative 归；反而被紧跟的 <em>my middle brother was a nightmare</em> 的负面色调带向"内向"。<br>
+    <b>Q24（写 H competitive，应 E introverted）</b>：答案句 <em>a twin is likely to be quite shy in social situations</em>，<strong>shy 这个词你大概率听到过（不然 Q22 不会写 E），但它落错了行</strong>；H 是凭"双胞胎爱争"的联想。<br>
+    <b>Q25（写 D attention-seeking，应 B selfish）</b>：<em>think the world revolves around them</em> 没归成 selfish，反而抓了后半句的 <em>attention</em>——<strong>但前面是 never had to fight for</strong>（不必争），D 的方向正好相反。<br>
+    <b>Q26（写 B selfish，应 C independent）</b>：<strong>B 是上一题（Q25）的答案，直接串到了这一行</strong>；真正的落点是 <em>do basic things for themselves – like getting dressed</em>。</div>
+
+    <div class="analysis-box" style="margin-top:12px;"><strong>📐 关于"语速太快"：这六题的答案总长 131 秒</strong><br>
+    Q21 25s、Q22 23s、Q23 18s、Q24 19s、Q25 20s、Q26 26s——<strong>平均 22 秒一道，每句 8–14 个词</strong>。这不是"每分钟词数"的问题。<br>
+    <strong>真正的问题是"每 20 秒要你做一次抽象概括"</strong>：听到 <em>look after the younger ones</em>，你要在 2 秒内把它变成 <b>caring</b>；听到 <em>think the world revolves around them</em>，要变成 <b>selfish</b>。这个动作在 Q27–Q30 不需要做，因为选项已经把概括写好了——<strong>所以后四题你一道没错。</strong><br>
+    <strong>这不是"练听力"，是"练标签"。</strong>八个形容词的中文落点没预装，听多少遍都还是那 5 分。</div>
+
+    <div class="analysis-box" style="margin-top:12px;"><strong>⚙️ 四步练法（每一步都能单独计时）</strong><br>
+    <b>① 开卷 20 秒：把选项箱写成中文。</b>caring 关心人 ｜ co-operative 愿配合 ｜ outgoing 外向 ｜ introverted 内向 ｜ selfish 自私 ｜ independent 独立 ｜ attention-seeking 求关注 ｜ competitive 好胜。<strong>写在卷面选项旁边，别写在草稿纸上——抬头就能看见。</strong><br>
+    <b>② 听到位置词，先在最右栏写一个"行为关键词"。</b>听到 oldest children → 写 nurture / 照顾；听到 only children → 写 世界围着自己转。<strong>先记画面，再翻标签</strong>，不要在听的时候翻译。<br>
+    <b>③ 每 10 秒问一次"这句是研究说的，还是他自己说的"。</b>标记词就四个：<em>studies claim / a lot of studies mention / were thought to be / I'm supposed to have been</em>（研究）；<em>my brother / my family / I was actually / I expect</em>（个人）。<strong>个人部分画一条竖线隔开，永不进答案。</strong><br>
+    <b>④ 交卷前只做一件事：检查有没有"串行"。</b>本篇两处（Q22 用了 Q24 的 shy、Q26 用了 Q25 的 selfish）。<strong>六个空里如果出现同一个字母，或出现"上一题的词"，立刻回原文核。</strong></div>
+
+    <div class="analysis-box" style="margin-top:12px;"><strong>📏 七条军规（下次做八选六，按顺序过）</strong><br>
+    <b>① 选项箱先中文化。</b>八选六考的不是听力，是"行为 ⇄ 形容词"的映射；映射没建，听力再好也填不出字母。<br>
+    <b>② 听到行为，先记画面，不要当场翻译。</b>边听边翻译＝放弃下一句。<br>
+    <b>③ 研究结论与个人故事，用竖线分开。</b>my / I / my family / I expect 之后的内容一律不进判据（Q22、Q23、Q26）。<br>
+    <b>④ 每个位置只认"一个"落点，落完立刻抬笔。</b>八选六答案是顺序推进的，串行一次错两题（Q22、Q26）。<br>
+    <b>⑤ 听到选项原词，先看它前面 2–3 个词。</b>never / not / don't / no / little / only 会把词义翻过来——Q25 的 <em>never had to fight for attention</em> 就是这么骗到 D 的。<br>
+    <b>⑥ 两个选项都"沾边"时，回原文找同义落点。</b>找不到落点的那一个，就是错的（Q24 的 competitive 全篇 0 落点）。<br>
+    <b>⑦ 数字、比较、程度：also ≠ more than。</b>Q27 的 <em>can also account for</em> 被写成 <em>less influence than</em>；Q28 的 <em>marginally higher</em> 被写成 <em>only lead to a slightly higher level</em>。<strong>比较级是 P2/P3 最常见的假答案。</strong></div>
+
+    <div class="analysis-box" style="margin-top:12px;"><strong>🔁 本篇必背改写（14 组）</strong><br>
+    1. the eldest child ⇄ oldest children（老大 ⇄ 最年长的孩子们）<br>
+    2. caring ⇄ good at nurturing / look after the younger ones（关心人 ⇄ 会养育 / 照顾弟妹）<br>
+    3. co-operative ⇄ easier to get on with（愿配合 ⇄ 更好相处）<br>
+    4. co-operative ⇄ eager to please and helpful（愿配合 ⇄ 急着让人满意、肯帮忙）<br>
+    5. outgoing ⇄ sociable and confident（外向 ⇄ 爱交际、自信）<br>
+    6. outgoing ⇄ made friends easily（外向 ⇄ 很容易交朋友）<br>
+    7. introverted ⇄ quite shy in social situations（内向 ⇄ 社交场合很害羞）<br>
+    8. selfish ⇄ think the world revolves around them（自私 ⇄ 认为世界围着自己转）<br>
+    9. independent ⇄ do basic things for themselves（独立 ⇄ 自己的基本事情自己做）<br>
+    10. research findings claim ⇄ studies claim / were thought to be / I'm supposed to have been（研究结论 ⇄ 研究声称 / 被认为 / 按说我该是）<br>
+    11. neglected to include ⇄ didn't take into consideration（未纳入 ⇄ 没考虑进去）<br>
+    12. mainly thanks to their roles as teachers ⇄ the main reason … is being teachers（主要归功于当老师 ⇄ 主因是给弟妹当老师）<br>
+    13. stand up for oneself ⇄ know how to defend myself（为自己挺身而出 ⇄ 知道怎么保护自己）<br>
+    14. tolerant ⇄ put up with each other / co-existed amicably（宽容 ⇄ 互相忍受 / 和睦共处）</div>
+
+    <div class="diagnosis-box" style="margin-top:12px;"><strong>📌 下一套要带走的三句话</strong><br>
+    <b>① 八选六＝翻译题，不是听力题。</b>选项箱八个形容词必须先有中文落点；听到行为先记画面，落完抬笔。<br>
+    <b>② 题问 studies，你就只信 studies。</b>my brother / my family / I was actually / I expect 后面的话再精彩也是干扰（本篇 Q22/Q23/Q26 三处）。<br>
+    <b>③ 你的听力没有"退步"。</b>同一个 Part 里，句子型选项四题全对、单词型选项六题错五——<strong>丢的分全在"标签没建"，不在"耳朵"。把上面 14 组改写读三遍，这套就是 9/10。</strong></div>
+  </div>
+</div>
     </div>
 </div>
 
@@ -2604,7 +3183,7 @@
         tabs.forEach(t => t.classList.remove('active'));
         btn.classList.add('active');
 
-        const cards = document.querySelectorAll('.slice-card');
+        const cards = document.querySelectorAll('.slice-card, .tips-panel[data-category]');
         cards.forEach(card => {
             const cardCat = (card.getAttribute('data-category') || '').split(/\s+/);
             if (cat === 'all' || cardCat.indexOf(cat) !== -1) {
