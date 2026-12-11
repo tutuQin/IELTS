@@ -1,0 +1,1021 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>雅思阅读真经 5 · Heading 段落标题匹配逐题拆解库</title>
+  <style>
+    :root {
+      --bg: #0f172a;
+      --card-bg: #1e293b;
+      --card-border: #334155;
+      --text-main: #f8fafc;
+      --text-muted: #94a3b8;
+
+      --locator-color: #38bdf8;
+      --locator-bg: rgba(56, 189, 248, 0.15);
+      --locator-border: rgba(56, 189, 248, 0.4);
+
+      --para-color: #fbbf24;
+      --para-bg: rgba(251, 191, 36, 0.15);
+      --para-border: rgba(251, 191, 36, 0.4);
+
+      --ans-color: #4ade80;
+      --ans-bg: rgba(74, 222, 128, 0.18);
+      --ans-border: rgba(74, 222, 128, 0.5);
+
+      --trap-color: #f87171;
+      --trap-bg: rgba(239, 68, 68, 0.15);
+      --trap-border: rgba(239, 68, 68, 0.4);
+
+      --ng-color: #fbbf24;
+      --ng-bg: rgba(251, 191, 36, 0.15);
+      --ng-border: rgba(251, 191, 36, 0.45);
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: 'Inter', 'Noto Sans SC', sans-serif;
+      background: var(--bg);
+      color: var(--text-main);
+      line-height: 1.6;
+      padding: 30px 20px 80px;
+    }
+    .container { max-width: 940px; margin: 0 auto; }
+
+    header {
+      text-align: center;
+      margin-bottom: 25px;
+      padding-bottom: 20px;
+      border-bottom: 1px solid var(--card-border);
+    }
+    h1 { font-size: 26px; font-weight: 700; margin-bottom: 8px; color: #fff; }
+    .subtitle { font-size: 14px; color: var(--text-muted); }
+
+    .nav-tabs {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 10px;
+      margin-top: 18px;
+    }
+    .nav-tab {
+      display: inline-block;
+      padding: 8px 16px;
+      border-radius: 8px;
+      font-size: 13px;
+      font-weight: 600;
+      text-decoration: none;
+      transition: all 0.2s ease;
+      border: 1px solid var(--card-border);
+      color: var(--text-muted);
+      background: #162032;
+    }
+    .nav-tab:hover, .nav-tab.active {
+      color: #fff;
+      background: #2563eb;
+      border-color: #3b82f6;
+    }
+
+    .legend-bar {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 12px;
+      margin-top: 18px;
+    }
+    .legend-tag {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 5px 12px;
+      border-radius: 9999px;
+      font-size: 13px;
+      font-weight: 600;
+    }
+    .tag-loc { color: var(--locator-color); background: var(--locator-bg); border: 1px solid var(--locator-border); }
+    .tag-para { color: var(--para-color); background: var(--para-bg); border: 1px solid var(--para-border); }
+    .tag-ans { color: var(--ans-color); background: var(--ans-bg); border: 1px solid var(--ans-border); }
+    .tag-trap { color: var(--trap-color); background: var(--trap-bg); border: 1px solid var(--trap-border); }
+
+    .passage-section { margin-top: 35px; }
+    .passage-title-bar {
+      background: linear-gradient(135deg, #1e3a8a 0%, #1e293b 100%);
+      border: 1px solid #3b82f6;
+      border-radius: 12px;
+      padding: 18px 24px;
+      margin-bottom: 24px;
+    }
+    .passage-title-bar h2 { font-size: 20px; color: #fff; margin-bottom: 6px; }
+    .passage-meta {
+      font-size: 13px;
+      color: #93c5fd;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 16px;
+    }
+
+    .card {
+      background: var(--card-bg);
+      border: 1px solid var(--card-border);
+      border-radius: 12px;
+      padding: 24px;
+      margin-bottom: 24px;
+      box-shadow: 0 4px 15px rgba(0,0,0,0.25);
+    }
+    .card-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      margin-bottom: 14px;
+      padding-bottom: 12px;
+      border-bottom: 1px dashed var(--card-border);
+    }
+    .q-title { font-size: 17px; font-weight: 700; color: #fff; }
+    .q-ans-pill {
+      font-family: 'JetBrains Mono', monospace;
+      font-weight: 700;
+      font-size: 14px;
+      padding: 3px 12px;
+      border-radius: 6px;
+      white-space: nowrap;
+    }
+    .pill-t { color: var(--ans-color); background: var(--ans-bg); border: 1px solid var(--ans-border); }
+    .pill-f { color: var(--trap-color); background: var(--trap-bg); border: 1px solid var(--trap-border); }
+    .pill-ng { color: var(--ng-color); background: var(--ng-bg); border: 1px solid var(--ng-border); }
+
+    .locator-line {
+      font-size: 13px;
+      color: var(--locator-color);
+      margin-bottom: 16px;
+      padding: 8px 14px;
+      background: rgba(56, 189, 248, 0.08);
+      border-left: 3px solid var(--locator-color);
+      border-radius: 4px;
+      line-height: 1.65;
+    }
+
+    .block {
+      margin-bottom: 14px;
+      border-radius: 8px;
+      padding: 14px 16px;
+      background: #162032;
+    }
+    .block-header {
+      font-size: 12px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+      margin-bottom: 8px;
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+    .header-stem { color: #f97316; }
+    .header-orig { color: #38bdf8; }
+    .header-rewrite { color: #c084fc; }
+    .header-verdict { color: #4ade80; }
+
+    .en-text {
+      font-size: 15px;
+      line-height: 1.65;
+      margin-bottom: 6px;
+      color: #e2e8f0;
+    }
+    .zh-text {
+      font-size: 13px;
+      color: #94a3b8;
+      line-height: 1.55;
+    }
+
+    .logic-box {
+      background: rgba(168, 85, 247, 0.08);
+      border: 1px solid rgba(168, 85, 247, 0.3);
+      border-radius: 8px;
+      padding: 12px 16px;
+      margin-top: 14px;
+    }
+    .logic-title { font-size: 13px; font-weight: 700; color: #c084fc; margin-bottom: 6px; }
+    .logic-list { font-size: 13px; color: #cbd5e1; padding-left: 18px; }
+    .logic-list li { margin-bottom: 4px; }
+
+    .trap-box {
+      background: rgba(239, 68, 68, 0.1);
+      border: 1px solid var(--trap-border);
+      border-radius: 8px;
+      padding: 14px 16px;
+      margin-top: 14px;
+    }
+    .trap-title {
+      font-size: 13px;
+      font-weight: 700;
+      color: var(--trap-color);
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      margin-bottom: 6px;
+    }
+    .trap-content { font-size: 13px; color: #fca5a5; line-height: 1.6; }
+
+    .ok-box {
+      background: rgba(74, 222, 128, 0.07);
+      border: 1px solid rgba(74, 222, 128, 0.35);
+      border-radius: 8px;
+      padding: 14px 16px;
+      margin-top: 14px;
+    }
+    .ok-title { font-size: 13px; font-weight: 700; color: var(--ans-color); margin-bottom: 6px; }
+    .ok-content { font-size: 13px; color: #bbf7d0; line-height: 1.6; }
+
+    .loc {
+      color: var(--locator-color);
+      background: var(--locator-bg);
+      border: 1px solid var(--locator-border);
+      padding: 1px 5px;
+      border-radius: 4px;
+      font-weight: 600;
+    }
+    .para {
+      color: var(--para-color);
+      background: var(--para-bg);
+      border: 1px solid var(--para-border);
+      padding: 1px 5px;
+      border-radius: 4px;
+      font-weight: 600;
+    }
+    .ans {
+      color: var(--ans-color);
+      background: var(--ans-bg);
+      border: 1px solid var(--ans-border);
+      padding: 1px 6px;
+      border-radius: 4px;
+      font-weight: 700;
+    }
+    .wrong-ans {
+      color: var(--trap-color);
+      background: var(--trap-bg);
+      border: 1px solid var(--trap-border);
+      padding: 1px 5px;
+      border-radius: 4px;
+      text-decoration: line-through;
+      font-weight: 600;
+    }
+
+    .trap {
+      color: var(--trap-color);
+      background: var(--trap-bg);
+      border: 1px solid var(--trap-border);
+      padding: 1px 5px;
+      border-radius: 4px;
+      font-weight: 700;
+    }
+
+    .badge {
+      display: inline-block;
+      font-size: 11px;
+      padding: 2px 6px;
+      border-radius: 4px;
+      font-weight: 600;
+      margin-right: 6px;
+    }
+    .badge-q { background: #ea580c; color: #fff; }
+    .badge-orig { background: #0284c7; color: #fff; }
+    .badge-warn { background: #dc2626; color: #fff; }
+
+    table.rw {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 13.5px;
+      margin-top: 4px;
+    }
+    table.rw th {
+      color: #94a3b8;
+      font-weight: 600;
+      text-align: left;
+      padding: 6px 10px;
+      border-bottom: 1px solid #334155;
+      font-size: 12px;
+      letter-spacing: 0.5px;
+    }
+    table.rw td {
+      padding: 9px 10px;
+      border-bottom: 1px dashed rgba(51, 65, 85, 0.8);
+      vertical-align: top;
+      line-height: 1.55;
+      color: #e2e8f0;
+    }
+    table.rw tr:last-child td { border-bottom: none; }
+    table.rw td.core { color: #94a3b8; font-size: 12.5px; }
+    table.rw td b { color: #fff; }
+
+    .step { font-size: 13.5px; color: #cbd5e1; margin-bottom: 7px; line-height: 1.6; }
+    .step b { color: #fbbf24; }
+    .step .n {
+      display: inline-block;
+      width: 18px; height: 18px;
+      line-height: 18px;
+      text-align: center;
+      border-radius: 50%;
+      background: #2563eb;
+      color: #fff;
+      font-size: 11px;
+      font-weight: 700;
+      margin-right: 6px;
+    }
+    .verdict {
+      margin-top: 14px;
+      padding: 12px 16px;
+      border-radius: 8px;
+      font-size: 13.5px;
+      line-height: 1.65;
+    }
+    .v-t { background: rgba(74, 222, 128, 0.08); border-left: 3px solid #4ade80; color: #bbf7d0; }
+    .v-f { background: rgba(239, 68, 68, 0.1); border-left: 3px solid #f87171; color: #fecaca; }
+    .v-ng { background: rgba(251, 191, 36, 0.08); border-left: 3px solid #fbbf24; color: #fde68a; }
+    .verdict b { color: #fff; }
+  </style>
+  <style>
+    .pill-ok { color: var(--ans-color); background: var(--ans-bg); border: 1px solid var(--ans-border); }
+    .pill-bad { color: var(--trap-color); background: var(--trap-bg); border: 1px solid var(--trap-border); }
+    table.rw td.core b { color: #e2e8f0; }
+  </style>
+</head>
+<body>
+
+<div class="container">
+  <header>
+    <h1>雅思阅读真经 5 · Heading 段落标题匹配逐题拆解库</h1>
+    <div class="subtitle">每段一个「主张」，不是一个「词」。定位词 → 如何定位 → 同义替换 → 题干与原文 → 改写前后</div>
+    <div class="nav-tabs">
+      <a href="#passage-27" class="nav-tab active">Passage 27: Pearls（珍珠 · 8 题 Heading）</a>
+      <a href="TFNG.html" class="nav-tab">← 判断题库</a>
+      <a href="summary.html" class="nav-tab">← Summary 填空库</a>
+    </div>
+    <div class="legend-bar">
+      <span class="legend-tag tag-loc">定位词 / 定位钩</span>
+      <span class="legend-tag tag-para">题干（heading）</span>
+      <span class="legend-tag tag-ans">原文主张句</span>
+      <span class="legend-tag tag-trap">陷阱 / 干扰项</span>
+    </div>
+  </header>
+
+  <section id="passage-27" class="passage-section">
+    <div class="passage-title-bar">
+      <h2>Reading Passage 27: Pearls（珍珠：从王室特权到石油毁掉的产业，8 题 Heading）</h2>
+      <div class="passage-meta">
+        <span>📍 位置：CHAPTER 3 段落标题匹配（<b>List of Headings i–xii</b>，选段 B–I 共 8 段，12 个标题多出 3 个不用）</span>
+        <span>🎯 题型：Q1–Q8，<b>每段一个标题</b>；A 段为示例（= i），<b>J 段不考</b></span>
+        <span>🏁 战绩：<b>7 / 8</b>（唯一错 Q3，把 D 段的 <span class="trap">ix Freshwater pearls are more valuable</span> 当成了答案，正确是 <span class="ans">v Irrelevance to water source</span>）</span>
+      </div>
+    </div>
+
+    <!-- ============ 地图卡 ============ -->
+    <div class="card" style="border-color: rgba(192, 132, 252, 0.35);">
+      <div class="card-header">
+        <div class="q-title">🗺️ 本篇地图：十段各说什么、八个标题怎么落、三个标题为什么不用</div>
+        <div class="q-ans-pill pill-ok">7 / 8</div>
+      </div>
+
+      <div class="block">
+        <div class="block-header header-stem"><span class="badge badge-warn">先看清结构</span> 12 个标题 · 8 段要用 · 3 个纯干扰 · 1 个示例已用掉</div>
+        <table class="rw">
+          <tr><th style="width:64px; white-space:nowrap;">段落</th><th style="width:74px; white-space:nowrap;">答案</th><th>该段的主张（一句话）</th><th style="width:200px; white-space:nowrap;">判定信号</th></tr>
+          <tr><td><b>A</b></td><td><span class="ans">i</span> 示例</td><td class="core">珍珠在古代是财富与权力的标记（罗马、东方、王室禁令）</td><td class="core">Throughout history …</td></tr>
+          <tr><td><b>B</b></td><td><span class="ans">vi</span></td><td>天然珍珠是异物入体、贝类层层包裹而形成的</td><td class="core">forms when … until … is formed</td></tr>
+          <tr><td><b>C</b></td><td><span class="ans">x</span></td><td>养殖珍珠与天然珍珠只差一处：植入物与核的大小</td><td class="core">The only difference is …</td></tr>
+          <tr><td><b>D</b></td><td><span class="ans">v</span></td><td><b>产地（海水/淡水）不决定价值，个体品质才决定</b></td><td class="core">Nevertheless … more than the source</td></tr>
+          <tr><td><b>E</b></td><td><span class="ans">ii</span></td><td>养珠周期长、死亡率高、优质率极低、成本高</td><td class="core">may be rejected / only 50% / only 5% / over $100</td></tr>
+          <tr><td><b>F</b></td><td><span class="ans">vii</span></td><td>仿制珍珠是鱼鳞液涂层，薄、会脱落，能咬出来</td><td class="core">thin and may eventually wear off</td></tr>
+          <tr><td><b>G</b></td><td><span class="ans">xi</span></td><td>决定珍珠价值的两大因素：光泽与大小</td><td class="core">factors … determine a pearl's worth</td></tr>
+          <tr><td><b>H</b></td><td><span class="ans">viii</span></td><td>颜色里最贵的是深海黑珍珠（极稀有）</td><td class="core">rarest … more costly items</td></tr>
+          <tr><td><b>I</b></td><td><span class="ans">xii</span></td><td>波斯湾天然珍珠业被石油发现与污染终结</td><td class="core">ended abruptly … spilled oil</td></tr>
+          <tr><td><b>J</b></td><td style="color:#94a3b8;">不考</td><td class="core">当今产地与市场份额（日本 80%）</td><td class="core">Nowadays …</td></tr>
+        </table>
+        <div class="zh-text" style="margin-top:10px;">
+          <b>三个不用的标题，各是一种典型陪跑：</b><br>
+          <span class="trap">iii The mussels' life circle</span> —— E 段确实提到 mussel 要 3 年成熟，但 E 段的落点是"赌注有多大"，不是"生命周期"；<b>细节段不能升格成主旨</b>。<br>
+          <span class="trap">iv Different types of pearls</span> —— B 段首句就列了 natural / cultured / imitation 三种，但 B 段只展开 natural 一种；<b>"列了三种"≠"讲了三种"</b>，这是本篇第一个首句陷阱。<br>
+          <span class="trap">ix Freshwater pearls are more valuable</span> —— 这就是你 Q3 选的那个。D 段满篇 freshwater，但原文说 saltwater <b>higher quality</b>，且结论是"来源不如个体品质重要"。<b>它把原文的两处意思同时说反了</b>，是标准的"词面命中、意思反向"型干扰。
+        </div>
+      </div>
+
+      <div class="block">
+        <div class="block-header header-orig"><span class="badge badge-orig">读法</span> Heading 题在本篇的正确打开顺序（和你实际做的顺序对照）</div>
+        <div class="step"><span class="n">1</span><b>先给标题分类，不要按 A→J 顺序等段落。</b>12 个标题里，<b>ii / v / vii / viii / xi / xii 是"判断句"</b>（有明确主张、可证伪），<b>iii / iv / vi / x 是"话题词"</b>（只给范围不给态度）。判断句好落段，话题词要靠排除法。<br>
+        <span class="zh-text">你这一篇做对 7 题，靠的正是这个动作——你几乎都是先抓标题里的判断词（risk / expensive / ruined / factors），再回段里找对应。</span></div>
+        <div class="step"><span class="n">2</span><b>每段只认一句"主张句"，通常是转折词之后那句。</b>本篇有 4 段靠转折词定生死：D 的 <b>Nevertheless</b>、G 的 <b>To an untrained eye … to the contrary</b>、H 的 <b>In fact</b>、I 的 <b>Unfortunately</b>。<br>
+        <span class="zh-text">Q3 你失手，就失在没等到 D 段的 Nevertheless——你停在了前半段的 freshwater。</span></div>
+        <div class="step"><span class="n">3</span><b>段内"举例密度"不是主旨。</b>F 段一半篇幅在讲"怎么咬珍珠辨真假"和"Mallorca 产地"，但标题只取 vii（不耐久）。<b>段落里最生动的那句，往往不是标题要的那句。</b></div>
+        <div class="step"><span class="n">4</span><b>最后用"整篇覆盖"复核：</b>8 个答案必须互相不打架、且每个都能覆盖该段 60% 以上的句子。你 Q3 的 ix 一放进去，D 段前半段（saltwater 更高质量）立刻和标题矛盾——<b>这是最快的自查法</b>。</div>
+      </div>
+
+      <div class="block">
+        <div class="block-header header-stem"><span class="badge badge-q">速查</span> 本篇 8 题答案表（含你的作答）</div>
+        <table class="rw">
+          <tr><th style="width:52px; white-space:nowrap;">题号</th><th style="width:96px; white-space:nowrap;">段落</th><th>标题核心</th><th style="width:82px; white-space:nowrap;">答案</th><th style="width:78px; white-space:nowrap;">你写的</th><th style="width:230px;">判定钩子</th></tr>
+          <tr><td>Q1</td><td>B</td><td>How pearls form <b>naturally</b></td><td><span class="ans">vi</span></td><td>✓</td><td class="core">forms when … layer upon layer … is formed（4/5 句都在讲形成）</td></tr>
+          <tr><td>Q2</td><td>C</td><td>The <b>difference</b> between natural and cultured</td><td><span class="ans">x</span></td><td>✓</td><td class="core">The only difference is that …</td></tr>
+          <tr><td>Q3</td><td>D</td><td><b>Irrelevance</b> to water source</td><td><span class="ans">v</span></td><td><span class="wrong-ans">ix</span> ✗</td><td class="core">Nevertheless … merits … more than the source</td></tr>
+          <tr><td>Q4</td><td>E</td><td>The <b>risk</b> of pearl farming</td><td><span class="ans">ii</span></td><td>✓</td><td class="core">rejected / misshapen / die / 50% / 5% / $100</td></tr>
+          <tr><td>Q5</td><td>F</td><td>Artificial pearls are <b>not durable</b></td><td><span class="ans">vii</span></td><td>✓</td><td class="core">coating is thin and may eventually wear off</td></tr>
+          <tr><td>Q6</td><td>G</td><td><b>Factors</b> that determine the value</td><td><span class="ans">xi</span></td><td>✓</td><td class="core">several factors … determine a pearl's worth</td></tr>
+          <tr><td>Q7</td><td>H</td><td>The most <b>expensive colour</b></td><td><span class="ans">viii</span></td><td>✓</td><td class="core">rarest finds … more costly items</td></tr>
+          <tr><td>Q8</td><td>I</td><td><b>Petroleum</b> ruined pearl production</td><td><span class="ans">xii</span></td><td>✓</td><td class="core">ended abruptly … with the discovery of oil</td></tr>
+        </table>
+        <div class="zh-text" style="margin-top:10px;">
+          <b>7 / 8，这是你 Heading 题型目前的最好成绩</b>（此前没有系统练过）。<b>唯一那一分丢得很有代表性：</b>不是没读懂，是<b>读早了</b>——D 段前半段满眼 freshwater，后半段一个 Nevertheless 把全段翻过来。<b>Heading 题里，"段落后半句才是答案"这件事出现的频率，比你想象的高得多。</b>
+        </div>
+      </div>
+    </div>
+    <!-- ============ Q1 ============ -->
+    <div class="card">
+      <div class="card-header">
+        <div class="q-title">Q1 · Paragraph B → <span class="ans">vi</span> How pearls form naturally</div>
+        <div class="q-ans-pill pill-ok">✓ 你答对</div>
+      </div>
+      <div class="locator-line"><b>定位词：</b><span class="loc">how</span> 过程框架 · <span class="loc">form</span> 核心动作 · <span class="loc">naturally</span> 方式限定（非人工）</div>
+
+      <div class="block">
+        <div class="block-header header-stem"><span class="badge badge-q">① 定位词</span> 三个词，各管一件事</div>
+        <table class="rw">
+          <tr><th style="width:104px; white-space:nowrap;">词</th><th style="width:150px; white-space:nowrap;">它管什么</th><th>排除掉什么</th></tr>
+          <tr><td><b>how</b></td><td>要一条<b>步骤链</b></td><td>排除"分类段""评价段"</td></tr>
+          <tr><td><b>form</b></td><td>段落主语必须是<b>形成过程</b></td><td>排除"产地""价值""颜色"</td></tr>
+          <tr><td><b>naturally</b></td><td>必须<b>没有人工介入</b></td><td>排除 C 段（surgically implanted＝人工植入）</td></tr>
+        </table>
+        <div class="zh-text">三个词缺一不可。<b>很多人只抓 form，于是一看到 B 段首句的 three types 就滑到 iv 去了。</b></div>
+      </div>
+
+      <div class="block">
+        <div class="block-header header-orig"><span class="badge badge-orig">② 如何定位</span> 先看首句，再看它后面有没有被展开</div>
+        <div class="step"><span class="n">1</span>B 段首句：<i>There are essentially three types of pearls: natural, cultured and imitation.</i> —— 这里有 natural，也有"类型"，<b>这是全部陷阱的来源</b>。</div>
+        <div class="step"><span class="n">2</span>数句子：B 段共 5 句。<b>第 1 句讲分类，后 4 句讲形成。</b>标题要覆盖整段，不能只覆盖首句。</div>
+        <div class="step"><span class="n">3</span>划动词链：<b>forms → works its way into → secretes a fluid → layer upon layer is deposited → is formed</b>。五个动作全指向"形成"，而不是"分类"。</div>
+        <div class="step"><span class="n">4</span>用 naturally 复核：C 段首句说养殖珍珠走<b>同样的过程</b>，唯一区别是 <b>surgically implanted</b>（手术植入）。<b>B 段的自然发生 vs C 段的人工植入，正好被 naturally 一句话分开。</b></div>
+      </div>
+
+      <div class="block">
+        <div class="block-header header-rewrite"><span class="badge badge-orig">③ 同义替换</span></div>
+        <table class="rw">
+          <tr><th style="width:120px; white-space:nowrap;">标题里的词</th><th>原文里的对应</th></tr>
+          <tr><td><b>how</b></td><td>when … → secretes … → layer upon layer … → until … is formed（步骤链本身就是 how）</td></tr>
+          <tr><td><b>form</b></td><td><b>forms</b>（第 2 句谓语）· <b>is formed</b>（第 5 句谓语）—— 首尾各一次，框住了整段</td></tr>
+          <tr><td><b>naturally</b></td><td><b>A natural pearl</b> · <b>a particular species of oyster, mussel, or clam</b> · <b>As a defense mechanism</b>（生物自发，无人工）</td></tr>
+        </table>
+      </div>
+
+      <div class="block">
+        <div class="block-header header-stem"><span class="badge badge-q">④ 题干</span> 中英</div>
+        <div class="en-text"><b>How pearls form naturally</b></div>
+        <div class="zh-text">珍珠是如何天然形成的。</div>
+      </div>
+
+      <div class="block">
+        <div class="block-header header-orig"><span class="badge badge-orig">⑤ 原文主张句</span> 主题句 + 支撑链</div>
+        <div class="en-text">A natural pearl (often called an Oriental pearl) <span class="ans">forms</span> when an <span class="para">irritant</span>, such as a piece of sand, <span class="ans">works its way into</span> a particular species of oyster, mussel, or clam.</div>
+        <div class="zh-text">天然珍珠（常称东方珍珠）是在异物（如一粒沙）<b>进入</b>某类牡蛎、贻贝或蛤蜊体内时<b>形成</b>的。</div>
+        <div class="en-text" style="margin-top:10px;">As a defense mechanism, the mollusk <span class="ans">secretes a fluid to coat</span> the irritant. <span class="para">Layer upon layer</span> of this coating is <span class="ans">deposited</span> on the irritant until a <span class="ans">lustrous pearl is formed</span>.</div>
+        <div class="zh-text">作为一种防御机制，软体动物<b>分泌液体包裹</b>异物。这层包覆物<b>一层又一层</b>地沉积在异物上，直到形成一颗<b>有光泽的珍珠</b>。</div>
+      </div>
+
+      <div class="block">
+        <div class="block-header header-rewrite"><span class="badge badge-orig">⑥ 改写前后</span></div>
+        <table class="rw">
+          <tr><th style="width:88px; white-space:nowrap;"></th><th>意思</th></tr>
+          <tr><td><b>改写前</b><br><span class="core">原文</span></td><td>异物入体 → 贝类把它当敌人 → 分泌液体自保 → 层层包裹 → 变成珍珠。<b>一条由"防御反应"驱动的物理过程，主角是贝类。</b></td></tr>
+          <tr><td><b>改写后</b><br><span class="core">标题</span></td><td>珍珠天然形成的<b>方式</b>。</td></tr>
+          <tr><td><b>改了什么</b></td><td>① 用 <b>how</b> 把五步链条压成一个疑问词；② 用 <b>naturally</b> 标注"无人工"，与 C 段切开；③ <b>主角从"贝类"换成"珍珠"</b>——原文是贝在动，标题是珠在成。</td></tr>
+        </table>
+      </div>
+
+      <div class="verdict v-t"><b>结论：vi。</b>你这一题抓对了"后 4 句才是正文"，没有被首句的 three types 带走——<b>这正是 Heading 题最值钱的一个动作。</b></div>
+
+      <div class="trap-box">
+        <div class="trap-title">⚠️ 顺带记住 iv 为什么永远不是 B 段</div>
+        <div class="trap-content"><b>iv Different types of pearls</b> 只对应 B 段第 1 句。B 段提了三种类型，却只展开 <b>natural</b> 一种：<b>cultured</b> 交给 C 段，<b>imitation</b> 交给 F 段。<b>"列了三种"和"讲了三种"是两件事</b>，标题只认后者。</div>
+      </div>
+    </div>
+
+    <!-- ============ Q2 ============ -->
+    <div class="card">
+      <div class="card-header">
+        <div class="q-title">Q2 · Paragraph C → <span class="ans">x</span> The difference between natural and cultured pearls</div>
+        <div class="q-ans-pill pill-ok">✓ 你答对</div>
+      </div>
+      <div class="locator-line"><b>定位词：</b><span class="loc">difference</span> 比较框架 · <span class="loc">natural</span> / <span class="loc">cultured</span> 两个比较对象</div>
+
+      <div class="block">
+        <div class="block-header header-stem"><span class="badge badge-q">① 定位词</span> 这一题的关键不是词，是"必须有 A 和 B 同时出现"</div>
+        <table class="rw">
+          <tr><th style="width:120px; white-space:nowrap;">词</th><th>要求</th></tr>
+          <tr><td><b>difference</b></td><td>段里必须有<b>比较动作</b>（difference / unlike / only / compared with / more … than）</td></tr>
+          <tr><td><b>natural</b></td><td>天然那一方必须在场</td></tr>
+          <tr><td><b>cultured</b></td><td>养殖那一方必须在场</td></tr>
+        </table>
+        <div class="zh-text"><b>两个对象 + 一个比较动作，三件齐了才叫 x。</b>只讲 cultured 的段不选 x，只讲 natural 的段也不选 x。</div>
+      </div>
+
+      <div class="block">
+        <div class="block-header header-orig"><span class="badge badge-orig">② 如何定位</span> C 段是"承接段"，第一句就是接口</div>
+        <div class="step"><span class="n">1</span>首句 <i>A cultured pearl undergoes <b>the same process</b>.</i> —— <b>the same</b> 直接把 B 段拉进来当参照物，比较关系在这里成立。</div>
+        <div class="step"><span class="n">2</span>第二句 <i><b>The only difference</b> is that …</i> —— difference 的原词现身，<b>而且是"唯一"的差异</b>。</div>
+        <div class="step"><span class="n">3</span>后两句给差异的具体内容：核更大（much larger than in a natural pearl）→ 但只要珠层够厚，<b>核的大小对美感和耐久毫无影响</b>（of no consequence）。</div>
+        <div class="step"><span class="n">4</span>全段骨架：<b>同 → 唯一不同 → 这个不同还不重要</b>。<b>主张是"差异只有一处，且不影响品质"</b>，x 只取前半句，属于允许范围内的压缩。</div>
+      </div>
+
+      <div class="block">
+        <div class="block-header header-rewrite"><span class="badge badge-orig">③ 同义替换</span></div>
+        <table class="rw">
+          <tr><th style="width:120px; white-space:nowrap;">标题里的词</th><th>原文里的对应</th></tr>
+          <tr><td><b>difference</b></td><td><b>The only difference is that</b> · <b>much larger than</b> · <b>of no consequence</b>（差异 + 差异无关紧要）</td></tr>
+          <tr><td><b>natural</b></td><td><b>a natural pearl</b>（末句比较对象）· 承接 <b>the same process</b>（B 段）</td></tr>
+          <tr><td><b>cultured</b></td><td><b>A cultured pearl</b>（首句）· <b>surgically implanted bead</b> · <b>Mother of Pearl</b> · <b>nucleus</b></td></tr>
+        </table>
+      </div>
+
+      <div class="block">
+        <div class="block-header header-stem"><span class="badge badge-q">④ 题干</span> 中英</div>
+        <div class="en-text"><b>The difference between natural and cultured pearls</b></div>
+        <div class="zh-text">天然珍珠与养殖珍珠之间的差别。</div>
+      </div>
+
+      <div class="block">
+        <div class="block-header header-orig"><span class="badge badge-orig">⑤ 原文主张句</span> 三句成段：同 → 异 → 异不重要</div>
+        <div class="en-text">A cultured pearl undergoes <span class="loc">the same process</span>. <span class="ans">The only difference is that</span> the irritant is a <span class="para">surgically implanted bead</span> or piece of shell called Mother of Pearl. … The resulting core is, therefore, <span class="ans">much larger than in a natural pearl</span>. Yet, as long as there are enough layers of nacre … <span class="ans">the size of the nucleus is of no consequence to beauty or durability</span>.</div>
+        <div class="zh-text">养殖珍珠经历<b>同样的过程</b>。<b>唯一的区别</b>在于：异物是<b>手术植入的珠核</b>（或称作"珍珠母"的贝壳片）。……因此形成的核<b>比天然珍珠大得多</b>。然而，只要珍珠层足够厚……<b>核的大小对美感与耐久毫无影响</b>。</div>
+      </div>
+
+      <div class="block">
+        <div class="block-header header-rewrite"><span class="badge badge-orig">⑥ 改写前后</span></div>
+        <table class="rw">
+          <tr><th style="width:88px; white-space:nowrap;"></th><th>意思</th></tr>
+          <tr><td><b>改写前</b><br><span class="core">原文</span></td><td>养殖珍珠和天然珍珠走同一条路，唯一不同是<b>人为塞进去一个核</b>；核更大，但只要珠层够厚，核大核小都不影响珍珠好看与耐用。</td></tr>
+          <tr><td><b>改写后</b><br><span class="core">标题</span></td><td>天然与养殖珍珠的<b>差别</b>。</td></tr>
+          <tr><td><b>改了什么</b></td><td>标题只保留"有差别"这个框架，<b>把"差别小到无所谓"这一层丢掉了</b>。这是 Heading 的常规压缩：<b>取骨架、舍评价</b>。做题时不要因为标题没写"不重要"就怀疑它。</td></tr>
+        </table>
+      </div>
+
+      <div class="verdict v-t"><b>结论：x。</b>你抓的是 C 段首句 the same + 第二句 the only difference，<b>两个比较信号连在一起，这一题几乎没有别的可能</b>。</div>
+    </div>
+
+    <!-- ============ Q3（错题） ============ -->
+    <div class="card" style="border-color: rgba(239, 68, 68, 0.45);">
+      <div class="card-header">
+        <div class="q-title">Q3 · Paragraph D → <span class="ans">v</span> Irrelevance to water source　<span class="wrong-ans" style="text-decoration:none;">你写 ix</span></div>
+        <div class="q-ans-pill pill-bad">✗ 本篇唯一错题</div>
+      </div>
+      <div class="locator-line"><b>定位词：</b><span class="loc">irrelevance</span>（无关 · 结论型语气）· <span class="loc">water source</span>（海水／淡水）</div>
+
+      <div class="block">
+        <div class="block-header header-stem"><span class="badge badge-q">① 定位词</span> 先看语气：这是"否定型"标题，不是"比较型"标题</div>
+        <table class="rw">
+          <tr><th style="width:120px; white-space:nowrap;">词</th><th>它要求段落出现什么</th><th>它排斥什么</th></tr>
+          <tr><td><b>irrelevance</b></td><td>必须有一句"<b>X 不重要 / 不如 Y 重要</b>"的<b>结论</b></td><td>排斥任何"谁更好"的比较</td></tr>
+          <tr><td><b>water source</b></td><td>段里要出现 <b>salt / freshwater</b> 这类来源词</td><td>—</td></tr>
+        </table>
+        <div class="zh-text"><b>这是本题的第一道筛子：</b>标题里没有 higher / more valuable / better 这类比较词，<b>语气是"无关"</b>。而 <span class="trap">ix Freshwater pearls are more valuable</span> 是一个<b>方向明确的比较句</b>——<b>语气根本对不上</b>。如果先做这一步语气筛选，ix 在进段之前就会被划掉。</div>
+      </div>
+
+      <div class="block">
+        <div class="block-header header-orig"><span class="badge badge-orig">② 如何定位</span> D 段只有 4 句，答案在最后一句的 Nevertheless 后面</div>
+        <div class="step"><span class="n">1</span><b>首句给范围：</b><i>Pearls can come from either <b>salt or freshwater sources</b>.</i> —— water source 原词命中，确认"就是这一段"。</div>
+        <div class="step"><span class="n">2</span><b>第 2 句给倾向：</b><i>Typically, <b>saltwater pearls tend to be higher quality</b> …</i> —— <b>注意方向：海水更高质量。</b>这一句已经和 ix（淡水更值钱）相反。</div>
+        <div class="step"><span class="n">3</span><b>第 3 句给弱点：</b><i>Freshwater pearls tend to be very <b>irregular in shape</b>, with a puffed rice appearance …</i> —— 淡水珍珠"形状不规则、像爆米花"，<b>是贬义描述</b>。</div>
+        <div class="step"><span class="n">4</span><b>第 4 句转折给主张：</b><i><b>Nevertheless</b>, it is each individual pearl's merits that determines value <b>more than the source</b> of the pearl.</i> —— <b>more than ＝ 来源"不如"个体品质重要 ＝ irrelevance。</b>答案在这里，<b>而且只在这里</b>。</div>
+        <div class="step"><span class="n">5</span><b>复盘你的路径：</b>你停在第 2–3 句，被 <b>freshwater</b> 抓住；<b>没有走到 Nevertheless</b>。第 4 句只有 22 个词，丢的是这一句。</div>
+      </div>
+
+      <div class="block">
+        <div class="block-header header-rewrite"><span class="badge badge-orig">③ 同义替换</span></div>
+        <table class="rw">
+          <tr><th style="width:120px; white-space:nowrap;">标题里的词</th><th>原文里的对应</th><th style="width:150px; white-space:nowrap;">替换类型</th></tr>
+          <tr><td><b>irrelevance</b></td><td><b>more than the source</b>（merits 比 source 更重要 → 来源"无所谓"）</td><td class="core">结论 → 弱化表述</td></tr>
+          <tr><td><b>water source</b></td><td><b>salt or freshwater sources</b> · <b>the source of the pearl</b></td><td class="core">原词复现</td></tr>
+          <tr><td><b>value</b></td><td><b>higher quality</b> · <b>determines value</b> · <b>considered high in quality</b></td><td class="core">quality ↔ value</td></tr>
+        </table>
+        <div class="zh-text"><b>注意 irrelevance 是"强化版"：</b>原文说的是"来源不如个体品质重要"（相对不重要），标题直接说"与水源无关"（绝对不重要）。<b>Heading 允许标题比原文口气更重</b>，因为它要概括；<b>但不允许方向相反</b>——这就是 ix 出局的地方。</div>
+      </div>
+
+      <div class="block">
+        <div class="block-header header-stem"><span class="badge badge-q">④ 题干</span> 中英</div>
+        <div class="en-text"><b>Irrelevance to water source</b></div>
+        <div class="zh-text">（珍珠品质／价值）与水源无关。</div>
+      </div>
+
+      <div class="block">
+        <div class="block-header header-orig"><span class="badge badge-orig">⑤ 原文主张句</span> 四句全给，重点看第 2 句与第 4 句的方向</div>
+        <div class="en-text">Pearls can come from either <span class="loc">salt or freshwater sources</span>. Typically, <span class="trap">saltwater pearls tend to be higher quality</span>, although there are several types of freshwater pearls that are considered high in quality as well. Freshwater pearls tend to be very <span class="trap">irregular in shape</span>, with a puffed rice appearance the most prevalent. <span class="ans">Nevertheless, it is each individual pearl's merits that determines value more than the source of the pearl.</span></div>
+        <div class="zh-text">珍珠可来自海水或淡水。通常<b>海水珍珠质量更高</b>，不过也有几类淡水珍珠被认为质量很高。淡水珍珠往往<b>形状很不规则</b>，最常见的是"爆米花"般的外观。<b>然而，决定价值的是一颗珍珠自身的品质，而非它的来源。</b></div>
+      </div>
+
+      <div class="block">
+        <div class="block-header header-rewrite"><span class="badge badge-orig">⑥ 改写前后</span></div>
+        <table class="rw">
+          <tr><th style="width:88px; white-space:nowrap;"></th><th>意思</th></tr>
+          <tr><td><b>改写前</b><br><span class="core">原文</span></td><td>珍珠分海水和淡水两种来源。<b>海水通常更好</b>，淡水形状还不规则；<b>但真正定价值的是个体品质，不是来源。</b></td></tr>
+          <tr><td><b>改写后</b><br><span class="core">标题</span></td><td>（品质）<b>与水源无关</b>。</td></tr>
+          <tr><td><b>改了什么</b></td><td>① 把"来源 <b>不如</b> 个体品质重要"升级成"来源 <b>无关</b>"；② <b>整段前半段的"海水更好、淡水更差"被完全舍弃</b>——因为那是背景对比，不是主张；③ 标题只保留 <b>Nevertheless 之后</b>的那一句。</td></tr>
+        </table>
+      </div>
+
+      <div class="trap-box">
+        <div class="trap-title">🔍 你为什么选了 ix：三个环扣在一起</div>
+        <div class="trap-content">
+          <b>① 词面命中：</b>D 段 freshwater 出现 3 次，是段内最高频的实词，眼睛自然会跟过去。<br>
+          <b>② 半句误导：</b><i>several types of freshwater pearls that are considered <b>high in quality</b></i> —— 读到 high in quality 就停了，没读前面的 <i>although</i>（让步）和后面的 irregular。<b>although 引出的让步句，永远不是主张。</b><br>
+          <b>③ 没等到转折：</b><b>Nevertheless</b> 是这一段唯一的主张信号，它在最后一句。<b>你读到了 freshwater，但没读到 Nevertheless，等于读了一个没有结论的段落。</b>
+        </div>
+      </div>
+
+      <div class="verdict v-f"><b>结论：v。</b>ix 与原文<b>两处相反</b>：原文说 saltwater <b>higher quality</b>、freshwater <b>irregular</b>，ix 却说 freshwater 更值钱。<b>Heading 题的错项通常不是"原文没提"，而是"原文提了，但说反了"——所以每个标题都要回原文核方向，不能只核词。</b></div>
+
+      <div class="ok-box">
+        <div class="ok-title">✅ 这一题给 Heading 题留下的一条硬规则</div>
+        <div class="ok-content"><b>段落里出现 Nevertheless / However / Yet / But / In fact / Unfortunately / To the contrary，答案在它后面那一句；它前面的一切都是铺垫。</b><br>本篇四段靠这一条定生死：<b>D（Nevertheless → v）、G（to the contrary → xi）、H（In fact → viii）、I（Unfortunately → xii）</b>。你另外三题都对，说明这个动作你会——<b>只是 D 段停早了半句。</b></div>
+      </div>
+    </div>
+
+    <!-- ============ Q4 ============ -->
+    <div class="card">
+      <div class="card-header">
+        <div class="q-title">Q4 · Paragraph E → <span class="ans">ii</span> The risk of pearl farming</div>
+        <div class="q-ans-pill pill-ok">✓ 你答对</div>
+      </div>
+      <div class="locator-line"><b>定位词：</b><span class="loc">risk</span> 判断词（不是原词）· <span class="loc">farming</span> 行为主体（farmer / farmed）</div>
+
+      <div class="block">
+        <div class="block-header header-stem"><span class="badge badge-q">① 定位词</span> 一个词在原文完全不出现，一个词只出现一次</div>
+        <table class="rw">
+          <tr><th style="width:104px; white-space:nowrap;">词</th><th>原文形态</th><th>怎么找</th></tr>
+          <tr><td><b>risk</b></td><td><b>不出现。</b>只有一串失败概率与损失</td><td>找 <b>rejected / misshapen / die / 50% / 5% / $100 / nothing</b> 这类"损失词"</td></tr>
+          <tr><td><b>farming</b></td><td>只在<b>末句</b>出现：<b>a pearl farmer</b> · <b>every oyster that is farmed</b></td><td>用 farmer / farmed 锁定"这一段在算养殖这本账"</td></tr>
+        </table>
+        <div class="zh-text"><b>这是 heading 与段落之间最典型的一种关系：标题的抽象名词（risk）在原文被拆成一堆具体数字。</b>找不到 risk 不代表不是它——<b>要找的是 risk 的证据，不是 risk 这个词。</b></div>
+      </div>
+
+      <div class="block">
+        <div class="block-header header-orig"><span class="badge badge-orig">② 如何定位</span> 全段是一张"投入 vs 产出"的账</div>
+        <div class="step"><span class="n">1</span><b>首句先给时间成本：</b><i>the process usually takes <b>several years</b></i>。</div>
+        <div class="step"><span class="n">2</span><b>接着堆时间：</b>蚌要 <b>3 年</b>成熟 → 再 <b>3 年</b>长成 → 整个周期 <b>5–10 年</b>。</div>
+        <div class="step"><span class="n">3</span><b>然后连续四个失败口：</b><b>may be rejected</b>（被排斥）· <b>terrifically misshapen</b>（畸形）· <b>die from disease</b>（病死）· <b>countless other complications</b>（其他并发症）。</div>
+        <div class="step"><span class="n">4</span><b>最后给三个比率：</b>存活率 <b>50%</b> → 优质率 <b>5%</b> → 每只蚌成本 <b>over $100</b>，而"many will produce nothing or die"。<b>这四个数字就是 risk 的量化定义。</b></div>
+        <div class="step"><span class="n">5</span><b>末句的 farmer / farmed 是唯一的词面钩子</b>，也是你确认"这段讲养殖"的落点。<b>它出现在最后，所以要先读完整段再决定。</b></div>
+      </div>
+
+      <div class="block">
+        <div class="block-header header-rewrite"><span class="badge badge-orig">③ 同义替换</span></div>
+        <table class="rw">
+          <tr><th style="width:120px; white-space:nowrap;">标题里的词</th><th>原文里的对应</th></tr>
+          <tr><td><b>risk</b></td><td><b>may be rejected</b> · <b>terrifically misshapen</b> · <b>die</b> · <b>only 50% survived</b> · <b>only 5% substantial quality</b> · <b>produce nothing</b>（六个证据）</td></tr>
+          <tr><td><b>farming</b></td><td><b>a pearl farmer</b> · <b>every oyster that is farmed</b> · <b>implanted</b> · <b>acquire a pearl</b></td></tr>
+        </table>
+      </div>
+
+      <div class="block">
+        <div class="block-header header-stem"><span class="badge badge-q">④ 题干</span> 中英</div>
+        <div class="en-text"><b>The risk of pearl farming</b></div>
+        <div class="zh-text">珍珠养殖的风险。</div>
+      </div>
+
+      <div class="block">
+        <div class="block-header header-orig"><span class="badge badge-orig">⑤ 原文主张句</span> 尾部三句，全是"赔"</div>
+        <div class="en-text">Often, the irritant <span class="ans">may be rejected</span>, the pearl will be <span class="ans">terrifically misshapen</span>, or the oyster may simply <span class="ans">die from disease</span> or countless other complications. By the end of a 5 to 10 year cycle, <span class="ans">only 50% of the oysters will have survived</span>. And of the pearls produced, <span class="ans">only approximately 5% are of substantial quality</span> for top jewelry makers. From the outset, <span class="loc">a pearl farmer</span> can figure on <span class="ans">spending over $100 for every oyster that is farmed</span>, of which many will <span class="ans">produce nothing or die</span>.</div>
+        <div class="zh-text">很多时候，异物<b>会被排斥</b>，珍珠会<b>严重畸形</b>，或者牡蛎干脆<b>病死</b>或死于无数其他并发症。到 5–10 年周期结束时，<b>只有 50% 的牡蛎还活着</b>。而在产出的珍珠中，<b>只有约 5% 达到顶级珠宝商的优质标准</b>。从一开始，<b>养殖者</b>就要为每只养殖的牡蛎<b>投入 100 美元以上</b>，其中很多<b>什么也不产，或者直接死掉</b>。</div>
+      </div>
+
+      <div class="block">
+        <div class="block-header header-rewrite"><span class="badge badge-orig">⑥ 改写前后</span></div>
+        <table class="rw">
+          <tr><th style="width:88px; white-space:nowrap;"></th><th>意思</th></tr>
+          <tr><td><b>改写前</b><br><span class="core">原文</span></td><td>养一颗珍珠要 5–10 年；中途会掉、会歪、会死；最后只剩一半活着，只有 5% 够格；每只蚌先砸 100 多美元，很多血本无归。</td></tr>
+          <tr><td><b>改写后</b><br><span class="core">标题</span></td><td>珍珠养殖的<b>风险</b>。</td></tr>
+          <tr><td><b>改了什么</b></td><td>把<b>六个具体损失</b>抽象成一个名词 <b>risk</b>。<b>risk 的定义就是"确定的投入 + 不确定的产出"</b>：原文的 $100 是确定的，50%／5% 是不确定的。</td></tr>
+        </table>
+      </div>
+
+      <div class="verdict v-t"><b>结论：ii。</b>你没被"没有 risk 这个词"卡住，而是认出了整段在算亏损账——<b>这一题是 8 题里"抽象标题 ↔ 具体证据"跨度最大的一题，你答对了。</b></div>
+
+      <div class="trap-box">
+        <div class="trap-title">⚠️ iii 为什么不是 E 段</div>
+        <div class="trap-content"><b>iii The mussels' life circle</b> 看着很像：E 段确实写了蚌 3 年成熟、被植入、3 年长珠。但<b>"生命周期"是这一段的时间背景，落点在"这条命能不能换来一颗好珠"</b>。而且 E 段主语不只是蚌，还有 <b>oyster / pearl / farmer / $100</b>。<b>只覆盖段首两句的标题，一律不选。</b></div>
+      </div>
+    </div>
+    <!-- ============ Q5 ============ -->
+    <div class="card">
+      <div class="card-header">
+        <div class="q-title">Q5 · Paragraph F → <span class="ans">vii</span> Artificial pearls are not durable</div>
+        <div class="q-ans-pill pill-ok">✓ 你答对</div>
+      </div>
+      <div class="locator-line"><b>定位词：</b><span class="loc">artificial</span>（人造 · 原文换词）· <span class="loc">not durable</span>（不耐久 · 判断词）</div>
+
+      <div class="block">
+        <div class="block-header header-stem"><span class="badge badge-q">① 定位词</span> artificial 在原文一次都不出现</div>
+        <table class="rw">
+          <tr><th style="width:110px; white-space:nowrap;">标题词</th><th>原文形态</th><th>你要找的</th></tr>
+          <tr><td><b>artificial</b></td><td><b>imitation</b>（首句）· <b>fake</b>（第 6 句）<br><span class="core">artificial ＝ imitation ＝ fake，三词同义</span></td><td>"不是真的"这个意思</td></tr>
+          <tr><td><b>not durable</b></td><td><b>thin</b> · <b>may eventually wear off</b></td><td>一个"用久了会坏"的动词</td></tr>
+        </table>
+        <div class="zh-text"><b>这一题的钥匙是 artificial 的三级替换：</b>雅思里表示"人造"的词组固定就那几个——<b>artificial / imitation / fake / synthetic / man-made</b>。<b>标题用 artificial，正文用 imitation，这不是词汇量问题，是替换习惯问题。</b></div>
+      </div>
+
+      <div class="block">
+        <div class="block-header header-orig"><span class="badge badge-orig">② 如何定位</span> 主张在第 3 句，后面两句都是"售后服务"</div>
+        <div class="step"><span class="n">1</span><b>首句定性：</b><i>Imitation pearls are a <b>different story altogether</b>.</i> —— 与前面天然／养殖彻底分开，<b>artificial 的替换词在这里出现</b>。</div>
+        <div class="step"><span class="n">2</span><b>第 2 句给工艺：</b><i>a <b>glass bead</b> is dipped into a solution made from <b>fish scales</b>.</i> —— 玻璃珠蘸鱼鳞液，<b>是"假"的证据</b>。</div>
+        <div class="step"><span class="n">3</span><b>第 3 句给主张：</b><i>This coating is <b>thin</b> and <b>may eventually wear off</b>.</i> —— <b>not durable 的唯一依据，就是这一句。</b></div>
+        <div class="step"><span class="n">4</span><b>第 4–6 句是延伸：</b>咬一下辨真假（fake glide / real gritty）＋ Mallorca 产地。<b>这两块占了一半篇幅，但都不是标题。</b>这就是 Heading 里"篇幅≠主旨"的典型：<b>最好玩的那句往往不是答案。</b></div>
+      </div>
+
+      <div class="block">
+        <div class="block-header header-rewrite"><span class="badge badge-orig">③ 同义替换</span></div>
+        <table class="rw">
+          <tr><th style="width:120px; white-space:nowrap;">标题里的词</th><th>原文里的对应</th></tr>
+          <tr><td><b>artificial</b></td><td><b>Imitation</b> pearls · <b>Fake</b> pearls · <b>a glass bead</b> · <b>a solution made from fish scales</b></td></tr>
+          <tr><td><b>not durable</b></td><td><b>This coating is thin</b> · <b>may eventually wear off</b>（脱落＝不耐用）</td></tr>
+        </table>
+      </div>
+
+      <div class="block">
+        <div class="block-header header-stem"><span class="badge badge-q">④ 题干</span> 中英</div>
+        <div class="en-text"><b>Artificial pearls are not durable</b></div>
+        <div class="zh-text">人造（仿制）珍珠不耐久。</div>
+      </div>
+
+      <div class="block">
+        <div class="block-header header-orig"><span class="badge badge-orig">⑤ 原文主张句</span> 第 1–3 句（定性 → 工艺 → 缺陷）</div>
+        <div class="en-text"><span class="ans">Imitation pearls</span> are a different story altogether. In most cases, a <span class="para">glass bead</span> is dipped into a solution made from <span class="para">fish scales</span>. <span class="ans">This coating is thin and may eventually wear off.</span></div>
+        <div class="zh-text"><b>仿制珍珠</b>则完全是另一回事。多数情况下，是把一颗<b>玻璃珠</b>浸入由<b>鱼鳞</b>制成的溶液里。<b>这层涂层很薄，最终可能会磨损脱落。</b></div>
+        <div class="en-text" style="margin-top:10px;">One can usually tell an imitation <span class="para">by biting on it</span>. <span class="trap">Fake pearls glide across your teeth</span>, while the layers of nacre on real pearls feel gritty. The Island of Mallorca is known for its imitation pearl industry.</div>
+        <div class="zh-text">通常<b>咬一下</b>就能分辨仿品：<b>假珍珠在牙上打滑</b>，而真珍珠的珍珠层有颗粒感。马略卡岛以仿制珍珠产业闻名。<span class="core">（后三句是鉴别方法与产地，不是标题）</span></div>
+      </div>
+
+      <div class="block">
+        <div class="block-header header-rewrite"><span class="badge badge-orig">⑥ 改写前后</span></div>
+        <table class="rw">
+          <tr><th style="width:88px; white-space:nowrap;"></th><th>意思</th></tr>
+          <tr><td><b>改写前</b><br><span class="core">原文</span></td><td>仿珠是玻璃珠蘸鱼鳞液，<b>涂层薄、会磨掉</b>；咬一下能辨真假；马略卡专做这个。</td></tr>
+          <tr><td><b>改写后</b><br><span class="core">标题</span></td><td>人造珍珠<b>不耐久</b>。</td></tr>
+          <tr><td><b>改了什么</b></td><td>① 用 <b>artificial</b> 统一 imitation / fake；② 把 <b>thin + wear off</b> 提炼成 <b>not durable</b>（具体缺陷 → 抽象属性）；③ <b>砍掉鉴别法与产地</b>——因为它们回答的是"怎么认出来""哪里产"，不是"这东西本身怎么样"。</td></tr>
+        </table>
+      </div>
+
+      <div class="verdict v-t"><b>结论：vii。</b>你没有被后半段的"咬珍珠"带走，抓的是第 3 句的 <b>wear off</b>——<b>这正是 Heading 最难的自控力：在一段里挑出唯一带评价的那句。</b></div>
+    </div>
+
+    <!-- ============ Q6 ============ -->
+    <div class="card">
+      <div class="card-header">
+        <div class="q-title">Q6 · Paragraph G → <span class="ans">xi</span> Factors that determine the value</div>
+        <div class="q-ans-pill pill-ok">✓ 你答对</div>
+      </div>
+      <div class="locator-line"><b>定位词：</b><span class="loc">factors</span>（因素 · 复数）· <span class="loc">determine</span>（决定）· <span class="loc">value</span>（价值）</div>
+
+      <div class="block">
+        <div class="block-header header-stem"><span class="badge badge-q">① 定位词</span> 三个词在这段里全是原词，属于"送分型"标题</div>
+        <table class="rw">
+          <tr><th style="width:110px; white-space:nowrap;">词</th><th>原文原句</th></tr>
+          <tr><td><b>factors</b></td><td><i>several <b>factors</b> exist that determine a pearl's worth</i>；<i>the two main <b>factors</b> to look for</i></td></tr>
+          <tr><td><b>determine</b></td><td><i>that <b>determine</b> a pearl's worth</i></td></tr>
+          <tr><td><b>value</b></td><td>以 <b>worth</b> / <b>valuable</b> / <b>less valuable</b> 形式出现 4 次</td></tr>
+        </table>
+        <div class="zh-text"><b>当标题词在段里成串原样出现，正确率极高</b>——因为命题人懒得替换。<b>这类题要做的不是"找得到吗"，而是"确认它是不是全段主张"。</b></div>
+      </div>
+
+      <div class="block">
+        <div class="block-header header-orig"><span class="badge badge-orig">② 如何定位</span> 总—分结构，先说"有因素"，再分说"哪两个"</div>
+        <div class="step"><span class="n">1</span><b>先破除误解：</b><i>To an <b>untrained eye</b>, many pearls may look quite similar.</i> —— 外行觉得都一样。<b>这句是为下文"其实有等级"做铺垫。</b></div>
+        <div class="step"><span class="n">2</span><b>转折给总主张：</b><i>There is, <b>to the contrary</b>, an intricate <b>hierarchy</b> and several <b>factors</b> exist that <b>determine a pearl's worth</b>.</i> —— <b>一句话就是 xi。</b></div>
+        <div class="step"><span class="n">3</span><b>分说因素一（光泽）：</b><i>the deeper the glow … the more valuable they are</i>；能照出清晰人脸＝高质量光泽，<b>the foggier the reflection, the less valuable</b>。</div>
+        <div class="step"><span class="n">4</span><b>分说因素二（大小）：</b>与<b>蚌龄</b>和<b>产地</b>有关；澳洲南海水营养丰富，<b>tend to produce the larger pearls</b>。</div>
+        <div class="step"><span class="n">5</span><b>复核覆盖：</b>全段 6 句，<b>1 句铺垫 + 1 句总 + 4 句分</b>，没有一句离开"价值因素"。<b>xi 覆盖 100%。</b></div>
+      </div>
+
+      <div class="block">
+        <div class="block-header header-rewrite"><span class="badge badge-orig">③ 同义替换</span></div>
+        <table class="rw">
+          <tr><th style="width:120px; white-space:nowrap;">标题里的词</th><th>原文里的对应</th></tr>
+          <tr><td><b>factors</b></td><td><b>several factors</b> · <b>the two main factors to look for</b> · <b>luster and size</b></td></tr>
+          <tr><td><b>determine</b></td><td><b>determine a pearl's worth</b> · <b>the more valuable they are</b> · <b>the less valuable</b></td></tr>
+          <tr><td><b>value</b></td><td><b>worth</b> · <b>valuable</b> · <b>hierarchy</b>（等级）</td></tr>
+        </table>
+      </div>
+
+      <div class="block">
+        <div class="block-header header-stem"><span class="badge badge-q">④ 题干</span> 中英</div>
+        <div class="en-text"><b>Factors that determine the value</b></div>
+        <div class="zh-text">决定（珍珠）价值的因素。</div>
+      </div>
+
+      <div class="block">
+        <div class="block-header header-orig"><span class="badge badge-orig">⑤ 原文主张句</span> 总句 + 两个分句的开头</div>
+        <div class="en-text">To an untrained eye, many pearls may look quite similar. There is, <span class="ans">to the contrary</span>, an intricate hierarchy and <span class="ans">several factors exist that determine a pearl's worth</span>. <span class="ans">Luster and size are generally considered the two main factors to look for.</span></div>
+        <div class="zh-text">在外行眼里，许多珍珠看上去都差不多。<b>恰恰相反</b>，其中存在着一套复杂的等级体系，<b>有若干因素决定一颗珍珠的价值</b>。<b>光泽与大小通常被认为是两个主要因素。</b></div>
+        <div class="en-text" style="margin-top:10px;">The deeper the glow, the more perfect the shape and surface, <span class="ans">the more valuable they are</span>. … Size on the other hand, has to do with the <span class="para">age of the oyster</span> … and the <span class="para">location</span> in which the pearl was cultured.</div>
+        <div class="zh-text">光泽越深、形状与表面越完美，<b>价值越高</b>。……而大小则与<b>牡蛎的年龄</b>以及<b>养殖地点</b>有关。</div>
+      </div>
+
+      <div class="block">
+        <div class="block-header header-rewrite"><span class="badge badge-orig">⑥ 改写前后</span></div>
+        <table class="rw">
+          <tr><th style="width:88px; white-space:nowrap;"></th><th>意思</th></tr>
+          <tr><td><b>改写前</b><br><span class="core">原文</span></td><td>外行看着都一样，其实分等级：<b>光泽</b>（越深越亮越贵、能照清脸最贵）和<b>大小</b>（蚌越老、产地越好越大）两个主因定价值。</td></tr>
+          <tr><td><b>改写后</b><br><span class="core">标题</span></td><td>决定价值的<b>因素</b>。</td></tr>
+          <tr><td><b>改了什么</b></td><td>标题<b>只给框架，不给内容</b>——不说是"光泽"和"大小"。<b>这是 Heading 里最安全的一类标题：外延最大、覆盖最全。</b>做题时看到这种"只有骨架没有肉"的标题，要反过来问：<b>这一段是不是正好在列清单？</b></td></tr>
+        </table>
+      </div>
+
+      <div class="verdict v-t"><b>结论：xi。</b>to the contrary 后面那一句是标准答案句，你抓得很快。</div>
+
+      <div class="trap-box">
+        <div class="trap-title">⚠️ G 段唯一要防的：别被"产地"拐去 D 段或 I 段</div>
+        <div class="trap-content">G 段末尾提到 <b>South Sea waters of Australia</b>，I 段整段讲波斯湾，D 段讲 salt/freshwater——<b>三处都有"产地"，但只有 D 段把它当主题，而且 D 段的结论是"产地不重要"。</b>同一个词在三段出现，正是 Heading 题必须"读完再选"的原因。</div>
+      </div>
+    </div>
+
+    <!-- ============ Q7 ============ -->
+    <div class="card">
+      <div class="card-header">
+        <div class="q-title">Q7 · Paragraph H → <span class="ans">viii</span> The most expensive colour</div>
+        <div class="q-ans-pill pill-ok">✓ 你答对</div>
+      </div>
+      <div class="locator-line"><b>定位词：</b><span class="loc">colour</span>（颜色）· <span class="loc">most expensive</span>（最贵 · 最高级）</div>
+
+      <div class="block">
+        <div class="block-header header-stem"><span class="badge badge-q">① 定位词</span> 最高级是最硬的筛子</div>
+        <table class="rw">
+          <tr><th style="width:110px; white-space:nowrap;">词</th><th>要求</th></tr>
+          <tr><td><b>colour</b></td><td>段里必须通篇谈颜色，不是只提一句</td></tr>
+          <tr><td><b>most expensive</b></td><td>必须有一个"<b>最贵／最稀有／最难得</b>"的落点</td></tr>
+        </table>
+        <div class="zh-text"><b>只要标题带 most，就先在段里找"最"字证据（rarest / only / most）。</b>找不到"最"，这个标题立刻出局——<b>本篇只有 H 段有"最"。</b></div>
+      </div>
+
+      <div class="block">
+        <div class="block-header header-orig"><span class="badge badge-orig">② 如何定位</span> 三句铺垫，In fact 一转，Thus 收口</div>
+        <div class="step"><span class="n">1</span><b>首句开题：</b><i>Pearls <b>also come in many colours</b>.</i> —— colour 原词，定段。</div>
+        <div class="step"><span class="n">2</span><b>第 2–3 句给"受欢迎"的颜色：</b>whites, creams, pinks 最流行；silver, black, gold 渐受青睐。<b>注意：popular ≠ expensive。</b>这是本段第一个坑。</div>
+        <div class="step"><span class="n">3</span><b>第 4 句 In fact 转折：</b><i>a deep lustrous <b>black pearl</b> is one of the <b>rarest finds</b> … usually only being found in the South Sea near Australia.</i> —— <b>rarest / only ＝ 稀有。</b></div>
+        <div class="step"><span class="n">4</span><b>第 5 句 Thus 收口：</b><i><b>they can be one of the more costly items</b>.</i> —— <b>costly 是 expensive 的直接同义。</b>答案链闭合。</div>
+        <div class="step"><span class="n">5</span><b>注意措辞差：</b>标题写 most expensive，原文写 <b>one of the more costly</b>（"较贵的一类之一"）。<b>这是标题的强化概括，不是错误</b>——因为其他 11 个标题没有一个能覆盖"颜色 + 贵"。</div>
+      </div>
+
+      <div class="block">
+        <div class="block-header header-rewrite"><span class="badge badge-orig">③ 同义替换</span></div>
+        <table class="rw">
+          <tr><th style="width:120px; white-space:nowrap;">标题里的词</th><th>原文里的对应</th></tr>
+          <tr><td><b>colour</b></td><td><b>colours</b> · <b>whites, creams, pinks, silver, black, gold</b> · <b>black pearl</b></td></tr>
+          <tr><td><b>most expensive</b></td><td><b>rarest finds</b> · <b>only being found in …</b> · <b>one of the more costly items</b></td></tr>
+        </table>
+      </div>
+
+      <div class="block">
+        <div class="block-header header-stem"><span class="badge badge-q">④ 题干</span> 中英</div>
+        <div class="en-text"><b>The most expensive colour</b></div>
+        <div class="zh-text">最贵的颜色。</div>
+      </div>
+
+      <div class="block">
+        <div class="block-header header-orig"><span class="badge badge-orig">⑤ 原文主张句</span> In fact + Thus 这两句</div>
+        <div class="en-text"><span class="loc">Pearls also come in many colours.</span> The most popular colours are whites, creams, and pinks. Silver, black, and gold are also gaining increasing interest. <span class="ans">In fact, a deep lustrous black pearl is one of the rarest finds in the pearling industry, usually only being found in the South Sea near Australia. Thus, they can be one of the more costly items.</span></div>
+        <div class="zh-text">珍珠也有许多颜色。最受欢迎的是白、奶油和粉色，银、黑、金也越来越受追捧。<b>事实上，深邃光亮的黑珍珠是珍珠业中最稀有的品种之一，通常只在澳洲附近的南海才能找到。因此，它属于最昂贵的品类之一。</b></div>
+      </div>
+
+      <div class="block">
+        <div class="block-header header-rewrite"><span class="badge badge-orig">⑥ 改写前后</span></div>
+        <table class="rw">
+          <tr><th style="width:88px; white-space:nowrap;"></th><th>意思</th></tr>
+          <tr><td><b>改写前</b><br><span class="core">原文</span></td><td>珍珠颜色很多：白／奶油／粉最<b>受欢迎</b>，银／黑／金渐热；<b>黑珍珠最稀有</b>，只在澳洲南海，所以<b>贵</b>。</td></tr>
+          <tr><td><b>改写后</b><br><span class="core">标题</span></td><td><b>最贵的颜色</b>。</td></tr>
+          <tr><td><b>改了什么</b></td><td>① 把"<b>受欢迎</b>的颜色"和"<b>贵</b>的颜色"两件事<b>压成一件</b>，只留后者；② 把 <b>one of the more costly</b> 提升为 <b>most expensive</b>；③ <b>黑</b>这个具体颜色被藏起来，只留 colour——<b>标题越抽象，覆盖越安全。</b></td></tr>
+        </table>
+      </div>
+
+      <div class="verdict v-t"><b>结论：viii。</b>你没有停在"白／粉最受欢迎"那句（那是 popular，不是 expensive），而是跟到了 In fact → Thus 的落点。</div>
+    </div>
+
+    <!-- ============ Q8 ============ -->
+    <div class="card">
+      <div class="card-header">
+        <div class="q-title">Q8 · Paragraph I → <span class="ans">xii</span> Petroleum ruined pearl production</div>
+        <div class="q-ans-pill pill-ok">✓ 你答对</div>
+      </div>
+      <div class="locator-line"><b>定位词：</b><span class="loc">petroleum</span>（石油 · 原文作 oil）· <span class="loc">ruined</span>（毁掉）· <span class="loc">production</span>（产业／产量）</div>
+
+      <div class="block">
+        <div class="block-header header-stem"><span class="badge badge-q">① 定位词</span> 因果三件套：谁毁的 · 毁成什么样 · 毁的是什么</div>
+        <table class="rw">
+          <tr><th style="width:110px; white-space:nowrap;">词</th><th>原文形态</th></tr>
+          <tr><td><b>petroleum</b></td><td><b>oil</b> · <b>large deposits of oil</b> · <b>the oil industry</b> · <b>spilled oil</b><br><span class="core">petroleum 是 oil 的正式说法，原文全程用 oil</span></td></tr>
+          <tr><td><b>ruined</b></td><td><b>ended abruptly</b> · <b>essentially ruined</b> · <b>only as a hobby</b></td></tr>
+          <tr><td><b>production</b></td><td><b>the natural pearl industry</b> · <b>pearl producing waters</b> · <b>pearl diving</b></td></tr>
+        </table>
+      </div>
+
+      <div class="block">
+        <div class="block-header header-orig"><span class="badge badge-orig">② 如何定位</span> 先扬后抑，Unfortunately 是全段的分水岭</div>
+        <div class="step"><span class="n">1</span><b>前 4 句是"扬"：</b>历史上最好的珍珠来自波斯湾（今巴林）· 天然形成、由<b>憋气潜水者</b>采集 · 特别的光泽来自岛上<b>咸淡水混合</b>。<b>这一段铺垫占了近一半篇幅，全是背景。</b></div>
+        <div class="step"><span class="n">2</span><b>Unfortunately 转折，给出时间点与原因：</b><i>the natural pearl industry … <b>ended abruptly</b> in the early <b>1930's</b> with the <b>discovery of large deposits of oil</b>.</i></div>
+        <div class="step"><span class="n">3</span><b>接着给机制（两个）：</b><b>water pollution resulting from spilled oil</b>（漏油污染）＋ <b>indiscriminate over-fishing of oysters</b>（滥捕）→ <b>essentially ruined the once pristine pearl producing waters</b>。</div>
+        <div class="step"><span class="n">4</span><b>结尾三句是"现状补充"：</b>采珠只剩 hobby；巴林仍是<b>交易中心</b>；养殖珠被<b>禁售</b>。<b>注意 Still 引出的"仍是交易中心"不等于"产业没毁"</b>——毁掉的是 <b>producing waters（产地）</b>，留下的是 <b>trading（贸易）</b>。<b>这两个词是本题最精的一处区分。</b></div>
+      </div>
+
+      <div class="block">
+        <div class="block-header header-rewrite"><span class="badge badge-orig">③ 同义替换</span></div>
+        <table class="rw">
+          <tr><th style="width:120px; white-space:nowrap;">标题里的词</th><th>原文里的对应</th></tr>
+          <tr><td><b>petroleum</b></td><td><b>oil</b> · <b>large deposits of oil</b> · <b>spilled oil</b> · <b>the oil industry</b> · <b>economic boom</b></td></tr>
+          <tr><td><b>ruined</b></td><td><b>ended abruptly</b> · <b>essentially ruined</b> · <b>the once pristine</b>（曾经的清澈）</td></tr>
+          <tr><td><b>pearl production</b></td><td><b>the natural pearl industry</b> · <b>pearl producing waters</b> · <b>those who once dove for pearls</b></td></tr>
+        </table>
+      </div>
+
+      <div class="block">
+        <div class="block-header header-stem"><span class="badge badge-q">④ 题干</span> 中英</div>
+        <div class="en-text"><b>Petroleum ruined pearl production</b></div>
+        <div class="zh-text">石油毁掉了珍珠生产。</div>
+      </div>
+
+      <div class="block">
+        <div class="block-header header-orig"><span class="badge badge-orig">⑤ 原文主张句</span> Unfortunately 之后的三句</div>
+        <div class="en-text"><span class="ans">Unfortunately, the natural pearl industry of the Persian Gulf ended abruptly in the early 1930's with the discovery of large deposits of oil.</span> Those who once dove for pearls sought prosperity in the economic boom ushered in by the oil industry. <span class="ans">The water pollution resulting from spilled oil and indiscriminate over-fishing of oysters essentially ruined the once pristine pearl producing waters of the Gulf.</span></div>
+        <div class="zh-text"><b>不幸的是，随着大规模石油矿藏的发现，波斯湾的天然珍珠产业在 20 世纪 30 年代初骤然终结。</b>那些曾经潜水采珠的人，转而到石油工业带来的经济繁荣中谋生。<b>漏油造成的水污染，加上对牡蛎的滥捕，基本上毁掉了波斯湾曾经纯净的珍珠产地水域。</b></div>
+        <div class="en-text" style="margin-top:10px;">Today, pearl diving is practiced <span class="para">only as a hobby</span>. Still, Bahrain remains one of the foremost <span class="para">trading centres</span> for high quality pearls.</div>
+        <div class="zh-text">如今，采珠<b>只作为爱好</b>存在。尽管如此，巴林仍是优质珍珠最重要的<b>贸易中心</b>之一。<span class="core">（贸易≠生产，这是结尾的转移）</span></div>
+      </div>
+
+      <div class="block">
+        <div class="block-header header-rewrite"><span class="badge badge-orig">⑥ 改写前后</span></div>
+        <table class="rw">
+          <tr><th style="width:88px; white-space:nowrap;"></th><th>意思</th></tr>
+          <tr><td><b>改写前</b><br><span class="core">原文</span></td><td>波斯湾曾是最好的产地，靠憋气潜水采集；1930 年代发现石油后产业<b>骤然终结</b>，漏油与滥捕<b>毁掉了产地水域</b>；如今采珠只是爱好，巴林仍做贸易。</td></tr>
+          <tr><td><b>改写后</b><br><span class="core">标题</span></td><td><b>石油毁掉了珍珠生产。</b></td></tr>
+          <tr><td><b>改了什么</b></td><td>① 把 <b>oil</b> 换成正式词 <b>petroleum</b>（唯一的词汇替换点）；② 把"产业终结 + 水域被毁 + 只剩爱好"三条压成 <b>ruined</b> 一个词；③ <b>砍掉结尾的"仍是贸易中心"</b>——因为那讲的是 trading，不是 production。</td></tr>
+        </table>
+      </div>
+
+      <div class="verdict v-t"><b>结论：xii。</b>这一题最容易被结尾的 <b>Still, Bahrain remains … trading centres</b> 动摇（"没毁啊"）。<b>你能咬住 producing waters 和 trading 的区别，说明你已经在读"主语是谁、动作落在谁身上"了。</b></div>
+    </div>
+
+    <!-- ============ 复盘卡 ============ -->
+    <div class="card" style="border-color: rgba(56, 189, 248, 0.45);">
+      <div class="card-header">
+        <div class="q-title">🧭 本篇复盘：Heading 题的三道筛子，和你在 Q3 到底停在哪</div>
+        <div class="q-ans-pill pill-ok">7 / 8</div>
+      </div>
+
+      <div class="block">
+        <div class="block-header header-stem"><span class="badge badge-q">方法</span> 拿到一个标题，先过三道筛子，再进段</div>
+        <table class="rw">
+          <tr><th style="width:86px; white-space:nowrap;">筛子</th><th style="width:190px; white-space:nowrap;">看什么</th><th>本篇的例子</th></tr>
+          <tr><td><b>① 语气</b></td><td>标题是<b>判断</b>（有态度）还是<b>话题</b>（只给范围）？</td><td class="core">v「无关」是否定型 → 任何"更值钱／更好"的选项先划掉；viii「最贵」是最高级 → 段里必须有"最"</td></tr>
+          <tr><td><b>② 方向</b></td><td>标题如果有比较，<b>谁比谁</b>？</td><td class="core">ix「淡水更值钱」方向反了：原文 saltwater higher quality、freshwater irregular</td></tr>
+          <tr><td><b>③ 覆盖</b></td><td>这个标题能不能盖住该段 <b>60% 以上</b>的句子？</td><td class="core">iv 只盖 B 段 1/5；iii 只盖 E 段前两句；两者都不是主旨</td></tr>
+        </table>
+        <div class="zh-text"><b>Q3 你跳过了筛子①和②，直接在段里找 freshwater。</b>词找到了，方向没核，覆盖也没核（ix 一放进去，D 段第 2 句立刻反证）。</div>
+      </div>
+
+      <div class="block">
+        <div class="block-header header-orig"><span class="badge badge-orig">归因</span> 这次错的位置，和你判断题的老毛病是同一处</div>
+        <table class="rw">
+          <tr><th style="width:130px; white-space:nowrap;">场景</th><th>你当时停在哪</th><th>少读的那半句</th></tr>
+          <tr><td>P24 Q2（因果压缩）</td><td>读完 A→B、B→C 就下判断</td><td class="core">题干 has caused 到底压没压</td></tr>
+          <tr><td>P25 Q4（scores vs academic）</td><td>没看到 ¶G 的 <b>fails to</b></td><td class="core">否定句</td></tr>
+          <tr><td><b>P27 Q3（本篇）</b></td><td>读到 freshwater / high in quality 就选</td><td class="core"><b>Nevertheless 后面那一句</b></td></tr>
+        </table>
+        <div class="zh-text"><b>三次都是"提前收工"：句子没读完、段落没读完，就用半句信息做了决定。</b>而你的正确率恰恰在"读完整段再选"的题上很高（Q1、Q5、Q7、Q8 全是靠后半段或转折句定的）。<b>这不是能力问题，是收工太早。</b></div>
+      </div>
+
+      <div class="block">
+        <div class="block-header header-rewrite"><span class="badge badge-orig">下一步</span> 三条可执行的动作</div>
+        <div class="step"><span class="n">1</span><b>先写主张，再选标题。</b>每读完一段，先在草稿上写一句 ≤15 字的中文（必须带动词），例如 D 段写"来源不如品质重要"。<b>写完这句，标题是自动浮现的</b>——Q3 你会自动去末尾找那句，而不是在中段捞词。</div>
+        <div class="step"><span class="n">2</span><b>圈转折词，划箭头。</b>扫段时只做一件事：把 <b>Nevertheless / However / Yet / But / In fact / Unfortunately / To the contrary / Thus</b> 圈出来，然后在它后面画一个 ↓ 指向答案句。<b>本篇 8 题里有 4 题靠这个动作定生死。</b></div>
+        <div class="step"><span class="n">3</span><b>选完做一次"反向验证"。</b>把标题放回段落，问一句"这段有哪句在反驳它？"——Q3 若做这一步，第 2 句 saltwater higher quality 会立刻举手。</div>
+      </div>
+
+      <div class="ok-box">
+        <div class="ok-title">✅ 这一篇真正值得记住的三件事</div>
+        <div class="ok-content">
+          <b>① 标题是"主张"，不是"关键词"。</b>12 个标题里 6 个是判断句（ii / v / vii / viii / xi / xii），它们靠"方向"判，不靠"词"判。<br>
+          <b>② 段落的主旨在转折词后面。</b>D 的 Nevertheless、G 的 to the contrary、H 的 In fact、I 的 Unfortunately——四题四句，句句如此。<br>
+          <b>③ 篇幅不等于主旨。</b>F 段一半在讲咬珍珠、B 段首句列三种类型、I 段结尾讲贸易中心——<b>三段最生动的部分，都不是答案。</b>
+        </div>
+      </div>
+    </div>
+
+    <div class="card" style="border-color: rgba(148, 163, 184, 0.35);">
+      <div class="block-header header-stem"><span class="badge badge-q">下一步</span></div>
+      <div class="zh-text">
+        这一篇 7 / 8，Heading 题型首战。<b>下一篇（Passage 28）建议先用"先写主张再选标题"的动作做一遍</b>，做完把截图和答案发我，我按同一套结构续写进本文件。<br>
+        <span class="core">提醒：原文只按你的截图，不自行找文本；忘发原文时我会先向你要截图。</span>
+      </div>
+    </div>
+  </section>
+
+  <footer style="text-align:center; margin-top:40px; padding-top:20px; border-top:1px solid #334155; color:#64748b; font-size:12px;">
+    雅思阅读真经 5 · Heading 段落标题匹配逐题拆解库 · Passage 27（Pearls） · 答案 8 题：vi / x / v / ii / vii / xi / viii / xii
+  </footer>
+</div>
+
+</body>
+</html>
